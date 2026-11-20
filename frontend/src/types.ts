@@ -19,11 +19,37 @@ export const triggerLabels = {
   constraint_adaptation: '条件适配',
   abandonment: '放弃',
 } as const
+export type Provenance = 'user_reported' | 'imported' | 'synthetic'
+export interface Asset {
+  id: string
+  name: string
+  kind: 'pipeline' | 'dataset' | 'code' | 'model'
+  provenance: Provenance
+}
 export interface ResearcherConstraints {
-  compute: string
-  time_budget: string
-  existing_assets: string[]
-  skill_profile: string
+  compute: {
+    vram_gb: number
+    gpu_count: number
+    max_trainable_params_b: number | null
+    has_cluster: boolean
+    provenance: Provenance
+    unknown_fields?: string[]
+  }
+  time_budget: { weeks: number; provenance: Provenance; unknown_fields?: string[] }
+  existing_assets: Asset[]
+  skill_profile: { tags: string[]; self_report: string; provenance: Provenance }
+  notes: string
+}
+export interface ResourceEstimate {
+  required_vram_gb: number | null
+  train_weeks: number | null
+  required_assets: string[] | null
+  skill_tags: string[] | null
+}
+export interface ConstraintCheck {
+  verdict: 'feasible' | 'needs_adaptation' | 'blocked'
+  violated_rules: { rule: string; detail: string }[]
+  low_confidence: boolean
 }
 export interface Paper {
   id: string
@@ -43,6 +69,7 @@ export interface ResearchNode {
   summary: string
   facets: Record<FacetKey, string>
   abandon_reason: string | null
+  resource_estimate?: Partial<ResourceEstimate> | null
 }
 export interface Transition {
   id: string
@@ -54,6 +81,8 @@ export interface Transition {
   reasoning: string
 }
 export interface Workspace {
+  schema_version: 2
+  constraint_presets: { rich: ResearcherConstraints; tight: ResearcherConstraints }
   next_temporal_index: number
   researcher_constraints: ResearcherConstraints
   papers: Paper[]
@@ -62,6 +91,9 @@ export interface Workspace {
 }
 export interface Suggestion {
   target_facet: FacetKey
+  checker: ConstraintCheck
+  feasibility_source: 'checker' | 'llm_fallback'
+  resource_estimate?: Partial<ResourceEstimate> | null
   feasibility_status: 'feasible' | 'needs_adaptation' | 'blocked_by_constraint'
   trigger_type: 'evidence' | 'constraint_adaptation'
   suggestion: string

@@ -64,6 +64,19 @@ const statusLabel = {
   abandoned_epistemic: '已证伪放弃',
 }
 
+function FeasibilityBadge({ item }: { item: Suggestion }) {
+  const { checker } = item
+  const fallback = item.feasibility_source === 'llm_fallback'
+  const status = fallback ? item.feasibility_status : checker.verdict
+  const details = checker.violated_rules.map(({ rule, detail }) => rule + ' · ' + detail)
+  if (fallback) details.push('缺少资源估算，使用模型回退标签')
+  return (
+    <span className={'badge feasibility ' + status} title={details.join('\n') || '满足已检查的约束'}>
+      {feasibility[status]}{checker.low_confidence && ' · 低置信度'}
+    </span>
+  )
+}
+
 export default function RightInspector({ node, edge, workspace, onSaved, report }: Props) {
   const [title, setTitle] = useState(node.title)
   const [editTitle, setEditTitle] = useState(false)
@@ -371,9 +384,7 @@ export default function RightInspector({ node, edge, workspace, onSaved, report 
                 {advice.suggestions.map((item, i) => (
                   <article className="suggestion-card" key={i}>
                     <div className="row">
-                      <span className={'badge feasibility ' + item.feasibility_status}>
-                        {feasibility[item.feasibility_status]}
-                      </span>
+                      <FeasibilityBadge item={item} />
                       <small className="muted">{facetLabels[item.target_facet]}</small>
                     </div>
                     <p>{item.suggestion}</p>
