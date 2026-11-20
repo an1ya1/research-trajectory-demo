@@ -4,7 +4,6 @@ import json
 import math
 import os
 import re
-import tempfile
 from contextlib import contextmanager
 from pathlib import Path
 from threading import RLock
@@ -15,10 +14,14 @@ from werkzeug.exceptions import BadRequest, HTTPException, NotFound
 
 if __package__:
     from . import llm_service
-    from .seed_data import make_seed
+    from .constraint_schema import validate_constraints
+    from .migrate_v1_to_v2 import migrate_workspace, write_workspace_file
+    from .seed_data import CONSTRAINT_PRESETS, make_seed
 else:
     import llm_service
-    from seed_data import make_seed
+    from constraint_schema import validate_constraints
+    from migrate_v1_to_v2 import migrate_workspace, write_workspace_file
+    from seed_data import CONSTRAINT_PRESETS, make_seed
 
 
 WORKSPACE_PATH = Path(os.environ.get("WORKSPACE_PATH") or Path(__file__).parent / "data" / "workspace.json")
@@ -33,24 +36,7 @@ CORS(app, resources={r"/api/.*": {"origins": [r"^https?://(?:localhost|127\.0\.0
 
 
 def write_workspace(data):
-    WORKSPACE_PATH.parent.mkdir(parents=True, exist_ok=True)
-    # A failed write or interrupted request cannot replace a working file with partial JSON.
-    with tempfile.NamedTemporaryFile(mode="w", dir=WORKSPACE_PATH.parent, suffix=".tmp",
-                                     encoding="utf-8", delete=False) as stream:
-        temp = Path(stream.name)
-        try:
-            json.dump(data, stream, ensure_ascii=False, indent=2, allow_nan=False)
-            stream.write("\n")
-            stream.flush()
-            os.fsync(stream.fileno())
-        except BaseException:
-            stream.close()
-            temp.unlink(missing_ok=True)
-            raise
-    try:
-        os.replace(temp, WORKSPACE_PATH)
-    finally:
-        temp.unlink(missing_ok=True)
+    write_workspace_file(WORKSPACE_PATH, data)
 
 
 def load_workspace():
@@ -59,7 +45,7 @@ def load_workspace():
             data = make_seed()
             write_workspace(data)
             return data
-        return json.loads(WORKSPACE_PATH.read_text(encoding="utf-8"))
+        return migrate_workspace(WORKSPACE_PATH)
 
 
 @contextmanager
@@ -172,6 +158,8 @@ def apply_fields(node, fields):
             raise BadRequest("facets 包含无效切面。")
         if updates and node["type"] != "I":
             raise BadRequest("想法切面仅适用于 I 节点。")
+        if any(node["facets"].get(key) != value for key, value in updates.items()):
+            node.pop("resource_estimate", None)
         for key, value in updates.items():
             node["facets"][key] = text_field(value, key, allow_empty=True)
     status = fields.get("status", node["status"])
@@ -195,34 +183,33 @@ def create_node(data, kind, title, origin, fields, position):
 
 @app.get("/api/workspace")
 def workspace():
-    return jsonify(load_workspace())
+    return jsonify(**load_workspace(), constraint_presets=CONSTRAINT_PRESETS)
 
 
 @app.post("/api/workspace/reset")
 def reset():
     with lock:
+        if WORKSPACE_PATH.exists():
+            load_workspace()  # Back up a legacy workspace even if reset is the first request.
         data = make_seed()
         write_workspace(data)
-    return jsonify(data)
+    return jsonify(**data, constraint_presets=CONSTRAINT_PRESETS)
 
 
 @app.put("/api/constraints")
 def update_constraints():
     payload = body()
-    fields = payload.get("researcher_constraints", payload)
+    fields = payload.get("researcher_constraints", {k: v for k, v in payload.items() if k != "check_impact"})
     if not isinstance(fields, dict):
         raise BadRequest("researcher_constraints 必须为对象。")
     check = bool_field(payload, "check_impact")
     with transaction() as data:
-        constraints = data["researcher_constraints"]
-        for name in ("compute", "time_budget", "skill_profile"):
-            if name in fields:
-                constraints[name] = text_field(fields[name], name)
-        if "existing_assets" in fields:
-            assets = fields["existing_assets"]
-            if not isinstance(assets, list):
-                raise BadRequest("existing_assets 必须为文本数组。")
-            constraints["existing_assets"] = [text_field(value, "existing_assets") for value in assets]
+        constraints = {**data["researcher_constraints"], **fields}
+        try:
+            validate_constraints(constraints)
+        except ValueError as error:
+            raise BadRequest(str(error)) from error
+        data["researcher_constraints"] = constraints
         active_ideas = [n for n in data["nodes"] if n["status"] == "active" and n["type"] == "I"]
         impacts = llm_service.check_impact(active_ideas, constraints) if check else []
     return jsonify(researcher_constraints=constraints, impacts=impacts)
@@ -300,6 +287,7 @@ def evolve(node_id):
         position = free_position(data, parent["position"]["x"], parent["position"]["y"] + 230)
         title = node_title(generated.get("title"), generated=True)
         child = create_node(data, "I", title, "ai_suggestion", {"facets": facets}, position)
+        child["resource_estimate"] = generated["resource_estimate"]
         edge = {
             "id": new_id(data["edges"], "E"), "source_ids": [node_id, *cited],
             "target_id": child["id"], "temporal_index": child["temporal_index"],

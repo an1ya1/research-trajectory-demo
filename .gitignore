@@ -2,6 +2,8 @@ __pycache__/
 *.pyc
 .venv/
 backend/data/workspace.json
+backend/data/workspace.v1.bak
+.pytest_cache/
 node_modules/
 dist/
 .env
