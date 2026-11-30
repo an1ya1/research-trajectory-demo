@@ -1,0 +1,127 @@
+{
+  "revision": 13,
+  "turn_id": "14",
+  "timestamp": "2026-12-02 10:38",
+  "user_msg": "推荐召回方案 B 的预取缓存出现一个挺怪的现象，热租户的请求看起来很快，长尾商户的首屏结果却有时候只剩十几条。上午对了一批回放，候选生成服务给每个商户分配自己的词典版本，缓存键现在只含内容类别和地区，少了一层版本号。同地区两个商户一前一后刷缓存，命中率会上升，去重以后留下来的有效候选反而会减少。我们的数据是测试商户主动给的样本，不能把候选内容贴到公共频道。我今天要定的是如何证明缓存的分区是否正确，同时别让所有人误以为命中率高就能推全量。工程组建议直接把每个请求都改为回源验证一次，算法组担心这会把线上 QPS 翻倍，影响正在对比的 P99 延迟。如果只能在影子流量上多做一点观测，你会怎么选样？",
+  "assistant_msg": "可以用两个词典版本不同但地区相同的测试商户构成一对，在影子服务按固定次序交错预热和读取，并按商户维度记录缓存键的组成、版本指纹与有效候选数。对候选只留本轮可重复比较的摘要和数量，删除原始内容后仍能核对是否串用。再加入单商户反复读取的对照，若只有交错次序下候选数骤降，先修正缓存隔离。对线上先抽取少量首访和长尾请求送影子校验，影子结果仅用于对照；抽样率、各租户权重和影子队列排队时间一起报告。这样能知道变化来自首访人群还是版本冲突。回源校验有自己的并发上限和熔断开关，达到上限就记录跳过，别拖慢用户请求。封板材料把命中率、正确版本命中率和有效候选数分别列出来，哪一项缺证据就保留待验证状态，也给下一班留一组可以重复运行的商户样本。",
+  "extraction": {
+    "detected_domain": "work",
+    "domain_switch": {
+      "occurred": false,
+      "from_domain": null,
+      "to_domain": null
+    },
+    "state_candidates": [
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "推荐召回方案 B 预取缓存出现异常：热租户请求快，长尾商户首屏结果有时只剩十几条；回放发现候选生成服务按商户分配词典版本，而缓存键只含内容类别和地区，缺少版本号，导致同地区商户交错刷缓存时命中率上升但去重后有效候选减少",
+        "evidence": "推荐召回方案 B 的预取缓存出现一个挺怪的现象，热租户的请求看起来很快，长尾商户的首屏结果却有时候只剩十几条。上午对了一批回放，候选生成服务给每个商户分配自己的词典版本，缓存键现在只含内容类别和地区，少了一层版本号。同地区两个商户一前一后刷缓存，命中率会上升，去重以后留下来的有效候选反而会减少。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "deliverable",
+        "summary": "今天要确定如何证明缓存分区是否正确，同时避免让人误以为命中率高就能推全量",
+        "evidence": "我今天要定的是如何证明缓存的分区是否正确，同时别让所有人误以为命中率高就能推全量。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "工程组建议每个请求都改为回源验证一次，算法组担心线上 QPS 翻倍并影响正在对比的 P99 延迟",
+        "evidence": "工程组建议直接把每个请求都改为回源验证一次，算法组担心这会把线上 QPS 翻倍，影响正在对比的 P99 延迟。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "shared_resource",
+        "slot": "compute_or_env_constraints",
+        "summary": "测试商户数据为主动提供的样本，候选内容不能贴到公共频道",
+        "evidence": "我们的数据是测试商户主动给的样本，不能把候选内容贴到公共频道。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "本轮为工作域召回方案 B 缓存分区问题：新增缓存分区验证任务、回源验证争议任务、影子流量选样任务，并记录测试商户样本不得外贴的环境约束。无科研条目受影响，无时间窗口变化，schedule_review 为空。",
+    "ops": [
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_recall_cache_partition",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "方案 B 预取缓存分区正确性验证",
+          "content": "方案 B 预取缓存出现热租户快、长尾商户首屏结果有时只剩十几条的现象；上午回放发现候选生成服务按商户分配词典版本，而缓存键只含内容类别和地区、缺少版本号，同地区商户交错刷缓存时命中率上升但去重后有效候选减少。今天需确定如何证明缓存分区是否正确，并避免让人误以为命中率高就能推全量。",
+          "status": "ACTIVE",
+          "status_reason": "用户明确今天要定缓存分区正确性的证明方式",
+          "evidence": "我今天要定的是如何证明缓存的分区是否正确，同时别让所有人误以为命中率高就能推全量。",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_recall_origin_verify",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "回源验证方案争议：QPS 与 P99 影响",
+          "content": "工程组建议每个请求都改为回源验证一次，算法组担心线上 QPS 翻倍并影响正在对比的 P99 延迟；需评估该方案对容量与延迟的影响后再定。",
+          "status": "ACTIVE",
+          "status_reason": "用户转述工程组与算法组对回源验证方案的分歧",
+          "evidence": "工程组建议直接把每个请求都改为回源验证一次，算法组担心这会把线上 QPS 翻倍，影响正在对比的 P99 延迟。",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_recall_shadow_sampling",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "影子流量观测选样方案",
+          "content": "若只能在影子流量上多做观测，需设计选样方式以验证缓存分区正确性，覆盖长尾商户与同地区交错刷缓存场景。",
+          "status": "ACTIVE",
+          "status_reason": "用户询问影子流量上如何选样",
+          "evidence": "如果只能在影子流量上多做一点观测，你会怎么选样？",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "UPDATE_SHARED",
+        "multi_add": [
+          {
+            "slot": "compute_or_env_constraints",
+            "id": "env_recall_test_tenant",
+            "description": "测试商户主动提供的样本数据，候选内容不得贴到公共频道",
+            "source_domain": "work",
+            "source_item_id": "work_recall_cache_partition",
+            "status": "ACTIVE"
+          }
+        ]
+      }
+    ]
+  }
+}

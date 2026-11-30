@@ -1,0 +1,95 @@
+{
+  "revision": 7,
+  "turn_id": "7",
+  "timestamp": "2026-11-29 21:40",
+  "user_msg": "终于把客户复盘报告发出去回到家了，脑子快烧干了。洗完澡切回论文这边，睡觉前大概只剩 45 分钟，不想太晚睡。",
+  "assistant_msg": "辛苦了一整天！先放空几分钟，我们用这 45 分钟做点低负荷、好收尾的论文推进就行。",
+  "extraction": {
+    "detected_domain": "mixed",
+    "domain_switch": {
+      "occurred": true,
+      "from_domain": "work",
+      "to_domain": "research"
+    },
+    "state_candidates": [
+      {
+        "target_domain": "work",
+        "slot": "deliverable",
+        "summary": "客户复盘报告已发出并完成交付",
+        "evidence": "终于把客户复盘报告发出去回到家了",
+        "checkpoint_hint": {
+          "stopped_at": "客户复盘报告已发出",
+          "next_action": null
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "shared_resource",
+        "slot": "energy_level",
+        "summary": "脑子快烧干了，精力处于低负荷状态",
+        "evidence": "脑子快烧干了",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "shared_resource",
+        "slot": "remaining_time_window",
+        "summary": "睡前约剩45分钟可用时间，不想太晚睡",
+        "evidence": "睡觉前大概只剩 45 分钟，不想太晚睡",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "shared_resource",
+        "slot": "current_active_domain",
+        "summary": "洗完澡后从工作切回论文，当前活跃领域为科研",
+        "evidence": "洗完澡切回论文这边",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "客户复盘报告已发出，work_deliverable_incident_report 应标 DONE；用户洗完澡切回论文，current_active_domain 改为 research；精力低、睡前仅约45分钟，更新 energy_level 与 remaining_time_window；事故占用已结束，work_block_1129_incident 标 DONE；res_sched_1129_evening 窗口已过期且被事故占用，保持 IMPACTED 不恢复。",
+    "ops": [
+      {
+        "op": "UPDATE_STATUS",
+        "domain": "work",
+        "target_id": "work_deliverable_incident_report",
+        "fields": {
+          "status": "DONE",
+          "status_reason": "用户明确表示客户复盘报告已发出并完成交付",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "UPDATE_SHARED",
+        "single_updates": {
+          "current_active_domain": "research",
+          "remaining_time_window": "睡前约 45 分钟（2026-11-29 21:40 起）",
+          "energy_level": "低，脑子快烧干了"
+        },
+        "multi_add": [
+          {
+            "slot": "occupied_blocks",
+            "id": "work_block_1129_incident",
+            "description": "工作占用：紧急事故处理，2026-11-29T14:15:00 至 2026-11-29T21:30:00，已结束",
+            "source_domain": "work",
+            "source_item_id": "work_task_api_gateway_incident",
+            "status": "DONE"
+          }
+        ]
+      }
+    ]
+  }
+}

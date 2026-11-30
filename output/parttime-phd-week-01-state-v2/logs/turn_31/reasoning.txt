@@ -1,0 +1,1 @@
+用户已在高铁上，属工作域值班交接与苏州驻场行程延续，无领域切换。新增工作条目：白班两条告警跟进交接、值班电话升级路径、测试方验收结论口径、交接记录交付物。列车断网与到酒店后仅能远程查看告警属既有 occ_work_suzhou_travel 的延续，不改变科研执行窗口；科研 sched_ch3_fri_evening 与 write_ch3_draft 已为 IMPACTED，无需重复变更。schedule_review_ids 为空，返回空数组。

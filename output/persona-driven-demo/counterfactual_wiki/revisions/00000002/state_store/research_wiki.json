@@ -1,0 +1,50 @@
+{
+  "domain": "research",
+  "last_updated": "2026-11-28T10:30:00+08:00",
+  "active_project": null,
+  "items": [
+    {
+      "id": "res_001",
+      "slot": "experiment_plan",
+      "cardinality": "multi",
+      "title": "方案 A（加权拼接）的五折验证",
+      "content": "方案 A（加权拼接）的五折验证",
+      "status": "STALE",
+      "status_reason": "第一折显存溢出且收敛慢，已改用方案 B。",
+      "checkpoint": null,
+      "superseded_by": "res_002",
+      "evidence": "方案 A 第一折显存溢出，收敛也很慢",
+      "updated_at": "2026-11-28T10:30:00+08:00"
+    },
+    {
+      "id": "res_003",
+      "slot": "schedule_commitment",
+      "cardinality": "multi",
+      "title": "原定消融表格窗口",
+      "content": "下午 13:00 到 15:00 整理消融表格",
+      "status": "ACTIVE",
+      "status_reason": "人物确认当前记录。",
+      "checkpoint": null,
+      "superseded_by": null,
+      "evidence": "下午 13:00 到 15:00 整理消融表格",
+      "updated_at": "2026-11-28T09:00:00+08:00"
+    },
+    {
+      "id": "res_002",
+      "slot": "experiment_plan",
+      "cardinality": "multi",
+      "title": "方案 B（轻量门控融合）",
+      "content": "方案 B（轻量门控融合）",
+      "status": "ACTIVE",
+      "status_reason": "人物确认当前记录。",
+      "checkpoint": {
+        "stopped_at": "方案 B 已在后台启动训练，尚未查看指标。",
+        "next_action": "先查训练指标，结果齐了再画对比图。",
+        "estimated_effort": "约 30 分钟"
+      },
+      "superseded_by": null,
+      "evidence": "我改用方案 B（轻量门控融合）",
+      "updated_at": "2026-11-28T10:30:00+08:00"
+    }
+  ]
+}

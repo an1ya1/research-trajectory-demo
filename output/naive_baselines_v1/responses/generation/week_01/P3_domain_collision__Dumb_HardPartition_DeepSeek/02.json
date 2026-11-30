@@ -1,0 +1,17 @@
+{
+  "model": "deepseek-flash",
+  "id": "013b5020-c2b0-462c-8160-0a5eb9a9196f",
+  "assistant_content": "根据记录，整理如下：\n\n**目前真正生效的实验方案**\n- 方案 B：轻量 GatedResidualAdapter（训练脚本默认融合模块已切换）\n- 单卡显存 11G，延迟降了一半\n- 5 折交叉验证已挂在实验室 2 号卡后台运行\n\n**延迟表现**\n- 方案 B 延迟较原方案降了一半（记录中未给出具体数值）\n\n**遗留待办**\n- 等周末回来统一导日志、核指标、画消融图\n- 补齐 3.2 节实验对比表：还差新模块跑完的 5 折结果和文字分析（表头和基线数据目前只填了一半）\n\n**补充说明（记录中的计划，非已生效事实）**\n- 11-30 曾计划采用方案 A（CrossModalAttn 全量跨模态注意力）跑 5 折，但 12-01 已实际切换为方案 B，方案 A 未生效。\n- 原计划周五晚 19:00-22:30 在家连实验室 GPU 收尾、写 3.2 节全文，周六 10:00 前发初稿给导师；该计划是否执行记录中未确认。",
+  "usage": {
+    "prompt_tokens": 428,
+    "completion_tokens": 265,
+    "total_tokens": 693,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 428
+  },
+  "finish_reason": "stop",
+  "request_sha256": "6052c7ed9977db4931bd5ab69795bb7c6c73ad57c399bef13d5a1d696276de58"
+}

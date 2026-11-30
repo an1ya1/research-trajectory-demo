@@ -1,0 +1,86 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_task_65",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "处理学风问卷跳题逻辑与满意度分母",
+      "content": "学院导出表算满意度时把所有被跳过的人也算进分母，导致汇报材料写多半学生不满意；需区分应答题者与不在题目范围内者，用已有表把另一校区无预约入口、仅白天进自习室无需求等情况分开。",
+      "status": "ACTIVE",
+      "status_reason": "用户当前需处理问卷跳题逻辑与满意度分母口径",
+      "evidence": "学院拿导出的表算满意度时，把所有被跳过的人也算进分母，还在汇报材料里写多半学生不满意",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_task_66",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "单独说明试填期间绕开跳转的异常答卷",
+      "content": "试填期间有人绕开跳转直接进入评价页，答案有值却不一定用过预约；需将此类异常答卷单独说明，不把有值答案直接视为有效。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确要单独说明异常答卷",
+      "evidence": "试填期间有人绕开跳转在手机上直接翻到了评价页，答案看起来有值却不一定用过预约。我打算把这种异常单独说明，而不是看到有数字就算有效",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_task_67",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "核对满意度旧与满意度终两列口径",
+      "content": "后台一键导出表中变量名改过一次，存在“满意度旧”和“满意度终”两列，需确认两列口径并对应。",
+      "status": "ACTIVE",
+      "status_reason": "用户提出两列字段对应问题",
+      "evidence": "原始表是后台一键导出的，变量名改过一次，有两列分别叫满意度旧和满意度终",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_schedule_commitment_06",
+      "slot": "schedule_commitment",
+      "cardinality": "multi",
+      "title": "周四上午重收问卷（倾向用已有表替代）",
+      "content": "周四上午再重新收一次问卷会让同一个班收到第三个链接，倾向尽量用已有表把几种情况分开，避免重发链接。",
+      "status": "ACTIVE",
+      "status_reason": "用户提出周四上午重收问卷的备选安排",
+      "evidence": "周四上午再重新收一次问卷会让同一个班收到第三个链接，我想尽量用已有表把这几种情况分开",
+      "checkpoint": null,
+      "superseded_by": null,
+      "window": {
+        "start": "2026-12-10T08:00:00",
+        "end": "2026-12-10T12:00:00"
+      }
+    }
+  },
+  {
+    "op": "UPDATE_SHARED",
+    "single_updates": {
+      "current_active_domain": "work"
+    },
+    "multi_add": [
+      {
+        "slot": "occupied_blocks",
+        "id": "work_block_06",
+        "description": "工作占用：2026-12-10 08:00–12:00 周四上午重收问卷备选窗口（倾向用已有表替代）",
+        "source_domain": "work",
+        "source_item_id": "work_schedule_commitment_06",
+        "status": "ACTIVE"
+      }
+    ]
+  }
+]

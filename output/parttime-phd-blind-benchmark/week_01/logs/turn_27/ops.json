@@ -1,0 +1,54 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_export_async_order",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "客服工具异步导出空文件与状态提前成功排查",
+      "content": "导出任务表状态全为成功但反馈两极：点开链接为空文件，隔几分钟再下又能看到数据。沿工单定位到生成器先写临时对象、写完再复制到下载路径，而任务状态更新绑定在生成器退出回调上，复制较慢时下载页先亮起。",
+      "status": "ACTIVE",
+      "status_reason": "用户正在排查客服工具异步导出空文件问题并已定位时序根因",
+      "evidence": "生成器先写临时对象，写完以后把对象复制到下载路径，任务状态的更新却绑定在生成器退出那个回调上。复制较慢时下载页就会先亮起来。",
+      "checkpoint": {
+        "stopped_at": "已定位到状态更新与对象复制时序不一致的根因",
+        "next_action": "梳理最少检查点，定义可验收的时序和两个用户可见状态",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_export_dup_retry",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "客服连续重试生成两条任务记录与链接覆盖排查",
+      "content": "客服连续点两次重试会生成两条任务记录，但页面链接仍按同一文件名拼接，有时后一次任务正好覆盖前一次。",
+      "status": "ACTIVE",
+      "status_reason": "用户报告重试产生重复任务记录及链接覆盖现象",
+      "evidence": "客服连续点两次重试会生成两条任务记录，但页面链接仍按同一个文件名拼，有时后一次任务正好覆盖前一次。",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_export_acceptance",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "导出时序与两个用户可见状态的最少检查点",
+      "content": "不把沿用下载按钮与清理临时文件两项需求合并成模糊的导出体验优化，先定下一条可验收的时序和两个用户可见状态，梳理最少检查点。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确要求先定可验收时序与两个用户可见状态并梳理最少检查点",
+      "evidence": "我不想让这两项需求挤成一句模糊的导出体验优化，先把一条可验收的时序和两个用户可见状态定下来",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  }
+]

@@ -1,0 +1,65 @@
+{
+  "revision": 34,
+  "turn_id": "34",
+  "timestamp": "2026-12-11 00:03",
+  "user_msg": "第四章的本地文档我刚点过保存了。",
+  "assistant_msg": "收到。",
+  "extraction": {
+    "detected_domain": "research",
+    "domain_switch": {
+      "occurred": true,
+      "from_domain": "work",
+      "to_domain": "research"
+    },
+    "state_candidates": [
+      {
+        "target_domain": "research",
+        "slot": "manuscript",
+        "summary": "第四章本地文档已保存",
+        "evidence": "第四章的本地文档我刚点过保存了。",
+        "checkpoint_hint": {
+          "stopped_at": "第四章本地文档已保存",
+          "next_action": null
+        },
+        "potential_invalidation": false
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "本轮用户仅报告第四章本地文档已保存，属科研写作进展，无新工作占用、无跨域冲突、无方法替换。领域由 work 切回 research，更新 current_active_domain；对 manuscript 槽位新增第四章本地文档保存记录，并细化 active_project 总览。schedule_review_ids 为空，schedule_review 返回空数组。",
+    "ops": [
+      {
+        "op": "ADD_ITEM",
+        "domain": "research",
+        "item": {
+          "id": "ms_ch4_local_doc",
+          "slot": "manuscript",
+          "cardinality": "single",
+          "title": "第四章本地文档",
+          "content": "第四章本地文档已保存（2026-12-11 凌晨确认）。",
+          "status": "ACTIVE",
+          "status_reason": "用户报告第四章本地文档刚点过保存",
+          "evidence": "第四章的本地文档我刚点过保存了。",
+          "checkpoint": null,
+          "superseded_by": null,
+          "project_id": "proj_ch4_qual"
+        }
+      },
+      {
+        "op": "REFINE_ITEM",
+        "domain": "research",
+        "target_id": "proj_ch4_qual",
+        "fields": {
+          "content": "第四章质性研究推进中：主题分析法整理访谈编码表，18 份访谈转录稿已完成开放式与主轴编码，成果存实验室云盘；4.2 节研究对象背景表已填完一半，后续对象待补入；第四章本地文档已保存。下一步核对理论饱和度并绘制类属关系图，4.2 节全文交导师审阅的节点需重新安排。"
+        }
+      },
+      {
+        "op": "UPDATE_SHARED",
+        "single_updates": {
+          "current_active_domain": "research"
+        }
+      }
+    ],
+    "schedule_review": []
+  }
+}

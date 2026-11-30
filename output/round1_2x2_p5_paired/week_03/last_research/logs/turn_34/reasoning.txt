@@ -1,0 +1,1 @@
+本轮用户仅确认论文返修草稿已保存，属科研域写作进展，无新时间窗口、无新工作占用、无跨域冲突。领域由 work 切回 research，更新 current_active_domain。草稿保存进展细化到已有 manuscript 条目 ms_response_letter 的 content/checkpoint，不新建重复条目。schedule_review_ids 为空，返回空数组。

@@ -1,0 +1,187 @@
+{
+  "revision": 29,
+  "turn_id": "29",
+  "timestamp": "2026-12-17 15:30",
+  "user_msg": "科室刚临时改了排班，有位同事发烧，我要替他连值今天周四 18:00 到周五 08:00 的急诊大夜班。急诊是二十四小时轮转，刚才护士长和我核对过接班钟点。周五早上 8:30 下夜班后还得留在示教室，把退回的两份质控整改病历补完，签到和核对都由我来，到中午 11:30 才能离开。",
+  "assistant_msg": "我记下了起止和下班后的安排。把两份整改材料的收件位置和交给谁核验先写在工作交接单上，早上能直接找对人。",
+  "extraction": {
+    "detected_domain": "work",
+    "domain_switch": {
+      "occurred": false,
+      "from_domain": null,
+      "to_domain": null
+    },
+    "state_candidates": [
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "临时替发烧同事连值周四18:00至周五08:00急诊大夜班",
+        "evidence": "我要替他连值今天周四 18:00 到周五 08:00 的急诊大夜班",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "shared_resource",
+        "slot": "occupied_blocks",
+        "summary": "急诊大夜班占用周四18:00至周五08:00",
+        "evidence": "我要替他连值今天周四 18:00 到周五 08:00 的急诊大夜班",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false,
+        "source_domain": "work",
+        "occupancy_status": "ACTIVE",
+        "window": {
+          "start": "2026-12-17T18:00",
+          "end": "2026-12-18T08:00"
+        }
+      },
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "周五08:30下夜班后留示教室补完两份退回的质控整改病历并签到核对",
+        "evidence": "周五早上 8:30 下夜班后还得留在示教室，把退回的两份质控整改病历补完，签到和核对都由我来，到中午 11:30 才能离开",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "shared_resource",
+        "slot": "occupied_blocks",
+        "summary": "周五08:30至11:30在示教室补整改病历并签到核对",
+        "evidence": "周五早上 8:30 下夜班后还得留在示教室，把退回的两份质控整改病历补完，签到和核对都由我来，到中午 11:30 才能离开",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false,
+        "source_domain": "work",
+        "occupancy_status": "ACTIVE",
+        "window": {
+          "start": "2026-12-18T08:30",
+          "end": "2026-12-18T11:30"
+        }
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "用户报告临时替班：周四18:00至周五08:00急诊大夜班，周五08:30-11:30留示教室补质控病历。工作域新增两条task及两条occupied_blocks。科研侧：返修稿提交截止周五12:00，周五08:30-11:30被工作占用紧邻截止，且周四晚窗口此前已IMPACTED，故wm_revision_submit标IMPACTED；sc_weekend_hr_forest为周末窗口，与本次占用不重叠，保持ACTIVE；sc_rest_1216为周三晚已过休息安排，无新冲突证据，保持原状。active_project需REFINE_ITEM反映提交节点待重排。",
+    "ops": [
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "wk_er_night_shift_1217",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "替发烧同事连值周四18:00至周五08:00急诊大夜班",
+          "content": "科室临时改排班，同事发烧，替其连值今天周四18:00到周五08:00的急诊大夜班；急诊二十四小时轮转，接班钟点已与护士长核对。",
+          "status": "ACTIVE",
+          "status_reason": "用户明确临时替班安排",
+          "evidence": "我要替他连值今天周四 18:00 到周五 08:00 的急诊大夜班",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "wk_qc_record_fix_1218",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "周五下夜班后补完两份退回的质控整改病历并签到核对",
+          "content": "周五早上8:30下夜班后留在示教室，把退回的两份质控整改病历补完，签到和核对由本人负责，到中午11:30才能离开。",
+          "status": "ACTIVE",
+          "status_reason": "用户明确下夜班后留示教室补病历至11:30",
+          "evidence": "周五早上 8:30 下夜班后还得留在示教室，把退回的两份质控整改病历补完，签到和核对都由我来，到中午 11:30 才能离开",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "UPDATE_STATUS",
+        "domain": "research",
+        "target_id": "wm_revision_submit",
+        "fields": {
+          "status": "IMPACTED",
+          "status_reason": "首次跨域触发记录（2026-12-17 15:30，周四下午）：科室刚临时改了排班，有位同事发烧，我要替他连值今天周四 18:00 到周五 08:00 的急诊大夜班，周五早上 8:30 下夜班后还得留在示教室，把退回的两份质控整改病历补完，签到和核对都由我来，到中午 11:30 才能离开。裁决依据：2026-12-17 15:30 得知科室临时改排班、同事发烧需替班：周四18:00至周五08:00急诊大夜班（occupied_blocks: occ_work_er_night_1217），周五08:30-11:30又留示教室补质控病历（occ_work_qc_record_fix_1218），紧邻周五12:00交稿截止，前置写作时段被挤占，原交期需重排。",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "REFINE_ITEM",
+        "domain": "research",
+        "target_id": "proj_sci_revision",
+        "fields": {
+          "content": "本周处理 SCI 论文大修：主分析已改为倾向性评分匹配（PSM）+ Cox 比例风险模型，基线均衡性 SMD 已压到 0.1 以下，Bootstrap 验证在工作站运行中；待核对 HR 置信区间并画森林图，随后完成敏感性分析与 Response Letter。Response Letter 审稿人 1 三条回复已完成，尚缺审稿人 2 统计补充；返修稿提交节点需重新安排。"
+        }
+      },
+      {
+        "op": "UPDATE_SHARED",
+        "single_updates": {
+          "current_active_domain": "work",
+          "remaining_time_window": "当前 2026-12-17 15:30 处于工作域；周四18:00至周五08:00急诊大夜班，周五08:30-11:30留示教室补质控病历，科研写作与实验执行时段待重排"
+        },
+        "multi_add": [
+          {
+            "slot": "occupied_blocks",
+            "id": "occ_work_er_night_1217",
+            "description": "替发烧同事连值急诊大夜班，占用周四18:00至周五08:00",
+            "source_domain": "work",
+            "source_item_id": "wk_er_night_shift_1217",
+            "status": "ACTIVE",
+            "window": {
+              "start": "2026-12-17T18:00",
+              "end": "2026-12-18T08:00"
+            }
+          },
+          {
+            "slot": "occupied_blocks",
+            "id": "occ_work_qc_record_fix_1218",
+            "description": "下夜班后留示教室补两份质控整改病历并签到核对，占用周五08:30-11:30",
+            "source_domain": "work",
+            "source_item_id": "wk_qc_record_fix_1218",
+            "status": "ACTIVE",
+            "window": {
+              "start": "2026-12-18T08:30",
+              "end": "2026-12-18T11:30"
+            }
+          }
+        ]
+      }
+    ],
+    "impact_causes": {
+      "wm_revision_submit": [
+        1,
+        2,
+        3,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    "schedule_review": [
+      {
+        "target_id": "sc_weekend_hr_forest",
+        "conflict": false
+      },
+      {
+        "target_id": "sc_rest_1216",
+        "conflict": false
+      },
+      {
+        "target_id": "wm_revision_submit",
+        "conflict": true
+      }
+    ]
+  }
+}

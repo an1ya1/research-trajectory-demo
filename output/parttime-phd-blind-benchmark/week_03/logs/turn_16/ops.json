@@ -1,0 +1,73 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "wk_qc_cohort_table",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "科室季度医疗质控患者队列统计表（周五早交医务科）",
+      "content": "医务科退回的季度质控患者队列统计表需在周五早交回。原工作簿按办理出院手续月份分表，跨季转床患者导致病案室按出院日与科秘按首次登记在科日期两张清单末尾差一行；不手写改总数，按统一口径补差并保留可复算版本。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确表格周五早交医务科",
+      "evidence": "表格要周五早交医务科",
+      "checkpoint": null,
+      "superseded_by": null,
+      "deadline": "2026-12-18T08:00:00"
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "wk_qc_caliber_example",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "讲透跨季患者归属口径与补差方式并写甲乙两条虚构记录示例",
+      "content": "今天把跨季患者归属口径与补差方式讲透，写一个三科室可照填的小例子，只用甲乙两条虚构记录，不抄系统人名，不把跨季现象当作数据来源问题。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确今天讲透口径并要三科室可照填示例",
+      "evidence": "我想今天把这个口径和补差方式讲透，请帮我写一个让三个科室都能照填的小例子",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "wk_qc_bidir_index",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "有差额季度后加双向索引指向下一季度补记页",
+      "content": "在有差额的季度后写一条双向索引，指向下一季度相应补记页以说明归属变化，避免跨季项目放附表被误认为漏报。",
+      "status": "ACTIVE",
+      "status_reason": "用户提出双向索引需求",
+      "evidence": "可不可以在有差额的季度后面写一条双向索引，点到下一季度相应的补记页就能找到归属变化？",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "wk_qc_old_caliber_recalc",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "保留旧口径统计原则并附相同口径重算列",
+      "content": "去年按旧口径交出的文件在科务会纪要中且无权限改会议附件，当年统计原则照样保留；另附相同口径重算的一列，用于说明新增服务量，避免两边各拿各的合计。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确保留旧口径并增加重算列",
+      "evidence": "去年按旧口径交出去的文件还在科务会纪要里，我们没有权限改会议附件，当年用什么原则统计应该照样留着",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "UPDATE_SHARED",
+    "single_updates": {
+      "current_active_domain": "work"
+    }
+  }
+]

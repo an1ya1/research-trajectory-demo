@@ -1,0 +1,113 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_student_crisis_night",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "宿舍区学生情绪危机通宵陪护与家长交接",
+      "content": "宿舍区突发学生情绪危机，需立即赶赴现场，今晚通宵陪护，联络家长并等家长抵达后一起交接。",
+      "status": "ACTIVE",
+      "status_reason": "用户报告突发危机需立即到场并通宵陪护",
+      "evidence": "宿舍区刚突发学生情绪危机，我得马上赶过去，今晚要通宵陪护，跟家长联络、等他们抵达后一起交接",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_undergrad_eval_onsite",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "周五全天参加学校本科评估现场迎检",
+      "content": "周五早上8:00起全程参加学校本科评估现场迎检，到下午17:00结束。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确周五8:00至17:00必须全程参加迎检",
+      "evidence": "周五早上 8:00 起我还必须全程参加学校本科评估现场迎检，到下午 17:00 才结束",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_duty_handover",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "值班室电话与班级材料交同事代接代收",
+      "content": "值班室电话交给另一位老师一起接听，例行班级材料让同事先收。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确将值班电话与班级材料交同事处理",
+      "evidence": "值班室电话交给另一个老师一起接，例行的班级材料让同事先收",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "UPDATE_STATUS",
+    "domain": "research",
+    "target_id": "sc_thu_evening_write",
+    "fields": {
+      "status": "IMPACTED",
+      "status_reason": "首次跨域触发记录（2026-12-10 16:00，周四下午）：宿舍区刚突发学生情绪危机，我得马上赶过去，今晚要通宵陪护，跟家长联络、等他们抵达后一起交接，周五早上 8:00 起我还必须全程参加学校本科评估现场迎检，到下午 17:00 才结束。裁决依据：2026-12-10 16:00 得知宿舍区学生情绪危机需立即到场并通宵陪护至次日00:00（occupied_blocks: occ_student_crisis_1210），原定周四晚19:30–23:00在家整理编码表与写4.2节的窗口被完全占用；周五8:00–17:00另有本科评估现场迎检（occ_undergrad_eval_1211），该写作时段需重新安排。",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "UPDATE_STATUS",
+    "domain": "research",
+    "target_id": "wm_ch4_42",
+    "fields": {
+      "status": "IMPACTED",
+      "status_reason": "首次跨域触发记录（2026-12-10 16:00，周四下午）：宿舍区刚突发学生情绪危机，我得马上赶过去，今晚要通宵陪护，跟家长联络、等他们抵达后一起交接，周五早上 8:00 起我还必须全程参加学校本科评估现场迎检，到下午 17:00 才结束。裁决依据：2026-12-10 16:00 得知学生情绪危机需通宵陪护至次日00:00（occ_student_crisis_1210），周四晚19:30–23:00前置写作时段损失；周五8:00–17:00本科评估现场迎检（occ_undergrad_eval_1211）覆盖原定周五10:00交稿节点，4.2节全文无法按期发导师审阅，需重排交期。",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "REFINE_ITEM",
+    "domain": "research",
+    "target_id": "proj_edu_ch4_qual",
+    "fields": {
+      "content": "第四章质性研究推进中：已按扎根理论三级编码完成开放式与主轴编码，成果存于实验室云盘；4.2节研究对象背景表已填完一半，后续对象待补入，4.2节全文交导师审阅的目标需重新安排时间。"
+    }
+  },
+  {
+    "op": "UPDATE_SHARED",
+    "single_updates": {
+      "current_active_domain": "work",
+      "remaining_time_window": "当前16:00起需赴宿舍区处理学生危机并通宵陪护至次日00:00，周五8:00–17:00参加本科评估现场迎检，期间无可用科研时段；下一个占用起点为2026-12-11T08:00:00。"
+    },
+    "multi_add": [
+      {
+        "slot": "occupied_blocks",
+        "id": "occ_student_crisis_1210",
+        "description": "工作占用：宿舍区学生情绪危机，16:00起赶赴现场通宵陪护、联络家长并等家长抵达后交接，至次日00:00。",
+        "source_domain": "work",
+        "source_item_id": "work_student_crisis_night",
+        "status": "ACTIVE",
+        "window": {
+          "start": "2026-12-10T16:00:00",
+          "end": "2026-12-11T00:00:00"
+        }
+      },
+      {
+        "slot": "occupied_blocks",
+        "id": "occ_undergrad_eval_1211",
+        "description": "工作占用：周五8:00至17:00全程参加学校本科评估现场迎检。",
+        "source_domain": "work",
+        "source_item_id": "work_undergrad_eval_onsite",
+        "status": "ACTIVE",
+        "window": {
+          "start": "2026-12-11T08:00:00",
+          "end": "2026-12-11T17:00:00"
+        }
+      }
+    ]
+  }
+]

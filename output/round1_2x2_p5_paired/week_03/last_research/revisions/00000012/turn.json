@@ -1,0 +1,154 @@
+{
+  "revision": 12,
+  "turn_id": "12",
+  "timestamp": "2026-12-15 14:02",
+  "user_msg": "病区文书模板准备更新抬头，信息科先在培训系统里做了样例。旧模板有个‘附页’按钮，点完会把上次打印的护理交接附页也带出来。新版把这部分挪到另一个标签下，我担心大家沿用原先的点击顺序，以为屏幕上有图标就表示已经归档。教学秘书希望同时培训实习医生、进修医生和轮转结束又回来帮忙的同事，三类人看到的菜单不一样。病案员提醒，模板更新前已经开启的文书还要按旧版完成，如果演示时全用新建空文档，现场就发现不了新旧混用的问题。怎样准备一套不含真实资料的练习，让大家确实学会看最后的归档状态，而不是只学会点按钮？上个月另一份模板上线时，旧入口被直接隐藏，几张还在流转的单据经办人突然找不到续签按钮。值班管理员只好逐件找信息科，在新模板上又留下一条看似独立的起单记录。这次我们能在训练环境先造一张已起草、一张已流转、一张已签完的样本，分别切换前后比对。请把试验覆盖的三种状态写在交付要求里，特别是旧文书如何保留原署名和审批顺序。",
+  "assistant_msg": "在培训系统建三套虚构的练习包，每套保留一份旧模板下的未完成稿、一份新模板草稿和一张需要补附页的示例。给每类角色发自己有权限的账号，让他们从接收上一班的文档开始，到确认归档回执结束，中间对照页数和附页编号。考核只问三个可检验的问题：当前版本从哪里看、缺页时在哪儿标待办、收到了什么记录才可签收。遇到权限不同导致看不到按钮的情况，由受训者找对应岗位确认，不借用别人的账号。培训结束把最容易错的路径交给信息科，说明是菜单名称误导还是版本提示不明显。旧模板全部清结之前保留两种操作说明，避免培训当天统一改口径导致正在流转的文档断档。",
+  "extraction": {
+    "detected_domain": "work",
+    "domain_switch": {
+      "occurred": false,
+      "from_domain": null,
+      "to_domain": null
+    },
+    "state_candidates": [
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "病区文书模板更新抬头，信息科已在培训系统制作样例；新版将旧模板‘附页’按钮功能移至另一标签，需关注用户沿用旧点击顺序误以为已归档的风险",
+        "evidence": "病区文书模板准备更新抬头，信息科先在培训系统里做了样例。旧模板有个‘附页’按钮，点完会把上次打印的护理交接附页也带出来。新版把这部分挪到另一个标签下，我担心大家沿用原先的点击顺序，以为屏幕上有图标就表示已经归档。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "准备培训与练习方案"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "教学秘书要求同时培训实习医生、进修医生和轮转结束又回来帮忙的同事，三类角色菜单权限不同",
+        "evidence": "教学秘书希望同时培训实习医生、进修医生和轮转结束又回来帮忙的同事，三类人看到的菜单不一样。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "病案员提醒模板更新前已开启的文书须按旧版完成，演示若全用新建空文档将无法暴露新旧混用问题",
+        "evidence": "病案员提醒，模板更新前已经开启的文书还要按旧版完成，如果演示时全用新建空文档，现场就发现不了新旧混用的问题。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "deliverable",
+        "summary": "交付要求：训练环境造已起草、已流转、已签完三种状态的样本并分别切换前后比对，覆盖三种状态，并说明旧文书如何保留原署名和审批顺序",
+        "evidence": "请把试验覆盖的三种状态写在交付要求里，特别是旧文书如何保留原署名和审批顺序。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "在训练环境构造三种状态样本并写入交付要求"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "上个月另一份模板上线时旧入口被直接隐藏，几张流转中单据经办人找不到续签按钮，值班管理员逐件找信息科并在新模板留下看似独立的起单记录；本次需在训练环境先验证新旧切换",
+        "evidence": "上个月另一份模板上线时，旧入口被直接隐藏，几张还在流转的单据经办人突然找不到续签按钮。值班管理员只好逐件找信息科，在新模板上又留下一条看似独立的起单记录。这次我们能在训练环境先造一张已起草、一张已流转、一张已签完的样本，分别切换前后比对。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "本轮为工作域病区文书模板培训准备，无跨域时间占用或科研承诺受影响；新增工作条目记录培训准备、三类角色权限、新旧混用风险与交付要求，并更新共享资源占用。",
+    "ops": [
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "wk_template_training_prep",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "病区文书模板更新培训准备（不含真实资料练习）",
+          "content": "病区文书模板准备更新抬头，信息科已在培训系统做样例。旧模板‘附页’按钮会带出上次打印的护理交接附页，新版移至另一标签下；需准备一套不含真实资料的练习，让大家学会看最后的归档状态而非只学会点按钮，避免沿用旧点击顺序误以为已归档。",
+          "status": "ACTIVE",
+          "status_reason": "用户明确要准备不含真实资料的模板更新练习",
+          "evidence": "怎样准备一套不含真实资料的练习，让大家确实学会看最后的归档状态，而不是只学会点按钮？",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "wk_template_role_menus",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "三类角色菜单权限差异培训",
+          "content": "教学秘书希望同时培训实习医生、进修医生和轮转结束又回来帮忙的同事，三类人看到的菜单不一样，培训需覆盖各自权限差异。",
+          "status": "ACTIVE",
+          "status_reason": "用户明确三类角色菜单不同需同时培训",
+          "evidence": "教学秘书希望同时培训实习医生、进修医生和轮转结束又回来帮忙的同事，三类人看到的菜单不一样。",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "wk_template_mixed_version_risk",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "新旧模板混用风险：已开启文书按旧版完成",
+          "content": "病案员提醒模板更新前已开启的文书仍按旧版完成；演示若全用新建空文档，现场发现不了新旧混用问题。上个月另一份模板上线时旧入口被直接隐藏，流转中单据经办人找不到续签按钮，值班管理员逐件找信息科并在新模板留下看似独立的起单记录。",
+          "status": "ACTIVE",
+          "status_reason": "用户明确新旧混用风险及历史教训",
+          "evidence": "病案员提醒，模板更新前已经开启的文书还要按旧版完成，如果演示时全用新建空文档，现场就发现不了新旧混用的问题。",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "wk_template_sample_deliverable",
+          "slot": "deliverable",
+          "cardinality": "multi",
+          "title": "训练环境三状态样本比对交付要求",
+          "content": "在训练环境先造一张已起草、一张已流转、一张已签完的样本，分别切换前后比对；交付要求写明覆盖三种状态，并说明旧文书如何保留原署名和审批顺序。",
+          "status": "ACTIVE",
+          "status_reason": "用户明确要求将三种状态写入交付要求",
+          "evidence": "请把试验覆盖的三种状态写在交付要求里，特别是旧文书如何保留原署名和审批顺序。",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "UPDATE_SHARED",
+        "multi_add": [
+          {
+            "slot": "occupied_blocks",
+            "id": "occ_template_training_prep",
+            "description": "周二下午准备病区文书模板更新培训练习与三状态样本比对交付要求",
+            "source_domain": "work",
+            "source_item_id": "wk_template_training_prep",
+            "status": "ACTIVE"
+          }
+        ]
+      }
+    ]
+  }
+}

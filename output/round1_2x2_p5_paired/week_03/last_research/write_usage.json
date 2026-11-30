@@ -1,0 +1,45 @@
+{
+  "version": 1,
+  "turns": {
+    "33": {
+      "completed": true,
+      "requests": {
+        "60cea56671da4d1dbf3d6214dacccd00": {
+          "request_id": "60cea56671da4d1dbf3d6214dacccd00",
+          "stage": "extract",
+          "attempt": 1,
+          "submitted": true,
+          "http_status": 200,
+          "outcome": "response",
+          "prompt_tokens": 1347,
+          "completion_tokens": 41
+        }
+      }
+    },
+    "34": {
+      "completed": true,
+      "requests": {
+        "1676b5c168084463881a103682c54eac": {
+          "request_id": "1676b5c168084463881a103682c54eac",
+          "stage": "extract",
+          "attempt": 1,
+          "submitted": true,
+          "http_status": 200,
+          "outcome": "response",
+          "prompt_tokens": 1351,
+          "completion_tokens": 104
+        },
+        "56a8265a6d6f40209ccab5fd639dce3c": {
+          "request_id": "56a8265a6d6f40209ccab5fd639dce3c",
+          "stage": "adjudicate",
+          "attempt": 1,
+          "submitted": true,
+          "http_status": 200,
+          "outcome": "response",
+          "prompt_tokens": 23336,
+          "completion_tokens": 262
+        }
+      }
+    }
+  }
+}

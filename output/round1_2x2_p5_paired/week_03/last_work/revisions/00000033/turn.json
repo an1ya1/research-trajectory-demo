@@ -1,0 +1,56 @@
+{
+  "revision": 33,
+  "turn_id": "34",
+  "timestamp": "2026-12-18 00:03",
+  "user_msg": "值班台的交接登记我刚确认过了。",
+  "assistant_msg": "收到。",
+  "extraction": {
+    "detected_domain": "work",
+    "domain_switch": {
+      "occurred": true,
+      "from_domain": "research",
+      "to_domain": "work"
+    },
+    "state_candidates": [
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "用户确认已完成值班台交接登记",
+        "evidence": "值班台的交接登记我刚确认过了。",
+        "checkpoint_hint": {
+          "stopped_at": "值班台交接登记已确认",
+          "next_action": null
+        },
+        "potential_invalidation": false
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "本轮用户仅确认值班台交接登记已完成，属工作域既有任务进展，无新时间窗口、无跨域资源变化。工作域已有 wk_duty_desk_keys_signed 记录值班台签收，但交接登记确认是独立可验收动作，新增一条 work task 记录；科研侧无新证据，schedule_review_ids 为空，不产生 IMPACTED 传播。领域切换：extraction 标记 research→work，需将 current_active_domain 更新为 work；科研侧无新失效证据，不暂停或淘汰任何科研条目，仅更新领域归属。",
+    "ops": [
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "wk_duty_desk_handover_registered",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "值班台交接登记已确认",
+          "content": "值班台的交接登记已确认完成。",
+          "status": "ACTIVE",
+          "status_reason": "用户明确确认值班台交接登记已完成",
+          "evidence": "值班台的交接登记我刚确认过了",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "UPDATE_SHARED",
+        "single_updates": {
+          "current_active_domain": "work"
+        }
+      }
+    ],
+    "schedule_review": []
+  }
+}

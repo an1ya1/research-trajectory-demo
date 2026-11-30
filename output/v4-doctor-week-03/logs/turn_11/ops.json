@@ -1,0 +1,50 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "wk_reject_rate_trend",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "跨月结转退回率月度趋势口径设计",
+      "content": "医保联络员反映本月报告退回率上升，窗口同事指出系统把补附件与真正驳回放在同一状态；补传会生成新件号，网络中断复点可能产生两条成功回执；病区台账按出院所在月计一次，两种口径不能直接相除。需先区分同一业务的处理次数与需重新提交的业务数量，按首次提交周次分组、等长观察期设计月度趋势，避免最近一周新提交件显得易失败；同时区分首轮审核与收到补件后的第二轮审核，避免已自查项目重复计为两次退回。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确要求区分处理次数与重提业务数量并设计月度趋势口径",
+      "evidence": "我希望先区分同一业务的处理次数和需要重新提交的业务数量，怎样画出月度走向才不会让最近一周刚提交的件都显得特别容易失败？",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "wk_handover_submit_count",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "交接页送审次数栏与状态填写示例",
+      "content": "在打印交接页上增加“第几次送审”标记栏，并给出月末盘点后第二天即可使用的状态填写示例，使首轮审核与补件后第二轮审核可区分。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确要求在交接页留送审次数栏并给出填写示例",
+      "evidence": "我想在打印出来的交接页上留出一栏标记第几次送审。",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "wk_cross_month_unsettled",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "跨月补充证明未清来源标记",
+      "content": "对确实跨到下月才收到的补充证明，不挪动原受理日期，但需在下月汇总时能定位未清来源，设计相应的跨月标记方式。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确要求跨月补充证明保留原受理日期且下月可定位未清来源",
+      "evidence": "对确实跨到下月才收到的补充证明，不需要挪动原来受理日期，但下月再汇总时要容易找到未清的来源。",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  }
+]

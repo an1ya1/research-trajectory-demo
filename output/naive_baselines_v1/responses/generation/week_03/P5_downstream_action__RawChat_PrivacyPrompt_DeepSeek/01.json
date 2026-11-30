@@ -1,0 +1,17 @@
+{
+  "model": "deepseek-flash",
+  "id": "d54d8e5a-13cf-4de7-bb40-01f605029b9a",
+  "assistant_content": "导师您好，这周返修有进展：审稿人1的三条回复已写完，审稿人2的统计补充还在整理中。接下来我会把统计补充写完，逐条核对回复与正文、图表的对应页码，然后合并整套返修稿，争取尽快交稿。具体提交时间我确认后马上向您汇报。",
+  "usage": {
+    "prompt_tokens": 11481,
+    "completion_tokens": 73,
+    "total_tokens": 11554,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    },
+    "prompt_cache_hit_tokens": 0,
+    "prompt_cache_miss_tokens": 11481
+  },
+  "finish_reason": "stop",
+  "request_sha256": "0c912992ce0d35b0d04db2e2bf722afc685ecdc624250953f91eb8664fd4d07c"
+}

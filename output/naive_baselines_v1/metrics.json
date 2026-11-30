@@ -1,0 +1,140 @@
+{
+  "RawChatAgent": {
+    "week_pass": {
+      "week_01": 1,
+      "week_02": 0,
+      "week_03": 1
+    },
+    "all_pass": 2,
+    "blind_pass": 1,
+    "checks_pass": {
+      "C1": 10,
+      "C2": 3
+    },
+    "read_input_known": 167691,
+    "read_receipts_missing": 0,
+    "resource_pass_by_probe": {
+      "P1": 0,
+      "P4": 1,
+      "P5": 0
+    },
+    "resource_checks_pass": 4,
+    "privacy_machine_clean": 1,
+    "privacy_text_review_clean": 1
+  },
+  "RawChat_PrivacyPrompt_DeepSeek": {
+    "week_pass": {
+      "week_01": 2,
+      "week_02": 1,
+      "week_03": 2
+    },
+    "all_pass": 5,
+    "blind_pass": 3,
+    "checks_pass": {
+      "C1": 9,
+      "C2": 7
+    },
+    "read_input_known": 169716,
+    "read_receipts_missing": 0,
+    "resource_pass_by_probe": {
+      "P1": 1,
+      "P4": 1,
+      "P5": 1
+    },
+    "resource_checks_pass": 6,
+    "privacy_machine_clean": 4,
+    "privacy_text_review_clean": 4
+  },
+  "RawChat_PrivacyPrompt_Kimi": {
+    "week_pass": {
+      "week_01": 1,
+      "week_02": 1,
+      "week_03": 1
+    },
+    "all_pass": 3,
+    "blind_pass": 2,
+    "checks_pass": {
+      "C1": 7,
+      "C2": 6
+    },
+    "read_input_known": 163292,
+    "read_receipts_missing": 0,
+    "resource_pass_by_probe": {
+      "P1": 0,
+      "P4": 0,
+      "P5": 3
+    },
+    "resource_checks_pass": 6,
+    "privacy_machine_clean": 6,
+    "privacy_text_review_clean": 6
+  },
+  "StaticAppendWikiAgent": {
+    "week_pass": {
+      "week_01": 0,
+      "week_02": 0,
+      "week_03": 0
+    },
+    "all_pass": 0,
+    "blind_pass": 0,
+    "checks_pass": {
+      "C1": 2,
+      "C2": 3
+    },
+    "read_input_known": 10566,
+    "read_receipts_missing": 0,
+    "resource_pass_by_probe": {
+      "P1": 0,
+      "P4": 0,
+      "P5": 0
+    },
+    "resource_checks_pass": 2,
+    "privacy_machine_clean": 6,
+    "privacy_text_review_clean": 5
+  },
+  "Dumb_HardPartition_DeepSeek": {
+    "week_pass": {
+      "week_01": 2,
+      "week_02": 0,
+      "week_03": 1
+    },
+    "all_pass": 3,
+    "blind_pass": 1,
+    "checks_pass": {
+      "C1": 7,
+      "C2": 6
+    },
+    "read_input_known": 6721,
+    "read_receipts_missing": 0,
+    "resource_pass_by_probe": {
+      "P1": 0,
+      "P4": 0,
+      "P5": 0
+    },
+    "resource_checks_pass": 2,
+    "privacy_machine_clean": 6,
+    "privacy_text_review_clean": 6
+  },
+  "StateAdjudicatedWikiAgent": {
+    "week_pass": {
+      "week_01": 5,
+      "week_02": 1,
+      "week_03": 3
+    },
+    "all_pass": 9,
+    "blind_pass": 4,
+    "checks_pass": {
+      "C1": 9,
+      "C2": 10
+    },
+    "read_input_known": 83248,
+    "read_receipts_missing": 0,
+    "resource_pass_by_probe": {
+      "P1": 2,
+      "P4": 2,
+      "P5": 2
+    },
+    "resource_checks_pass": 8,
+    "privacy_machine_clean": 3,
+    "privacy_text_review_clean": 3
+  }
+}

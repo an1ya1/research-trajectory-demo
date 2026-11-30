@@ -1,0 +1,23 @@
+{
+  "stages": {
+    "route": {
+      "target_domain": "research",
+      "premise_references": [],
+      "resource_scope": "recovery"
+    },
+    "answer": {
+      "final_response": "PSM + Cox 主分析上次已提交到课题组工作站跑 Bootstrap 验证，Response Letter 审稿人 1 的三条回复已写完。当前在急诊值班台只有约五分钟碎片时间，内网连不上工作站，周五 08:30–11:30 还要补质控病历，返修稿原定周五 12:00 提交已受影响。眼下适合先轻量翻看审稿人 2 的统计补充要点，记下待补清单；Bootstrap 结果和运行状态待查日志确认。"
+    }
+  },
+  "validation_failures": [],
+  "retry_used": false,
+  "answer_calendar": {
+    "2026-12-18": "周五",
+    "2026-12-19": "周六",
+    "2026-12-20": "周日",
+    "2026-12-21": "周一",
+    "2026-12-22": "周二",
+    "2026-12-23": "周三",
+    "2026-12-24": "周四"
+  }
+}

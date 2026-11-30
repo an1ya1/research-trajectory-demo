@@ -1,0 +1,1 @@
+本轮用户明确从科研切换到工作领域，需更新 current_active_domain 为 work。新增召回服务优化会（meeting）、下午产品讲解指标口径任务（task）、周六封板里程碑（milestone）、QPS与曝光量口径任务（task）。周六封板为工作里程碑，与科研周五晚窗口不重叠，科研 schedule_commitment 不受影响。

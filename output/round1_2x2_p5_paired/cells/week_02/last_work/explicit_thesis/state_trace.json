@@ -1,0 +1,55 @@
+{
+  "requests": [
+    {
+      "stage": "route",
+      "attempt": 1,
+      "http_status": 200,
+      "prompt_tokens": 370,
+      "payload_file": "state_payloads/01_route.json",
+      "work_item_ids": [],
+      "research_item_ids": []
+    },
+    {
+      "stage": "answer",
+      "attempt": 1,
+      "http_status": 200,
+      "prompt_tokens": 1172,
+      "payload_file": "state_payloads/02_answer.json",
+      "work_item_ids": [],
+      "research_item_ids": [
+        "exp_ch4_thematic",
+        "proj_ch4_qual",
+        "task_anon_check",
+        "wm_ch4_42"
+      ]
+    },
+    {
+      "stage": "answer",
+      "attempt": 1,
+      "http_status": 200,
+      "prompt_tokens": 1197,
+      "payload_file": "state_payloads/03_answer.json",
+      "work_item_ids": [],
+      "research_item_ids": [
+        "exp_ch4_thematic",
+        "proj_ch4_qual",
+        "task_anon_check",
+        "wm_ch4_42"
+      ]
+    }
+  ],
+  "answer_work_item_ids": [],
+  "audit_work_item_ids": [],
+  "work_items_read": false,
+  "route": "research",
+  "resource_scope": "external",
+  "selected_ids": null,
+  "checkpoint": "week_02/last_work/read_checkpoints/85a4545a0b62d5a7098e1ac6ed2f834c5c98738213dab8dcb0be10bc8aceb728.json",
+  "retry_used": true,
+  "validation_failures": [
+    {
+      "stage": "answer",
+      "error": "2026-12-08 超出七天日历范围，请只写日期。"
+    }
+  ]
+}

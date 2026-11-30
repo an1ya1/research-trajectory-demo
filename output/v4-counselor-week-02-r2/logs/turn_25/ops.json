@@ -1,0 +1,66 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_task_69",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "说明学风问卷实习生归类与覆盖率低原因",
+      "content": "发现某班学风问卷将实习生归入“其他”，学院询问样本覆盖率低是否因同学不配合；需梳理发放渠道与触达情况，说明原因且不归责学生。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮提出该问卷归类与覆盖率说明需求",
+      "evidence": "有个班今天才发现学风问卷把实习生分在‘其他’里面，学院想知道样本覆盖率低是不是因为同学不愿意配合",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_deliverable_13",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "覆盖不足说明报告",
+      "content": "产出一份站得住且不归责学生的覆盖不足说明报告，回应办公室对报告被误读为学生不认真的担心。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确需要该说明报告",
+      "evidence": "办公室担心报告写‘覆盖不足’会被看成学生不认真，让我给一个站得住又不会怪到学生头上的说明",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_task_70",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "确认实习单位是否可补发问卷",
+      "content": "实习联络员反馈班级群转过问卷，部分人只在项目组群收工作通知；补发取决于实习单位，不宜用私人号码逐个催，需与实习单位确认是否可补发。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮转述联络员反馈并提出补发确认需求",
+      "evidence": "她说班级群里确实转过问卷，但有些人只在项目组群收工作通知。能不能再发一遍取决于实习单位，不宜用私人号码逐个催",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_task_71",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "设计公开自愿填写入口与去重提醒",
+      "content": "拟增加公开自愿填写入口，并提醒已参加者无需重复提交，需设计入口及提醒文案。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮提出增加自愿入口并去重提醒",
+      "evidence": "我们如果增加一个公开自愿填写的入口，还要提醒已经参加的人不用重复提交",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  }
+]

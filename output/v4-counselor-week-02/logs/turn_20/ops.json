@@ -1,0 +1,58 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_survey_incomparable_metrics",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "问卷学习时长与焦点小组复习叙述不可合并说明",
+      "content": "教务同事提议把问卷“每周自主学习时长”与焦点小组“最近印象最深的一次复习”合成一个平均数用于汇报图。两者时间窗不同（一为考前两天、一为赶大作业那一周），技术上不可比；需向汇报组直观讲清不可比之处，不合并为单一均值。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮报告协调会上提出的合并口径问题并需说明不可比",
+      "evidence": "教务同事想把问卷里‘每周自主学习时长’和焦点小组里‘最近印象最深的一次复习’合成一个平均数",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_survey_coverage_by_channel",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "按发放渠道分列样本覆盖率",
+      "content": "高年级反馈多来自保研宣讲群，大一大二按行政班发链接；样本覆盖率不能只看提交总量，需按渠道分列年级与专业覆盖。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮指出渠道差异导致覆盖率口径问题",
+      "evidence": "高年级的反馈大多来自保研宣讲群，大一大二则按行政班发链接，样本覆盖率不能只看提交总量",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_survey_seat_booking_limit",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "自习座位预约数据覆盖局限说明",
+      "content": "汇报组想用自习座位预约总量解释问卷学习时长变化。平台只统计需预约的两个房间、不记录是否到场，本周还有一个房间停用检修；趋势图易让读者误以为所有学习时长都发生在那里。需单列场地运行情况并注明覆盖范围与检修日期。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮报告预约数据覆盖局限与检修情况",
+      "evidence": "平台只统计了需要预约的两个房间，还不记录预约后有没有到场；这周恰好有一个房间停用检修",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "REFINE_ITEM",
+    "domain": "work",
+    "target_id": "work_survey_report_deliverable",
+    "fields": {
+      "content": "周五向学院提交学风调研汇报材料：需说明问卷与焦点小组指标不可合并、样本覆盖率按渠道分列、自习座位预约数据仅覆盖两个房间且本周一房间检修，并完成汇报草稿排版。"
+    }
+  }
+]

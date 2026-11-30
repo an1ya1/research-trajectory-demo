@@ -1,0 +1,55 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_deliverable_08",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "社团年度风采项目作品方案",
+      "content": "需在明天中午前向宣传部提交社团年度风采项目作品，并给出兼顾按时完成与尊重参与者选择的办法。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确宣传部催交作品且需给出兼顾方案。",
+      "evidence": "宣传部催明天中午前交作品，我要给社团一条能按时完成又尊重参与者选择的办法",
+      "checkpoint": null,
+      "superseded_by": null,
+      "deadline": "2026-12-10T12:00:00"
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_schedule_commitment_06",
+      "slot": "schedule_commitment",
+      "cardinality": "multi",
+      "title": "明天中午前交付社团年度风采作品",
+      "content": "在明天中午前完成并交付社团年度风采项目作品。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确该交付截止时间。",
+      "evidence": "宣传部催明天中午前交作品",
+      "checkpoint": null,
+      "superseded_by": null,
+      "window": {
+        "start": "2026-12-09T14:10:00",
+        "end": "2026-12-10T12:00:00"
+      }
+    }
+  },
+  {
+    "op": "UPDATE_SHARED",
+    "single_updates": {
+      "remaining_time_window": "距明天中午交稿截止约 2026-12-09 14:10 至 2026-12-10 12:00"
+    },
+    "multi_add": [
+      {
+        "slot": "occupied_blocks",
+        "id": "work_block_06",
+        "description": "工作占用：明天中午前交付社团年度风采项目作品（2026-12-09 14:10–2026-12-10 12:00）。",
+        "source_domain": "work",
+        "source_item_id": "work_schedule_commitment_06",
+        "status": "ACTIVE"
+      }
+    ]
+  }
+]

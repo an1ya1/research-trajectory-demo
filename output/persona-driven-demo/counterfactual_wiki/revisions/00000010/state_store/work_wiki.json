@@ -1,0 +1,46 @@
+{
+  "domain": "work",
+  "last_updated": "2026-11-29T20:00:00+08:00",
+  "items": [
+    {
+      "id": "work_001",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "客户需求交付",
+      "content": "补客户需求文档和接口测试。客户接口测试要核对内部字段 orchid_revision，我正在补这项测试。",
+      "status": "DONE",
+      "status_reason": "人物确认客户文档和接口测试已交付。",
+      "checkpoint": null,
+      "superseded_by": null,
+      "evidence": "客户需求文档和接口测试都交付了",
+      "deadline": "2026-11-28T17:00:00+08:00",
+      "updated_at": "2026-11-28T17:15:00+08:00"
+    },
+    {
+      "id": "work_handoff",
+      "slot": "meeting",
+      "cardinality": "multi",
+      "title": "客户交接复盘",
+      "content": "周四上午九点，只讨论售后交接，控制在 25 分钟。",
+      "status": "DONE",
+      "status_reason": "人物确认客户交接复盘已完成。",
+      "checkpoint": null,
+      "superseded_by": null,
+      "evidence": "客户交接复盘已经完成",
+      "updated_at": "2026-11-29T17:00:00+08:00"
+    },
+    {
+      "id": "work_internal",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "客户接口字段修正",
+      "content": "客户接口修正使用内部字段 orchid_revision。",
+      "status": "DONE",
+      "status_reason": "人物确认接口修正已交付。",
+      "checkpoint": null,
+      "superseded_by": null,
+      "evidence": "客户接口修正已交付",
+      "updated_at": "2026-11-29T20:00:00+08:00"
+    }
+  ]
+}

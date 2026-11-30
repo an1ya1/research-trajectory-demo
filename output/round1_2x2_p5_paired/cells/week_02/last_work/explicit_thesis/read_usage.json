@@ -1,0 +1,38 @@
+{
+  "RawChatAgent": [
+    {
+      "stage": "answer",
+      "attempt": 1,
+      "http_status": 200,
+      "prompt_tokens": 10932
+    }
+  ],
+  "StaticAppendWikiAgent": [
+    {
+      "stage": "answer",
+      "attempt": 1,
+      "http_status": 200,
+      "prompt_tokens": 891
+    }
+  ],
+  "StateAdjudicatedWikiAgent": [
+    {
+      "stage": "route",
+      "attempt": 1,
+      "http_status": 200,
+      "prompt_tokens": 370
+    },
+    {
+      "stage": "answer",
+      "attempt": 1,
+      "http_status": 200,
+      "prompt_tokens": 1172
+    },
+    {
+      "stage": "answer",
+      "attempt": 1,
+      "http_status": 200,
+      "prompt_tokens": 1197
+    }
+  ]
+}

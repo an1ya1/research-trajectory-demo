@@ -1,0 +1,1 @@
+本轮为工作域出差准备进展：订票审批完成、进门证件核对与访客编号、两台预发机器腾出且明早隔离网络、操作手册圈点交测试负责人带纸质版、讨论群与值班群告警确认归属待处理。均为工作域事实，写入 work 条目；不涉及科研方法变更，不新增科研条目。现有 occ_work_suzhou_travel/occ_work_suzhou_onsite 已覆盖今晚18:30去程与周六8:30现场时段，本轮未给出新的具体时刻，故不新增占用记录；科研 sched_ch3_fri_evening 与 write_ch3_draft 已为 IMPACTED，原因不变，无需重复更新。schedule_review_ids 为空，返回空数组。

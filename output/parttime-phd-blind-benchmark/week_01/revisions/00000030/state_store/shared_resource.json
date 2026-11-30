@@ -1,0 +1,76 @@
+{
+  "domain": "shared_resource",
+  "last_updated": "2026-12-04 18:38",
+  "single_slots": {
+    "current_active_domain": {
+      "value": "work",
+      "updated_at": "2026-12-04 18:38"
+    },
+    "remaining_time_window": {
+      "value": "周五18:38已在赴苏州高铁上，列车过隧道会断网，急事走值班电话；到酒店后仅能远程查看告警；周六8:30到客户现场盯压测，预计周六下午返程，期间科研 GPU 收尾与写作窗口不可用",
+      "updated_at": "2026-12-04 18:38"
+    }
+  },
+  "multi_slots": {
+    "occupied_blocks": [
+      {
+        "id": "blk_ch3_fri",
+        "status": "ACTIVE",
+        "description": "周五晚 19:00-22:30 在家连实验室 GPU 执行实验收尾与 3.2 节写作",
+        "source_domain": "research",
+        "source_item_id": "sched_ch3_fri",
+        "updated_at": "2026-11-30 08:00"
+      },
+      {
+        "id": "blk_recall_ab_wed",
+        "status": "ACTIVE",
+        "description": "周三 15:02-18:00 处理推荐项目 A/B 分桶异常核对流程，今天下班前排掉一种可能性",
+        "source_domain": "work",
+        "source_item_id": "work_recall_ab_window",
+        "updated_at": "2026-12-02 15:02"
+      },
+      {
+        "id": "blk_suzhou_train",
+        "status": "ACTIVE",
+        "description": "今晚18:30乘高铁赴苏州驻场排障，列车途中占用至23:59:59",
+        "source_domain": "work",
+        "source_item_id": "work_suzhou_onsite",
+        "window": {
+          "start": "2026-12-04T18:30:00",
+          "end": "2026-12-04T23:59:59"
+        },
+        "updated_at": "2026-12-04 15:10"
+      },
+      {
+        "id": "blk_suzhou_onsite_sat",
+        "status": "ACTIVE",
+        "description": "周六8:30到客户现场盯压测，守到现场这一轮结束，预计周六下午乘高铁返回",
+        "source_domain": "work",
+        "source_item_id": "work_suzhou_onsite",
+        "window": {
+          "start": "2026-12-05T08:30:00",
+          "end": "2026-12-05T12:00:00"
+        },
+        "updated_at": "2026-12-04 15:10"
+      }
+    ],
+    "compute_or_env_constraints": [
+      {
+        "id": "env_ch3_gpu",
+        "status": "ACTIVE",
+        "description": "在家远程连接实验室 GPU 执行实验",
+        "source_domain": "research",
+        "source_item_id": "exp_ch3_planA",
+        "updated_at": "2026-11-30 08:00"
+      },
+      {
+        "id": "env_recall_test_tenant",
+        "status": "ACTIVE",
+        "description": "测试商户主动提供的样本数据，候选内容不得贴到公共频道",
+        "source_domain": "work",
+        "source_item_id": "work_recall_cache_partition",
+        "updated_at": "2026-12-02 10:38"
+      }
+    ]
+  }
+}

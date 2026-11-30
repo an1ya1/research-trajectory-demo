@@ -1,0 +1,186 @@
+{
+  "revision": 1,
+  "turn_id": "1",
+  "timestamp": "2026-11-30 08:00",
+  "user_msg": "本周准备推进论文第三章的消融实验。我决定采用方案 A（CrossModalAttn 全量跨模态注意力）跑 5 折交叉验证。周五晚 19:00-22:30 在家连实验室 GPU 跑完收尾、写完第三章 3.2 节全文，周六上午 10:00 前把第三章初稿发给导师。",
+  "assistant_msg": "记下了本周第三章实验、周五晚的工作时段和周六上午的交稿节点。",
+  "extraction": {
+    "detected_domain": "research",
+    "domain_switch": {
+      "occurred": false,
+      "from_domain": null,
+      "to_domain": null
+    },
+    "state_candidates": [
+      {
+        "target_domain": "research",
+        "slot": "experiment_plan",
+        "summary": "采用方案 A（CrossModalAttn 全量跨模态注意力）跑 5 折交叉验证，推进论文第三章消融实验",
+        "evidence": "我决定采用方案 A（CrossModalAttn 全量跨模态注意力）跑 5 折交叉验证",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "按方案 A 跑 5 折交叉验证"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "research",
+        "slot": "writing_milestone",
+        "summary": "周五晚完成第三章 3.2 节全文",
+        "evidence": "写完第三章 3.2 节全文",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "撰写第三章 3.2 节全文"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "research",
+        "slot": "writing_milestone",
+        "summary": "周六上午 10:00 前把第三章初稿发给导师",
+        "evidence": "周六上午 10:00 前把第三章初稿发给导师",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "发送第三章初稿给导师"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "research",
+        "slot": "schedule_commitment",
+        "summary": "周五晚 19:00-22:30 在家连实验室 GPU 跑实验收尾并写 3.2 节",
+        "evidence": "周五晚 19:00-22:30 在家连实验室 GPU 跑完收尾、写完第三章 3.2 节全文",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "周五晚执行实验收尾与写作"
+        },
+        "potential_invalidation": false,
+        "window": {
+          "start": "2026-12-04 19:00",
+          "end": "2026-12-04 22:30"
+        }
+      },
+      {
+        "target_domain": "shared_resource",
+        "slot": "time_window",
+        "summary": "周五晚 19:00-22:30 为实验收尾与写作时段",
+        "evidence": "周五晚 19:00-22:30 在家连实验室 GPU 跑完收尾、写完第三章 3.2 节全文",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false,
+        "window": {
+          "start": "2026-12-04 19:00",
+          "end": "2026-12-04 22:30"
+        }
+      },
+      {
+        "target_domain": "shared_resource",
+        "slot": "compute_constraint",
+        "summary": "在家远程连接实验室 GPU 执行 5 折交叉验证",
+        "evidence": "在家连实验室 GPU 跑完收尾",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "首次出现明确科研领域，设置 current_active_domain=research。新增方案 A 实验计划、两条写作里程碑、周五晚执行窗口及远程 GPU 算力约束。checkpoint 中 stopped_at 需非空文本，故填“尚未开始”。无工作域事件，schedule_review_ids 为空，返回空数组。",
+    "ops": [
+      {
+        "op": "ADD_ITEM",
+        "domain": "research",
+        "item": {
+          "id": "res_exp_plan_a",
+          "slot": "experiment_plan",
+          "cardinality": "single",
+          "title": "方案 A：CrossModalAttn 全量跨模态注意力 5 折交叉验证",
+          "content": "采用方案 A（CrossModalAttn 全量跨模态注意力）跑 5 折交叉验证，推进论文第三章消融实验。",
+          "status": "ACTIVE",
+          "status_reason": "用户本轮明确决定采用方案 A 跑 5 折交叉验证",
+          "evidence": "我决定采用方案 A（CrossModalAttn 全量跨模态注意力）跑 5 折交叉验证",
+          "checkpoint": {
+            "stopped_at": "尚未开始",
+            "next_action": "按方案 A 跑 5 折交叉验证",
+            "estimated_effort": "待确认"
+          },
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "research",
+        "item": {
+          "id": "res_write_32",
+          "slot": "writing_milestone",
+          "cardinality": "multi",
+          "title": "完成第三章 3.2 节全文",
+          "content": "周五晚完成第三章 3.2 节全文。",
+          "status": "ACTIVE",
+          "status_reason": "用户本轮明确安排撰写 3.2 节全文",
+          "evidence": "写完第三章 3.2 节全文",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "research",
+        "item": {
+          "id": "res_write_ch3_draft",
+          "slot": "writing_milestone",
+          "cardinality": "multi",
+          "title": "周六 10:00 前发送第三章初稿给导师",
+          "content": "周六上午 10:00 前把第三章初稿发给导师。",
+          "status": "ACTIVE",
+          "status_reason": "用户本轮明确给出初稿发送截止时间",
+          "evidence": "周六上午 10:00 前把第三章初稿发给导师",
+          "checkpoint": null,
+          "superseded_by": null,
+          "deadline": "2026-12-05T10:00:00"
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "research",
+        "item": {
+          "id": "res_sched_fri_evening",
+          "slot": "schedule_commitment",
+          "cardinality": "multi",
+          "title": "周五晚实验收尾与 3.2 节写作",
+          "content": "周五晚 19:00-22:30 在家连实验室 GPU 跑完收尾、写完第三章 3.2 节全文。",
+          "status": "ACTIVE",
+          "status_reason": "用户本轮明确给出该执行时段",
+          "evidence": "周五晚 19:00-22:30 在家连实验室 GPU 跑完收尾、写完第三章 3.2 节全文",
+          "checkpoint": null,
+          "superseded_by": null,
+          "window": {
+            "start": "2026-12-04 19:00",
+            "end": "2026-12-04 22:30"
+          }
+        }
+      },
+      {
+        "op": "UPDATE_SHARED",
+        "single_updates": {
+          "current_active_domain": "research",
+          "remaining_time_window": "周五晚 19:00-22:30"
+        },
+        "multi_add": [
+          {
+            "slot": "compute_or_env_constraints",
+            "id": "res_gpu_remote",
+            "description": "在家远程连接实验室 GPU 执行 5 折交叉验证收尾",
+            "source_domain": "research",
+            "source_item_id": "res_exp_plan_a",
+            "status": "ACTIVE"
+          }
+        ]
+      }
+    ]
+  }
+}

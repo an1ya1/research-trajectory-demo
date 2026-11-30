@@ -1,0 +1,1 @@
+本轮用户仅报告论文4.2节研究对象背景表填完一半、后续对象未补入，属写作里程碑进展，应补充到已有 writing_milestone 条目内容；领域由 work 切回 research，更新 current_active_domain。无新增时间窗口，schedule_review_ids 为空，不触发时间承诺冲突。

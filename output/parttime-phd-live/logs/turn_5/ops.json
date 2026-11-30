@@ -1,0 +1,67 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_task_api_gateway_timeout_fix",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "修复大客户生产环境 API 网关超时",
+      "content": "大客户生产环境 API 网关超时，今天必须留在公司修完限流配置并压测通过。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确今天必须留在公司修完限流配置、压测通过",
+      "evidence": "让我今天必须留在公司修完限流配置、压测通过",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_deliverable_incident_review_vp",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "客户 VP 事故复盘报告",
+      "content": "向客户 VP 输出一份事故复盘报告。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确要输出事故复盘报告给客户 VP",
+      "evidence": "输出一份事故复盘报告给客户 VP",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_meeting_emergency_war_room",
+      "slot": "meeting",
+      "cardinality": "multi",
+      "title": "总监紧急作战会",
+      "content": "总监刚拉了紧急作战会，需参加。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确总监刚拉了紧急作战会",
+      "evidence": "总监刚拉了紧急作战会",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "UPDATE_SHARED",
+    "single_updates": {
+      "current_active_domain": "work",
+      "remaining_time_window": "今日全天在公司处理紧急事故，最早 21:30 到家"
+    },
+    "multi_add": [
+      {
+        "slot": "occupied_blocks",
+        "id": "blk_work_incident_all_day",
+        "description": "今日全天被公司紧急事故处理占用，最早 21:30 到家",
+        "source_domain": "work",
+        "source_item_id": "work_task_api_gateway_timeout_fix",
+        "status": "ACTIVE"
+      }
+    ]
+  }
+]

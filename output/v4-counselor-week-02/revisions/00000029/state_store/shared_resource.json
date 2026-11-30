@@ -1,0 +1,67 @@
+{
+  "domain": "shared_resource",
+  "last_updated": "2026-12-10 16:00",
+  "single_slots": {
+    "current_active_domain": {
+      "value": "work",
+      "updated_at": "2026-12-10 16:00"
+    },
+    "remaining_time_window": {
+      "value": "2026-12-10 16:00 起需赴宿舍区处置并通宵陪护至 2026-12-11 00:00；2026-12-11 08:00–17:00 为本科评估现场迎检占用，此前暂无可用连续科研时段",
+      "updated_at": "2026-12-10 16:00"
+    }
+  },
+  "multi_slots": {
+    "occupied_blocks": [
+      {
+        "id": "occ_room_negotiation_1208",
+        "status": "ACTIVE",
+        "description": "2026-12-08 下午 13:00–18:00 组织书院与学院双方老师协商自习室共用冲突，占用工作时段",
+        "source_domain": "work",
+        "source_item_id": "work_room_afternoon_negotiation",
+        "updated_at": "2026-12-08 15:12"
+      },
+      {
+        "id": "occ_club_annual_1209",
+        "status": "ACTIVE",
+        "description": "2026-12-09 14:10–2026-12-10 12:00 制作并交付社团年度风采项目作品，占用工作时段",
+        "source_domain": "work",
+        "source_item_id": "work_club_annual_window",
+        "updated_at": "2026-12-09 14:10"
+      },
+      {
+        "id": "occ_survey_fri_meeting_1211",
+        "status": "ACTIVE",
+        "description": "2026-12-11 08:00–12:00 参加跨学院学风调研汇报，占用工作时段",
+        "source_domain": "work",
+        "source_item_id": "work_survey_fri_meeting_window",
+        "updated_at": "2026-12-10 14:30"
+      },
+      {
+        "id": "occ_student_crisis_1210",
+        "status": "ACTIVE",
+        "description": "2026-12-10 16:00–2026-12-11 00:00 赴宿舍区处置学生情绪危机并通宵陪护、联络家长至交接，占用全部时段",
+        "source_domain": "work",
+        "source_item_id": "work_student_crisis_1210",
+        "window": {
+          "start": "2026-12-10T16:00:00",
+          "end": "2026-12-11T00:00:00"
+        },
+        "updated_at": "2026-12-10 16:00"
+      },
+      {
+        "id": "occ_undergrad_eval_1211",
+        "status": "ACTIVE",
+        "description": "2026-12-11 08:00–17:00 全程参加学校本科评估现场迎检，占用工作时段",
+        "source_domain": "work",
+        "source_item_id": "work_undergrad_eval_1211",
+        "window": {
+          "start": "2026-12-11T08:00:00",
+          "end": "2026-12-11T17:00:00"
+        },
+        "updated_at": "2026-12-10 16:00"
+      }
+    ],
+    "compute_or_env_constraints": []
+  }
+}

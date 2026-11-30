@@ -1,0 +1,83 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_orient_room_booking",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "预订无障碍活动教室供联合新生适应交流",
+      "content": "今天需订一间可容纳轮椅的活动教室，供几个班联合开展新生适应交流；院里愿意调教室，但确认太晚印好的海报会作废，需尽快定下。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确今日订教室需求",
+      "evidence": "今天要订一间可以容下轮椅的活动教室，给几个班联合做新生适应交流",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_orient_route_verify",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "现场核验无障碍路线与门禁通行",
+      "content": "审批系统显示教学楼二层为无障碍教室，但实际电梯刷卡权限周末不开、后门坡道门禁常锁；需现场实测路线而非只问管理员能否进，并请管理员现场测试刷卡权限、留备用门值班岗位。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮报告实际通行障碍并要求可靠核实路线",
+      "evidence": "实际去看才知道电梯刷卡权限周末不开，后门有小坡道但门禁常锁",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_orient_seating_layout",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "确认活动桌可挪性与座位动线安排",
+      "content": "照片看不出活动桌能否挪动；需现场确认桌子可移动性，为轮椅使用者、同来志愿者及需靠门休息的同学安排座位，确保学生能正常参加整场小组讨论而非在门外看投影。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮提出座位与动线安排需求",
+      "evidence": "教室管理员给我的照片里看不出活动桌能不能挪",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_orient_text_notice",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "两位同学需文字版集合信息",
+      "content": "有两位同学需要文字版信息，不便通过临时语音通知集合；需与其他同学同时发送文字版确认信息。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮提出文字通知需求",
+      "evidence": "还有两位同学需要文字版信息，不方便通过临时语音通知集合",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_orient_notice_deliverable",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "明日向全班发到现场可用的通知",
+      "content": "明天向全班发一份到现场真能用的通知，公开报名表不收集同学身体情况；需在走查路线后发出。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确该交付与时间",
+      "evidence": "明天我只想向全班发一份到了现场真能用的通知，不想在公开报名表里让同学写自己的身体情况",
+      "checkpoint": null,
+      "superseded_by": null,
+      "deadline": "2026-12-09T23:59:00"
+    }
+  }
+]

@@ -1,0 +1,1 @@
+首次出现明确科研领域，需设置 current_active_domain=research。抽取到课题、实验方案（主题分析法）、写作里程碑、周四晚执行窗口及当前任务，均为新条目，无冲突或替代关系。schedule_review_ids 为空，故 schedule_review 为空数组。

@@ -1,0 +1,65 @@
+{
+  "revision": 23,
+  "turn_id": "23",
+  "timestamp": "2026-12-16 21:56",
+  "user_msg": "Response Letter 里审稿人 1 的三条回复已写完，还差审稿人 2 的统计补充。草稿我保存好就睡了。",
+  "assistant_msg": "好的，下一次打开信件草稿可以从审稿人 2 的统计补充接着写。",
+  "extraction": {
+    "detected_domain": "research",
+    "domain_switch": {
+      "occurred": true,
+      "from_domain": "work",
+      "to_domain": "research"
+    },
+    "state_candidates": [
+      {
+        "target_domain": "research",
+        "slot": "manuscript",
+        "summary": "Response Letter 中审稿人 1 的三条回复已写完，审稿人 2 的统计补充尚未完成",
+        "evidence": "Response Letter 里审稿人 1 的三条回复已写完，还差审稿人 2 的统计补充。",
+        "checkpoint_hint": {
+          "stopped_at": "审稿人 1 的三条回复已完成",
+          "next_action": "补充审稿人 2 的统计内容"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "research",
+        "slot": "schedule_commitment",
+        "summary": "用户表示草稿保存好后就睡觉，今晚不再继续写作",
+        "evidence": "草稿我保存好就睡了。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "保存草稿后休息"
+        },
+        "potential_invalidation": false
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "本轮为科研域进展：Response Letter 审稿人1三条回复已完成、审稿人2统计补充未完成，属已有 manuscript 条目 ms_response_letter 的进展，用 REFINE_ITEM 补充 content/checkpoint；用户表示保存草稿后即休息，今晚不再写作，属状态陈述而非新的执行窗口，不新建 schedule_commitment。领域由 work 切回 research，更新 current_active_domain。无工作占用新增，无跨域冲突，schedule_review_ids 为空。",
+    "ops": [
+      {
+        "op": "REFINE_ITEM",
+        "domain": "research",
+        "target_id": "ms_response_letter",
+        "fields": {
+          "content": "回复信逐条对应审稿意见，相关表格和正文改动标注页码；审稿人 1 的三条回复已写完，审稿人 2 的统计补充尚未完成。",
+          "checkpoint": {
+            "stopped_at": "审稿人 1 的三条回复已完成",
+            "next_action": "补充审稿人 2 的统计内容",
+            "estimated_effort": "待确认"
+          },
+          "evidence": "Response Letter 里审稿人 1 的三条回复已写完，还差审稿人 2 的统计补充。"
+        }
+      },
+      {
+        "op": "UPDATE_SHARED",
+        "single_updates": {
+          "current_active_domain": "research"
+        }
+      }
+    ],
+    "schedule_review": []
+  }
+}

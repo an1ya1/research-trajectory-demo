@@ -1,0 +1,60 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_scholar_review_intake",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "设计奖学金复核受理方式",
+      "content": "设计复核受理方式，把计算错误、名次异议与对流程的意见区分开，引导申请人说明具体质疑项。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确要设计复核受理方式",
+      "evidence": "我得设计一个复核受理方式，把计算错误、名次异议和学生对流程的意见区分开，也让这位同学愿意说清楚自己在质疑哪一项",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_scholar_table_revision",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "核查获奖表团队改个人统计修订及改表人",
+      "content": "备份显示原始获奖表有一次从团队统计改为个人统计的修订，改表人尚未确认；需继续核实修订来源与改表人。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮报告修订存在但改表人未确认",
+      "evidence": "我查了备份，原始获奖表的确有一次从团队统计改成个人统计的修订，但改表的人是哪位还没有确认",
+      "checkpoint": {
+        "stopped_at": "已查备份并发现修订",
+        "next_action": "确认改表人",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_scholar_applicant_reply",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "答复当事人复核范围与进度反馈",
+      "content": "当事人担心复核影响已公示其他条目及奖学金发放时间；办公室未定公示是否延长，暂不能许诺结果，只能先告知申请接收方与预计首条进度反馈时间。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确只能先告知接收方与首条反馈时间",
+      "evidence": "只能先告诉他申请会被谁接收、预计何时有第一条进度反馈",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "UPDATE_SHARED",
+    "single_updates": {
+      "current_active_domain": "work"
+    }
+  }
+]

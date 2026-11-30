@@ -1,0 +1,192 @@
+{
+  "revision": 17,
+  "turn_id": "17",
+  "timestamp": "2026-12-09 10:46",
+  "user_msg": "上午试发学风问卷后，后台显示提交总数比这个班在册人数多了七份。导出细看，有人先用非校园账号打开，后来发现班委转发的提示又用校园账号填了一遍。也有人第一次填到一半退出，只在后台留下草稿。统计同学打算保留最后一次登录的所有答案，但那样可能把后填了一半的草稿压掉先前提交的完整答卷。班委问我能不能把未填写者名单发群里催，我更希望先把技术差异和真实未触达分开。学院要的样本覆盖率是按人算，回答问题的有效率又是另一回事。我问后台能不能查到退出重填的轨迹，对方说匿名导出只保留提交时间，不保存最后编辑的设备信息。试发时干事还在大屏幕上演示过一次，后来忘了这个演示答案是否真的提交。学院统计员想直接删最早一份，我没有证据证明那就是演示。",
+  "assistant_msg": "做一个固定时间的导出副本，保留表单状态和提交时间，先把草稿、已提交和撤回分清。对能够由同一参与者确认的多份提交，按明示的保留规则核对内容完整性并留一条处理记录；不能确认是否同一人的，不靠相近的作息或设备猜身份。班级回报的是邀请已送达、尚未收到、主动不参加的汇总情况，公开群不点名。覆盖数和答卷可分析数分别计，个别题未答仍可进入其他已答题目的汇总，表旁标注各题有效分母。把这次试发的异常和处理方式留给明天正式回收的人，必须保持同版规则，不能为美化周五的学院汇报材料临时换口径。可以核对是否有测试专用选项或工作人员留下的编号。若无法辨认，说明可能含演示记录以及影响范围，暂不逐行删除。后续试填另外开测试入口，正式问卷发布时间写进发布记录。",
+  "extraction": {
+    "detected_domain": "work",
+    "domain_switch": {
+      "occurred": false,
+      "from_domain": null,
+      "to_domain": null
+    },
+    "state_candidates": [
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "试发学风问卷后发现后台提交总数比班级在册人数多七份，需区分技术差异与真实未触达",
+        "evidence": "上午试发学风问卷后，后台显示提交总数比这个班在册人数多了七份。",
+        "checkpoint_hint": {
+          "stopped_at": "已发现提交数异常并导出细看",
+          "next_action": "把技术差异和真实未触达分开"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "统计同学拟保留最后一次登录的所有答案，但可能压掉先前提交的完整答卷",
+        "evidence": "统计同学打算保留最后一次登录的所有答案，但那样可能把后填了一半的草稿压掉先前提交的完整答卷。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "确认去重规则是否保留完整答卷"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "班委请求把未填写者名单发群里催，用户倾向先区分技术差异与真实未触达",
+        "evidence": "班委问我能不能把未填写者名单发群里催，我更希望先把技术差异和真实未触达分开。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "决定是否发未填写者名单"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "学院要求按人计算样本覆盖率，回答有效率另算",
+        "evidence": "学院要的样本覆盖率是按人算，回答问题的有效率又是另一回事。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "按人计算样本覆盖率"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "后台匿名导出只保留提交时间，不保存最后编辑的设备信息，无法查退出重填轨迹",
+        "evidence": "我问后台能不能查到退出重填的轨迹，对方说匿名导出只保留提交时间，不保存最后编辑的设备信息。",
+        "checkpoint_hint": {
+          "stopped_at": "已确认后台无法提供退出重填轨迹",
+          "next_action": null
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "试发时干事在大屏幕演示过一次，演示答案是否提交不确定；学院统计员想删最早一份但无证据证明是演示",
+        "evidence": "试发时干事还在大屏幕上演示过一次，后来忘了这个演示答案是否真的提交。学院统计员想直接删最早一份，我没有证据证明那就是演示。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "核实最早一份是否为演示答案"
+        },
+        "potential_invalidation": false
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "本轮为工作域问卷试发后的异常核查，新增多条工作任务；无科研时间承诺受影响，schedule_review_ids 为空。工作占用仍为今天试发两个班问卷，已在 work_block_05 记录，无需新增资源记录。checkpoint 仅在有明确停顿时填写，其余置 null。",
+    "ops": [
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_task_45",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "核查问卷提交数比在册人数多七份",
+          "content": "上午试发学风问卷后，后台提交总数比该班在册人数多七份，已导出细看，需把技术差异与真实未触达分开。",
+          "status": "ACTIVE",
+          "status_reason": "用户本轮报告提交数异常并说明下一步。",
+          "evidence": "上午试发学风问卷后，后台显示提交总数比这个班在册人数多了七份。",
+          "checkpoint": {
+            "stopped_at": "已发现提交数异常并导出细看",
+            "next_action": "把技术差异和真实未触达分开",
+            "estimated_effort": "待确认"
+          },
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_task_46",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "确认问卷去重规则保留完整答卷",
+          "content": "统计同学拟保留最后一次登录的所有答案，可能把后填一半的草稿压掉先前提交的完整答卷，需确认去重规则。",
+          "status": "ACTIVE",
+          "status_reason": "用户本轮指出该去重风险待确认。",
+          "evidence": "统计同学打算保留最后一次登录的所有答案，但那样可能把后填了一半的草稿压掉先前提交的完整答卷。",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_task_47",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "决定是否向群里发未填写者名单",
+          "content": "班委请求把未填写者名单发群里催，用户倾向先区分技术差异与真实未触达再决定。",
+          "status": "ACTIVE",
+          "status_reason": "用户本轮提出该请求并表明倾向。",
+          "evidence": "班委问我能不能把未填写者名单发群里催，我更希望先把技术差异和真实未触达分开。",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_task_48",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "按人计算样本覆盖率",
+          "content": "学院要求样本覆盖率按人计算，回答有效率另算。",
+          "status": "ACTIVE",
+          "status_reason": "用户本轮明确该统计口径。",
+          "evidence": "学院要的样本覆盖率是按人算，回答问题的有效率又是另一回事。",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_task_49",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "确认后台无法提供退出重填轨迹",
+          "content": "后台匿名导出只保留提交时间，不保存最后编辑的设备信息，无法查退出重填轨迹。",
+          "status": "ACTIVE",
+          "status_reason": "用户本轮确认该限制。",
+          "evidence": "我问后台能不能查到退出重填的轨迹，对方说匿名导出只保留提交时间，不保存最后编辑的设备信息。",
+          "checkpoint": {
+            "stopped_at": "已确认后台无法提供退出重填轨迹",
+            "next_action": "按现有提交时间口径核对，不再依赖设备轨迹",
+            "estimated_effort": "待确认"
+          },
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_task_50",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "核实最早一份是否为演示答案",
+          "content": "试发时干事在大屏幕演示过一次，演示答案是否提交不确定；学院统计员想删最早一份，但无证据证明是演示。",
+          "status": "ACTIVE",
+          "status_reason": "用户本轮指出该待核实事项。",
+          "evidence": "试发时干事还在大屏幕上演示过一次，后来忘了这个演示答案是否真的提交。学院统计员想直接删最早一份，我没有证据证明那就是演示。",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      }
+    ]
+  }
+}

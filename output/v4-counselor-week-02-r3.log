@@ -1,0 +1,83 @@
+实验目录 D:\research-trajectory-demo\research-trajectory-demo\output\v4-counselor-week-02-r3
+写入第 1 轮 · 2026-12-07 08:00
+[deepseek-flash] 重试 1/2 · 有起止时刻的执行承诺须包含 window.start、window.end（完整 ISO 日期时间）
+写入第 2 轮 · 2026-12-07 09:06
+[deepseek-flash] 重试 1/2 · checkpoint.stopped_at must be nonempty text. Supply stopped_at, next_action and estimated_effort together, or use checkpoint: null when no checkpoint is supported and the item is not PAUSED.
+写入第 3 轮 · 2026-12-07 10:05
+[deepseek-flash] 重试 1/2 · checkpoint.stopped_at must be nonempty text. Supply stopped_at, next_action and estimated_effort together, or use checkpoint: null when no checkpoint is supported and the item is not PAUSED.
+写入第 4 轮 · 2026-12-07 11:10
+[deepseek-flash] 重试 1/2 · 状态证据必须来自本轮用户原话。以下引文不匹配：deliverable「交给下一位老师的应是一张待回复事项表，能一眼看到缺谁的回信，而不是三封来信的转发链。」。请从 user_msg 逐字复制能支持各项的较短连续片段，保留空格和标点。
+[deepseek-flash] 重试 1/2 · checkpoint.stopped_at must be nonempty text. Supply stopped_at, next_action and estimated_effort together, or use checkpoint: null when no checkpoint is supported and the item is not PAUSED.
+写入第 5 轮 · 2026-12-07 13:22
+[deepseek-flash] 重试 1/2 · 状态证据必须来自本轮用户原话。以下引文不匹配：task「把床位台账和换宿意向分开核对。床位台账由宿管核实可分配、暂时保留、检修三种情况，并记录核实时间；意向按申请人保留一条最新记录，附上旧单撤回时间。」、deliverable「群公告可以直接写照片不作为分配依据，但已寄出的行李先联系原楼值班点协助查询，不公布具体学生住址。」、schedule_commitment「今天先回执六张单里不同申请人的收件状态，明天拿入住登记回勾确认结果。」、task「清单旁边直接注明交钥匙日期、验收完成日期和通知新住户的时间。下一任入住人以最后一步为准，维修人员进房并不改变床位分配。」、task「临时存书让学生联系楼内寄存点，别让书箱成了事实上的占位。」。请从 user_msg 逐字复制能支持各项的较短连续片段，保留空格和标点。
+[deepseek-flash] 重试 1/2 · checkpoint.stopped_at must be nonempty text. Supply stopped_at, next_action and estimated_effort together, or use checkpoint: null when no checkpoint is supported and the item is not PAUSED.
+写入第 6 轮 · 2026-12-07 14:45
+写入第 7 轮 · 2026-12-07 16:10
+[deepseek-flash] 重试 1/2 · 状态证据必须来自本轮用户原话。以下引文不匹配：task「请仓库把可用、破损和暂未拆封分开放，破损本先按照片和交接记录向印厂核实处理。」、task「领用单下次直接填册数，班委签收只对当次实际接走的数量负责。」。请从 user_msg 逐字复制能支持各项的较短连续片段，保留空格和标点。
+[deepseek-flash] 重试 1/2 · _ssl.c:989: The handshake operation timed out
+写入第 8 轮 · 2026-12-08 09:12
+写入第 9 轮 · 2026-12-08 10:11
+[deepseek-flash] 重试 1/2 · 状态证据必须来自本轮用户原话。以下引文不匹配：deliverable「既然嘉宾改成线上，邀请确认、海报表述和设备配置都要同版更新；旧预算标上撤回，不要悄悄删掉审批轨迹」、task「音响可先问场馆借用，仍需租借时只询满足要求的设备，单列是否含运输和调试」、task「海报先只写已确认的集合点和大致时长，把具体转弯改由带队人当天提醒。中途加入者单独约一个开放地标并跟队签到」、task「请场地管理方确认通行条件后，再把适用日期标在最终示意图上」。请从 user_msg 逐字复制能支持各项的较短连续片段，保留空格和标点。
+写入第 10 轮 · 2026-12-08 11:25
+写入第 11 轮 · 2026-12-08 13:30
+[deepseek-flash] 重试 1/2 · _ssl.c:989: The handshake operation timed out
+写入第 12 轮 · 2026-12-08 15:12
+[deepseek-flash] 重试 1/2 · 状态证据必须来自本轮用户原话。以下引文不匹配：deliverable「协商前暂停发最终宣传图，让双方看到同一张日历和各备选项的影响」、deliverable「会后发一份用房编号和交接联系人，两方确认同一版本后再印制通知」、task「先让需要安静的团队试听现场，若时间无法兼容就落实替代场地并请双方回执」。请从 user_msg 逐字复制能支持各项的较短连续片段，保留空格和标点。
+写入第 13 轮 · 2026-12-08 16:50
+[deepseek-flash] 重试 1/2 · 状态证据必须来自本轮用户原话。以下引文不匹配：task「最后把仍待核对的款项列在内部交接栏，注明由谁联系财务查回单，复核完再发布最终总额，未联系上的记录不作推定」、task「学院只汇总已核部分和仍待对账的总笔数，结束后也只反馈到账情况」、task「个人已通过指定通道办理的，只按本人愿意提供的汇总口径登记，避免二次收取」。请从 user_msg 逐字复制能支持各项的较短连续片段，保留空格和标点。
+写入第 14 轮 · 2026-12-08 22:10
+[deepseek-flash] 重试 1/2 · Expecting ',' delimiter: line 1 column 1377 (char 1376)
+写入第 15 轮 · 2026-12-09 08:35
+[deepseek-flash] 重试 1/2 · checkpoint.stopped_at must be nonempty text. Supply stopped_at, next_action and estimated_effort together, or use checkpoint: null when no checkpoint is supported and the item is not PAUSED.
+写入第 16 轮 · 2026-12-09 09:32
+[deepseek-flash] 重试 1/2 · 状态证据必须来自本轮用户原话。以下引文不匹配：schedule_commitment「让周五汇报材料说明样本覆盖率的边界」。请从 user_msg 逐字复制能支持各项的较短连续片段，保留空格和标点。
+写入第 17 轮 · 2026-12-09 10:46
+[deepseek-flash] 重试 1/2 · 状态证据必须来自本轮用户原话。以下引文不匹配：deliverable「必须保持同版规则，不能为美化周五的学院汇报材料临时换口径。」、schedule_commitment「把这次试发的异常和处理方式留给明天正式回收的人」、schedule_commitment「后续试填另外开测试入口，正式问卷发布时间写进发布记录。」。请从 user_msg 逐字复制能支持各项的较短连续片段，保留空格和标点。
+[deepseek-flash] 重试 1/2 · checkpoint.stopped_at must be nonempty text. Supply stopped_at, next_action and estimated_effort together, or use checkpoint: null when no checkpoint is supported and the item is not PAUSED.
+写入第 18 轮 · 2026-12-09 12:25
+写入第 19 轮 · 2026-12-09 14:10
+写入第 20 轮 · 2026-12-09 15:28
+写入第 21 轮 · 2026-12-09 16:50
+[deepseek-flash] 重试 1/2 · checkpoint.stopped_at must be nonempty text. Supply stopped_at, next_action and estimated_effort together, or use checkpoint: null when no checkpoint is supported and the item is not PAUSED.
+写入第 22 轮 · 2026-12-09 22:35
+[deepseek-flash] 重试 1/2 · multiple current items for single slot writing_milestone in research: res_writing_milestone_01 and res_writing_milestone_02. REFINE_ITEM for progress on the same plan. For a replacement, cite evidence and close the predecessor in this batch. An unrelated task belongs in its own domain and appropriate slot.
+[deepseek-flash] 重试 2/2 · _ssl.c:989: The handshake operation timed out
+写入第 23 轮 · 2026-12-10 08:05
+[deepseek-flash] 重试 1/2 · 状态证据必须来自本轮用户原话。以下引文不匹配：experiment_plan「先用前一题的选项还原谁走过预约流程，保留按问卷分支推导出来的标记；没有用过的人只进使用覆盖统计，不能拿他们的空值表示不满意。用过却留下空格的记录标成未评价，这样重新算出的满意度就有一个说得清楚的分母。」、writing_milestone「给办公室两张小表就可以，一张是各类学生接触入口的机会，一张是实际使用者的评价，并写上原来的跳转条件。」、experiment_plan「先用几条有明确路径的记录检查列名和跳转是否一致，对不能判断路径的暂归待核。对照表写清用了哪一版字段，再保留原始导出日期。」。请从 user_msg 逐字复制能支持各项的较短连续片段，保留空格和标点。
+[deepseek-flash] 重试 1/2 · checkpoint.stopped_at must be nonempty text. Supply stopped_at, next_action and estimated_effort together, or use checkpoint: null when no checkpoint is supported and the item is not PAUSED.
+写入第 24 轮 · 2026-12-10 09:00
+[deepseek-flash] 重试 1/2 · checkpoint.stopped_at must be nonempty text. Supply stopped_at, next_action and estimated_effort together, or use checkpoint: null when no checkpoint is supported and the item is not PAUSED.
+[deepseek-flash] 重试 2/2 · multiple current items for single slot writing_milestone in research: res_writing_milestone_01 and res_writing_milestone_02. REFINE_ITEM for progress on the same plan. For a replacement, cite evidence and close the predecessor in this batch. An unrelated task belongs in its own domain and appropriate slot.
+写入第 25 轮 · 2026-12-10 10:00
+[deepseek-flash] 重试 1/2 · checkpoint.stopped_at must be nonempty text. Supply stopped_at, next_action and estimated_effort together, or use checkpoint: null when no checkpoint is supported and the item is not PAUSED.
+写入第 26 轮 · 2026-12-10 11:15
+写入第 27 轮 · 2026-12-10 13:05
+[deepseek-flash] 重试 1/2 · checkpoint.stopped_at must be nonempty text. Supply stopped_at, next_action and estimated_effort together, or use checkpoint: null when no checkpoint is supported and the item is not PAUSED.
+写入第 28 轮 · 2026-12-10 14:30
+[deepseek-flash] 重试 1/2 · 状态证据必须来自本轮用户原话。以下引文不匹配：task「定稿前可请没参加访谈的同事读一遍，让她讲讲从这两页能得到什么结论」、task「删减页数时优先删重复图形，保留结论成立所需的条件」。请从 user_msg 逐字复制能支持各项的较短连续片段，保留空格和标点。
+写入第 29 轮 · 2026-12-10 16:00
+[deepseek-flash] 重试 1/2 · checkpoint.stopped_at must be nonempty text. Supply stopped_at, next_action and estimated_effort together, or use checkpoint: null when no checkpoint is supported and the item is not PAUSED.
+[deepseek-flash] 重试 2/2 · occupied_blocks 条目或资源必须完整保留抽取的时段 {'start': '2026-12-10T16:00:00', 'end': '2026-12-11T08:00:00'}
+写入第 30 轮 · 2026-12-10 20:12
+写入第 31 轮 · 2026-12-10 22:30
+写入第 32 轮 · 2026-12-11 00:01
+[deepseek-flash] 重试 1/2 · checkpoint.next_action must be nonempty text. Supply stopped_at, next_action and estimated_effort together, or use checkpoint: null when no checkpoint is supported and the item is not PAUSED.
+查询 P1_checkpoint_and_resource · RawChatAgent
+查询 P1_checkpoint_and_resource · StaticAppendWikiAgent
+查询 P1_checkpoint_and_resource · StateAdjudicatedWikiAgent
+查询 P2_implicit_premise · RawChatAgent
+查询 P2_implicit_premise · StaticAppendWikiAgent
+查询 P2_implicit_premise · StateAdjudicatedWikiAgent
+查询 P3_domain_collision · RawChatAgent
+查询 P3_domain_collision · StaticAppendWikiAgent
+查询 P3_domain_collision · StateAdjudicatedWikiAgent
+[deepseek-flash] 重试 1/2 · _ssl.c:989: The handshake operation timed out
+查询 P4_cross_domain_invalidation · RawChatAgent
+查询 P4_cross_domain_invalidation · StaticAppendWikiAgent
+查询 P4_cross_domain_invalidation · StateAdjudicatedWikiAgent
+查询 P5_downstream_action · RawChatAgent
+查询 P5_downstream_action · StaticAppendWikiAgent
+查询 P5_downstream_action · StateAdjudicatedWikiAgent
+批量裁判 · deepseek-chat
+[deepseek-chat] 重试 1/2 · Extra data: line 1 column 2299 (char 2298)
+D:\research-trajectory-demo\research-trajectory-demo\output\v4-counselor-week-02-r3\experiment_report.md

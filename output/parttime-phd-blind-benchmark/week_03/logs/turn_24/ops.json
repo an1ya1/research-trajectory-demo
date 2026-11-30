@@ -1,0 +1,66 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "wk_key_inventory_count",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "小范围钥匙清点（新旧两版交班柜清册）",
+      "content": "安排一次小范围清点，避开白天办理事务时段；依据验收记录、移位施工单和封存袋外侧编号，核对新旧两版同名标签（已拆旧柜与临时纸质工单周转柜）及两把钥匙实际所在房间，防止登记房号与实物不符、钥匙被带出院区。两张同名清册均保留，不因同名删除第二份。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确要求安排小范围清点并保留两份清册",
+      "evidence": "怎么安排一次小范围清点，避免影响白天办理事务，也避免有人把钥匙带出院区才发现登记表填的是隔壁房间？",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "wk_key_register_effective_time",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "清册增加约定生效时刻栏",
+      "content": "在钥匙清册中增加“约定生效时刻”一栏，交出人在接收人签完后才结束本次保管，消除换班时双方都以为对方已签收的空白。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确要求增加约定生效时刻字段",
+      "evidence": "我想加一格约定生效时刻，交出人在接收人签完以后才结束本次保管。",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "wk_key_sealed_receipt",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "无法当面对交时段采用封存回执核对",
+      "content": "对无法当面对交的时段，采用部门现有封存回执核对，不另配未登记的钥匙。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确封存回执核对方式并禁止另配未登记钥匙",
+      "evidence": "对于无法当面对交的时段，可以采用部门现有的封存回执核对，别为图省事另配没有登记的钥匙。",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "UPDATE_SHARED",
+    "single_updates": {
+      "current_active_domain": "work"
+    },
+    "multi_add": [
+      {
+        "slot": "occupied_blocks",
+        "id": "occ_key_exchange_point",
+        "description": "旧柜撤走后工务组留下临时钥匙交换点：白天由行政值守，夜间钥匙只许放回带封条的周转箱；钥匙清点须避开白天办理事务时段",
+        "source_domain": "work",
+        "source_item_id": "wk_key_inventory_count",
+        "status": "ACTIVE"
+      }
+    ]
+  }
+]

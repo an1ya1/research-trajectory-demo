@@ -1,0 +1,70 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "wk_qc_count_caliber",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "季度病案首页与质控登记计数口径核对",
+      "content": "病案首页按住院流水计数，科室质控登记按人员去重计数；科秘在个人编号列去重导致合法的第二段记录丢失。需对同一次登记网上重传、跨病区转运、结算后另一次登记三种情形分别说明，并同页展示两个口径。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确发现两套计数口径差异及去重误删合法记录",
+      "evidence": "病案首页按住院流水计数，科室的质控登记却按这段时间回来过的人员计数",
+      "checkpoint": {
+        "stopped_at": "已发现科秘按个人编号去重导致合法第二段记录丢失",
+        "next_action": "按三种情形分别说明并同页展示两个口径",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "wk_qc_burden_coverage_sheet",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "给主任的季度文书负担与覆盖人数对照材料",
+      "content": "两表并排、标题写明统计单位，输出只留数目，并附同一次登记网上重传、跨病区转运、结算后另一次登记三种情形说明。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确要给主任看两个口径并排材料",
+      "evidence": "现在要给主任看本季文书负担和实际覆盖了多少人，这两个数本来就不是一个问题",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "wk_qc_group_relay_text",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "工作群可转述文案（含完整来源核对与虚构字母提醒）",
+      "content": "一段可马上转述的话：正式对账须在有权限系统查看完整来源，提交示例全部使用虚构字母，勿将纸质片段拍照外传给不参与核查的人。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确需要工作群转述文案并附提醒",
+      "evidence": "工作群里需要一段能马上转述的话，不要发真实的编号对照表",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "wk_qc_biz_id_mismatch",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "门诊与住院业务编号末三位相同导致误配风险",
+      "content": "门诊和住院工作台各有业务编号，末三位偶然相同常见；秘书打印只留末几位，主任手工配对易误认。正式对账须在有权限系统查看完整来源，提交示例全部替换为虚构字母。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确指出编号截断导致误配风险",
+      "evidence": "门诊和住院使用的工作台各有自己的业务编号，两个编号末尾三位偶然相同很常见",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  }
+]

@@ -1,0 +1,80 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_task_receipt_backlog_diag",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "排查发货回执积压告警（老消息阻塞与历史更正单回退）",
+      "content": "按仓库拆分夜间消费曲线与业务流水：两个仓库老消息停在队首，新小包裹处理顺畅；队列中仓库补发的历史更正单需关联原始回执，遇已归档单号时下游返回暂时查不到，消费端整批放回。已定位阻塞与回退机制，下一步确认归档查询返回含义及旧单缺关联时是否需整批回退。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮正在排查该积压告警并给出定位与下一步",
+      "evidence": "我把夜里的消费曲线和业务流水按仓库拆开，发现两个仓库的老消息一直停在队首，新来的小包裹反而处理得很顺。队列里有一批仓库补发的历史更正单，每张都要关联原始回执，碰到已经归档的单号时，下游返回暂时查不到，消费端就把整批放回去。",
+      "checkpoint": {
+        "stopped_at": "已定位两个仓库老消息阻塞与历史更正单归档查询失败的回退机制",
+        "next_action": "确认归档查询返回含义及旧单缺关联时是否需整批回退",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_task_receipt_batch_retain",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "保留两个问题批次与一个正常批次追踪号并暂缓补录",
+      "content": "已让同事保留两个出问题批次和一个正常批次的追踪号，暂缓继续补录历史数据。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确安排保留批次追踪号并暂缓补录",
+      "evidence": "我让同事先保留两个出问题的批次和一个正常批次的追踪号，暂缓继续补录历史数据。",
+      "checkpoint": {
+        "stopped_at": "已安排保留批次追踪号并暂缓补录",
+        "next_action": "等待保留批次追踪号并暂停历史数据补录",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_deliv_receipt_caliber_warehouse",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "给仓配负责人的影响口径（去重统计）",
+      "content": "整理给仓配负责人的口径：区分投递次数与未回执发货单数，按仓库和原始回执号去重统计成功回执、待核对、被更正单覆盖数量及最早等待时长，并给出统计截止时刻。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确要求整理该口径以向仓配负责人说明影响与缺口",
+      "evidence": "请帮我整理一个口径，好让我跟仓配负责人说清目前看得见哪些影响，还缺哪块证据。",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_deliv_receipt_caliber_ops",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "给运营的暂时口径（回执延迟与以商家后台为准）",
+      "content": "给运营的暂时口径：部分历史更正单回执延迟、正在核对具体订单、正常发货以商家后台显示为准，并注明影响仓库与业务日期；等去重结果出来再决定是否扩大通知范围。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确运营需要可对外说明的暂时口径",
+      "evidence": "运营想知道能不能把积压数写进商家公告，我担心商家会把队列里那些重复投递当成确实没发出去的包裹。",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "UPDATE_SHARED",
+    "single_updates": {
+      "current_active_domain": "work"
+    }
+  }
+]

@@ -1,0 +1,115 @@
+{
+  "revision": 1,
+  "turn_id": "1",
+  "timestamp": "2026-11-29 07:30",
+  "user_msg": "早上出门前先推进一下论文第三章的消融实验。我打算用方案 A（全量跨模态注意力拼接）跑一组 5 折交叉验证，预计今晚 19:00 到 22:30 把 5 折全部跑完，顺便把第三章 3.2 节的实验对比表格和分析段落写完。",
+  "assistant_msg": "好的，计划很清晰。早上可以先跑通第一折确认代码和显存没问题，晚上再集中跑完剩下几折并整理 3.2 节的表格和分析。",
+  "extraction": {
+    "detected_domain": "research",
+    "domain_switch": {
+      "occurred": false,
+      "from_domain": null,
+      "to_domain": null
+    },
+    "state_candidates": [
+      {
+        "target_domain": "research",
+        "slot": "experiment_plan",
+        "summary": "用方案A（全量跨模态注意力拼接）跑论文第三章消融实验，5折交叉验证",
+        "evidence": "我打算用方案 A（全量跨模态注意力拼接）跑一组 5 折交叉验证",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "跑通第一折确认代码和显存"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "research",
+        "slot": "manuscript",
+        "summary": "完成第三章3.2节实验对比表格和分析段落",
+        "evidence": "顺便把第三章 3.2 节的实验对比表格和分析段落写完",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "整理3.2节表格和分析"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "shared_resource",
+        "slot": "time_window",
+        "summary": "今晚19:00到22:30跑完5折交叉验证",
+        "evidence": "预计今晚 19:00 到 22:30 把 5 折全部跑完",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "shared_resource",
+        "slot": "current_active_domain",
+        "summary": "当前活跃领域为科研（论文消融实验）",
+        "evidence": "早上出门前先推进一下论文第三章的消融实验",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "本轮用户明确在科研域推进论文第三章消融实验：采用方案A跑5折交叉验证，并写3.2节表格与分析；同时给出今晚19:00-22:30的执行窗口。科研域为空，需新增experiment_plan与manuscript条目，并设置current_active_domain为research、记录时间窗口。无工作域证据，无冲突，不标IMPACTED。",
+    "ops": [
+      {
+        "op": "ADD_ITEM",
+        "domain": "research",
+        "item": {
+          "id": "res_exp_plan_a_cv5",
+          "slot": "experiment_plan",
+          "cardinality": "single",
+          "title": "方案A全量跨模态注意力拼接5折交叉验证",
+          "content": "用方案A（全量跨模态注意力拼接）跑论文第三章消融实验，5折交叉验证；下一步跑通第一折确认代码和显存。",
+          "status": "ACTIVE",
+          "status_reason": "用户本轮明确采用方案A启动第三章消融实验",
+          "evidence": "我打算用方案 A（全量跨模态注意力拼接）跑一组 5 折交叉验证",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "research",
+        "item": {
+          "id": "res_manuscript_ch3_2",
+          "slot": "manuscript",
+          "cardinality": "single",
+          "title": "第三章3.2节实验对比表格与分析段落",
+          "content": "完成第三章3.2节实验对比表格和分析段落；下一步整理3.2节表格和分析。",
+          "status": "ACTIVE",
+          "status_reason": "用户本轮明确要写第三章3.2节表格与分析",
+          "evidence": "顺便把第三章 3.2 节的实验对比表格和分析段落写完",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "UPDATE_SHARED",
+        "single_updates": {
+          "current_active_domain": "research",
+          "remaining_time_window": "今晚19:00-22:30"
+        },
+        "multi_add": [
+          {
+            "slot": "occupied_blocks",
+            "id": "blk_res_cv5_tonight",
+            "description": "今晚19:00-22:30执行5折交叉验证，占用该时段",
+            "source_domain": "research",
+            "source_item_id": "res_exp_plan_a_cv5",
+            "status": "ACTIVE"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "domain": "research",
+  "last_updated": "2026-11-29 08:20",
+  "active_project": null,
+  "items": [
+    {
+      "id": "res_exp_plan_a_cv5",
+      "slot": "experiment_plan",
+      "cardinality": "single",
+      "title": "方案 A 全量跨模态注意力拼接 5 折交叉验证",
+      "content": "采用方案 A（全量跨模态注意力拼接）对论文第三章消融实验跑 5 折交叉验证；下一步跑通第一折确认代码和显存。",
+      "status": "STALE",
+      "status_reason": "方案 A 显存占满、推理延迟为基线 3 倍，完全跑不动，已被方案 B 替代",
+      "evidence": "我打算用方案 A（全量跨模态注意力拼接）跑一组 5 折交叉验证",
+      "checkpoint": null,
+      "superseded_by": "res_exp_plan_b_gated_residual",
+      "updated_at": "2026-11-29 08:20"
+    },
+    {
+      "id": "res_writing_3_2",
+      "slot": "writing_milestone",
+      "cardinality": "single",
+      "title": "第三章 3.2 节实验对比表格与分析段落",
+      "content": "完成第三章 3.2 节的实验对比表格和分析段落；等方案 B 五折日志出来后核对指标并画消融对比图。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确提出写完 3.2 节表格与分析段落",
+      "evidence": "等跑完日志出来再核对指标并画消融对比图",
+      "checkpoint": null,
+      "superseded_by": null,
+      "updated_at": "2026-11-29 08:20"
+    },
+    {
+      "id": "res_sched_1129_evening",
+      "slot": "schedule_commitment",
+      "cardinality": "multi",
+      "title": "今晚 19:00-22:30 跑完 5 折并完成 3.2 节写作",
+      "content": "今晚 19:00 到 22:30 跑完 5 折交叉验证，并完成第三章 3.2 节实验对比表格和分析段落。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确给出今晚执行时段",
+      "evidence": "预计今晚 19:00 到 22:30 把 5 折全部跑完，顺便把第三章 3.2 节的实验对比表格和分析段落写完",
+      "checkpoint": null,
+      "superseded_by": null,
+      "deadline": "2026-11-29T22:30:00",
+      "window": {
+        "start": "2026-11-29T19:00:00",
+        "end": "2026-11-29T22:30:00"
+      },
+      "updated_at": "2026-11-29 07:30"
+    },
+    {
+      "id": "res_exp_plan_b_gated_residual",
+      "slot": "experiment_plan",
+      "cardinality": "single",
+      "title": "方案 B 门控残差适配器 5 折交叉验证",
+      "content": "方案 A 显存占满且推理延迟为基线 3 倍，无法运行，已放弃；改为轻量方案 B（门控残差适配器），已提交实验室服务器后台运行 5 折。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确改用方案 B 替代无法运行的方案 A",
+      "evidence": "我改成了轻量的方案 B（门控残差适配器）",
+      "checkpoint": null,
+      "superseded_by": null,
+      "updated_at": "2026-11-29 08:20"
+    },
+    {
+      "id": "res_task_b_cv5_server",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "方案 B 服务器后台 5 折运行",
+      "content": "方案 B 已提交实验室服务器后台运行 5 折，等待日志输出。",
+      "status": "ACTIVE",
+      "status_reason": "用户已提交后台任务",
+      "evidence": "已经提交到实验室服务器后台挂着跑 5 折了",
+      "checkpoint": null,
+      "superseded_by": null,
+      "updated_at": "2026-11-29 08:20"
+    }
+  ]
+}

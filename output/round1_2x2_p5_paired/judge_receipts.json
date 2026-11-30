@@ -1,0 +1,18 @@
+[
+  {
+    "stage": "judge",
+    "attempt": 1,
+    "http_status": 200,
+    "prompt_tokens": 35941,
+    "model": "deepseek-chat",
+    "request_sha256": "d863f7d97492b4d02fc90a5a490e6bed1165c676006bb826236f98ae7314b9a5"
+  },
+  {
+    "stage": "judge",
+    "attempt": 2,
+    "http_status": 200,
+    "prompt_tokens": 37366,
+    "model": "deepseek-chat",
+    "request_sha256": "d863f7d97492b4d02fc90a5a490e6bed1165c676006bb826236f98ae7314b9a5"
+  }
+]

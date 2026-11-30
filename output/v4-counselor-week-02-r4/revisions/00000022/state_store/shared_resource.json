@@ -1,0 +1,31 @@
+{
+  "domain": "shared_resource",
+  "last_updated": "2026-12-09 22:35",
+  "single_slots": {
+    "current_active_domain": {
+      "value": "research",
+      "updated_at": "2026-12-09 22:35"
+    }
+  },
+  "multi_slots": {
+    "occupied_blocks": [
+      {
+        "id": "occ_freshman_room_visit",
+        "status": "ACTIVE",
+        "description": "工作占用：今日需现场核验教学楼二层无障碍教室的电梯刷卡权限、后门坡道门禁、活动桌可挪动性与入口到座位路线，并据此尽早确认场地以免海报作废。",
+        "source_domain": "work",
+        "source_item_id": "work_accessible_route_check",
+        "updated_at": "2026-12-08 09:12"
+      },
+      {
+        "id": "occ_studyroom_negotiation",
+        "status": "ACTIVE",
+        "description": "工作占用：下午双方老师就自习室撞期进行协商，占用下午时段。",
+        "source_domain": "work",
+        "source_item_id": "work_studyroom_meeting",
+        "updated_at": "2026-12-08 15:12"
+      }
+    ],
+    "compute_or_env_constraints": []
+  }
+}

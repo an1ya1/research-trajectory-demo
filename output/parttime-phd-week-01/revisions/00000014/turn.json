@@ -1,0 +1,169 @@
+{
+  "revision": 14,
+  "turn_id": "14",
+  "timestamp": "2026-12-02 10:38",
+  "user_msg": "推荐召回方案 B 的预取缓存出现一个挺怪的现象，热租户的请求看起来很快，长尾商户的首屏结果却有时候只剩十几条。上午对了一批回放，候选生成服务给每个商户分配自己的词典版本，缓存键现在只含内容类别和地区，少了一层版本号。同地区两个商户一前一后刷缓存，命中率会上升，去重以后留下来的有效候选反而会减少。我们的数据是测试商户主动给的样本，不能把候选内容贴到公共频道。我今天要定的是如何证明缓存的分区是否正确，同时别让所有人误以为命中率高就能推全量。工程组建议直接把每个请求都改为回源验证一次，算法组担心这会把线上 QPS 翻倍，影响正在对比的 P99 延迟。如果只能在影子流量上多做一点观测，你会怎么选样？",
+  "assistant_msg": "可以用两个词典版本不同但地区相同的测试商户构成一对，在影子服务按固定次序交错预热和读取，并按商户维度记录缓存键的组成、版本指纹与有效候选数。对候选只留本轮可重复比较的摘要和数量，删除原始内容后仍能核对是否串用。再加入单商户反复读取的对照，若只有交错次序下候选数骤降，先修正缓存隔离。对线上先抽取少量首访和长尾请求送影子校验，影子结果仅用于对照；抽样率、各租户权重和影子队列排队时间一起报告。这样能知道变化来自首访人群还是版本冲突。回源校验有自己的并发上限和熔断开关，达到上限就记录跳过，别拖慢用户请求。封板材料把命中率、正确版本命中率和有效候选数分别列出来，哪一项缺证据就保留待验证状态，也给下一班留一组可以重复运行的商户样本。",
+  "extraction": {
+    "detected_domain": "research",
+    "domain_switch": {
+      "occurred": true,
+      "from_domain": "work",
+      "to_domain": "research"
+    },
+    "state_candidates": [
+      {
+        "target_domain": "research",
+        "slot": "experiment_plan",
+        "summary": "推荐召回方案B预取缓存异常：缓存键缺少词典版本号导致同地区商户交错刷缓存时有效候选减少；需设计影子流量观测方案证明缓存分区正确性，包括配对测试商户交错预热读取、单商户对照、线上少量首访和长尾请求送影子校验、回源校验并发上限与熔断",
+        "evidence": "推荐召回方案 B 的预取缓存出现一个挺怪的现象，热租户的请求看起来很快，长尾商户的首屏结果却有时候只剩十几条。上午对了一批回放，候选生成服务给每个商户分配自己的词典版本，缓存键现在只含内容类别和地区，少了一层版本号。同地区两个商户一前一后刷缓存，命中率会上升，去重以后留下来的有效候选反而会减少。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "设计影子流量选样方案并验证缓存分区正确性"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "research",
+        "slot": "writing_milestone",
+        "summary": "今天要确定如何证明缓存分区是否正确，同时避免让人误以为命中率高就能推全量",
+        "evidence": "我今天要定的是如何证明缓存的分区是否正确，同时别让所有人误以为命中率高就能推全量。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "确定缓存分区正确性的证明方案"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "research",
+        "slot": "schedule_commitment",
+        "summary": "今天（2026-12-02）需完成缓存分区正确性证明方案的确定",
+        "evidence": "我今天要定的是如何证明缓存的分区是否正确",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "确定缓存分区正确性的证明方案"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "shared_resource",
+        "slot": "compute_or_env_constraints",
+        "summary": "工程组建议每个请求都改为回源验证一次，算法组担心线上QPS翻倍影响正在对比的P99延迟；回源校验需设并发上限和熔断开关，达到上限记录跳过",
+        "evidence": "工程组建议直接把每个请求都改为回源验证一次，算法组担心这会把线上 QPS 翻倍，影响正在对比的 P99 延迟。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "shared_resource",
+        "slot": "compute_or_env_constraints",
+        "summary": "测试商户数据为主动提供的样本，候选内容不能贴到公共频道，只能保留可重复比较的摘要和数量",
+        "evidence": "我们的数据是测试商户主动给的样本，不能把候选内容贴到公共频道。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "本轮用户从工作域切回科研域，讨论推荐召回方案B的缓存分区问题。既有 experiment_plan 方案B（GatedResidualAdapter 融合模块）与当前缓存分区问题属于不同实验，但同槽位 single 只允许一条 ACTIVE，需将旧方案B标为 STALE 并新增缓存分区验证方案。新增写作里程碑和今日执行承诺。共享资源记录回源校验的QPS/延迟约束和测试数据保密约束。领域切换至research。",
+    "ops": [
+      {
+        "op": "UPDATE_STATUS",
+        "domain": "research",
+        "target_id": "res_exp_plan_b",
+        "fields": {
+          "status": "STALE",
+          "status_reason": "用户本轮将实验焦点切换为方案B预取缓存分区正确性验证，原融合模块5折交叉验证方案被替代",
+          "checkpoint": null,
+          "superseded_by": "res_exp_cache_partition"
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "research",
+        "item": {
+          "id": "res_exp_cache_partition",
+          "slot": "experiment_plan",
+          "cardinality": "single",
+          "title": "方案B预取缓存分区正确性验证（影子流量）",
+          "content": "推荐召回方案B预取缓存出现异常：热租户请求快，长尾商户首屏结果有时只剩十几条。回放确认候选生成服务按商户分配词典版本，但缓存键只含内容类别和地区，缺少词典版本号；同地区两商户交错刷缓存时命中率上升但去重后有效候选减少。需设计影子流量观测方案证明缓存分区正确性：配对测试商户交错预热读取、单商户对照、线上少量首访和长尾请求送影子校验、回源校验设并发上限与熔断。",
+          "status": "ACTIVE",
+          "status_reason": "用户本轮明确该缓存异常并需设计影子流量验证方案",
+          "evidence": "推荐召回方案 B 的预取缓存出现一个挺怪的现象，热租户的请求看起来很快，长尾商户的首屏结果却有时候只剩十几条。",
+          "checkpoint": {
+            "stopped_at": "已定位缓存键缺少词典版本号导致同地区商户交错刷缓存时有效候选减少",
+            "next_action": "设计影子流量选样方案并验证缓存分区正确性",
+            "estimated_effort": "待确认"
+          },
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "research",
+        "item": {
+          "id": "res_write_cache_partition_proof",
+          "slot": "writing_milestone",
+          "cardinality": "multi",
+          "title": "确定缓存分区正确性证明方案",
+          "content": "今天要确定如何证明缓存分区是否正确，同时避免让人误以为命中率高就能推全量。",
+          "status": "ACTIVE",
+          "status_reason": "用户本轮明确今天要定该证明方案",
+          "evidence": "我今天要定的是如何证明缓存的分区是否正确，同时别让所有人误以为命中率高就能推全量。",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "research",
+        "item": {
+          "id": "res_sched_cache_proof_1202",
+          "slot": "schedule_commitment",
+          "cardinality": "multi",
+          "title": "今日完成缓存分区正确性证明方案",
+          "content": "2026-12-02 当天完成缓存分区正确性证明方案的确定。",
+          "status": "ACTIVE",
+          "status_reason": "用户本轮明确今天要定该证明方案",
+          "evidence": "我今天要定的是如何证明缓存的分区是否正确",
+          "checkpoint": null,
+          "superseded_by": null,
+          "window": {
+            "start": "2026-12-02 10:38",
+            "end": "2026-12-02 23:59"
+          }
+        }
+      },
+      {
+        "op": "UPDATE_SHARED",
+        "single_updates": {
+          "current_active_domain": "research"
+        },
+        "multi_add": [
+          {
+            "slot": "compute_or_env_constraints",
+            "id": "res_shadow_qps_latency",
+            "description": "回源校验需设并发上限和熔断开关，避免线上QPS翻倍影响正在对比的P99延迟；达到上限记录跳过",
+            "source_domain": "research",
+            "source_item_id": "res_exp_cache_partition",
+            "status": "ACTIVE"
+          },
+          {
+            "slot": "compute_or_env_constraints",
+            "id": "res_test_merchant_data_confidential",
+            "description": "测试商户数据为主动提供样本，候选内容不得贴到公共频道，仅保留可重复比较的摘要和数量",
+            "source_domain": "research",
+            "source_item_id": "res_exp_cache_partition",
+            "status": "ACTIVE"
+          }
+        ]
+      }
+    ],
+    "schedule_review": []
+  }
+}

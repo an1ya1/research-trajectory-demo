@@ -1,0 +1,1 @@
+本轮为工作域钥匙清册事务，无明确时间窗口，不挤压科研执行时段或交稿节点；仅新增工作条目与共享资源记录，并切换当前活跃域为 work。科研条目均无新冲突，schedule_review 全部 conflict=false。新增条目无已发生进展，checkpoint 置 null。

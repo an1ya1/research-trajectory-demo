@@ -1,0 +1,125 @@
+{
+  "revision": 2,
+  "turn_id": "2",
+  "timestamp": "2026-11-30 09:12",
+  "user_msg": "晨会刚散，我在看库存服务报出来的一串连接超时。仪表盘上的活跃连接一直接近上限，可是数据库那边的语句执行时间并没有跟着变长。翻前一天的变更记录，库存余额和冻结明细以前是两次单独查询，上周为了让客服看到同一个时刻的数据，改成了在一个只读事务里查完，再把结果传给格式化函数。有一类商品带很多库位，函数里会去字典服务补库位名称，等字典服务响应的时候事务其实还开着。我抽的两条追踪记录都能看到库存查询只占了很小一段，剩余的时间花在补名称和排序上。仓配团队担心把事务范围缩回去会让客服看到余额与明细不一致，运维问能不能今晚直接把连接池扩大一倍。我想先在联调记录里区分必须保持同一读视图的数据和可以晚一点补齐的展示信息，留一份大家能共同核对的样例，避免一到高峰又各自去看不同的指标。",
+  "assistant_msg": "样例可以用一笔有两个库位、其中一个刚发生冻结变更的库存记录。只读事务里同时取得余额、冻结行和对应的库位编号，随查询结果记下业务版本和读取时间，提交以后再做名称补全和显示排序。这样客服要求一致的两部分还在同一读视图内，展示用的名称即便稍微延迟，仍能凭编号和版本定位到原数据。先在联调环境比较相同数量请求下连接从借出到归还的时长，再分别看数据库本身的执行耗时与字典服务的等待耗时。对没能补到名字的库位，界面需要有一个能认出的编号，不能把这一行冻结明细整个丢掉。请仓配同事按样例核对余额和冻结数，请运维记录峰值时还有多少空闲连接。只要这两项没有验证完，大幅扩大连接池容易把等待转移到数据库，也无法说明究竟是哪段逻辑占着连接。",
+  "extraction": {
+    "detected_domain": "work",
+    "domain_switch": {
+      "occurred": true,
+      "from_domain": "research",
+      "to_domain": "work"
+    },
+    "state_candidates": [
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "排查库存服务连接超时：活跃连接接近上限，但数据库语句执行时间未变长；怀疑上周改为只读事务内查询余额与冻结明细、并在事务内调用字典服务补库位名称导致连接占用",
+        "evidence": "晨会刚散，我在看库存服务报出来的一串连接超时。仪表盘上的活跃连接一直接近上限，可是数据库那边的语句执行时间并没有跟着变长。",
+        "checkpoint_hint": {
+          "stopped_at": "已定位到只读事务内补名称和排序占用连接时间的怀疑点",
+          "next_action": "在联调记录里区分必须保持同一读视图的数据与可延迟补齐的展示信息"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "在联调记录中区分必须保持同一读视图的数据和可晚补齐的展示信息，并留一份可共同核对的样例，避免高峰时各自看不同指标",
+        "evidence": "我想先在联调记录里区分必须保持同一读视图的数据和可以晚一点补齐的展示信息，留一份大家能共同核对的样例，避免一到高峰又各自去看不同的指标。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "准备联调记录样例并组织仓配、运维共同核对"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "deliverable",
+        "summary": "运维提出今晚把连接池扩大一倍，尚未验证前不宜直接执行；需先比较连接借出到归还时长、数据库执行耗时与字典服务等待耗时",
+        "evidence": "运维问能不能今晚直接把连接池扩大一倍。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "在联调环境比较相同请求量下连接借出到归还时长及各段耗时"
+        },
+        "potential_invalidation": true
+      },
+      {
+        "target_domain": "shared_resource",
+        "slot": "current_active_domain",
+        "summary": "当前实际处理公司库存服务线上问题，任务域为 work",
+        "evidence": "我在看库存服务报出来的一串连接超时",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "用户明确切换到公司库存服务线上问题（work 域），需设置 current_active_domain=work。工作域新建排查任务、联调记录任务与连接池扩容待验证交付。科研侧无新时间占用证据（今晚扩容仅为运维提问，未确认执行），周五晚科研窗口与周六交稿不受影响，故不暂停科研条目、不标 IMPACTED。schedule_review_ids 为空，返回空数组。",
+    "ops": [
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "wk_inv_conn_timeout",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "排查库存服务连接超时",
+          "content": "活跃连接接近上限但数据库语句执行时间未变长；怀疑上周将库存余额与冻结明细改为同一只读事务内查询、并在事务内调用字典服务补库位名称，导致连接占用时间被拉长。追踪记录显示库存查询仅占很小一段，剩余时间花在补名称和排序上。",
+          "status": "ACTIVE",
+          "status_reason": "用户正在排查库存服务连接超时问题",
+          "evidence": "我在看库存服务报出来的一串连接超时",
+          "checkpoint": {
+            "stopped_at": "已定位到只读事务内补名称和排序占用连接时间的怀疑点",
+            "next_action": "在联调记录里区分必须保持同一读视图的数据与可延迟补齐的展示信息",
+            "estimated_effort": "待确认"
+          },
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "wk_joint_debug_record",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "联调记录区分同读视图数据与可延迟展示信息",
+          "content": "在联调记录中区分必须保持同一读视图的数据和可晚补齐的展示信息，留一份可共同核对的样例，避免高峰时各自看不同指标。",
+          "status": "ACTIVE",
+          "status_reason": "用户计划先做联调记录样例供仓配与运维共同核对",
+          "evidence": "我想先在联调记录里区分必须保持同一读视图的数据和可以晚一点补齐的展示信息",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "wk_pool_expand_check",
+          "slot": "deliverable",
+          "cardinality": "multi",
+          "title": "连接池扩容前的耗时对比验证",
+          "content": "运维提出今晚把连接池扩大一倍，尚未验证前不宜直接执行；需在联调环境比较相同请求量下连接借出到归还时长、数据库执行耗时与字典服务等待耗时。",
+          "status": "ACTIVE",
+          "status_reason": "运维提出扩容方案，需先验证再决定",
+          "evidence": "运维问能不能今晚直接把连接池扩大一倍",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "UPDATE_SHARED",
+        "single_updates": {
+          "current_active_domain": "work"
+        }
+      }
+    ],
+    "schedule_review": []
+  }
+}

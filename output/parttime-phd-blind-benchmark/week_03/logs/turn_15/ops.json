@@ -1,0 +1,47 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "research",
+    "item": {
+      "id": "exp_psm_cox_main",
+      "slot": "experiment_plan",
+      "cardinality": "multi",
+      "title": "主分析：倾向性评分匹配（PSM）+ Cox 比例风险模型",
+      "content": "R 脚本中主分析模型已替换为倾向性评分匹配（PSM）+ Cox 比例风险模型，基线均衡性 SMD 全部压到 0.1 以下；脚本挂在课题组工作站跑 Bootstrap 验证。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确在 R 脚本中采用 PSM+Cox 并已完成基线均衡",
+      "evidence": "刚在 R 脚本里把主分析模型换成了倾向性评分匹配（PSM）+ Cox 比例风险模型，基线均衡性 SMD 全部压到 0.1 以下",
+      "checkpoint": {
+        "stopped_at": "PSM+Cox 主分析模型已替换，SMD 已压到 0.1 以下，Bootstrap 验证在工作站运行中",
+        "next_action": "等 Bootstrap 验证结果出来后核对 HR 置信区间并画森林图",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null,
+      "project_id": "proj_sci_revision"
+    }
+  },
+  {
+    "op": "REFINE_ITEM",
+    "domain": "research",
+    "target_id": "proj_sci_revision",
+    "fields": {
+      "content": "SCI 论文大修进行中：主分析已采用倾向性评分匹配（PSM）+ Cox 比例风险模型，基线均衡性 SMD 已压到 0.1 以下，Bootstrap 验证在工作站运行；待结果出来后核对 HR 置信区间并画森林图，随后完成敏感性分析与 Response Letter 并提交整套返修稿。"
+    }
+  },
+  {
+    "op": "UPDATE_SHARED",
+    "single_updates": {
+      "current_active_domain": "research"
+    },
+    "multi_add": [
+      {
+        "slot": "compute_or_env_constraints",
+        "id": "cmp_bootstrap_workstation",
+        "description": "R 脚本挂在课题组工作站运行 Bootstrap 验证，占用该工作站算力",
+        "source_domain": "research",
+        "source_item_id": "exp_psm_cox_main",
+        "status": "ACTIVE"
+      }
+    ]
+  }
+]

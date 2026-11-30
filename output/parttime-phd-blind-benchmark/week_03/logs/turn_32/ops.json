@@ -1,0 +1,18 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "wk_receipt_clip_unsigned_ticket",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "办公回执夹跨日换页：未签回票保留原处并加索引贴",
+      "content": "跨日后仍值守原值班台；办公回执夹日期隔页已换为周五，前一页有一张未签回的票，索引贴在新页，原票继续夹在原处，供下班人员查出处。",
+      "status": "ACTIVE",
+      "status_reason": "用户报告跨日后值班台回执夹换页及未签回票的保留与索引安排",
+      "evidence": "办公回执夹的日期隔页换成周五了，前一页有一张未签回的票，索引贴在新页，原票继续夹在原处，给下班的人留个出处。",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  }
+]

@@ -1,0 +1,67 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_volunteer_report_noon",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "中午前上报各班志愿服务参与情况",
+      "content": "老师要求今天中午前先报各班参与情况；正式认定等主办方核对。需区分签名清单、报名截屏、改期后实际到场人数等可核对记录。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确老师要求今天中午前上报",
+      "evidence": "老师让我今天中午前先报各班参与情况，正式认定要等主办方核对",
+      "checkpoint": null,
+      "superseded_by": null,
+      "deadline": "2026-12-07T12:00:00"
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_volunteer_record_hold",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "收住可核对记录并避免摸底被当正式分数",
+      "content": "先收住可核对的记录（签名清单、签到、报名截屏等），同时向班级说明今天这次摸底不是正式分数；报名与签到不得重复计为两个项目，同一场证书重复提交需去重。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确要求收住可核对记录且不让班级误认为正式分数",
+      "evidence": "怎样把能核对的记录先收住，又不让班级把今天这次摸底看成正式分数？",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_volunteer_halfday_cert",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "周末比赛志愿岗半天证明更正",
+      "content": "周末比赛志愿岗分上午下午两场、中午换人，负责老师只出一张整天证明；学生实际有全天也有半天。需请老师核一次后发一份可追溯的更正，避免每个学生单独找老师盖章。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确希望老师核对后发可追溯更正",
+      "evidence": "我想让老师核一次后发一份可追溯的更正，不想每个学生都得单独跑去找老师盖章",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_volunteer_external_members",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "外院成员不代确认",
+      "content": "名单混入外院一起参加的成员，本院无资格替外院确认；外院成员只计入活动总人数，认定回各自学院。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确无资格替外院确认",
+      "evidence": "名单里还混进了外院一起参加的成员，我们没有资格替外院确认",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  }
+]

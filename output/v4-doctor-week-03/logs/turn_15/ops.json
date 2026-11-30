@@ -1,0 +1,75 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "research",
+    "item": {
+      "id": "exp_psm_cox_main",
+      "slot": "experiment_plan",
+      "cardinality": "multi",
+      "title": "主分析：倾向性评分匹配（PSM）+ Cox 比例风险模型",
+      "content": "R 脚本中主分析已改为倾向性评分匹配（PSM）+ Cox 比例风险模型，基线均衡性 SMD 全部压到 0.1 以下；脚本挂在课题组工作站跑 Bootstrap 验证。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确将主分析模型替换为 PSM + Cox 并已完成基线均衡",
+      "evidence": "刚在 R 脚本里把主分析模型换成了倾向性评分匹配（PSM）+ Cox 比例风险模型，基线均衡性 SMD 全部压到 0.1 以下",
+      "checkpoint": {
+        "stopped_at": "主分析模型已替换为 PSM + Cox，SMD 已压到 0.1 以下",
+        "next_action": "等 Bootstrap 验证结果出来后核对 HR 置信区间并画森林图",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null,
+      "project_id": "proj_sci_revision"
+    }
+  },
+  {
+    "op": "UPDATE_STATUS",
+    "domain": "research",
+    "target_id": "exp_logistic_main",
+    "fields": {
+      "status": "STALE",
+      "status_reason": "用户已将同一 SCI 论文大修的主分析模型替换为 PSM + Cox 比例风险模型，原多元 Logistic 回归方案被替代",
+      "checkpoint": null,
+      "superseded_by": "exp_psm_cox_main"
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "research",
+    "item": {
+      "id": "sc_weekend_hr_forest",
+      "slot": "schedule_commitment",
+      "cardinality": "multi",
+      "title": "周末核对 HR 置信区间并画森林图",
+      "content": "等 Bootstrap 验证结果出来后，周末核对 HR 置信区间并画森林图。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确安排周末执行该步骤",
+      "evidence": "等周末核对 HR 置信区间并画森林图",
+      "checkpoint": null,
+      "superseded_by": null,
+      "project_id": "proj_sci_revision"
+    }
+  },
+  {
+    "op": "REFINE_ITEM",
+    "domain": "research",
+    "target_id": "proj_sci_revision",
+    "fields": {
+      "content": "本周处理 SCI 论文大修：主分析已改为倾向性评分匹配（PSM）+ Cox 比例风险模型，基线均衡性 SMD 已压到 0.1 以下，Bootstrap 验证在工作站运行中；待核对 HR 置信区间并画森林图，随后完成敏感性分析与 Response Letter，周五中午前提交整套返修稿。"
+    }
+  },
+  {
+    "op": "UPDATE_SHARED",
+    "single_updates": {
+      "current_active_domain": "research"
+    },
+    "multi_add": [
+      {
+        "slot": "compute_or_env_constraints",
+        "id": "res_workstation_bootstrap",
+        "description": "课题组工作站正运行 R 脚本的 Bootstrap 验证，占用算力直至结果产出",
+        "source_domain": "research",
+        "source_item_id": "exp_psm_cox_main",
+        "status": "ACTIVE"
+      }
+    ]
+  }
+]

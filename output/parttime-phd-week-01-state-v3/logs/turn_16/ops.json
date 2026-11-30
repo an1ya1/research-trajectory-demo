@@ -1,0 +1,55 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "wk_ab_bucket_probe",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "推荐项目 A/B 实验分桶异常排查",
+      "content": "网页先请求楼层清单、滚动到推荐位再请求召回服务，两次都带实验标识，但第一次按登录账号分桶、第二次在部分机型只传设备标识，曝光事件中方案 A 与方案 B 在同一会话轮流出现。已暂时关闭看板上直接比较转化率的卡片，底层实验未动；待排查是身份切换、日志补发还是确实跨组。",
+      "status": "ACTIVE",
+      "status_reason": "用户被要求协助排查推荐项目 A/B 实验分桶异常",
+      "evidence": "公司推荐项目的 A/B 实验分桶也得我帮忙看",
+      "checkpoint": {
+        "stopped_at": "已暂时关闭看板上直接比较转化率的卡片，底层实验未动",
+        "next_action": "排查是身份切换、日志补发还是确实跨组",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "wk_ab_check_flow",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "产品/客户端/数仓三方核对流程（今日下班前排掉一种可能性）",
+      "content": "整理一份能让产品、客户端和数据仓库都接得上的核对流程，并在今天下班前先排掉一种可能性。",
+      "status": "ACTIVE",
+      "status_reason": "用户要求今日下班前交付跨团队核对流程并排除一种可能",
+      "evidence": "你帮我整理一个能让产品、客户端和数据仓库都接得上的核对流程，最好能在今天下班前先排掉一种可能性。",
+      "checkpoint": null,
+      "superseded_by": null,
+      "deadline": "2026-12-02T18:00:00"
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "wk_recall_effect_explain",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "向产品经理解释延迟过线不等于线上效果",
+      "content": "产品经理认为离线指标提升 1.2% 已给出明确方向、只要 P99 延迟过线即可；需解释即使接口变快也不能据此宣布线上效果。",
+      "status": "ACTIVE",
+      "status_reason": "用户需向产品经理解释指标口径与线上效果结论的区别",
+      "evidence": "我得给他解释为什么这样即使接口变快，也还不能宣布线上效果",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  }
+]

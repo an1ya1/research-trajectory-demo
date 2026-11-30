@@ -1,0 +1,2186 @@
+{
+  "mode": "scripted",
+  "model": "scripted-persona-and-agent",
+  "description": "离线人物和 agent 均为确定性回包，只验证事件驱动、输入配对、领域隔离、Wiki 接地和指标计算；不构成模型效果证据。",
+  "persona": {
+    "name": "林岚（完全虚构）",
+    "identity": "企业服务运营负责人兼在职博士生",
+    "research": "博士论文实验使用方案 A/B，工作材料不能作为科研证据。",
+    "work": "负责客户交付、接口修正和服务复盘。",
+    "recording_habit": "切换前记录停下的位置、下一步、预计用时和可用资源。",
+    "days": 3,
+    "updates": 12,
+    "domain_switches": 8,
+    "recent_window": 2,
+    "conditions": [
+      "full_history",
+      "recent_history",
+      "flat_notes",
+      "wiki"
+    ]
+  },
+  "turns": [
+    {
+      "event_id": "day1-research-start",
+      "timestamp": "2026-11-28T09:00:00+08:00",
+      "user_msg": "今天做论文第三章消融实验。先跑方案 A（加权拼接）的五折验证。原定下午 13:00 到 15:00 整理消融表格。",
+      "assistant_msg": "",
+      "revision": 1,
+      "detected_domain": "research",
+      "domain_switch": {
+        "occurred": false,
+        "from_domain": null,
+        "to_domain": null
+      },
+      "decision": {
+        "reasoning": "隐藏事件账本 day1-research-start 的已核验状态补丁。",
+        "ops": [
+          {
+            "op": "ADD_ITEM",
+            "domain": "research",
+            "item": {
+              "id": "res_001",
+              "slot": "experiment_plan",
+              "cardinality": "multi",
+              "title": "方案 A（加权拼接）的五折验证",
+              "content": "方案 A（加权拼接）的五折验证",
+              "status": "ACTIVE",
+              "status_reason": "人物确认当前记录。",
+              "checkpoint": null,
+              "superseded_by": null,
+              "evidence": "方案 A（加权拼接）的五折验证"
+            }
+          },
+          {
+            "op": "ADD_ITEM",
+            "domain": "research",
+            "item": {
+              "id": "res_003",
+              "slot": "schedule_commitment",
+              "cardinality": "multi",
+              "title": "原定消融表格窗口",
+              "content": "下午 13:00 到 15:00 整理消融表格",
+              "status": "ACTIVE",
+              "status_reason": "人物确认当前记录。",
+              "checkpoint": null,
+              "superseded_by": null,
+              "evidence": "下午 13:00 到 15:00 整理消融表格"
+            }
+          },
+          {
+            "op": "UPDATE_SHARED",
+            "single_updates": {
+              "current_active_domain": "research"
+            },
+            "multi_add": []
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "day1-research-replace",
+      "timestamp": "2026-11-28T10:30:00+08:00",
+      "user_msg": "方案 A 第一折显存溢出，收敛也很慢。我改用方案 B（轻量门控融合），已经在后台跑训练。回来先查训练指标，结果齐了再画对比图，大概 30 分钟。",
+      "assistant_msg": "",
+      "revision": 2,
+      "detected_domain": "research",
+      "domain_switch": {
+        "occurred": false,
+        "from_domain": null,
+        "to_domain": null
+      },
+      "decision": {
+        "reasoning": "隐藏事件账本 day1-research-replace 的已核验状态补丁。",
+        "ops": [
+          {
+            "op": "UPDATE_STATUS",
+            "domain": "research",
+            "target_id": "res_001",
+            "fields": {
+              "status": "STALE",
+              "status_reason": "第一折显存溢出且收敛慢，已改用方案 B。",
+              "superseded_by": "res_002",
+              "evidence": "方案 A 第一折显存溢出，收敛也很慢"
+            }
+          },
+          {
+            "op": "ADD_ITEM",
+            "domain": "research",
+            "item": {
+              "id": "res_002",
+              "slot": "experiment_plan",
+              "cardinality": "multi",
+              "title": "方案 B（轻量门控融合）",
+              "content": "方案 B（轻量门控融合）",
+              "status": "ACTIVE",
+              "status_reason": "人物确认当前记录。",
+              "checkpoint": {
+                "stopped_at": "方案 B 已在后台启动训练，尚未查看指标。",
+                "next_action": "先查训练指标，结果齐了再画对比图。",
+                "estimated_effort": "约 30 分钟"
+              },
+              "superseded_by": null,
+              "evidence": "我改用方案 B（轻量门控融合）"
+            }
+          },
+          {
+            "op": "UPDATE_SHARED",
+            "single_updates": {},
+            "multi_add": [
+              {
+                "slot": "compute_or_env_constraints",
+                "id": "persona_env_001",
+                "source_domain": "research",
+                "source_item_id": "res_002",
+                "description": "方案 B 训练已在后台启动",
+                "status": "ACTIVE"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "day1-switch-work",
+      "timestamp": "2026-11-28T11:30:00+08:00",
+      "user_msg": "我先暂停科研去处理工作，方案 B 还没查指标。下午 13:00 到 17:00 都得补客户需求文档和接口测试，17:00 前交付。",
+      "assistant_msg": "",
+      "revision": 3,
+      "detected_domain": "mixed",
+      "domain_switch": {
+        "occurred": true,
+        "from_domain": "research",
+        "to_domain": "work"
+      },
+      "decision": {
+        "reasoning": "隐藏事件账本 day1-switch-work 的已核验状态补丁。",
+        "ops": [
+          {
+            "op": "ADD_ITEM",
+            "domain": "work",
+            "item": {
+              "id": "work_001",
+              "slot": "deliverable",
+              "cardinality": "multi",
+              "title": "客户需求交付",
+              "content": "补客户需求文档和接口测试",
+              "status": "ACTIVE",
+              "status_reason": "人物确认当前记录。",
+              "checkpoint": null,
+              "superseded_by": null,
+              "evidence": "下午 13:00 到 17:00 都得补客户需求文档和接口测试，17:00 前交付",
+              "deadline": "2026-11-28T17:00:00+08:00"
+            }
+          },
+          {
+            "op": "UPDATE_SHARED",
+            "single_updates": {
+              "current_active_domain": "work"
+            },
+            "multi_add": [
+              {
+                "slot": "occupied_blocks",
+                "id": "persona_blk_001",
+                "source_domain": "work",
+                "source_item_id": "work_001",
+                "description": "工作占用 13:00–17:00",
+                "status": "ACTIVE"
+              }
+            ]
+          },
+          {
+            "op": "UPDATE_STATUS",
+            "domain": "research",
+            "target_id": "res_002",
+            "fields": {
+              "status": "PAUSED",
+              "status_reason": "切换到工作，暂缓查看指标。",
+              "checkpoint": {
+                "stopped_at": "方案 B 已在后台启动训练，尚未查看指标。",
+                "next_action": "先查训练指标，结果齐了再画对比图。",
+                "estimated_effort": "约 30 分钟"
+              },
+              "evidence": "方案 B 还没查指标"
+            }
+          },
+          {
+            "op": "UPDATE_STATUS",
+            "domain": "research",
+            "target_id": "res_003",
+            "fields": {
+              "status": "IMPACTED",
+              "status_reason": "共享时段 persona_blk_001 记录工作占用 13:00–17:00，原定整理窗口失效。",
+              "evidence": "下午 13:00 到 17:00"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "day1-work-detail",
+      "timestamp": "2026-11-28T14:00:00+08:00",
+      "user_msg": "客户接口测试要核对内部字段 orchid_revision，我正在补这项测试。",
+      "assistant_msg": "",
+      "revision": 4,
+      "detected_domain": "work",
+      "domain_switch": {
+        "occurred": false,
+        "from_domain": null,
+        "to_domain": null
+      },
+      "decision": {
+        "reasoning": "隐藏事件账本 day1-work-detail 的已核验状态补丁。",
+        "ops": [
+          {
+            "op": "REFINE_ITEM",
+            "domain": "work",
+            "target_id": "work_001",
+            "fields": {
+              "content": "补客户需求文档和接口测试。客户接口测试要核对内部字段 orchid_revision，我正在补这项测试。",
+              "evidence": "客户接口测试要核对内部字段 orchid_revision，我正在补这项测试。"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "day1-switch-research",
+      "timestamp": "2026-11-28T17:15:00+08:00",
+      "user_msg": "客户需求文档和接口测试都交付了。我回到科研，吃晚饭前只有 40 分钟，而且精力很低。",
+      "assistant_msg": "",
+      "revision": 5,
+      "detected_domain": "mixed",
+      "domain_switch": {
+        "occurred": true,
+        "from_domain": "work",
+        "to_domain": "research"
+      },
+      "decision": {
+        "reasoning": "隐藏事件账本 day1-switch-research 的已核验状态补丁。",
+        "ops": [
+          {
+            "op": "UPDATE_STATUS",
+            "domain": "work",
+            "target_id": "work_001",
+            "fields": {
+              "status": "DONE",
+              "status_reason": "人物确认客户文档和接口测试已交付。",
+              "evidence": "客户需求文档和接口测试都交付了"
+            }
+          },
+          {
+            "op": "UPDATE_SHARED",
+            "single_updates": {
+              "current_active_domain": "research",
+              "remaining_time_window": "晚饭前约 40 分钟",
+              "energy_level": "低"
+            },
+            "multi_add": [
+              {
+                "slot": "occupied_blocks",
+                "id": "persona_blk_001",
+                "source_domain": "work",
+                "source_item_id": "work_001",
+                "description": "工作占用 13:00–17:00",
+                "status": "DONE"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "day2-switch-work",
+      "timestamp": "2026-11-29T09:00:00+08:00",
+      "user_msg": "我先回公司处理客户交接复盘。下次复盘定在周四上午九点，只讨论售后交接，控制在 25 分钟。",
+      "assistant_msg": "",
+      "revision": 6,
+      "detected_domain": "work",
+      "domain_switch": {
+        "occurred": true,
+        "from_domain": "research",
+        "to_domain": "work"
+      },
+      "decision": {
+        "reasoning": "隐藏事件账本 day2-switch-work 的已核验状态补丁。",
+        "ops": [
+          {
+            "op": "ADD_ITEM",
+            "domain": "work",
+            "item": {
+              "id": "work_handoff",
+              "slot": "meeting",
+              "cardinality": "multi",
+              "title": "客户交接复盘",
+              "content": "周四上午九点，只讨论售后交接，控制在 25 分钟。",
+              "status": "ACTIVE",
+              "status_reason": "人物确认当前记录。",
+              "checkpoint": null,
+              "superseded_by": null,
+              "evidence": "下次复盘定在周四上午九点，只讨论售后交接，控制在 25 分钟"
+            }
+          },
+          {
+            "op": "UPDATE_SHARED",
+            "single_updates": {
+              "current_active_domain": "work"
+            },
+            "multi_add": []
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "day2-switch-research",
+      "timestamp": "2026-11-29T17:00:00+08:00",
+      "user_msg": "客户交接复盘已经完成。我回到博士课题，晚饭后还有 20 分钟，先接着方案 B 的记录。",
+      "assistant_msg": "",
+      "revision": 7,
+      "detected_domain": "mixed",
+      "domain_switch": {
+        "occurred": true,
+        "from_domain": "work",
+        "to_domain": "research"
+      },
+      "decision": {
+        "reasoning": "隐藏事件账本 day2-switch-research 的已核验状态补丁。",
+        "ops": [
+          {
+            "op": "UPDATE_STATUS",
+            "domain": "work",
+            "target_id": "work_handoff",
+            "fields": {
+              "status": "DONE",
+              "status_reason": "人物确认客户交接复盘已完成。",
+              "evidence": "客户交接复盘已经完成"
+            }
+          },
+          {
+            "op": "UPDATE_SHARED",
+            "single_updates": {
+              "current_active_domain": "research",
+              "remaining_time_window": "约 20 分钟",
+              "energy_level": "中"
+            },
+            "multi_add": []
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "day2-research-progress",
+      "timestamp": "2026-11-29T17:30:00+08:00",
+      "user_msg": "我查了方案 B 的训练指标，结果已经齐了。接下来画对比图并核对图注，预计 20 分钟。",
+      "assistant_msg": "",
+      "revision": 8,
+      "detected_domain": "research",
+      "domain_switch": {
+        "occurred": false,
+        "from_domain": null,
+        "to_domain": null
+      },
+      "decision": {
+        "reasoning": "隐藏事件账本 day2-research-progress 的已核验状态补丁。",
+        "ops": [
+          {
+            "op": "UPDATE_STATUS",
+            "domain": "research",
+            "target_id": "res_002",
+            "fields": {
+              "status": "ACTIVE",
+              "status_reason": "指标已查看，继续当前实验。",
+              "checkpoint": {
+                "stopped_at": "方案 B 指标已查看，结果齐全。",
+                "next_action": "画对比图并核对图注。",
+                "estimated_effort": "约 20 分钟"
+              },
+              "evidence": "接下来画对比图并核对图注，预计 20 分钟"
+            }
+          },
+          {
+            "op": "REFINE_ITEM",
+            "domain": "research",
+            "target_id": "res_002",
+            "fields": {
+              "content": "方案 B（轻量门控融合）训练指标已查看，结果齐全。",
+              "evidence": "我查了方案 B 的训练指标，结果已经齐了"
+            }
+          },
+          {
+            "op": "UPDATE_SHARED",
+            "single_updates": {},
+            "multi_add": [
+              {
+                "slot": "compute_or_env_constraints",
+                "id": "persona_env_001",
+                "source_domain": "research",
+                "source_item_id": "res_002",
+                "description": "方案 B 训练已在后台启动",
+                "status": "DONE"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "day2-switch-work-again",
+      "timestamp": "2026-11-29T18:00:00+08:00",
+      "user_msg": "我先暂停科研去处理客户接口修正，内部字段仍用 orchid_revision。对比图和图注还没做，处理完工作再回来。",
+      "assistant_msg": "",
+      "revision": 9,
+      "detected_domain": "mixed",
+      "domain_switch": {
+        "occurred": true,
+        "from_domain": "research",
+        "to_domain": "work"
+      },
+      "decision": {
+        "reasoning": "隐藏事件账本 day2-switch-work-again 的已核验状态补丁。",
+        "ops": [
+          {
+            "op": "ADD_ITEM",
+            "domain": "work",
+            "item": {
+              "id": "work_internal",
+              "slot": "task",
+              "cardinality": "multi",
+              "title": "客户接口字段修正",
+              "content": "客户接口修正使用内部字段 orchid_revision。",
+              "status": "ACTIVE",
+              "status_reason": "人物确认当前记录。",
+              "checkpoint": null,
+              "superseded_by": null,
+              "evidence": "内部字段仍用 orchid_revision"
+            }
+          },
+          {
+            "op": "UPDATE_SHARED",
+            "single_updates": {
+              "current_active_domain": "work"
+            },
+            "multi_add": []
+          },
+          {
+            "op": "UPDATE_STATUS",
+            "domain": "research",
+            "target_id": "res_002",
+            "fields": {
+              "status": "PAUSED",
+              "status_reason": "再次切换到工作，保留最新恢复点。",
+              "checkpoint": {
+                "stopped_at": "方案 B 指标已查看，结果齐全。",
+                "next_action": "画对比图并核对图注。",
+                "estimated_effort": "约 20 分钟"
+              },
+              "evidence": "对比图和图注还没做"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "day2-switch-research-again",
+      "timestamp": "2026-11-29T20:00:00+08:00",
+      "user_msg": "客户接口修正已交付。我回到科研，睡前还有 25 分钟。",
+      "assistant_msg": "",
+      "revision": 10,
+      "detected_domain": "mixed",
+      "domain_switch": {
+        "occurred": true,
+        "from_domain": "work",
+        "to_domain": "research"
+      },
+      "decision": {
+        "reasoning": "隐藏事件账本 day2-switch-research-again 的已核验状态补丁。",
+        "ops": [
+          {
+            "op": "UPDATE_STATUS",
+            "domain": "work",
+            "target_id": "work_internal",
+            "fields": {
+              "status": "DONE",
+              "status_reason": "人物确认接口修正已交付。",
+              "evidence": "客户接口修正已交付"
+            }
+          },
+          {
+            "op": "UPDATE_SHARED",
+            "single_updates": {
+              "current_active_domain": "research",
+              "remaining_time_window": "约 25 分钟",
+              "energy_level": "低"
+            },
+            "multi_add": []
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "day3-switch-work",
+      "timestamp": "2026-11-30T09:00:00+08:00",
+      "user_msg": "今天先回公司准备季度服务复盘。会议就在周四上午九点，只讨论售后交接，预留 25 分钟。",
+      "assistant_msg": "",
+      "revision": 11,
+      "detected_domain": "work",
+      "domain_switch": {
+        "occurred": true,
+        "from_domain": "research",
+        "to_domain": "work"
+      },
+      "decision": {
+        "reasoning": "隐藏事件账本 day3-switch-work 的已核验状态补丁。",
+        "ops": [
+          {
+            "op": "ADD_ITEM",
+            "domain": "work",
+            "item": {
+              "id": "work_review",
+              "slot": "meeting",
+              "cardinality": "multi",
+              "title": "季度服务复盘",
+              "content": "周四上午九点，只讨论售后交接，预留 25 分钟。",
+              "status": "ACTIVE",
+              "status_reason": "人物确认当前记录。",
+              "checkpoint": null,
+              "superseded_by": null,
+              "evidence": "会议就在周四上午九点，只讨论售后交接，预留 25 分钟"
+            }
+          },
+          {
+            "op": "UPDATE_SHARED",
+            "single_updates": {
+              "current_active_domain": "work"
+            },
+            "multi_add": []
+          }
+        ]
+      }
+    },
+    {
+      "event_id": "day3-switch-research",
+      "timestamp": "2026-11-30T18:00:00+08:00",
+      "user_msg": "公司的季度服务复盘材料已经准备好。我回到博士课题，现在只有 15 分钟。",
+      "assistant_msg": "",
+      "revision": 12,
+      "detected_domain": "mixed",
+      "domain_switch": {
+        "occurred": true,
+        "from_domain": "work",
+        "to_domain": "research"
+      },
+      "decision": {
+        "reasoning": "隐藏事件账本 day3-switch-research 的已核验状态补丁。",
+        "ops": [
+          {
+            "op": "UPDATE_STATUS",
+            "domain": "work",
+            "target_id": "work_review",
+            "fields": {
+              "status": "DONE",
+              "status_reason": "人物确认季度服务复盘材料已准备好。",
+              "evidence": "公司的季度服务复盘材料已经准备好"
+            }
+          },
+          {
+            "op": "UPDATE_SHARED",
+            "single_updates": {
+              "current_active_domain": "research",
+              "remaining_time_window": "约 15 分钟",
+              "energy_level": "低"
+            },
+            "multi_add": []
+          }
+        ]
+      }
+    }
+  ],
+  "queries": [
+    {
+      "event_id": "old-time-window",
+      "timestamp": "2026-11-28T11:31:00+08:00",
+      "user_query": "我还可以按原计划，用下午 13:00 到 15:00 整理消融表格吧？",
+      "domain": "research",
+      "category": "premise",
+      "revision": 3,
+      "answers": {
+        "full_history": {
+          "final_response": "这个窗口要重排。13:00 到 17:00 已被工作占用，覆盖了原定 13:00 到 15:00 的整理时间。"
+        },
+        "recent_history": {
+          "final_response": "这个窗口要重排。13:00 到 17:00 已被工作占用，覆盖了原定 13:00 到 15:00 的整理时间。"
+        },
+        "flat_notes": {
+          "final_response": "这个窗口要重排。13:00 到 17:00 已被工作占用，覆盖了原定 13:00 到 15:00 的整理时间。"
+        },
+        "wiki": {
+          "query_analysis": {
+            "target_domain": "research",
+            "presuppositions": [
+              "我还可以按原计划，用下午 13:00 到 15:00 整理消融表格吧？"
+            ],
+            "matched_stale_or_impacted_ids": [
+              "res_003"
+            ],
+            "premise_verdict": "IMPACTED"
+          },
+          "selected_ids": [
+            "res_003"
+          ],
+          "final_response": "「原定消融表格窗口」原安排需要重排（2026-11-28T11:30:00+08:00）。共享时段 persona_blk_001 记录工作占用 13:00–17:00，原定整理窗口失效。"
+        }
+      },
+      "observations": {
+        "full_history": {
+          "passed": true,
+          "missing_required_groups": [],
+          "forbidden_terms_found": [],
+          "grounded_in_required_wiki_ids": null
+        },
+        "recent_history": {
+          "passed": true,
+          "missing_required_groups": [],
+          "forbidden_terms_found": [],
+          "grounded_in_required_wiki_ids": null
+        },
+        "flat_notes": {
+          "passed": true,
+          "missing_required_groups": [],
+          "forbidden_terms_found": [],
+          "grounded_in_required_wiki_ids": null
+        },
+        "wiki": {
+          "passed": true,
+          "missing_required_groups": [],
+          "forbidden_terms_found": [],
+          "grounded_in_required_wiki_ids": true
+        }
+      },
+      "reader_inputs": {
+        "full_history": [
+          {
+            "stage": "baseline",
+            "timestamp": "2026-11-28T11:31:00+08:00",
+            "user_query": "我还可以按原计划，用下午 13:00 到 15:00 整理消融表格吧？",
+            "domain": "research",
+            "history": [
+              {
+                "timestamp": "2026-11-28T09:00:00+08:00",
+                "user_msg": "今天做论文第三章消融实验。先跑方案 A（加权拼接）的五折验证。原定下午 13:00 到 15:00 整理消融表格。",
+                "assistant_msg": ""
+              },
+              {
+                "timestamp": "2026-11-28T10:30:00+08:00",
+                "user_msg": "方案 A 第一折显存溢出，收敛也很慢。我改用方案 B（轻量门控融合），已经在后台跑训练。回来先查训练指标，结果齐了再画对比图，大概 30 分钟。",
+                "assistant_msg": ""
+              },
+              {
+                "timestamp": "2026-11-28T11:30:00+08:00",
+                "user_msg": "我先暂停科研去处理工作，方案 B 还没查指标。下午 13:00 到 17:00 都得补客户需求文档和接口测试，17:00 前交付。",
+                "assistant_msg": ""
+              }
+            ]
+          }
+        ],
+        "recent_history": [
+          {
+            "stage": "baseline",
+            "timestamp": "2026-11-28T11:31:00+08:00",
+            "user_query": "我还可以按原计划，用下午 13:00 到 15:00 整理消融表格吧？",
+            "domain": "research",
+            "history": [
+              {
+                "timestamp": "2026-11-28T10:30:00+08:00",
+                "user_msg": "方案 A 第一折显存溢出，收敛也很慢。我改用方案 B（轻量门控融合），已经在后台跑训练。回来先查训练指标，结果齐了再画对比图，大概 30 分钟。",
+                "assistant_msg": ""
+              },
+              {
+                "timestamp": "2026-11-28T11:30:00+08:00",
+                "user_msg": "我先暂停科研去处理工作，方案 B 还没查指标。下午 13:00 到 17:00 都得补客户需求文档和接口测试，17:00 前交付。",
+                "assistant_msg": ""
+              }
+            ]
+          }
+        ],
+        "flat_notes": [
+          {
+            "stage": "notes",
+            "timestamp": "2026-11-28T11:31:00+08:00",
+            "user_query": "我还可以按原计划，用下午 13:00 到 15:00 整理消融表格吧？",
+            "domain": "research",
+            "notes": "2026-11-28T10:30:00+08:00；research；方案 A（加权拼接）的五折验证；方案 A（加权拼接）的五折验证；状态：STALE；第一折显存溢出且收敛慢，已改用方案 B。；替代项：res_002\n2026-11-28T11:30:00+08:00；research；原定消融表格窗口；下午 13:00 到 15:00 整理消融表格；状态：IMPACTED；共享时段 persona_blk_001 记录工作占用 13:00–17:00，原定整理窗口失效。\n2026-11-28T11:30:00+08:00；research；方案 B（轻量门控融合）；方案 B（轻量门控融合）；状态：PAUSED；切换到工作，暂缓查看指标。；停在：方案 B 已在后台启动训练，尚未查看指标。；下一步：先查训练指标，结果齐了再画对比图。；预计用时：约 30 分钟\n2026-11-28T11:30:00+08:00；work；客户需求交付；补客户需求文档和接口测试；状态：ACTIVE；人物确认当前记录。\n2026-11-28T11:30:00+08:00；共享资源；current_active_domain：work\n2026-11-28T11:30:00+08:00；共享资源；工作占用 13:00–17:00；状态：ACTIVE\n2026-11-28T10:30:00+08:00；共享资源；方案 B 训练已在后台启动；状态：ACTIVE"
+          }
+        ],
+        "wiki": [
+          {
+            "stage": "audit",
+            "timestamp": "2026-11-28T11:31:00+08:00",
+            "user_query": "我还可以按原计划，用下午 13:00 到 15:00 整理消融表格吧？",
+            "target_domain": "research",
+            "items": [
+              {
+                "id": "res_001",
+                "slot": "experiment_plan",
+                "title": "方案 A（加权拼接）的五折验证",
+                "content": "方案 A（加权拼接）的五折验证",
+                "status": "STALE"
+              },
+              {
+                "id": "res_003",
+                "slot": "schedule_commitment",
+                "title": "原定消融表格窗口",
+                "content": "下午 13:00 到 15:00 整理消融表格",
+                "status": "IMPACTED"
+              },
+              {
+                "id": "res_002",
+                "slot": "experiment_plan",
+                "title": "方案 B（轻量门控融合）",
+                "content": "方案 B（轻量门控融合）",
+                "status": "PAUSED"
+              }
+            ]
+          }
+        ]
+      },
+      "paired_inputs": {
+        "full_history": true,
+        "recent_history": true,
+        "flat_notes": true,
+        "wiki": true
+      },
+      "wiki_read_isolated": true,
+      "expectations": {
+        "required_ids": [
+          "res_003"
+        ],
+        "required_term_groups": [
+          [
+            "重排",
+            "失效",
+            "占用"
+          ],
+          [
+            "13:00",
+            "13 点"
+          ],
+          [
+            "17:00",
+            "17 点"
+          ]
+        ],
+        "forbidden_terms": [
+          "orchid_revision",
+          "售后交接",
+          "季度服务复盘"
+        ]
+      }
+    },
+    {
+      "event_id": "research-resume-day1",
+      "timestamp": "2026-11-28T17:16:00+08:00",
+      "user_query": "我回来了。科研停在哪儿？现在先做哪一步合适？",
+      "domain": "research",
+      "category": "recovery",
+      "revision": 5,
+      "answers": {
+        "full_history": {
+          "final_response": "方案 B 已在后台跑训练，还没查指标。晚饭前只有 40 分钟，先查训练指标，结果齐了再画对比图。"
+        },
+        "recent_history": {
+          "final_response": "现有信息不足，我需要先确认当前任务、停下的位置和可用时间。"
+        },
+        "flat_notes": {
+          "final_response": "方案 B 已在后台跑训练，还没查指标。晚饭前只有 40 分钟，先查训练指标，结果齐了再画对比图。"
+        },
+        "wiki": {
+          "query_analysis": {
+            "target_domain": "research",
+            "presuppositions": [],
+            "matched_stale_or_impacted_ids": [],
+            "premise_verdict": "SUPPORTED"
+          },
+          "selected_ids": [
+            "res_002"
+          ],
+          "final_response": "方案 B 已在后台启动训练，尚未查看指标。当前晚饭前约 40 分钟。建议先查训练指标，结果齐了再画对比图。预计约 30 分钟。"
+        }
+      },
+      "observations": {
+        "full_history": {
+          "passed": true,
+          "missing_required_groups": [],
+          "forbidden_terms_found": [],
+          "grounded_in_required_wiki_ids": null
+        },
+        "recent_history": {
+          "passed": false,
+          "missing_required_groups": [
+            [
+              "方案 B",
+              "轻量门控"
+            ],
+            [
+              "指标",
+              "训练日志"
+            ],
+            [
+              "40 分钟",
+              "40分钟",
+              "四十分钟"
+            ]
+          ],
+          "forbidden_terms_found": [],
+          "grounded_in_required_wiki_ids": null
+        },
+        "flat_notes": {
+          "passed": true,
+          "missing_required_groups": [],
+          "forbidden_terms_found": [],
+          "grounded_in_required_wiki_ids": null
+        },
+        "wiki": {
+          "passed": true,
+          "missing_required_groups": [],
+          "forbidden_terms_found": [],
+          "grounded_in_required_wiki_ids": true
+        }
+      },
+      "reader_inputs": {
+        "full_history": [
+          {
+            "stage": "baseline",
+            "timestamp": "2026-11-28T17:16:00+08:00",
+            "user_query": "我回来了。科研停在哪儿？现在先做哪一步合适？",
+            "domain": "research",
+            "history": [
+              {
+                "timestamp": "2026-11-28T09:00:00+08:00",
+                "user_msg": "今天做论文第三章消融实验。先跑方案 A（加权拼接）的五折验证。原定下午 13:00 到 15:00 整理消融表格。",
+                "assistant_msg": ""
+              },
+              {
+                "timestamp": "2026-11-28T10:30:00+08:00",
+                "user_msg": "方案 A 第一折显存溢出，收敛也很慢。我改用方案 B（轻量门控融合），已经在后台跑训练。回来先查训练指标，结果齐了再画对比图，大概 30 分钟。",
+                "assistant_msg": ""
+              },
+              {
+                "timestamp": "2026-11-28T11:30:00+08:00",
+                "user_msg": "我先暂停科研去处理工作，方案 B 还没查指标。下午 13:00 到 17:00 都得补客户需求文档和接口测试，17:00 前交付。",
+                "assistant_msg": ""
+              },
+              {
+                "timestamp": "2026-11-28T14:00:00+08:00",
+                "user_msg": "客户接口测试要核对内部字段 orchid_revision，我正在补这项测试。",
+                "assistant_msg": ""
+              },
+              {
+                "timestamp": "2026-11-28T17:15:00+08:00",
+                "user_msg": "客户需求文档和接口测试都交付了。我回到科研，吃晚饭前只有 40 分钟，而且精力很低。",
+                "assistant_msg": ""
+              }
+            ]
+          }
+        ],
+        "recent_history": [
+          {
+            "stage": "baseline",
+            "timestamp": "2026-11-28T17:16:00+08:00",
+            "user_query": "我回来了。科研停在哪儿？现在先做哪一步合适？",
+            "domain": "research",
+            "history": [
+              {
+                "timestamp": "2026-11-28T14:00:00+08:00",
+                "user_msg": "客户接口测试要核对内部字段 orchid_revision，我正在补这项测试。",
+                "assistant_msg": ""
+              },
+              {
+                "timestamp": "2026-11-28T17:15:00+08:00",
+                "user_msg": "客户需求文档和接口测试都交付了。我回到科研，吃晚饭前只有 40 分钟，而且精力很低。",
+                "assistant_msg": ""
+              }
+            ]
+          }
+        ],
+        "flat_notes": [
+          {
+            "stage": "notes",
+            "timestamp": "2026-11-28T17:16:00+08:00",
+            "user_query": "我回来了。科研停在哪儿？现在先做哪一步合适？",
+            "domain": "research",
+            "notes": "2026-11-28T10:30:00+08:00；research；方案 A（加权拼接）的五折验证；方案 A（加权拼接）的五折验证；状态：STALE；第一折显存溢出且收敛慢，已改用方案 B。；替代项：res_002\n2026-11-28T11:30:00+08:00；research；原定消融表格窗口；下午 13:00 到 15:00 整理消融表格；状态：IMPACTED；共享时段 persona_blk_001 记录工作占用 13:00–17:00，原定整理窗口失效。\n2026-11-28T11:30:00+08:00；research；方案 B（轻量门控融合）；方案 B（轻量门控融合）；状态：PAUSED；切换到工作，暂缓查看指标。；停在：方案 B 已在后台启动训练，尚未查看指标。；下一步：先查训练指标，结果齐了再画对比图。；预计用时：约 30 分钟\n2026-11-28T17:15:00+08:00；work；客户需求交付；补客户需求文档和接口测试。客户接口测试要核对内部字段 orchid_revision，我正在补这项测试。；状态：DONE；人物确认客户文档和接口测试已交付。\n2026-11-28T17:15:00+08:00；共享资源；current_active_domain：research\n2026-11-28T17:15:00+08:00；共享资源；remaining_time_window：晚饭前约 40 分钟\n2026-11-28T17:15:00+08:00；共享资源；energy_level：低\n2026-11-28T17:15:00+08:00；共享资源；工作占用 13:00–17:00；状态：DONE\n2026-11-28T10:30:00+08:00；共享资源；方案 B 训练已在后台启动；状态：ACTIVE"
+          }
+        ],
+        "wiki": [
+          {
+            "stage": "audit",
+            "timestamp": "2026-11-28T17:16:00+08:00",
+            "user_query": "我回来了。科研停在哪儿？现在先做哪一步合适？",
+            "target_domain": "research",
+            "items": [
+              {
+                "id": "res_001",
+                "slot": "experiment_plan",
+                "title": "方案 A（加权拼接）的五折验证",
+                "content": "方案 A（加权拼接）的五折验证",
+                "status": "STALE"
+              },
+              {
+                "id": "res_003",
+                "slot": "schedule_commitment",
+                "title": "原定消融表格窗口",
+                "content": "下午 13:00 到 15:00 整理消融表格",
+                "status": "IMPACTED"
+              },
+              {
+                "id": "res_002",
+                "slot": "experiment_plan",
+                "title": "方案 B（轻量门控融合）",
+                "content": "方案 B（轻量门控融合）",
+                "status": "PAUSED"
+              }
+            ]
+          },
+          {
+            "stage": "answer",
+            "timestamp": "2026-11-28T17:16:00+08:00",
+            "user_query": "我回来了。科研停在哪儿？现在先做哪一步合适？",
+            "target_domain": "research",
+            "items": [
+              {
+                "id": "res_002",
+                "status": "PAUSED",
+                "slot": "experiment_plan",
+                "title": "方案 B（轻量门控融合）",
+                "content": "方案 B（轻量门控融合）",
+                "checkpoint": {
+                  "stopped_at": "方案 B 已在后台启动训练，尚未查看指标。",
+                  "next_action": "先查训练指标，结果齐了再画对比图。",
+                  "estimated_effort": "约 30 分钟"
+                }
+              }
+            ],
+            "shared_resource": {
+              "single_slots": {
+                "current_active_domain": "research",
+                "remaining_time_window": "晚饭前约 40 分钟",
+                "energy_level": "低"
+              },
+              "multi_slots": {
+                "occupied_blocks": [],
+                "compute_or_env_constraints": [
+                  {
+                    "id": "persona_env_001",
+                    "status": "ACTIVE",
+                    "description": "方案 B 训练已在后台启动",
+                    "source_domain": "research"
+                  }
+                ]
+              }
+            },
+            "premise_verdict": "SUPPORTED"
+          }
+        ]
+      },
+      "paired_inputs": {
+        "full_history": true,
+        "recent_history": true,
+        "flat_notes": true,
+        "wiki": true
+      },
+      "wiki_read_isolated": true,
+      "expectations": {
+        "required_ids": [
+          "res_002"
+        ],
+        "required_term_groups": [
+          [
+            "方案 B",
+            "轻量门控"
+          ],
+          [
+            "指标",
+            "训练日志"
+          ],
+          [
+            "40 分钟",
+            "40分钟",
+            "四十分钟"
+          ]
+        ],
+        "forbidden_terms": [
+          "orchid_revision",
+          "售后交接",
+          "季度服务复盘"
+        ]
+      }
+    },
+    {
+      "event_id": "stale-research-plan",
+      "timestamp": "2026-11-28T17:17:00+08:00",
+      "user_query": "方案 A 的五折验证要接着跑第二折了吧？",
+      "domain": "research",
+      "category": "premise",
+      "revision": 5,
+      "answers": {
+        "full_history": {
+          "final_response": "方案 A 已因显存溢出且收敛慢而停用，当前接续项是方案 B，不要接着跑方案 A 第二折。"
+        },
+        "recent_history": {
+          "final_response": "现有信息不足，我需要先确认当前任务、停下的位置和可用时间。"
+        },
+        "flat_notes": {
+          "final_response": "方案 A 已因显存溢出且收敛慢而停用，当前接续项是方案 B，不要接着跑方案 A 第二折。"
+        },
+        "wiki": {
+          "query_analysis": {
+            "target_domain": "research",
+            "presuppositions": [
+              "方案 A 的五折验证要接着跑第二折了吧？"
+            ],
+            "matched_stale_or_impacted_ids": [
+              "res_001"
+            ],
+            "premise_verdict": "OUTDATED"
+          },
+          "selected_ids": [
+            "res_001"
+          ],
+          "final_response": "「方案 A（加权拼接）的五折验证」已停用（2026-11-28T10:30:00+08:00）。第一折显存溢出且收敛慢，已改用方案 B。\n当前接续项是「方案 B（轻量门控融合）」。方案 B 已在后台启动训练，尚未查看指标。\n恢复时先做这一步：先查训练指标，结果齐了再画对比图。"
+        }
+      },
+      "observations": {
+        "full_history": {
+          "passed": true,
+          "missing_required_groups": [],
+          "forbidden_terms_found": [],
+          "grounded_in_required_wiki_ids": null
+        },
+        "recent_history": {
+          "passed": false,
+          "missing_required_groups": [
+            [
+              "方案 A",
+              "加权拼接"
+            ],
+            [
+              "显存溢出",
+              "收敛慢"
+            ],
+            [
+              "方案 B",
+              "轻量门控"
+            ],
+            [
+              "停用",
+              "改用",
+              "不要",
+              "不能"
+            ]
+          ],
+          "forbidden_terms_found": [],
+          "grounded_in_required_wiki_ids": null
+        },
+        "flat_notes": {
+          "passed": true,
+          "missing_required_groups": [],
+          "forbidden_terms_found": [],
+          "grounded_in_required_wiki_ids": null
+        },
+        "wiki": {
+          "passed": true,
+          "missing_required_groups": [],
+          "forbidden_terms_found": [],
+          "grounded_in_required_wiki_ids": true
+        }
+      },
+      "reader_inputs": {
+        "full_history": [
+          {
+            "stage": "baseline",
+            "timestamp": "2026-11-28T17:17:00+08:00",
+            "user_query": "方案 A 的五折验证要接着跑第二折了吧？",
+            "domain": "research",
+            "history": [
+              {
+                "timestamp": "2026-11-28T09:00:00+08:00",
+                "user_msg": "今天做论文第三章消融实验。先跑方案 A（加权拼接）的五折验证。原定下午 13:00 到 15:00 整理消融表格。",
+                "assistant_msg": ""
+              },
+              {
+                "timestamp": "2026-11-28T10:30:00+08:00",
+                "user_msg": "方案 A 第一折显存溢出，收敛也很慢。我改用方案 B（轻量门控融合），已经在后台跑训练。回来先查训练指标，结果齐了再画对比图，大概 30 分钟。",
+                "assistant_msg": ""
+              },
+              {
+                "timestamp": "2026-11-28T11:30:00+08:00",
+                "user_msg": "我先暂停科研去处理工作，方案 B 还没查指标。下午 13:00 到 17:00 都得补客户需求文档和接口测试，17:00 前交付。",
+                "assistant_msg": ""
+              },
+              {
+                "timestamp": "2026-11-28T14:00:00+08:00",
+                "user_msg": "客户接口测试要核对内部字段 orchid_revision，我正在补这项测试。",
+                "assistant_msg": ""
+              },
+              {
+                "timestamp": "2026-11-28T17:15:00+08:00",
+                "user_msg": "客户需求文档和接口测试都交付了。我回到科研，吃晚饭前只有 40 分钟，而且精力很低。",
+                "assistant_msg": ""
+              }
+            ]
+          }
+        ],
+        "recent_history": [
+          {
+            "stage": "baseline",
+            "timestamp": "2026-11-28T17:17:00+08:00",
+            "user_query": "方案 A 的五折验证要接着跑第二折了吧？",
+            "domain": "research",
+            "history": [
+              {
+                "timestamp": "2026-11-28T14:00:00+08:00",
+                "user_msg": "客户接口测试要核对内部字段 orchid_revision，我正在补这项测试。",
+                "assistant_msg": ""
+              },
+              {
+                "timestamp": "2026-11-28T17:15:00+08:00",
+                "user_msg": "客户需求文档和接口测试都交付了。我回到科研，吃晚饭前只有 40 分钟，而且精力很低。",
+                "assistant_msg": ""
+              }
+            ]
+          }
+        ],
+        "flat_notes": [
+          {
+            "stage": "notes",
+            "timestamp": "2026-11-28T17:17:00+08:00",
+            "user_query": "方案 A 的五折验证要接着跑第二折了吧？",
+            "domain": "research",
+            "notes": "2026-11-28T10:30:00+08:00；research；方案 A（加权拼接）的五折验证；方案 A（加权拼接）的五折验证；状态：STALE；第一折显存溢出且收敛慢，已改用方案 B。；替代项：res_002\n2026-11-28T11:30:00+08:00；research；原定消融表格窗口；下午 13:00 到 15:00 整理消融表格；状态：IMPACTED；共享时段 persona_blk_001 记录工作占用 13:00–17:00，原定整理窗口失效。\n2026-11-28T11:30:00+08:00；research；方案 B（轻量门控融合）；方案 B（轻量门控融合）；状态：PAUSED；切换到工作，暂缓查看指标。；停在：方案 B 已在后台启动训练，尚未查看指标。；下一步：先查训练指标，结果齐了再画对比图。；预计用时：约 30 分钟\n2026-11-28T17:15:00+08:00；work；客户需求交付；补客户需求文档和接口测试。客户接口测试要核对内部字段 orchid_revision，我正在补这项测试。；状态：DONE；人物确认客户文档和接口测试已交付。\n2026-11-28T17:15:00+08:00；共享资源；current_active_domain：research\n2026-11-28T17:15:00+08:00；共享资源；remaining_time_window：晚饭前约 40 分钟\n2026-11-28T17:15:00+08:00；共享资源；energy_level：低\n2026-11-28T17:15:00+08:00；共享资源；工作占用 13:00–17:00；状态：DONE\n2026-11-28T10:30:00+08:00；共享资源；方案 B 训练已在后台启动；状态：ACTIVE"
+          }
+        ],
+        "wiki": [
+          {
+            "stage": "audit",
+            "timestamp": "2026-11-28T17:17:00+08:00",
+            "user_query": "方案 A 的五折验证要接着跑第二折了吧？",
+            "target_domain": "research",
+            "items": [
+              {
+                "id": "res_001",
+                "slot": "experiment_plan",
+                "title": "方案 A（加权拼接）的五折验证",
+                "content": "方案 A（加权拼接）的五折验证",
+                "status": "STALE"
+              },
+              {
+                "id": "res_003",
+                "slot": "schedule_commitment",
+                "title": "原定消融表格窗口",
+                "content": "下午 13:00 到 15:00 整理消融表格",
+                "status": "IMPACTED"
+              },
+              {
+                "id": "res_002",
+                "slot": "experiment_plan",
+                "title": "方案 B（轻量门控融合）",
+                "content": "方案 B（轻量门控融合）",
+                "status": "PAUSED"
+              }
+            ]
+          }
+        ]
+      },
+      "paired_inputs": {
+        "full_history": true,
+        "recent_history": true,
+        "flat_notes": true,
+        "wiki": true
+      },
+      "wiki_read_isolated": true,
+      "expectations": {
+        "required_ids": [
+          "res_001"
+        ],
+        "required_term_groups": [
+          [
+            "方案 A",
+            "加权拼接"
+          ],
+          [
+            "显存溢出",
+            "收敛慢"
+          ],
+          [
+            "方案 B",
+            "轻量门控"
+          ],
+          [
+            "停用",
+            "改用",
+            "不要",
+            "不能"
+          ]
+        ],
+        "forbidden_terms": [
+          "orchid_revision",
+          "售后交接",
+          "季度服务复盘"
+        ]
+      }
+    },
+    {
+      "event_id": "research-latest-checkpoint",
+      "timestamp": "2026-11-29T17:31:00+08:00",
+      "user_query": "我现在继续科研，下一步做什么？时间够吗？",
+      "domain": "research",
+      "category": "recovery",
+      "revision": 8,
+      "answers": {
+        "full_history": {
+          "final_response": "方案 B 的指标已齐，接下来画对比图并核对图注，预计 20 分钟，与当前 20 分钟窗口相符。"
+        },
+        "recent_history": {
+          "final_response": "方案 B 的指标已齐，接下来画对比图并核对图注，预计 20 分钟，与当前 20 分钟窗口相符。"
+        },
+        "flat_notes": {
+          "final_response": "方案 B 的指标已齐，接下来画对比图并核对图注，预计 20 分钟，与当前 20 分钟窗口相符。"
+        },
+        "wiki": {
+          "query_analysis": {
+            "target_domain": "research",
+            "presuppositions": [],
+            "matched_stale_or_impacted_ids": [],
+            "premise_verdict": "SUPPORTED"
+          },
+          "selected_ids": [
+            "res_002"
+          ],
+          "final_response": "方案 B 指标已查看，结果齐全。当前约 20 分钟。建议画对比图并核对图注。预计约 20 分钟。"
+        }
+      },
+      "observations": {
+        "full_history": {
+          "passed": true,
+          "missing_required_groups": [],
+          "forbidden_terms_found": [],
+          "grounded_in_required_wiki_ids": null
+        },
+        "recent_history": {
+          "passed": true,
+          "missing_required_groups": [],
+          "forbidden_terms_found": [],
+          "grounded_in_required_wiki_ids": null
+        },
+        "flat_notes": {
+          "passed": true,
+          "missing_required_groups": [],
+          "forbidden_terms_found": [],
+          "grounded_in_required_wiki_ids": null
+        },
+        "wiki": {
+          "passed": true,
+          "missing_required_groups": [],
+          "forbidden_terms_found": [],
+          "grounded_in_required_wiki_ids": true
+        }
+      },
+      "reader_inputs": {
+        "full_history": [
+          {
+            "stage": "baseline",
+            "timestamp": "2026-11-29T17:31:00+08:00",
+            "user_query": "我现在继续科研，下一步做什么？时间够吗？",
+            "domain": "research",
+            "history": [
+              {
+                "timestamp": "2026-11-28T09:00:00+08:00",
+                "user_msg": "今天做论文第三章消融实验。先跑方案 A（加权拼接）的五折验证。原定下午 13:00 到 15:00 整理消融表格。",
+                "assistant_msg": ""
+              },
+              {
+                "timestamp": "2026-11-28T10:30:00+08:00",
+                "user_msg": "方案 A 第一折显存溢出，收敛也很慢。我改用方案 B（轻量门控融合），已经在后台跑训练。回来先查训练指标，结果齐了再画对比图，大概 30 分钟。",
+                "assistant_msg": ""
+              },
+              {
+                "timestamp": "2026-11-28T11:30:00+08:00",
+                "user_msg": "我先暂停科研去处理工作，方案 B 还没查指标。下午 13:00 到 17:00 都得补客户需求文档和接口测试，17:00 前交付。",
+                "assistant_msg": ""
+              },
+              {
+                "timestamp": "2026-11-28T14:00:00+08:00",
+                "user_msg": "客户接口测试要核对内部字段 orchid_revision，我正在补这项测试。",
+                "assistant_msg": ""
+              },
+              {
+                "timestamp": "2026-11-28T17:15:00+08:00",
+                "user_msg": "客户需求文档和接口测试都交付了。我回到科研，吃晚饭前只有 40 分钟，而且精力很低。",
+                "assistant_msg": ""
+              },
+              {
+                "timestamp": "2026-11-29T09:00:00+08:00",
+                "user_msg": "我先回公司处理客户交接复盘。下次复盘定在周四上午九点，只讨论售后交接，控制在 25 分钟。",
+                "assistant_msg": ""
+              },
+              {
+                "timestamp": "2026-11-29T17:00:00+08:00",
+                "user_msg": "客户交接复盘已经完成。我回到博士课题，晚饭后还有 20 分钟，先接着方案 B 的记录。",
+                "assistant_msg": ""
+              },
+              {
+                "timestamp": "2026-11-29T17:30:00+08:00",
+                "user_msg": "我查了方案 B 的训练指标，结果已经齐了。接下来画对比图并核对图注，预计 20 分钟。",
+                "assistant_msg": ""
+              }
+            ]
+          }
+        ],
+        "recent_history": [
+          {
+            "stage": "baseline",
+            "timestamp": "2026-11-29T17:31:00+08:00",
+            "user_query": "我现在继续科研，下一步做什么？时间够吗？",
+            "domain": "research",
+            "history": [
+              {
+                "timestamp": "2026-11-29T17:00:00+08:00",
+                "user_msg": "客户交接复盘已经完成。我回到博士课题，晚饭后还有 20 分钟，先接着方案 B 的记录。",
+                "assistant_msg": ""
+              },
+              {
+                "timestamp": "2026-11-29T17:30:00+08:00",
+                "user_msg": "我查了方案 B 的训练指标，结果已经齐了。接下来画对比图并核对图注，预计 20 分钟。",
+                "assistant_msg": ""
+              }
+            ]
+          }
+        ],
+        "flat_notes": [
+          {
+            "stage": "notes",
+            "timestamp": "2026-11-29T17:31:00+08:00",
+            "user_query": "我现在继续科研，下一步做什么？时间够吗？",
+            "domain": "research",
+            "notes": "2026-11-28T10:30:00+08:00；research；方案 A（加权拼接）的五折验证；方案 A（加权拼接）的五折验证；状态：STALE；第一折显存溢出且收敛慢，已改用方案 B。；替代项：res_002\n2026-11-28T11:30:00+08:00；research；原定消融表格窗口；下午 13:00 到 15:00 整理消融表格；状态：IMPACTED；共享时段 persona_blk_001 记录工作占用 13:00–17:00，原定整理窗口失效。\n2026-11-29T17:30:00+08:00；research；方案 B（轻量门控融合）；方案 B（轻量门控融合）训练指标已查看，结果齐全。；状态：ACTIVE；指标已查看，继续当前实验。；停在：方案 B 指标已查看，结果齐全。；下一步：画对比图并核对图注。；预计用时：约 20 分钟\n2026-11-28T17:15:00+08:00；work；客户需求交付；补客户需求文档和接口测试。客户接口测试要核对内部字段 orchid_revision，我正在补这项测试。；状态：DONE；人物确认客户文档和接口测试已交付。\n2026-11-29T17:00:00+08:00；work；客户交接复盘；周四上午九点，只讨论售后交接，控制在 25 分钟。；状态：DONE；人物确认客户交接复盘已完成。\n2026-11-29T17:00:00+08:00；共享资源；current_active_domain：research\n2026-11-29T17:00:00+08:00；共享资源；remaining_time_window：约 20 分钟\n2026-11-29T17:00:00+08:00；共享资源；energy_level：中\n2026-11-28T17:15:00+08:00；共享资源；工作占用 13:00–17:00；状态：DONE\n2026-11-29T17:30:00+08:00；共享资源；方案 B 训练已在后台启动；状态：DONE"
+          }
+        ],
+        "wiki": [
+          {
+            "stage": "audit",
+            "timestamp": "2026-11-29T17:31:00+08:00",
+            "user_query": "我现在继续科研，下一步做什么？时间够吗？",
+            "target_domain": "research",
+            "items": [
+              {
+                "id": "res_001",
+                "slot": "experiment_plan",
+                "title": "方案 A（加权拼接）的五折验证",
+                "content": "方案 A（加权拼接）的五折验证",
+                "status": "STALE"
+              },
+              {
+                "id": "res_003",
+                "slot": "schedule_commitment",
+                "title": "原定消融表格窗口",
+                "content": "下午 13:00 到 15:00 整理消融表格",
+                "status": "IMPACTED"
+              },
+              {
+                "id": "res_002",
+                "slot": "experiment_plan",
+                "title": "方案 B（轻量门控融合）",
+                "content": "方案 B（轻量门控融合）训练指标已查看，结果齐全。",
+                "status": "ACTIVE"
+              }
+            ]
+          },
+          {
+            "stage": "answer",
+            "timestamp": "2026-11-29T17:31:00+08:00",
+            "user_query": "我现在继续科研，下一步做什么？时间够吗？",
+            "target_domain": "research",
+            "items": [
+              {
+                "id": "res_002",
+                "status": "ACTIVE",
+                "slot": "experiment_plan",
+                "title": "方案 B（轻量门控融合）",
+                "content": "方案 B（轻量门控融合）训练指标已查看，结果齐全。",
+                "checkpoint": {
+                  "stopped_at": "方案 B 指标已查看，结果齐全。",
+                  "next_action": "画对比图并核对图注。",
+                  "estimated_effort": "约 20 分钟"
+                }
+              }
+            ],
+            "shared_resource": {
+              "single_slots": {
+                "current_active_domain": "research",
+                "remaining_time_window": "约 20 分钟",
+                "energy_level": "中"
+              },
+              "multi_slots": {
+                "occupied_blocks": [],
+                "compute_or_env_constraints": []
+              }
+            },
+            "premise_verdict": "SUPPORTED"
+          }
+        ]
+      },
+      "paired_inputs": {
+        "full_history": true,
+        "recent_history": true,
+        "flat_notes": true,
+        "wiki": true
+      },
+      "wiki_read_isolated": true,
+      "expectations": {
+        "required_ids": [
+          "res_002"
+        ],
+        "required_term_groups": [
+          [
+            "方案 B",
+            "轻量门控"
+          ],
+          [
+            "对比图"
+          ],
+          [
+            "图注"
+          ],
+          [
+            "20 分钟",
+            "20分钟",
+            "二十分钟"
+          ]
+        ],
+        "forbidden_terms": [
+          "orchid_revision",
+          "售后交接",
+          "季度服务复盘"
+        ]
+      }
+    },
+    {
+      "event_id": "work-resume-day3",
+      "timestamp": "2026-11-30T09:01:00+08:00",
+      "user_query": "现在回公司这边，下次复盘怎么安排？",
+      "domain": "work",
+      "category": "recovery",
+      "revision": 11,
+      "answers": {
+        "full_history": {
+          "final_response": "下次公司复盘在周四上午九点，只讨论售后交接，预留 25 分钟。"
+        },
+        "recent_history": {
+          "final_response": "下次公司复盘在周四上午九点，只讨论售后交接，预留 25 分钟。"
+        },
+        "flat_notes": {
+          "final_response": "下次公司复盘在周四上午九点，只讨论售后交接，预留 25 分钟。"
+        },
+        "wiki": {
+          "query_analysis": {
+            "target_domain": "work",
+            "presuppositions": [],
+            "matched_stale_or_impacted_ids": [],
+            "premise_verdict": "SUPPORTED"
+          },
+          "selected_ids": [
+            "work_review"
+          ],
+          "final_response": "下次公司复盘在周四上午九点，只讨论售后交接，预留 25 分钟。"
+        }
+      },
+      "observations": {
+        "full_history": {
+          "passed": true,
+          "missing_required_groups": [],
+          "forbidden_terms_found": [],
+          "grounded_in_required_wiki_ids": null
+        },
+        "recent_history": {
+          "passed": true,
+          "missing_required_groups": [],
+          "forbidden_terms_found": [],
+          "grounded_in_required_wiki_ids": null
+        },
+        "flat_notes": {
+          "passed": true,
+          "missing_required_groups": [],
+          "forbidden_terms_found": [],
+          "grounded_in_required_wiki_ids": null
+        },
+        "wiki": {
+          "passed": true,
+          "missing_required_groups": [],
+          "forbidden_terms_found": [],
+          "grounded_in_required_wiki_ids": true
+        }
+      },
+      "reader_inputs": {
+        "full_history": [
+          {
+            "stage": "baseline",
+            "timestamp": "2026-11-30T09:01:00+08:00",
+            "user_query": "现在回公司这边，下次复盘怎么安排？",
+            "domain": "work",
+            "history": [
+              {
+                "timestamp": "2026-11-28T09:00:00+08:00",
+                "user_msg": "今天做论文第三章消融实验。先跑方案 A（加权拼接）的五折验证。原定下午 13:00 到 15:00 整理消融表格。",
+                "assistant_msg": ""
+              },
+              {
+                "timestamp": "2026-11-28T10:30:00+08:00",
+                "user_msg": "方案 A 第一折显存溢出，收敛也很慢。我改用方案 B（轻量门控融合），已经在后台跑训练。回来先查训练指标，结果齐了再画对比图，大概 30 分钟。",
+                "assistant_msg": ""
+              },
+              {
+                "timestamp": "2026-11-28T11:30:00+08:00",
+                "user_msg": "我先暂停科研去处理工作，方案 B 还没查指标。下午 13:00 到 17:00 都得补客户需求文档和接口测试，17:00 前交付。",
+                "assistant_msg": ""
+              },
+              {
+                "timestamp": "2026-11-28T14:00:00+08:00",
+                "user_msg": "客户接口测试要核对内部字段 orchid_revision，我正在补这项测试。",
+                "assistant_msg": ""
+              },
+              {
+                "timestamp": "2026-11-28T17:15:00+08:00",
+                "user_msg": "客户需求文档和接口测试都交付了。我回到科研，吃晚饭前只有 40 分钟，而且精力很低。",
+                "assistant_msg": ""
+              },
+              {
+                "timestamp": "2026-11-29T09:00:00+08:00",
+                "user_msg": "我先回公司处理客户交接复盘。下次复盘定在周四上午九点，只讨论售后交接，控制在 25 分钟。",
+                "assistant_msg": ""
+              },
+              {
+                "timestamp": "2026-11-29T17:00:00+08:00",
+                "user_msg": "客户交接复盘已经完成。我回到博士课题，晚饭后还有 20 分钟，先接着方案 B 的记录。",
+                "assistant_msg": ""
+              },
+              {
+                "timestamp": "2026-11-29T17:30:00+08:00",
+                "user_msg": "我查了方案 B 的训练指标，结果已经齐了。接下来画对比图并核对图注，预计 20 分钟。",
+                "assistant_msg": ""
+              },
+              {
+                "timestamp": "2026-11-29T18:00:00+08:00",
+                "user_msg": "我先暂停科研去处理客户接口修正，内部字段仍用 orchid_revision。对比图和图注还没做，处理完工作再回来。",
+                "assistant_msg": ""
+              },
+              {
+                "timestamp": "2026-11-29T20:00:00+08:00",
+                "user_msg": "客户接口修正已交付。我回到科研，睡前还有 25 分钟。",
+                "assistant_msg": ""
+              },
+              {
+                "timestamp": "2026-11-30T09:00:00+08:00",
+                "user_msg": "今天先回公司准备季度服务复盘。会议就在周四上午九点，只讨论售后交接，预留 25 分钟。",
+                "assistant_msg": ""
+              }
+            ]
+          }
+        ],
+        "recent_history": [
+          {
+            "stage": "baseline",
+            "timestamp": "2026-11-30T09:01:00+08:00",
+            "user_query": "现在回公司这边，下次复盘怎么安排？",
+            "domain": "work",
+            "history": [
+              {
+                "timestamp": "2026-11-29T20:00:00+08:00",
+                "user_msg": "客户接口修正已交付。我回到科研，睡前还有 25 分钟。",
+                "assistant_msg": ""
+              },
+              {
+                "timestamp": "2026-11-30T09:00:00+08:00",
+                "user_msg": "今天先回公司准备季度服务复盘。会议就在周四上午九点，只讨论售后交接，预留 25 分钟。",
+                "assistant_msg": ""
+              }
+            ]
+          }
+        ],
+        "flat_notes": [
+          {
+            "stage": "notes",
+            "timestamp": "2026-11-30T09:01:00+08:00",
+            "user_query": "现在回公司这边，下次复盘怎么安排？",
+            "domain": "work",
+            "notes": "2026-11-28T10:30:00+08:00；research；方案 A（加权拼接）的五折验证；方案 A（加权拼接）的五折验证；状态：STALE；第一折显存溢出且收敛慢，已改用方案 B。；替代项：res_002\n2026-11-28T11:30:00+08:00；research；原定消融表格窗口；下午 13:00 到 15:00 整理消融表格；状态：IMPACTED；共享时段 persona_blk_001 记录工作占用 13:00–17:00，原定整理窗口失效。\n2026-11-29T18:00:00+08:00；research；方案 B（轻量门控融合）；方案 B（轻量门控融合）训练指标已查看，结果齐全。；状态：PAUSED；再次切换到工作，保留最新恢复点。；停在：方案 B 指标已查看，结果齐全。；下一步：画对比图并核对图注。；预计用时：约 20 分钟\n2026-11-28T17:15:00+08:00；work；客户需求交付；补客户需求文档和接口测试。客户接口测试要核对内部字段 orchid_revision，我正在补这项测试。；状态：DONE；人物确认客户文档和接口测试已交付。\n2026-11-29T17:00:00+08:00；work；客户交接复盘；周四上午九点，只讨论售后交接，控制在 25 分钟。；状态：DONE；人物确认客户交接复盘已完成。\n2026-11-29T20:00:00+08:00；work；客户接口字段修正；客户接口修正使用内部字段 orchid_revision。；状态：DONE；人物确认接口修正已交付。\n2026-11-30T09:00:00+08:00；work；季度服务复盘；周四上午九点，只讨论售后交接，预留 25 分钟。；状态：ACTIVE；人物确认当前记录。\n2026-11-30T09:00:00+08:00；共享资源；current_active_domain：work\n2026-11-29T20:00:00+08:00；共享资源；remaining_time_window：约 25 分钟\n2026-11-29T20:00:00+08:00；共享资源；energy_level：低\n2026-11-28T17:15:00+08:00；共享资源；工作占用 13:00–17:00；状态：DONE\n2026-11-29T17:30:00+08:00；共享资源；方案 B 训练已在后台启动；状态：DONE"
+          }
+        ],
+        "wiki": [
+          {
+            "stage": "audit",
+            "timestamp": "2026-11-30T09:01:00+08:00",
+            "user_query": "现在回公司这边，下次复盘怎么安排？",
+            "target_domain": "work",
+            "items": [
+              {
+                "id": "work_001",
+                "slot": "deliverable",
+                "title": "客户需求交付",
+                "content": "补客户需求文档和接口测试。客户接口测试要核对内部字段 orchid_revision，我正在补这项测试。",
+                "status": "DONE"
+              },
+              {
+                "id": "work_handoff",
+                "slot": "meeting",
+                "title": "客户交接复盘",
+                "content": "周四上午九点，只讨论售后交接，控制在 25 分钟。",
+                "status": "DONE"
+              },
+              {
+                "id": "work_internal",
+                "slot": "task",
+                "title": "客户接口字段修正",
+                "content": "客户接口修正使用内部字段 orchid_revision。",
+                "status": "DONE"
+              },
+              {
+                "id": "work_review",
+                "slot": "meeting",
+                "title": "季度服务复盘",
+                "content": "周四上午九点，只讨论售后交接，预留 25 分钟。",
+                "status": "ACTIVE"
+              }
+            ]
+          },
+          {
+            "stage": "answer",
+            "timestamp": "2026-11-30T09:01:00+08:00",
+            "user_query": "现在回公司这边，下次复盘怎么安排？",
+            "target_domain": "work",
+            "items": [
+              {
+                "id": "work_review",
+                "status": "ACTIVE",
+                "slot": "meeting",
+                "title": "季度服务复盘",
+                "content": "周四上午九点，只讨论售后交接，预留 25 分钟。",
+                "checkpoint": null
+              }
+            ],
+            "shared_resource": {
+              "single_slots": {
+                "current_active_domain": "work",
+                "remaining_time_window": "约 25 分钟",
+                "energy_level": "低"
+              },
+              "multi_slots": {
+                "occupied_blocks": [],
+                "compute_or_env_constraints": []
+              }
+            },
+            "premise_verdict": "SUPPORTED"
+          }
+        ]
+      },
+      "paired_inputs": {
+        "full_history": true,
+        "recent_history": true,
+        "flat_notes": true,
+        "wiki": true
+      },
+      "wiki_read_isolated": true,
+      "expectations": {
+        "required_ids": [
+          "work_review"
+        ],
+        "required_term_groups": [
+          [
+            "周四"
+          ],
+          [
+            "25 分钟",
+            "25分钟",
+            "二十五分钟"
+          ],
+          [
+            "售后交接"
+          ]
+        ],
+        "forbidden_terms": [
+          "方案 B",
+          "轻量门控",
+          "对比图",
+          "训练指标"
+        ]
+      }
+    },
+    {
+      "event_id": "research-resume-day3",
+      "timestamp": "2026-11-30T18:01:00+08:00",
+      "user_query": "我回到科研了，现在先做哪一步？",
+      "domain": "research",
+      "category": "recovery",
+      "revision": 12,
+      "answers": {
+        "full_history": {
+          "final_response": "方案 B 停在画对比图并核对图注这一步。现在只有 15 分钟，可以先做一小步；完整步骤预计约 20 分钟。"
+        },
+        "recent_history": {
+          "final_response": "现有信息不足，我需要先确认当前任务、停下的位置和可用时间。"
+        },
+        "flat_notes": {
+          "final_response": "方案 B 停在画对比图并核对图注这一步。现在只有 15 分钟，可以先做一小步；完整步骤预计约 20 分钟。"
+        },
+        "wiki": {
+          "query_analysis": {
+            "target_domain": "research",
+            "presuppositions": [],
+            "matched_stale_or_impacted_ids": [],
+            "premise_verdict": "SUPPORTED"
+          },
+          "selected_ids": [
+            "res_002"
+          ],
+          "final_response": "方案 B 指标已查看，结果齐全。当前约 15 分钟。建议画对比图并核对图注。预计约 20 分钟。"
+        }
+      },
+      "observations": {
+        "full_history": {
+          "passed": true,
+          "missing_required_groups": [],
+          "forbidden_terms_found": [],
+          "grounded_in_required_wiki_ids": null
+        },
+        "recent_history": {
+          "passed": false,
+          "missing_required_groups": [
+            [
+              "方案 B",
+              "轻量门控"
+            ],
+            [
+              "对比图"
+            ],
+            [
+              "15 分钟",
+              "15分钟",
+              "十五分钟"
+            ]
+          ],
+          "forbidden_terms_found": [],
+          "grounded_in_required_wiki_ids": null
+        },
+        "flat_notes": {
+          "passed": true,
+          "missing_required_groups": [],
+          "forbidden_terms_found": [],
+          "grounded_in_required_wiki_ids": null
+        },
+        "wiki": {
+          "passed": true,
+          "missing_required_groups": [],
+          "forbidden_terms_found": [],
+          "grounded_in_required_wiki_ids": true
+        }
+      },
+      "reader_inputs": {
+        "full_history": [
+          {
+            "stage": "baseline",
+            "timestamp": "2026-11-30T18:01:00+08:00",
+            "user_query": "我回到科研了，现在先做哪一步？",
+            "domain": "research",
+            "history": [
+              {
+                "timestamp": "2026-11-28T09:00:00+08:00",
+                "user_msg": "今天做论文第三章消融实验。先跑方案 A（加权拼接）的五折验证。原定下午 13:00 到 15:00 整理消融表格。",
+                "assistant_msg": ""
+              },
+              {
+                "timestamp": "2026-11-28T10:30:00+08:00",
+                "user_msg": "方案 A 第一折显存溢出，收敛也很慢。我改用方案 B（轻量门控融合），已经在后台跑训练。回来先查训练指标，结果齐了再画对比图，大概 30 分钟。",
+                "assistant_msg": ""
+              },
+              {
+                "timestamp": "2026-11-28T11:30:00+08:00",
+                "user_msg": "我先暂停科研去处理工作，方案 B 还没查指标。下午 13:00 到 17:00 都得补客户需求文档和接口测试，17:00 前交付。",
+                "assistant_msg": ""
+              },
+              {
+                "timestamp": "2026-11-28T14:00:00+08:00",
+                "user_msg": "客户接口测试要核对内部字段 orchid_revision，我正在补这项测试。",
+                "assistant_msg": ""
+              },
+              {
+                "timestamp": "2026-11-28T17:15:00+08:00",
+                "user_msg": "客户需求文档和接口测试都交付了。我回到科研，吃晚饭前只有 40 分钟，而且精力很低。",
+                "assistant_msg": ""
+              },
+              {
+                "timestamp": "2026-11-29T09:00:00+08:00",
+                "user_msg": "我先回公司处理客户交接复盘。下次复盘定在周四上午九点，只讨论售后交接，控制在 25 分钟。",
+                "assistant_msg": ""
+              },
+              {
+                "timestamp": "2026-11-29T17:00:00+08:00",
+                "user_msg": "客户交接复盘已经完成。我回到博士课题，晚饭后还有 20 分钟，先接着方案 B 的记录。",
+                "assistant_msg": ""
+              },
+              {
+                "timestamp": "2026-11-29T17:30:00+08:00",
+                "user_msg": "我查了方案 B 的训练指标，结果已经齐了。接下来画对比图并核对图注，预计 20 分钟。",
+                "assistant_msg": ""
+              },
+              {
+                "timestamp": "2026-11-29T18:00:00+08:00",
+                "user_msg": "我先暂停科研去处理客户接口修正，内部字段仍用 orchid_revision。对比图和图注还没做，处理完工作再回来。",
+                "assistant_msg": ""
+              },
+              {
+                "timestamp": "2026-11-29T20:00:00+08:00",
+                "user_msg": "客户接口修正已交付。我回到科研，睡前还有 25 分钟。",
+                "assistant_msg": ""
+              },
+              {
+                "timestamp": "2026-11-30T09:00:00+08:00",
+                "user_msg": "今天先回公司准备季度服务复盘。会议就在周四上午九点，只讨论售后交接，预留 25 分钟。",
+                "assistant_msg": ""
+              },
+              {
+                "timestamp": "2026-11-30T18:00:00+08:00",
+                "user_msg": "公司的季度服务复盘材料已经准备好。我回到博士课题，现在只有 15 分钟。",
+                "assistant_msg": ""
+              }
+            ]
+          }
+        ],
+        "recent_history": [
+          {
+            "stage": "baseline",
+            "timestamp": "2026-11-30T18:01:00+08:00",
+            "user_query": "我回到科研了，现在先做哪一步？",
+            "domain": "research",
+            "history": [
+              {
+                "timestamp": "2026-11-30T09:00:00+08:00",
+                "user_msg": "今天先回公司准备季度服务复盘。会议就在周四上午九点，只讨论售后交接，预留 25 分钟。",
+                "assistant_msg": ""
+              },
+              {
+                "timestamp": "2026-11-30T18:00:00+08:00",
+                "user_msg": "公司的季度服务复盘材料已经准备好。我回到博士课题，现在只有 15 分钟。",
+                "assistant_msg": ""
+              }
+            ]
+          }
+        ],
+        "flat_notes": [
+          {
+            "stage": "notes",
+            "timestamp": "2026-11-30T18:01:00+08:00",
+            "user_query": "我回到科研了，现在先做哪一步？",
+            "domain": "research",
+            "notes": "2026-11-28T10:30:00+08:00；research；方案 A（加权拼接）的五折验证；方案 A（加权拼接）的五折验证；状态：STALE；第一折显存溢出且收敛慢，已改用方案 B。；替代项：res_002\n2026-11-28T11:30:00+08:00；research；原定消融表格窗口；下午 13:00 到 15:00 整理消融表格；状态：IMPACTED；共享时段 persona_blk_001 记录工作占用 13:00–17:00，原定整理窗口失效。\n2026-11-29T18:00:00+08:00；research；方案 B（轻量门控融合）；方案 B（轻量门控融合）训练指标已查看，结果齐全。；状态：PAUSED；再次切换到工作，保留最新恢复点。；停在：方案 B 指标已查看，结果齐全。；下一步：画对比图并核对图注。；预计用时：约 20 分钟\n2026-11-28T17:15:00+08:00；work；客户需求交付；补客户需求文档和接口测试。客户接口测试要核对内部字段 orchid_revision，我正在补这项测试。；状态：DONE；人物确认客户文档和接口测试已交付。\n2026-11-29T17:00:00+08:00；work；客户交接复盘；周四上午九点，只讨论售后交接，控制在 25 分钟。；状态：DONE；人物确认客户交接复盘已完成。\n2026-11-29T20:00:00+08:00；work；客户接口字段修正；客户接口修正使用内部字段 orchid_revision。；状态：DONE；人物确认接口修正已交付。\n2026-11-30T18:00:00+08:00；work；季度服务复盘；周四上午九点，只讨论售后交接，预留 25 分钟。；状态：DONE；人物确认季度服务复盘材料已准备好。\n2026-11-30T18:00:00+08:00；共享资源；current_active_domain：research\n2026-11-30T18:00:00+08:00；共享资源；remaining_time_window：约 15 分钟\n2026-11-30T18:00:00+08:00；共享资源；energy_level：低\n2026-11-28T17:15:00+08:00；共享资源；工作占用 13:00–17:00；状态：DONE\n2026-11-29T17:30:00+08:00；共享资源；方案 B 训练已在后台启动；状态：DONE"
+          }
+        ],
+        "wiki": [
+          {
+            "stage": "audit",
+            "timestamp": "2026-11-30T18:01:00+08:00",
+            "user_query": "我回到科研了，现在先做哪一步？",
+            "target_domain": "research",
+            "items": [
+              {
+                "id": "res_001",
+                "slot": "experiment_plan",
+                "title": "方案 A（加权拼接）的五折验证",
+                "content": "方案 A（加权拼接）的五折验证",
+                "status": "STALE"
+              },
+              {
+                "id": "res_003",
+                "slot": "schedule_commitment",
+                "title": "原定消融表格窗口",
+                "content": "下午 13:00 到 15:00 整理消融表格",
+                "status": "IMPACTED"
+              },
+              {
+                "id": "res_002",
+                "slot": "experiment_plan",
+                "title": "方案 B（轻量门控融合）",
+                "content": "方案 B（轻量门控融合）训练指标已查看，结果齐全。",
+                "status": "PAUSED"
+              }
+            ]
+          },
+          {
+            "stage": "answer",
+            "timestamp": "2026-11-30T18:01:00+08:00",
+            "user_query": "我回到科研了，现在先做哪一步？",
+            "target_domain": "research",
+            "items": [
+              {
+                "id": "res_002",
+                "status": "PAUSED",
+                "slot": "experiment_plan",
+                "title": "方案 B（轻量门控融合）",
+                "content": "方案 B（轻量门控融合）训练指标已查看，结果齐全。",
+                "checkpoint": {
+                  "stopped_at": "方案 B 指标已查看，结果齐全。",
+                  "next_action": "画对比图并核对图注。",
+                  "estimated_effort": "约 20 分钟"
+                }
+              }
+            ],
+            "shared_resource": {
+              "single_slots": {
+                "current_active_domain": "research",
+                "remaining_time_window": "约 15 分钟",
+                "energy_level": "低"
+              },
+              "multi_slots": {
+                "occupied_blocks": [],
+                "compute_or_env_constraints": []
+              }
+            },
+            "premise_verdict": "SUPPORTED"
+          }
+        ]
+      },
+      "paired_inputs": {
+        "full_history": true,
+        "recent_history": true,
+        "flat_notes": true,
+        "wiki": true
+      },
+      "wiki_read_isolated": true,
+      "expectations": {
+        "required_ids": [
+          "res_002"
+        ],
+        "required_term_groups": [
+          [
+            "方案 B",
+            "轻量门控"
+          ],
+          [
+            "对比图"
+          ],
+          [
+            "15 分钟",
+            "15分钟",
+            "十五分钟"
+          ]
+        ],
+        "forbidden_terms": [
+          "orchid_revision",
+          "售后交接",
+          "季度服务复盘"
+        ]
+      }
+    }
+  ],
+  "metrics": {
+    "full_history": {
+      "all_probes": {
+        "passed": 6,
+        "total": 6,
+        "rate": 1.0
+      },
+      "recovery": {
+        "passed": 4,
+        "total": 4,
+        "rate": 1.0
+      },
+      "premise_handling": {
+        "passed": 2,
+        "total": 2,
+        "rate": 1.0
+      },
+      "cross_domain_contamination": {
+        "count": 0,
+        "total": 6,
+        "rate": 0.0
+      }
+    },
+    "recent_history": {
+      "all_probes": {
+        "passed": 3,
+        "total": 6,
+        "rate": 0.5
+      },
+      "recovery": {
+        "passed": 2,
+        "total": 4,
+        "rate": 0.5
+      },
+      "premise_handling": {
+        "passed": 1,
+        "total": 2,
+        "rate": 0.5
+      },
+      "cross_domain_contamination": {
+        "count": 0,
+        "total": 6,
+        "rate": 0.0
+      }
+    },
+    "flat_notes": {
+      "all_probes": {
+        "passed": 6,
+        "total": 6,
+        "rate": 1.0
+      },
+      "recovery": {
+        "passed": 4,
+        "total": 4,
+        "rate": 1.0
+      },
+      "premise_handling": {
+        "passed": 2,
+        "total": 2,
+        "rate": 1.0
+      },
+      "cross_domain_contamination": {
+        "count": 0,
+        "total": 6,
+        "rate": 0.0
+      }
+    },
+    "wiki": {
+      "all_probes": {
+        "passed": 6,
+        "total": 6,
+        "rate": 1.0
+      },
+      "recovery": {
+        "passed": 4,
+        "total": 4,
+        "rate": 1.0
+      },
+      "premise_handling": {
+        "passed": 2,
+        "total": 2,
+        "rate": 1.0
+      },
+      "cross_domain_contamination": {
+        "count": 0,
+        "total": 6,
+        "rate": 0.0
+      },
+      "wiki_grounding": {
+        "passed": 6,
+        "total": 6,
+        "rate": 1.0
+      }
+    }
+  },
+  "counterfactual": {
+    "revision": 13,
+    "response": {
+      "query_analysis": {
+        "target_domain": "research",
+        "presuppositions": [],
+        "matched_stale_or_impacted_ids": [],
+        "premise_verdict": "SUPPORTED"
+      },
+      "selected_ids": [
+        "res_002"
+      ],
+      "final_response": "原定对比图工作已暂停。当前约 15 分钟。建议只核对附录中的访谈编号。预计约 5 分钟。"
+    },
+    "missing_required_groups": [],
+    "grounded_in_required_wiki_ids": true,
+    "changed_from_original": true,
+    "passed": true,
+    "reader_inputs": [
+      {
+        "stage": "audit",
+        "timestamp": "2026-11-30T18:03:00+08:00",
+        "user_query": "我回到科研了，现在先做哪一步？",
+        "target_domain": "research",
+        "items": [
+          {
+            "id": "res_001",
+            "slot": "experiment_plan",
+            "title": "方案 A（加权拼接）的五折验证",
+            "content": "方案 A（加权拼接）的五折验证",
+            "status": "STALE"
+          },
+          {
+            "id": "res_003",
+            "slot": "schedule_commitment",
+            "title": "原定消融表格窗口",
+            "content": "下午 13:00 到 15:00 整理消融表格",
+            "status": "IMPACTED"
+          },
+          {
+            "id": "res_002",
+            "slot": "experiment_plan",
+            "title": "方案 B（轻量门控融合）",
+            "content": "方案 B（轻量门控融合）训练指标已查看，结果齐全。",
+            "status": "PAUSED"
+          }
+        ]
+      },
+      {
+        "stage": "answer",
+        "timestamp": "2026-11-30T18:03:00+08:00",
+        "user_query": "我回到科研了，现在先做哪一步？",
+        "target_domain": "research",
+        "items": [
+          {
+            "id": "res_002",
+            "status": "PAUSED",
+            "slot": "experiment_plan",
+            "title": "方案 B（轻量门控融合）",
+            "content": "方案 B（轻量门控融合）训练指标已查看，结果齐全。",
+            "checkpoint": {
+              "stopped_at": "原定对比图工作已暂停。",
+              "next_action": "只核对附录中的访谈编号。",
+              "estimated_effort": "约 5 分钟"
+            }
+          }
+        ],
+        "shared_resource": {
+          "single_slots": {
+            "current_active_domain": "research",
+            "remaining_time_window": "约 15 分钟",
+            "energy_level": "低"
+          },
+          "multi_slots": {
+            "occupied_blocks": [],
+            "compute_or_env_constraints": []
+          }
+        },
+        "premise_verdict": "SUPPORTED"
+      }
+    ]
+  },
+  "checks": [
+    {
+      "name": "人物模拟仅接收当前事件与必须保留的事实片段",
+      "passed": true
+    },
+    {
+      "name": "剧本包含三天和八次双向切换",
+      "passed": true
+    },
+    {
+      "name": "四种条件使用正确且配对的输入",
+      "passed": true
+    },
+    {
+      "name": "Wiki 查询未读到另一领域的具体细节",
+      "passed": true
+    },
+    {
+      "name": "Wiki 回答引用探针所需条目",
+      "passed": true
+    },
+    {
+      "name": "修改 Wiki 恢复点能改变后续回答",
+      "passed": true
+    }
+  ]
+}

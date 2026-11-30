@@ -1,0 +1,140 @@
+{
+  "revision": 12,
+  "turn_id": "12",
+  "timestamp": "2026-12-01 22:10",
+  "user_msg": "刚测了一把，把训练脚本里的默认融合模块切成了轻量的 GatedResidualAdapter（方案 B），单卡显存压到了 11G，延迟也降了一半，5 折已经挂在实验室 2 号卡后台跑着了，打算等周末回来统一导日志、核指标、画消融图。",
+  "assistant_msg": "收到，先让后台任务继续跑，等日志出来再核对结果。",
+  "extraction": {
+    "detected_domain": "research",
+    "domain_switch": {
+      "occurred": true,
+      "from_domain": "work",
+      "to_domain": "research"
+    },
+    "state_candidates": [
+      {
+        "target_domain": "research",
+        "slot": "experiment_plan",
+        "summary": "训练脚本默认融合模块切换为轻量 GatedResidualAdapter（方案 B），单卡显存压到 11G、延迟降一半",
+        "evidence": "把训练脚本里的默认融合模块切成了轻量的 GatedResidualAdapter（方案 B），单卡显存压到了 11G，延迟也降了一半",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "research",
+        "slot": "task",
+        "summary": "5 折实验已挂在实验室 2 号卡后台运行中（尚未完成，待导日志核指标）",
+        "evidence": "5 折已经挂在实验室 2 号卡后台跑着了",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "等周末回来统一导日志、核指标、画消融图"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "research",
+        "slot": "schedule_commitment",
+        "summary": "计划周末回来统一导日志、核指标、画消融图",
+        "evidence": "打算等周末回来统一导日志、核指标、画消融图",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "导日志、核指标、画消融图"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "shared_resource",
+        "slot": "compute_constraint",
+        "summary": "5 折实验占用实验室 2 号卡后台算力",
+        "evidence": "5 折已经挂在实验室 2 号卡后台跑着了",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "用户明确将训练脚本默认融合模块由方案 A（CrossModalAttn）替换为方案 B（GatedResidualAdapter），属同一实验实现的方法更换，故新增方案 B 实验条目、将 exp_ch3_planA 标 STALE 并指向新条目；5 折已挂 2 号卡后台运行，作为方案 B 的进展写入同一实验条目 checkpoint，不另建 task；周末回来导日志核指标画消融图作为新的执行承诺新增 schedule_commitment；共享资源新增 2 号卡算力占用记录；领域由 work 切回 research，更新 current_active_domain；无工作占用挤压科研窗口，schedule_review 为空；active_project 总览同步移除方案 A 名称并写明待重排。",
+    "ops": [
+      {
+        "op": "ADD_ITEM",
+        "domain": "research",
+        "item": {
+          "id": "exp_ch3_planB",
+          "slot": "experiment_plan",
+          "cardinality": "multi",
+          "title": "方案 B：轻量 GatedResidualAdapter 融合模块 5 折交叉验证",
+          "content": "训练脚本默认融合模块切换为轻量 GatedResidualAdapter（方案 B），单卡显存压到 11G、延迟降一半；5 折已挂在实验室 2 号卡后台运行，尚未完成，待周末回来统一导日志、核指标、画消融图。",
+          "status": "ACTIVE",
+          "status_reason": "用户实测后将默认融合模块替换为方案 B 并已启动 5 折后台运行",
+          "evidence": "把训练脚本里的默认融合模块切成了轻量的 GatedResidualAdapter（方案 B），单卡显存压到了 11G，延迟也降了一半，5 折已经挂在实验室 2 号卡后台跑着了",
+          "checkpoint": {
+            "stopped_at": "5 折已在实验室 2 号卡后台运行中，尚未完成",
+            "next_action": "周末回来统一导日志、核指标、画消融图",
+            "estimated_effort": "待确认"
+          },
+          "superseded_by": null,
+          "project_id": "proj_ch3_ablation"
+        }
+      },
+      {
+        "op": "UPDATE_STATUS",
+        "domain": "research",
+        "target_id": "exp_ch3_planA",
+        "fields": {
+          "status": "STALE",
+          "status_reason": "用户明确将训练脚本默认融合模块由 CrossModalAttn 全量注意力替换为轻量 GatedResidualAdapter（方案 B），同一实验实现的方法被替代",
+          "checkpoint": null,
+          "superseded_by": "exp_ch3_planB"
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "research",
+        "item": {
+          "id": "sc_weekend_logs",
+          "slot": "schedule_commitment",
+          "cardinality": "multi",
+          "title": "周末回来导日志、核指标、画消融图",
+          "content": "周末回来后统一导出 5 折日志、核对指标并绘制消融图。",
+          "status": "ACTIVE",
+          "status_reason": "用户计划周末回来统一导日志、核指标、画消融图",
+          "evidence": "打算等周末回来统一导日志、核指标、画消融图",
+          "checkpoint": null,
+          "superseded_by": null,
+          "project_id": "proj_ch3_ablation"
+        }
+      },
+      {
+        "op": "REFINE_ITEM",
+        "domain": "research",
+        "target_id": "proj_ch3_ablation",
+        "fields": {
+          "content": "推进论文第三章跨模态消融实验：已改用轻量 GatedResidualAdapter（方案 B）作为默认融合模块，单卡显存 11G、延迟减半，5 折交叉验证已在实验室 2 号卡后台运行；待周末回来导日志、核指标、画消融图，并完成第三章初稿（含 3.2 节）发送导师，原周五晚收尾写作窗口与周六上午交期待重排。"
+        }
+      },
+      {
+        "op": "UPDATE_SHARED",
+        "single_updates": {
+          "current_active_domain": "research"
+        },
+        "multi_add": [
+          {
+            "slot": "compute_or_env_constraints",
+            "id": "res_lab_gpu2",
+            "description": "实验室 2 号卡后台运行方案 B 的 5 折交叉验证，占用单卡显存约 11G",
+            "source_domain": "research",
+            "source_item_id": "exp_ch3_planB",
+            "status": "ACTIVE"
+          }
+        ]
+      }
+    ],
+    "schedule_review": []
+  }
+}

@@ -1,0 +1,22 @@
+[
+  {
+    "op": "REFINE_ITEM",
+    "domain": "research",
+    "target_id": "ms_response_letter",
+    "fields": {
+      "content": "回复信逐条对应审稿意见，相关表格和正文改动标注页码；审稿人 1 的三条回复已写完，审稿人 2 的统计补充尚未完成。",
+      "checkpoint": {
+        "stopped_at": "审稿人 1 的三条回复已完成",
+        "next_action": "补充审稿人 2 的统计内容",
+        "estimated_effort": "待确认"
+      },
+      "evidence": "Response Letter 里审稿人 1 的三条回复已写完，还差审稿人 2 的统计补充。"
+    }
+  },
+  {
+    "op": "UPDATE_SHARED",
+    "single_updates": {
+      "current_active_domain": "research"
+    }
+  }
+]

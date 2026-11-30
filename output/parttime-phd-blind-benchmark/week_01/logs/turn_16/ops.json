@@ -1,0 +1,91 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_recall_ab_bucketing",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "推荐项目 A/B 实验分桶异常排查",
+      "content": "网页先请求楼层清单、滚到推荐位再请求召回服务，两次都带实验标识，但第一次按登录账号分桶、部分机型第二次只传设备标识；曝光事件中方案 A 与方案 B 在同一会话轮流出现。已暂时关闭看板上直接比较转化率的卡片，底层实验未动，需先搞清是身份切换、日志补发还是确实跨组。",
+      "status": "ACTIVE",
+      "status_reason": "用户被要求协助排查公司推荐项目 A/B 实验分桶异常",
+      "evidence": "公司推荐项目的 A/B 实验分桶也得我帮忙看",
+      "checkpoint": {
+        "stopped_at": "已暂时关闭看板上直接比较转化率的卡片，底层实验未动",
+        "next_action": "整理产品、客户端和数据仓库可共同核对的流程，今天下班前排掉一种可能性",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_recall_ab_checkflow",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "A/B 分桶核对流程（产品/客户端/数据仓库）",
+      "content": "整理一份能让产品、客户端和数据仓库都接得上的核对流程，用于区分身份切换、日志补发与真实跨组，今天下班前先排掉一种可能性。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确要求今天下班前产出核对流程并排掉一种可能性",
+      "evidence": "你帮我整理一个能让产品、客户端和数据仓库都接得上的核对流程，最好能在今天下班前先排掉一种可能性",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_recall_ab_window",
+      "slot": "schedule_commitment",
+      "cardinality": "multi",
+      "title": "今日下班前完成分桶核对流程",
+      "content": "今天下班前完成核对流程并先排掉一种可能性。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确今天下班前完成",
+      "evidence": "最好能在今天下班前先排掉一种可能性",
+      "checkpoint": null,
+      "superseded_by": null,
+      "window": {
+        "start": "2026-12-02T15:02:00",
+        "end": "2026-12-02T18:00:00"
+      }
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_recall_ab_pm_explain",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "向产品经理解释分桶异常下不能宣布线上效果",
+      "content": "产品经理认为离线指标提升 1.2% 已给出方向、只看 P99 延迟过线即可；需解释分桶人群可能互串时，即使接口变快也不能宣布线上效果。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确需向产品经理解释为何不能宣布线上效果",
+      "evidence": "我得给他解释为什么这样即使接口变快，也还不能宣布线上效果",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "UPDATE_SHARED",
+    "single_updates": {
+      "current_active_domain": "work",
+      "remaining_time_window": "周三 15:02 起至 18:00 为工作占用（A/B 分桶核对流程）；科研周五晚 19:00-22:30 在家连实验室 GPU 窗口与周六上午 10:00 前初稿发送节点暂不受影响"
+    },
+    "multi_add": [
+      {
+        "slot": "occupied_blocks",
+        "id": "blk_recall_ab_wed",
+        "description": "周三 15:02-18:00 处理推荐项目 A/B 分桶异常核对流程，今天下班前排掉一种可能性",
+        "source_domain": "work",
+        "source_item_id": "work_recall_ab_window",
+        "status": "ACTIVE"
+      }
+    ]
+  }
+]

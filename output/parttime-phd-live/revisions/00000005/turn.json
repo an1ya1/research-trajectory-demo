@@ -1,0 +1,142 @@
+{
+  "revision": 5,
+  "turn_id": "5",
+  "timestamp": "2026-11-29 14:15",
+  "user_msg": "完了，大客户生产环境的 API 网关突然大面积超时，总监刚拉了紧急作战会，让我今天必须留在公司修完限流配置、压测通过并输出一份事故复盘报告给客户 VP，估计最早也得晚上 21:30 才能到家。",
+  "assistant_msg": "突发线上事故确实棘手，先集中精力把网关超时和限流压测搞定，复盘报告框架需要的话随时叫我。",
+  "extraction": {
+    "detected_domain": "work",
+    "domain_switch": {
+      "occurred": false,
+      "from_domain": null,
+      "to_domain": null
+    },
+    "state_candidates": [
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "紧急修复大客户生产环境 API 网关超时，完成限流配置与压测",
+        "evidence": "让我今天必须留在公司修完限流配置、压测通过",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "修复限流配置并完成压测"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "deliverable",
+        "summary": "向客户 VP 输出事故复盘报告",
+        "evidence": "输出一份事故复盘报告给客户 VP",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "撰写事故复盘报告"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "meeting",
+        "summary": "总监拉起的紧急作战会",
+        "evidence": "总监刚拉了紧急作战会",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "shared_resource",
+        "slot": "time_window",
+        "summary": "今天必须留在公司，最早 21:30 到家",
+        "evidence": "估计最早也得晚上 21:30 才能到家",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "shared_resource",
+        "slot": "occupied_blocks",
+        "summary": "今日全天被公司紧急事故处理占用",
+        "evidence": "让我今天必须留在公司",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "本轮用户明确工作域紧急事故：需今天留在公司修复大客户生产环境 API 网关限流配置并压测通过、向客户 VP 输出事故复盘报告、总监已拉紧急作战会；最早 21:30 到家。新增工作 task/deliverable/meeting 条目，并更新共享资源：current_active_domain 保持 work，remaining_time_window 改为今日全天在公司、最早 21:30 到家，新增 occupied_blocks 记录今日全天被事故处理占用。科研侧无新指令，方案B后台任务维持 ACTIVE，不标 IMPACTED（后台运行不受影响）。",
+    "ops": [
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_task_api_gateway_timeout_fix",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "修复大客户生产环境 API 网关超时",
+          "content": "大客户生产环境 API 网关超时，今天必须留在公司修完限流配置并压测通过。",
+          "status": "ACTIVE",
+          "status_reason": "用户本轮明确今天必须留在公司修完限流配置、压测通过",
+          "evidence": "让我今天必须留在公司修完限流配置、压测通过",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_deliverable_incident_review_vp",
+          "slot": "deliverable",
+          "cardinality": "multi",
+          "title": "客户 VP 事故复盘报告",
+          "content": "向客户 VP 输出一份事故复盘报告。",
+          "status": "ACTIVE",
+          "status_reason": "用户本轮明确要输出事故复盘报告给客户 VP",
+          "evidence": "输出一份事故复盘报告给客户 VP",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_meeting_emergency_war_room",
+          "slot": "meeting",
+          "cardinality": "multi",
+          "title": "总监紧急作战会",
+          "content": "总监刚拉了紧急作战会，需参加。",
+          "status": "ACTIVE",
+          "status_reason": "用户本轮明确总监刚拉了紧急作战会",
+          "evidence": "总监刚拉了紧急作战会",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "UPDATE_SHARED",
+        "single_updates": {
+          "current_active_domain": "work",
+          "remaining_time_window": "今日全天在公司处理紧急事故，最早 21:30 到家"
+        },
+        "multi_add": [
+          {
+            "slot": "occupied_blocks",
+            "id": "blk_work_incident_all_day",
+            "description": "今日全天被公司紧急事故处理占用，最早 21:30 到家",
+            "source_domain": "work",
+            "source_item_id": "work_task_api_gateway_timeout_fix",
+            "status": "ACTIVE"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,1 @@
+用户从工作切回科研（睡前看论文），更新 current_active_domain 为 research；到酒店后 Wi-Fi 断断续续、精力差，刷新 remaining_time_window 与 energy_level，并新增网络环境约束。write_ch3_draft 仍为 IMPACTED，需在 status_reason 中累积保留原差旅占用原因并补充本轮酒店 Wi-Fi 不稳定这一新增环境依据。sched_ch3_fri_evening 已 IMPACTED 且原因已含差旅占用，保持。schedule_review_ids 为空，schedule_review 为空数组。

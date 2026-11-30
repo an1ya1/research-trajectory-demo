@@ -1,0 +1,23 @@
+[
+  {
+    "op": "UPDATE_SHARED",
+    "single_updates": {
+      "current_active_domain": "work",
+      "remaining_time_window": "当前 2026-12-17 23:10 处于急诊值班中，仅在值班台有约五分钟碎片时间，可顺手浏览论文；内网连不上课题组机器，无法执行实验或算力任务；精力明显不足；下一个占用为周五08:30-11:30留示教室补质控病历，科研写作与实验执行时段待重排",
+      "energy_level": "低，眼皮直打架，仅能短暂浏览"
+    }
+  },
+  {
+    "op": "UPDATE_SHARED",
+    "multi_add": [
+      {
+        "slot": "compute_or_env_constraints",
+        "id": "res_er_intranet_no_lab_access",
+        "description": "急诊值班地点内网无法连接课题组机器，实验室 GPU 与工作站算力不可达，科研实验执行受阻",
+        "source_domain": "work",
+        "source_item_id": "wk_er_night_shift_1217",
+        "status": "ACTIVE"
+      }
+    ]
+  }
+]

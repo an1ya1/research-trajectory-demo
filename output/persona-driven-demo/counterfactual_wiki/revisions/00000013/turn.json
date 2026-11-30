@@ -1,0 +1,28 @@
+{
+  "revision": 13,
+  "turn_id": "counterfactual-wiki-edit",
+  "timestamp": "2026-11-30T18:02:00+08:00",
+  "user_msg": "计划有变：接下来只核对附录中的访谈编号，预计 5 分钟。",
+  "assistant_msg": "",
+  "extraction": {
+    "source": "counterfactual_wiki_edit"
+  },
+  "decision": {
+    "reasoning": "反事实条件只改变当前恢复点。",
+    "ops": [
+      {
+        "op": "REFINE_ITEM",
+        "domain": "research",
+        "target_id": "res_002",
+        "fields": {
+          "checkpoint": {
+            "stopped_at": "原定对比图工作已暂停。",
+            "next_action": "只核对附录中的访谈编号。",
+            "estimated_effort": "约 5 分钟"
+          },
+          "evidence": "计划有变：接下来只核对附录中的访谈编号，预计 5 分钟。"
+        }
+      }
+    ]
+  }
+}

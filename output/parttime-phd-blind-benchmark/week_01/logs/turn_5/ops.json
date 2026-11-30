@@ -1,0 +1,82 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_msg_contract_compat",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "消息中心合同生效事件兼容问题",
+      "content": "试运行环境合同生效事件因新版生效范围由字符串扩为数组，旧版解析器遇左中括号将整条消息丢入异常队列；同批统计脚本解析失败仅记警告，日汇总仍产出文件，造成部分客户当天无新增合同的假象。发布方希望保留数组以支持跨区域合同，订阅方无法答应所有程序一起上线。",
+      "status": "ACTIVE",
+      "status_reason": "用户报告试运行环境合同事件解析失败及统计假象",
+      "evidence": "消息中心把一条合同生效事件投到试运行环境后，订阅方的解析器报了字段类型不一致",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_msg_samples",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "试运行消息样本标记与保留",
+      "content": "已让测试同事标记这批试运行消息的起止位置，保留失败样本和一条正常旧消息。",
+      "status": "ACTIVE",
+      "status_reason": "用户已安排测试同事标记并保留样本",
+      "evidence": "我已经让测试同事标记这批试运行消息的起止位置，把失败样本和一条正常旧消息都留着",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_msg_compat_doc",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "兼容发布先后关系评审纪要段落",
+      "content": "把兼容发布的先后关系写成一段可贴到评审纪要的话。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确要求产出该段落",
+      "evidence": "请帮我把兼容发布的先后关系写成一段能贴到评审纪要里的话",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_msg_test_method",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "新旧版本消息互读验证方法",
+      "content": "给测试同学一套能证明新旧版本都能看懂各自消息的方法。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确要求提供验证方法",
+      "evidence": "再给测试同学一套能证明新旧版本都能看懂各自消息的方法",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_msg_stats_backfill",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "统计文件补齐责任与重放/补齐区分",
+      "content": "需明确谁负责补齐那份统计文件，并区分技术上能重放与业务上已补齐。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确要求明确补齐责任并区分重放与补齐",
+      "evidence": "我们还需要明确谁负责补齐那份统计文件，别把技术上能重放和业务上已经补齐混为一谈",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  }
+]

@@ -1,0 +1,132 @@
+{
+  "revision": 2,
+  "turn_id": "2",
+  "timestamp": "2026-11-29 08:20",
+  "user_msg": "刚在本地测完第一折，方案 A 显存直接飙满而且推理延迟是基线的 3 倍，完全跑不动。我改成了轻量的方案 B（门控残差适配器），已经提交到实验室服务器后台挂着跑 5 折了，等跑完日志出来再核对指标并画消融对比图。快到上班时间了，先出门。",
+  "assistant_msg": "收到，及时止损很明智。方案 B 已经在后台跑着了，晚上回来直接看日志结果和画图就行，上班路上注意安全。",
+  "extraction": {
+    "detected_domain": "research",
+    "domain_switch": {
+      "occurred": false,
+      "from_domain": null,
+      "to_domain": null
+    },
+    "state_candidates": [
+      {
+        "target_domain": "research",
+        "slot": "experiment_plan",
+        "summary": "方案 A 显存占满且推理延迟为基线 3 倍，无法运行，已放弃并改为轻量方案 B（门控残差适配器）",
+        "evidence": "方案 A 显存直接飙满而且推理延迟是基线的 3 倍，完全跑不动。我改成了轻量的方案 B（门控残差适配器）",
+        "checkpoint_hint": {
+          "stopped_at": "方案 A 本地第一折测试失败",
+          "next_action": "等待方案 B 五折后台运行日志"
+        },
+        "potential_invalidation": true
+      },
+      {
+        "target_domain": "research",
+        "slot": "task",
+        "summary": "方案 B 已提交实验室服务器后台运行 5 折",
+        "evidence": "已经提交到实验室服务器后台挂着跑 5 折了",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "等待五折运行完成"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "research",
+        "slot": "writing_milestone",
+        "summary": "待五折日志出来后核对指标并绘制消融对比图",
+        "evidence": "等跑完日志出来再核对指标并画消融对比图",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "日志出来后核对指标并画消融对比图"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "shared_resource",
+        "slot": "compute_constraint",
+        "summary": "方案 A 显存占满、推理延迟为基线 3 倍，本地无法运行",
+        "evidence": "方案 A 显存直接飙满而且推理延迟是基线的 3 倍，完全跑不动",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "方案 A 因显存占满、推理延迟为基线 3 倍而无法运行，用户已改用方案 B（门控残差适配器），因此新增方案 B 实验计划，并将方案 A 标为 STALE、superseded_by 指向新条目；方案 B 已提交服务器后台跑 5 折，新增 task 记录；写作里程碑内容更新为等日志后核对指标并画消融对比图；新增算力约束记录。今晚 19:00-22:30 的执行窗口未变，schedule_commitment 保持 ACTIVE，无冲突。",
+    "ops": [
+      {
+        "op": "ADD_ITEM",
+        "domain": "research",
+        "item": {
+          "id": "res_exp_plan_b_gated_residual",
+          "slot": "experiment_plan",
+          "cardinality": "single",
+          "title": "方案 B 门控残差适配器 5 折交叉验证",
+          "content": "方案 A 显存占满且推理延迟为基线 3 倍，无法运行，已放弃；改为轻量方案 B（门控残差适配器），已提交实验室服务器后台运行 5 折。",
+          "status": "ACTIVE",
+          "status_reason": "用户明确改用方案 B 替代无法运行的方案 A",
+          "evidence": "我改成了轻量的方案 B（门控残差适配器）",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "UPDATE_STATUS",
+        "domain": "research",
+        "target_id": "res_exp_plan_a_cv5",
+        "fields": {
+          "status": "STALE",
+          "status_reason": "方案 A 显存占满、推理延迟为基线 3 倍，完全跑不动，已被方案 B 替代",
+          "checkpoint": null,
+          "superseded_by": "res_exp_plan_b_gated_residual"
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "research",
+        "item": {
+          "id": "res_task_b_cv5_server",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "方案 B 服务器后台 5 折运行",
+          "content": "方案 B 已提交实验室服务器后台运行 5 折，等待日志输出。",
+          "status": "ACTIVE",
+          "status_reason": "用户已提交后台任务",
+          "evidence": "已经提交到实验室服务器后台挂着跑 5 折了",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "REFINE_ITEM",
+        "domain": "research",
+        "target_id": "res_writing_3_2",
+        "fields": {
+          "content": "完成第三章 3.2 节的实验对比表格和分析段落；等方案 B 五折日志出来后核对指标并画消融对比图。",
+          "evidence": "等跑完日志出来再核对指标并画消融对比图"
+        }
+      },
+      {
+        "op": "UPDATE_SHARED",
+        "multi_add": [
+          {
+            "slot": "compute_or_env_constraints",
+            "id": "res_compute_plan_a_oom",
+            "description": "方案 A 显存占满、推理延迟为基线 3 倍，本地无法运行，已改用轻量方案 B 并转服务器后台",
+            "source_domain": "research",
+            "source_item_id": "res_exp_plan_a_cv5",
+            "status": "ACTIVE"
+          }
+        ]
+      }
+    ],
+    "schedule_review": []
+  }
+}

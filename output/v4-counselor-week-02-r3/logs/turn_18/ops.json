@@ -1,0 +1,52 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_deliverable_07",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "周五一页学院空间调整汇报材料",
+      "content": "周五先交一页汇报材料，用于下周学院空间调整讨论；要求领导能听懂问题发生在哪个环节，不把条数简单当作支持票。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确周五前交付一页汇报材料。",
+      "evidence": "学院要下周谈空间调整，周五先交一页汇报材料，我想让领导能听懂问题发生在哪个环节，不要简单把条数当支持票。",
+      "checkpoint": null,
+      "superseded_by": null,
+      "deadline": "2026-12-11T23:59:59"
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_schedule_commitment_05",
+      "slot": "schedule_commitment",
+      "cardinality": "multi",
+      "title": "周五前交付一页汇报材料",
+      "content": "周五前完成并交付一页学院空间调整汇报材料。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确承诺周五前交付。",
+      "evidence": "周五先交一页汇报材料",
+      "checkpoint": null,
+      "superseded_by": null,
+      "deadline": "2026-12-11T23:59:59"
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_task_51",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "焦点小组访谈记录两栏编码整理",
+      "content": "对学生干事摘出的第一场焦点小组访谈记录按“喜欢”“不喜欢”两栏编码整理，并处理一句话被拆分的计数问题。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确要按两栏编码整理访谈记录。",
+      "evidence": "学生干事摘了几段很有意思的访谈记录，想按‘喜欢’‘不喜欢’两栏编码整理。",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  }
+]

@@ -1,0 +1,78 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "wk_freight_review_findings",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "运费试算需求评审结论要点",
+      "content": "评审明确免邮两层含义：买家下单不收运费，商家仍按合同结算履约费用；现有接口仅一个运费金额字段，客服后台同时当作买家实付与商家成本，平台补贴场景出现一头显示零、一头要求开票的矛盾。",
+      "status": "ACTIVE",
+      "status_reason": "用户刚参加完运费试算需求评审并识别字段矛盾",
+      "evidence": "刚参加完运费试算的需求评审，产品和财务说的免运费其实有两层意思",
+      "checkpoint": {
+        "stopped_at": "需求评审已完成，字段矛盾已识别",
+        "next_action": "整理本期必须回答的问题、可延后的数据修复及前端历史缺项展示结论",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "wk_freight_history_cases",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "历史订单运费情形梳理",
+      "content": "从历史订单梳理出商家自行包邮、平台补贴部分、超配送范围人工改价三种情形；部分老单未存补贴来源，靠今日活动表反推会误算已下线活动。",
+      "status": "ACTIVE",
+      "status_reason": "用户已完成三种历史情形梳理并确认老单补贴来源缺失",
+      "evidence": "我从历史订单里拉了三种情形，一种是商家自行包邮，一种是平台补掉一部分，还有一种是超出配送范围后人工改价",
+      "checkpoint": {
+        "stopped_at": "三种历史情形已梳理，老单补贴来源缺失已确认",
+        "next_action": "将历史缺项处理写入结论",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "wk_freight_review_doc",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "运费试算评审结论文档",
+      "content": "输出评审结论文档，包含本期必须回答的问题、可延后的数据修复、前端遇到历史缺项时的展示方式，并说明容易被误读之处。",
+      "status": "ACTIVE",
+      "status_reason": "用户准备撰写评审结论文档",
+      "evidence": "准备先把本期必须回答的问题、可以延后的数据修复、以及前端遇到历史缺项时如何展示写成结论",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "wk_settlement_migration_dep",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "结算接口迁移与字段冻结日期确认",
+      "content": "评审中有人建议顺手迁移结算接口，尚未与结算团队约定字段冻结日期，需确认兼容期后再定。",
+      "status": "ACTIVE",
+      "status_reason": "用户尚未与结算团队约定字段冻结日期",
+      "evidence": "评审当时有人建议顺手把结算接口也迁走，我还没有同结算团队约好字段冻结的日期",
+      "checkpoint": {
+        "stopped_at": "尚未与结算团队约定字段冻结日期",
+        "next_action": "与结算团队确认兼容期并约定字段冻结日期",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null
+    }
+  }
+]

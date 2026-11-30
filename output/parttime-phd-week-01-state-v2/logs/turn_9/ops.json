@@ -1,0 +1,34 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_inv_live_ratelimit_review",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "库存服务直播间入口限流争议评审表",
+      "content": "库存服务本周接入直播间流量入口，调用分三类：商品卡片读库存、提交订单前预占、支付超时后释放预占。产品会提议只设一个总限流阈值；高峰卡片读最猛，释放来自延迟队列，若被一并挡住会导致未付款但可售数偏低。值班手册仅写错误量超上周均值扩容，缺哪些请求可丢、哪些需延迟重试的规则。运维建议三入口完全隔离，用户担心平峰一条队列闲置另一条空等。今日负责整理成一张评审表并拆解各入口失败语义。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确今天负责把限流争议整理成评审表并拆解各入口失败语义",
+      "evidence": "我今天负责把这个争议整理成一张评审表，想请你帮我拆一下各入口的失败语义。",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_live_traffic_conversion",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "直播观看人数到压测请求节奏的换算",
+      "content": "直播运营提供整场观看人数，压测需要短时间到达请求的节奏，两个量不能直接对应，需建立换算方法。",
+      "status": "ACTIVE",
+      "status_reason": "用户指出观看人数与压测请求节奏无法直接对应，需转换",
+      "evidence": "直播运营拿的是整场观看人数，我们做压测要的是短时间内到达请求的节奏，这两个量不能直接对上。",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  }
+]

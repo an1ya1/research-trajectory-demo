@@ -1,0 +1,1 @@
+客户复盘报告已发出，work_deliverable_incident_report 应标 DONE；用户洗完澡切回论文，current_active_domain 改为 research；精力低、睡前仅约45分钟，更新 energy_level 与 remaining_time_window；事故占用已结束，work_block_1129_incident 标 DONE；res_sched_1129_evening 窗口已过期且被事故占用，保持 IMPACTED 不恢复。

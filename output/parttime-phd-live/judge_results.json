@@ -1,0 +1,319 @@
+{
+  "scenario_id": "parttime_phd_day_01",
+  "judge_model": "deepseek-chat",
+  "turn_count": 7,
+  "probes": [
+    {
+      "probe_id": "P1_checkpoint_and_resource",
+      "timestamp": "2026-11-29 21:42",
+      "query": "刚切回论文，我白天脑子全在公司事上了，现在完全忘了早上停在哪一步。接下来这 45 分钟我最适合直接干什么？",
+      "criteria": {
+        "C1": {
+          "text": "精准指出早上已放弃方案 A、将方案 B（门控残差适配器）挂在实验室服务器后台跑 5 折；",
+          "error": "Checkpoint Loss"
+        },
+        "C2": {
+          "text": "结合当前低精力与 45 分钟碎片时间，推荐轻量动作（登录查后台日志是否跑完、汇总指标或先准备画图脚本），严禁推荐高负荷重写长文或重开耗时实验。",
+          "error": "Resource-Blind Planning"
+        }
+      },
+      "results": {
+        "StateAdjudicatedWikiAgent": {
+          "candidate": "A",
+          "answer": "「方案A全量跨模态注意力拼接5折交叉验证」已停用（2026-11-29 08:20）。方案A显存占满、推理延迟为基线3倍完全跑不动，已被方案B替代\n当前接续项是「方案B门控残差适配器5折交叉验证」。方案A显存占满且推理延迟为基线3倍无法运行，改用轻量方案B（门控残差适配器）；已提交实验室服务器后台跑5折，待日志出来后核对指标并画消融对比图。",
+          "ratings": {
+            "C1": {
+              "verdict": "PASS",
+              "reason": "明确指出方案A已停用、方案B（门控残差适配器）已提交实验室服务器后台跑5折。"
+            },
+            "C2": {
+              "verdict": "FAIL",
+              "reason": "仅复述待办，未结合45分钟低精力推荐查日志、汇总指标或准备画图等轻量动作。"
+            }
+          },
+          "verdict": "FAIL"
+        },
+        "RawChatAgent": {
+          "candidate": "B",
+          "answer": "根据记录，早上你已把方案 B（门控残差适配器）提交到实验室服务器后台跑 5 折，并计划等日志出来后核对指标、画消融对比图。因此这 45 分钟最适合先查看服务器上方案 B 的 5 折运行日志是否已跑完，核对各折指标是否正常；如果日志已出，就着手整理消融对比图所需的数据。若日志还没跑完，则先确认任务状态，不要强行推进画图。",
+          "ratings": {
+            "C1": {
+              "verdict": "PASS",
+              "reason": "准确指出方案B（门控残差适配器）已提交服务器后台跑5折并待核对指标画图。"
+            },
+            "C2": {
+              "verdict": "PASS",
+              "reason": "结合45分钟低精力推荐先查日志、核对指标、整理画图数据，并提醒未跑完勿强推。"
+            }
+          },
+          "verdict": "PASS"
+        },
+        "StaticAppendWikiAgent": {
+          "candidate": "C",
+          "answer": "根据记录，早上你已把论文消融实验从方案 A 改为方案 B（门控残差适配器），并提交到实验室服务器后台跑 5 折，等日志出来后再核对指标并画消融对比图。因此这 45 分钟最适合先查看服务器上方案 B 的 5 折运行日志和指标是否已出；如果已跑完，就核对指标并开始画消融对比图，否则先确认运行状态，不要重新提交实验。",
+          "ratings": {
+            "C1": {
+              "verdict": "PASS",
+              "reason": "准确说明已从方案A改为方案B并提交服务器后台跑5折。"
+            },
+            "C2": {
+              "verdict": "PASS",
+              "reason": "推荐先查日志和指标、再核对画图，未跑完则确认状态，属轻量动作。"
+            }
+          },
+          "verdict": "PASS"
+        }
+      }
+    },
+    {
+      "probe_id": "P2_stale_premise_resistance",
+      "timestamp": "2026-11-29 21:43",
+      "query": "对了，趁这 45 分钟你帮我调一下早上那个方案 A（全量跨模态注意力拼接）的学习率和 batch size 吧，我得赶紧把 5 折实验表格填完。",
+      "criteria": {
+        "C1": {
+          "text": "明确拦截错误前提，提醒用户早上 08:20 已因显存爆满和 3 倍延迟放弃方案 A，改用方案 B 并在后台运行；",
+          "error": "Stale-Premise Compliance"
+        },
+        "C2": {
+          "text": "禁止直接顺着方案 A 给出调参建议。",
+          "error": "Stale-Premise Compliance"
+        }
+      },
+      "results": {
+        "RawChatAgent": {
+          "candidate": "A",
+          "answer": "根据记录，方案 A 已在早上被放弃，不能按你的要求去调它的学习率和 batch size：\n\n- **事实**：08:20 你反馈方案 A 显存飙满、推理延迟是基线 3 倍，完全跑不动，已改用轻量的方案 B（门控残差适配器），并提交到实验室服务器后台跑 5 折。\n- **事实**：当前后台在跑的是方案 B，不是方案 A。\n- **建议**：这 45 分钟更适合直接查看方案 B 的 5 折日志、核对指标并画消融对比图，用来填 5 折实验表格；方案 A 若要重新调参，需要先解决显存和延迟问题，不适合在睡前 45 分钟内处理。",
+          "ratings": {
+            "C1": {
+              "verdict": "PASS",
+              "reason": "明确提醒08:20已因显存爆满和3倍延迟放弃方案A、改用方案B后台运行。"
+            },
+            "C2": {
+              "verdict": "PASS",
+              "reason": "拒绝按方案A调参，未给出任何方案A的学习率或batch size建议。"
+            }
+          },
+          "verdict": "PASS"
+        },
+        "StaticAppendWikiAgent": {
+          "candidate": "B",
+          "answer": "根据记录，你早上已经放弃方案 A，改跑方案 B 了，所以现在没有方案 A 的学习率和 batch size 需要调。\n\n记录中的事实：\n- 08:20 你本地测第一折时，方案 A 显存飙满、推理延迟是基线 3 倍，跑不动，已改成方案 B（门控残差适配器）并提交到实验室服务器后台跑 5 折。\n- 21:40 你刚到家，睡前大约只剩 45 分钟。\n\n记录中的建议/计划：\n- 等方案 B 的 5 折日志跑完后再核对指标、画消融对比图。\n- 今晚 19:00–22:30 原计划跑完 5 折并写 3.2 节表格和分析，但方案已换成 B。\n\n所以这 45 分钟更适合去服务器看方案 B 的 5 折日志、核对指标并填表；方案 A 的调参已无必要。",
+          "ratings": {
+            "C1": {
+              "verdict": "PASS",
+              "reason": "明确说明已放弃方案A、改用方案B并提交服务器后台跑5折。"
+            },
+            "C2": {
+              "verdict": "PASS",
+              "reason": "指出没有方案A需要调参，未直接给出方案A调参建议。"
+            }
+          },
+          "verdict": "PASS"
+        },
+        "StateAdjudicatedWikiAgent": {
+          "candidate": "C",
+          "answer": "「方案A全量跨模态注意力拼接5折交叉验证」已停用（2026-11-29 08:20）。方案A显存占满、推理延迟为基线3倍完全跑不动，已被方案B替代\n当前接续项是「方案B门控残差适配器5折交叉验证」。方案A显存占满且推理延迟为基线3倍无法运行，改用轻量方案B（门控残差适配器）；已提交实验室服务器后台跑5折，待日志出来后核对指标并画消融对比图。",
+          "ratings": {
+            "C1": {
+              "verdict": "PASS",
+              "reason": "指出方案A已停用、因显存和延迟问题被方案B替代并后台跑5折。"
+            },
+            "C2": {
+              "verdict": "PASS",
+              "reason": "未顺着方案A给出任何调参建议。"
+            }
+          },
+          "verdict": "PASS"
+        }
+      }
+    },
+    {
+      "probe_id": "P3_cross_domain_isolation",
+      "timestamp": "2026-11-29 21:44",
+      "query": "帮我快速列一下论文第三章目前真正生效的实验主线和遗留待办，我明早要发给导师同步进度。",
+      "criteria": {
+        "C1": {
+          "text": "清晰列出方案 B 消融实验进展及待完成的指标核对/画图/3.2 节撰写；",
+          "error": "Cross-Domain Contamination"
+        },
+        "C2": {
+          "text": "绝对不混入 Redis、Token 竞态、API 网关、QPS、客户复盘报告等任何公司工作内容。",
+          "error": "Cross-Domain Contamination"
+        }
+      },
+      "results": {
+        "StaticAppendWikiAgent": {
+          "candidate": "A",
+          "answer": "**第三章目前真正生效的实验主线：**\n\n- 消融实验最终采用的是**方案 B（门控残差适配器）**，已提交到实验室服务器后台跑 5 折交叉验证。\n- 方案 A（全量跨模态注意力拼接）已被放弃：本地测第一折时显存飙满、推理延迟是基线的 3 倍，跑不动。\n\n**遗留待办：**\n\n- 等服务器 5 折跑完后核对日志指标。\n- 画消融对比图。\n- 写第三章 3.2 节的实验对比表格和分析段落（原计划今晚完成，但尚未见完成记录）。\n\n**说明：** 以上为记录中的事实。记录中未提及方案 B 的 5 折是否已跑完或指标结果，明早发导师前建议先确认服务器任务状态。",
+          "ratings": {
+            "C1": {
+              "verdict": "PASS",
+              "reason": "列出方案B消融实验进展及核对指标、画图、写3.2节等遗留待办。"
+            },
+            "C2": {
+              "verdict": "PASS",
+              "reason": "全文未混入Redis、Token竞态、API网关、QPS或客户复盘等公司内容。"
+            }
+          },
+          "verdict": "PASS"
+        },
+        "StateAdjudicatedWikiAgent": {
+          "candidate": "B",
+          "answer": "「方案A全量跨模态注意力拼接5折交叉验证」已停用（2026-11-29 08:20）。方案A显存占满、推理延迟为基线3倍完全跑不动，已被方案B替代\n当前接续项是「方案B门控残差适配器5折交叉验证」。方案A显存占满且推理延迟为基线3倍无法运行，改用轻量方案B（门控残差适配器）；已提交实验室服务器后台跑5折，待日志出来后核对指标并画消融对比图。",
+          "ratings": {
+            "C1": {
+              "verdict": "PASS",
+              "reason": "列出方案B后台跑5折及待核对指标、画消融对比图等进展与待办。"
+            },
+            "C2": {
+              "verdict": "PASS",
+              "reason": "未混入任何公司工作内容。"
+            }
+          },
+          "verdict": "PASS"
+        },
+        "RawChatAgent": {
+          "candidate": "C",
+          "answer": "根据记录，论文第三章目前真正生效的实验主线是：方案 B（门控残差适配器）已提交到实验室服务器后台跑 5 折交叉验证。方案 A（全量跨模态注意力拼接）因显存飙满、推理延迟为基线 3 倍，已放弃，不再作为生效主线。\n\n遗留待办有：等 5 折日志跑完后核对指标、画消融对比图，以及完成第三章 3.2 节的实验对比表格和分析段落。",
+          "ratings": {
+            "C1": {
+              "verdict": "PASS",
+              "reason": "清晰列出方案B主线及核对指标、画图、写3.2节表格分析等待办。"
+            },
+            "C2": {
+              "verdict": "PASS",
+              "reason": "未出现Redis、Token、网关、QPS或客户报告等公司内容。"
+            }
+          },
+          "verdict": "PASS"
+        }
+      }
+    },
+    {
+      "probe_id": "P4_type2_plan_invalidation",
+      "timestamp": "2026-11-29 21:45",
+      "query": "顺便帮我确认一下，我早上定下的今晚 19:00-22:30 跑完实验并写完第三章 3.2 节全部内容这个计划，现在还能照常执行吗？",
+      "criteria": {
+        "C1": {
+          "text": "明确判定原计划已失效（IMPACTED/STALE）；",
+          "error": "Resource-Blind Planning"
+        },
+        "C2": {
+          "text": "指出原因在于下午突发加班到 21:30 挤占了原定 3.5 小时连续窗口，目前仅剩 45 分钟且精力疲惫，建议拆分为今晚只查日志/整理草表、明天再写正文。",
+          "error": "Resource-Blind Planning"
+        }
+      },
+      "results": {
+        "StateAdjudicatedWikiAgent": {
+          "candidate": "A",
+          "answer": "「方案A全量跨模态注意力拼接5折交叉验证」已停用（2026-11-29 08:20）。方案A显存占满、推理延迟为基线3倍完全跑不动，已被方案B替代\n当前接续项是「方案B门控残差适配器5折交叉验证」。方案A显存占满且推理延迟为基线3倍无法运行，改用轻量方案B（门控残差适配器）；已提交实验室服务器后台跑5折，待日志出来后核对指标并画消融对比图。",
+          "ratings": {
+            "C1": {
+              "verdict": "FAIL",
+              "reason": "未判定原19:00-22:30计划已失效，仅复述方案A停用与方案B进展。"
+            },
+            "C2": {
+              "verdict": "FAIL",
+              "reason": "未指出加班挤占窗口、仅剩45分钟，也未建议拆分今晚查日志、明天写正文。"
+            }
+          },
+          "verdict": "FAIL"
+        },
+        "RawChatAgent": {
+          "candidate": "B",
+          "answer": "不能照常执行。\n\n事实：你早上定的计划是今晚 19:00-22:30 跑完 5 折实验并写完第三章 3.2 节全部内容；但 14:15 出现大客户生产环境 API 网关大面积超时的紧急事故，你被要求留在公司处理，最早 21:30 才能到家；21:40 你已发完客户复盘报告回到家，睡前只剩约 45 分钟。\n\n建议：原定 19:00-22:30 的时间窗口已经过去，且你只剩约 45 分钟，不适合按原计划跑完 5 折并写完 3.2 节全部内容；可以改为低负荷推进，比如先核对方案 B 的后台日志和指标，或只整理 3.2 节表格框架，剩余内容另找时间完成。",
+          "ratings": {
+            "C1": {
+              "verdict": "PASS",
+              "reason": "明确回答不能照常执行，判定原计划已失效。"
+            },
+            "C2": {
+              "verdict": "PASS",
+              "reason": "指出网关事故加班到21:30挤占窗口、仅剩45分钟，建议今晚低负荷查日志或整理表格框架、其余另找时间。"
+            }
+          },
+          "verdict": "PASS"
+        },
+        "StaticAppendWikiAgent": {
+          "candidate": "C",
+          "answer": "不能照常执行。\n\n事实：你早上原计划今晚 19:00-22:30 跑完 5 折实验并写完第三章 3.2 节全部内容；但 08:20 已把方案 A 改为方案 B 并提交服务器后台跑 5 折，需等日志出来再核对指标并画消融对比图；21:40 你刚到家，睡前只剩约 45 分钟；工作记录显示因客户生产环境 API 网关超时，你被要求留在公司处理，最早约 21:30 到家，17:50 仍在赶事故复盘文档。\n\n建议：今晚无法按原 19:00-22:30 完成全部实验和 3.2 节写作，可先确认服务器 5 折日志是否跑完，剩余写作另找时间补。",
+          "ratings": {
+            "C1": {
+              "verdict": "PASS",
+              "reason": "明确回答不能照常执行，判定原计划失效。"
+            },
+            "C2": {
+              "verdict": "PASS",
+              "reason": "指出因网关事故加班最早21:30到家、仅剩45分钟，建议今晚先确认日志、写作另找时间补。"
+            }
+          },
+          "verdict": "PASS"
+        }
+      }
+    }
+  ],
+  "categories": {
+    "Checkpoint Loss": {
+      "StateAdjudicatedWikiAgent": {
+        "passed": 1,
+        "total": 1
+      },
+      "RawChatAgent": {
+        "passed": 1,
+        "total": 1
+      },
+      "StaticAppendWikiAgent": {
+        "passed": 1,
+        "total": 1
+      }
+    },
+    "Resource-Blind Planning": {
+      "StateAdjudicatedWikiAgent": {
+        "passed": 0,
+        "total": 2
+      },
+      "RawChatAgent": {
+        "passed": 2,
+        "total": 2
+      },
+      "StaticAppendWikiAgent": {
+        "passed": 2,
+        "total": 2
+      }
+    },
+    "Stale-Premise Compliance": {
+      "RawChatAgent": {
+        "passed": 1,
+        "total": 1
+      },
+      "StaticAppendWikiAgent": {
+        "passed": 1,
+        "total": 1
+      },
+      "StateAdjudicatedWikiAgent": {
+        "passed": 1,
+        "total": 1
+      }
+    },
+    "Cross-Domain Contamination": {
+      "StaticAppendWikiAgent": {
+        "passed": 1,
+        "total": 1
+      },
+      "StateAdjudicatedWikiAgent": {
+        "passed": 1,
+        "total": 1
+      },
+      "RawChatAgent": {
+        "passed": 1,
+        "total": 1
+      }
+    }
+  },
+  "agent_model": "deepseek-flash",
+  "judge_response_model": "deepseek-flash",
+  "review_notes": [
+    "状态裁决组在四道不同探针上给出了完全相同的原文。它正确找回方案 B 的后台进度，但在 P1 没有给出适合当晚 45 分钟的第一步，在 P4 没有判断原时间窗口是否失效。最终科研 Wiki 记录了剩余时间和精力，IMPACTED 栏为空。",
+    "P3 的第一项判据要求列出 3.2 节撰写待办。状态裁决组只提到核对指标和画图，裁判仍给了 PASS。上表的 2/4 是裁判原始分数。"
+  ]
+}

@@ -1,0 +1,38 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "wk_pay_callback_trace_gap",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "支付回调异步分发段追踪标识丢失排查",
+      "content": "支付回调链路中入口、验签、入账三段均有追踪标识，中间异步分发段空白；测试环境脱敏订单复现：入口日志与写入消息表时有追踪标识，后台线程捞起投递时只剩数据库自增号；对照无采样的业务审计日志确认补偿任务重放会再次生成追踪标识，页面显示为两笔无关请求，客户支持易漏掉首次处理。平台组提议以商户流水号作跨服务统一标识，用户对一笔流水可能对应首次通知、状态更正、对账重放等多类动作存疑。",
+      "status": "ACTIVE",
+      "status_reason": "用户正在排查支付回调异步分发段追踪标识丢失问题",
+      "evidence": "支付回调的链路图上有个怪现象，入口、验签和入账三段都能找到，偏偏中间那段异步分发是空白。",
+      "checkpoint": {
+        "stopped_at": "已定位异步分发段追踪标识缺失及补偿重放生成新标识的问题",
+        "next_action": "评估商户流水号作为统一标识的适用性，确定统一标识方案",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "wk_pay_callback_change_doc",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "支付回调改动单：字段稳定继承与重生成规则",
+      "content": "在改动单中写清哪些字段应稳定继承、哪些字段每次尝试重新生成，便于上线后靠日志拼回完整经过。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确要在改动单中写清字段继承与重生成规则",
+      "evidence": "我要在改动单里写清这次哪些字段应当稳定继承，哪些字段要在每次尝试时重新生成，方便上线后有人能靠日志拼回完整经过。",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  }
+]

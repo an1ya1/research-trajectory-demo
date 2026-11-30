@@ -1,0 +1,40 @@
+{
+  "domain": "shared_resource",
+  "last_updated": "2026-12-02 15:02",
+  "single_slots": {
+    "current_active_domain": {
+      "value": "work",
+      "updated_at": "2026-12-02 09:05"
+    }
+  },
+  "multi_slots": {
+    "occupied_blocks": [
+      {
+        "id": "res_recall_ab_eod",
+        "status": "ACTIVE",
+        "description": "今日 15:02 起至下班前处理推荐项目 A/B 分桶核对流程与排除一种可能性",
+        "source_domain": "work",
+        "source_item_id": "sc_recall_ab_today_eod",
+        "updated_at": "2026-12-02 15:02"
+      }
+    ],
+    "compute_or_env_constraints": [
+      {
+        "id": "res_home_gpu",
+        "status": "ACTIVE",
+        "description": "周五晚 19:00-22:30 在家远程连接实验室 GPU 执行实验收尾",
+        "source_domain": "research",
+        "source_item_id": "sc_fri_evening",
+        "updated_at": "2026-11-30 08:00"
+      },
+      {
+        "id": "res_recall_sample_confidential",
+        "status": "ACTIVE",
+        "description": "召回排查数据为测试商户主动提供的样本，候选内容不得贴到公共频道",
+        "source_domain": "work",
+        "source_item_id": "wk_recall_cache_partition",
+        "updated_at": "2026-12-02 10:38"
+      }
+    ]
+  }
+}

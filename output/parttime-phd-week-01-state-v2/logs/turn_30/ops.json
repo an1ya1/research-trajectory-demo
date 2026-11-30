@@ -1,0 +1,66 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_suzhou_travel_logistics",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "苏州驻场差旅与客户现场进门准备",
+      "content": "订票和差旅审批已完成；客户现场进门需核对姓名和证件，已请行政单独与前台对接，群内只保留访客申请编号。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确订票与差旅审批已完成并安排进门证件核对与访客编号",
+      "evidence": "订票和差旅审批已经弄好，客户现场进门需要核对姓名和证件，我请行政单独和前台对接，群里只留了访客申请的编号。",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_suzhou_pretest_env",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "苏州压测预发机器与隔离网络准备",
+      "content": "压测所需两台预发机器刚腾出，场地同事说明早会准备好隔离网络。",
+      "status": "ACTIVE",
+      "status_reason": "用户说明两台预发机器已腾出、明早场地同事准备隔离网络",
+      "evidence": "这次压测要用的两台预发机器到现在才腾出来，场地同事说明早会准备好隔离网络。",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_suzhou_manual_confirm",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "操作手册客户当场确认点（纸质版交测试负责人）",
+      "content": "已圈出操作手册中需客户当场确认的几处，交测试负责人带纸质版到现场。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确圈出需客户当场确认处并交测试负责人带纸质版",
+      "evidence": "我把操作手册里需要客户当场确认的几处圈出来，交给测试负责人带纸质版。",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_suzhou_alert_group_handover",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "客户讨论群与值班群告警确认归属交接",
+      "content": "走之前需处理交接问题：客户临时拉的讨论群与公司值班群不是同一拨人，需明确告警确认应出自哪个群，避免双方都以为对方已通知。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确走之前要处理讨论群与值班群告警确认归属的交接问题",
+      "evidence": "走之前还要处理一个交接问题，客户临时拉的讨论群跟我们的值班群不是一拨人，告警确认应该出自哪个群？我不想双方都以为对方已经通知了。",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  }
+]

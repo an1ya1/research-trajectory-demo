@@ -1,0 +1,1 @@
+本轮用户已在赴苏州高铁上，报告值班台账交接状态（两条告警：一条已回话、一条等机房核对时间）、隧道断网改走值班电话、测试方询问提前锁定验收结论仅能先确认压测环境与证据格式。这些均为工作域事实，写入工作 task 条目；不涉及科研实验方法变更，科研 experiment_plan 保持 ACTIVE。科研既有 sched_ch3_fri 与 wm_ch3_draft 已因苏州驻场（blk_suzhou_train、blk_suzhou_onsite_sat）标为 IMPACTED，本轮无新增时间占用变化，不重复触发。共享资源刷新 remaining_time_window 反映当前已在车上、隧道断网、到酒店仅能远程看告警、次日8:30到场。schedule_review_ids 为空，返回空数组。

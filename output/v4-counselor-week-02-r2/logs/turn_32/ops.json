@@ -1,0 +1,22 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_task_82",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "年级公共邮箱签收回执转交接班同事",
+      "content": "年级公共邮箱的材料签收回执已转给接班同事，后续不再向班长抄送第二份。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确已完成转交并确定后续不再抄送班长",
+      "evidence": "年级公共邮箱的材料签收回执已转给接班同事，不用再给班长抄送第二份。",
+      "checkpoint": {
+        "stopped_at": "签收回执已转发给接班同事",
+        "next_action": "后续不再向班长抄送第二份",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null
+    }
+  }
+]

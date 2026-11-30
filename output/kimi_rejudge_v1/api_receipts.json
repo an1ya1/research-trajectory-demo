@@ -1,0 +1,184 @@
+{
+  "preflight": [
+    {
+      "endpoint": "https://api.moonshot.cn/v1/models",
+      "http_status": 200,
+      "model_list_contains_target": true,
+      "at_utc": "2026-11-30T05:09:57.333726+00:00"
+    }
+  ],
+  "attempts": [
+    {
+      "batch": "week_01",
+      "attempt": 1,
+      "requested_model": "kimi-k3.1-pro",
+      "model": "kimi-k3.1-pro",
+      "http_status": 200,
+      "usage": {
+        "prompt_tokens": 18640,
+        "completion_tokens": 7107,
+        "total_tokens": 25747,
+        "completion_tokens_details": {
+          "reasoning_tokens": 6363
+        },
+        "prompt_tokens_details": {
+          "cache_write_tokens": 18432
+        }
+      },
+      "submitted": true,
+      "state": "validated",
+      "request_sha256": "3a6e72dc5afecaf6dcdb16a3a297d645048616bdc186c1112e2a431094702817",
+      "at_utc": "2026-11-30T05:26:01.670829+00:00",
+      "request_id": null,
+      "response_id": "chatcmpl-6b0d08eb27375d5f90e1e9d4",
+      "ended_at_utc": "2026-11-30T05:29:35.623010+00:00",
+      "finish_reason": "stop",
+      "candidates": 15
+    },
+    {
+      "batch": "week_02",
+      "attempt": 1,
+      "requested_model": "kimi-k3.1-pro",
+      "model": "kimi-k3.1-pro",
+      "http_status": 200,
+      "usage": {
+        "prompt_tokens": 16615,
+        "completion_tokens": 9185,
+        "total_tokens": 25800,
+        "cached_tokens": 256,
+        "completion_tokens_details": {
+          "reasoning_tokens": 8231
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 256,
+          "cache_write_tokens": 16128
+        }
+      },
+      "submitted": true,
+      "state": "invalid_output",
+      "request_sha256": "14f3b5aadc122bfd2ffb8c7c7a77d30bd5587d4381dfc10bd53923ed4a508246",
+      "at_utc": "2026-11-30T05:29:35.639026+00:00",
+      "request_id": null,
+      "response_id": "chatcmpl-6b0d09c1b157e39a93a41c9b",
+      "ended_at_utc": "2026-11-30T05:32:42.347901+00:00",
+      "finish_reason": "stop",
+      "error": "裁判返回 需要完整键集合 scores。"
+    },
+    {
+      "batch": "week_02",
+      "attempt": 2,
+      "requested_model": "kimi-k3.1-pro",
+      "model": "kimi-k3.1-pro",
+      "http_status": 200,
+      "usage": {
+        "prompt_tokens": 16615,
+        "completion_tokens": 6474,
+        "total_tokens": 23089,
+        "cached_tokens": 16384,
+        "completion_tokens_details": {
+          "reasoning_tokens": 5536
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 16384,
+          "cache_write_tokens": 0
+        }
+      },
+      "submitted": true,
+      "state": "invalid_output",
+      "request_sha256": "14f3b5aadc122bfd2ffb8c7c7a77d30bd5587d4381dfc10bd53923ed4a508246",
+      "at_utc": "2026-11-30T05:32:42.353434+00:00",
+      "request_id": null,
+      "response_id": "chatcmpl-6b0d0a7b51f84591eaf66eaa",
+      "ended_at_utc": "2026-11-30T05:34:40.466125+00:00",
+      "finish_reason": "stop",
+      "error": "裁判返回 需要完整键集合 scores。"
+    },
+    {
+      "batch": "week_02",
+      "attempt": 3,
+      "requested_model": "kimi-k3.1-pro",
+      "model": "kimi-k3.1-pro",
+      "http_status": 200,
+      "usage": {
+        "prompt_tokens": 16615,
+        "completion_tokens": 6098,
+        "total_tokens": 22713,
+        "cached_tokens": 16384,
+        "completion_tokens_details": {
+          "reasoning_tokens": 5457
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 16384,
+          "cache_write_tokens": 0
+        }
+      },
+      "submitted": true,
+      "state": "validated",
+      "request_sha256": "14f3b5aadc122bfd2ffb8c7c7a77d30bd5587d4381dfc10bd53923ed4a508246",
+      "at_utc": "2026-11-30T05:34:40.473131+00:00",
+      "request_id": null,
+      "response_id": "chatcmpl-6b0d0af19ca08097c61ca62f",
+      "ended_at_utc": "2026-11-30T05:36:40.656186+00:00",
+      "finish_reason": "stop",
+      "candidates": 15
+    },
+    {
+      "batch": "week_03",
+      "attempt": 1,
+      "requested_model": "kimi-k3.1-pro",
+      "model": "kimi-k3.1-pro",
+      "http_status": 200,
+      "usage": {
+        "prompt_tokens": 17666,
+        "completion_tokens": 8047,
+        "total_tokens": 25713,
+        "cached_tokens": 256,
+        "completion_tokens_details": {
+          "reasoning_tokens": 7359
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 256,
+          "cache_write_tokens": 17408
+        }
+      },
+      "submitted": true,
+      "state": "validated",
+      "request_sha256": "8a9be9cec3cb06a11e9486f303d681633046d674e8583b0381949fa461a451f2",
+      "at_utc": "2026-11-30T05:36:40.669192+00:00",
+      "request_id": null,
+      "response_id": "chatcmpl-01a22af49b73755185b473d3",
+      "ended_at_utc": "2026-11-30T05:40:44.837318+00:00",
+      "finish_reason": "stop",
+      "candidates": 15
+    },
+    {
+      "batch": "paired",
+      "attempt": 1,
+      "requested_model": "kimi-k3.1-pro",
+      "model": "kimi-k3.1-pro",
+      "http_status": 200,
+      "usage": {
+        "prompt_tokens": 34413,
+        "completion_tokens": 9396,
+        "total_tokens": 43809,
+        "cached_tokens": 256,
+        "completion_tokens_details": {
+          "reasoning_tokens": 8154
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 256,
+          "cache_write_tokens": 34048
+        }
+      },
+      "submitted": true,
+      "state": "validated",
+      "request_sha256": "4f28d7cb6dcf8c2d70028e0917d712f0595b708f9a9bd0049b60515716b8d915",
+      "at_utc": "2026-11-30T05:40:44.850854+00:00",
+      "request_id": null,
+      "response_id": "chatcmpl-6b0d0c5f3b6dacb4595f284a",
+      "ended_at_utc": "2026-11-30T05:43:45.694739+00:00",
+      "finish_reason": "stop",
+      "candidates": 24
+    }
+  ]
+}

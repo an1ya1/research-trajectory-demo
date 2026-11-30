@@ -1,0 +1,1 @@
+本轮为工作域新增两项任务与一项时间承诺：中午前上报各班参与情况（10:05–12:00），以及周末志愿岗证明需老师核对更正。新增 work_task_08、work_task_09、work_schedule_commitment_01，并在共享资源 occupied_blocks 记录该时段。科研侧周四晚19:30–23:00 的执行窗口与今日中午占用不重叠，无冲突；schedule_review_ids 为空，故 schedule_review 为空数组。

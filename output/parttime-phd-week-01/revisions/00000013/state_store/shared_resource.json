@@ -1,0 +1,60 @@
+{
+  "domain": "shared_resource",
+  "last_updated": "2026-12-02 09:05",
+  "single_slots": {
+    "current_active_domain": {
+      "value": "work",
+      "updated_at": "2026-12-02 09:05"
+    },
+    "remaining_time_window": {
+      "value": "周五晚 19:00-22:30",
+      "updated_at": "2026-11-30 08:00"
+    }
+  },
+  "multi_slots": {
+    "occupied_blocks": [
+      {
+        "id": "work_handover_next_day",
+        "status": "ACTIVE",
+        "description": "下一位值班同学明日接手排查交接",
+        "source_domain": "work",
+        "source_item_id": "work_deliv_sms_handover",
+        "updated_at": "2026-11-30 16:42"
+      },
+      {
+        "id": "work_eta_conclusion_morning",
+        "status": "ACTIVE",
+        "description": "2026-12-01 09:12-12:00 值班排查并输出配送预估超时结论，占用上午时段",
+        "source_domain": "work",
+        "source_item_id": "work_sched_eta_conclusion_1201",
+        "updated_at": "2026-12-01 09:12"
+      },
+      {
+        "id": "work_review_notes_merge",
+        "status": "ACTIVE",
+        "description": "补齐评审纪要后合代码的工作承诺，占用当前工作时段",
+        "source_domain": "work",
+        "source_item_id": "work_sched_review_notes_merge",
+        "updated_at": "2026-12-01 15:34"
+      }
+    ],
+    "compute_or_env_constraints": [
+      {
+        "id": "res_gpu_remote",
+        "status": "ACTIVE",
+        "description": "在家远程连接实验室 GPU 执行 5 折交叉验证收尾",
+        "source_domain": "research",
+        "source_item_id": "res_exp_plan_a",
+        "updated_at": "2026-11-30 08:00"
+      },
+      {
+        "id": "res_gpu_card2_5fold",
+        "status": "ACTIVE",
+        "description": "实验室 2 号卡后台运行 5 折交叉验证，单卡显存约 11G",
+        "source_domain": "research",
+        "source_item_id": "res_exp_plan_b",
+        "updated_at": "2026-12-01 22:10"
+      }
+    ]
+  }
+}

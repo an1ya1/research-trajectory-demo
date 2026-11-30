@@ -1,0 +1,51 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "wk_handover_ledger_1204",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "值班台账交接：两条待跟进告警",
+      "content": "站台上最后核了一遍值班台账：白班留下两条待跟进告警，一条已有负责人回话，另一条仍在等机房核对时间，交接记录需标明该条仍开放，避免同事只看群里最后一条回复误以为已闭环。",
+      "status": "ACTIVE",
+      "status_reason": "用户要求在赴苏州途中记录值班台账交接位置",
+      "evidence": "我在站台上最后核了一遍值班台账，白班留下两条待跟进的告警，一条已经有负责人回话，另一条还在等机房核对时间",
+      "checkpoint": {
+        "stopped_at": "值班台账已核完，两条告警交接状态已记录",
+        "next_action": "等机房核对时间，跟进未闭环告警",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "wk_acceptance_conclusion_scope",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "明日验收结论口径：先确认压测环境与证据格式",
+      "content": "测试方询问能否提前锁定明天验收结论，回复只能先确认压测环境和证据收集格式，验收结论待现场数据后再签。",
+      "status": "ACTIVE",
+      "status_reason": "用户已回复测试方验收结论不能提前锁定",
+      "evidence": "测试那边问能不能提前锁定明天的验收结论，我回了只能先确认压测环境和收集证据的格式",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "UPDATE_SHARED",
+    "multi_add": [
+      {
+        "slot": "compute_or_env_constraints",
+        "id": "res_train_tunnel_offline",
+        "description": "列车过隧道会断网，期间无法通过群消息及时响应，急事需走值班电话升级",
+        "source_domain": "work",
+        "source_item_id": "wk_handover_ledger_1204",
+        "status": "ACTIVE"
+      }
+    ]
+  }
+]

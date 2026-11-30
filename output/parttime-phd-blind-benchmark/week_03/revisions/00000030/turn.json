@@ -1,0 +1,84 @@
+{
+  "revision": 30,
+  "turn_id": "31",
+  "timestamp": "2026-12-17 23:10",
+  "user_msg": "急诊室刚喘口气在值班台坐五分钟，内网连不上课题组机器，眼皮直打架，顺手看看论文这边",
+  "assistant_msg": "好，趁这点空隙看一眼就行，手头有事随时合上。",
+  "extraction": {
+    "detected_domain": "work",
+    "domain_switch": {
+      "occurred": false,
+      "from_domain": null,
+      "to_domain": null
+    },
+    "state_candidates": [
+      {
+        "target_domain": "shared_resource",
+        "slot": "current_active_domain",
+        "summary": "用户仍在值班工作场景中，仅在值班台短暂休息五分钟，顺手查看论文，未发生实际任务切换",
+        "evidence": "急诊室刚喘口气在值班台坐五分钟，内网连不上课题组机器，眼皮直打架，顺手看看论文这边",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "shared_resource",
+        "slot": "compute_or_env_constraints",
+        "summary": "值班地点内网无法连接课题组机器，当前无法访问科研计算环境",
+        "evidence": "内网连不上课题组机器",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "shared_resource",
+        "slot": "energy_level",
+        "summary": "用户自述眼皮直打架，精力处于低水平",
+        "evidence": "眼皮直打架",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "shared_resource",
+        "slot": "remaining_time_window",
+        "summary": "值班间隙仅有约五分钟可支配时间，用于短暂查看论文",
+        "evidence": "在值班台坐五分钟",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "本轮用户仍在急诊值班场景，仅在值班台短暂休息五分钟，未发生领域切换，current_active_domain 保持 work。新增可观测事实：内网无法连接课题组机器、精力低、仅约五分钟碎片时间。这些是环境与精力观察，不构成新的工作占用事件，也不改变既有 schedule_commitment 的失效判定（sc_thu_sensitivity 与 wm_submit_revision 已因替班占用标 IMPACTED，过期承诺需用户重排，不自动恢复）。因此不新增、不恢复科研条目，仅更新共享资源：remaining_time_window 刷新为当前值班台五分钟碎片、内网不通、精力低、下一个占用起点为周五08:30示教室补病历；新增 compute_or_env_constraints 记录内网不可达；energy_level 记录低精力。schedule_review_ids 为空，schedule_review 返回空数组。",
+    "ops": [
+      {
+        "op": "UPDATE_SHARED",
+        "single_updates": {
+          "remaining_time_window": "当前2026-12-17 23:10，在急诊值班台仅有约五分钟碎片时间，内网连不上课题组机器，精力低（眼皮直打架），无法开展科研计算或写作；下一个占用起点为周五08:30示教室补质控病历至11:30，周五11:30后才有连续可用时段，科研写作窗口仍需重排。",
+          "energy_level": "低：自述眼皮直打架，值班间隙精力不足"
+        },
+        "multi_add": [
+          {
+            "slot": "compute_or_env_constraints",
+            "id": "cmp_intranet_unreachable",
+            "description": "值班地点内网无法连接课题组机器，当前无法访问科研计算环境（Bootstrap 验证仍挂在工作站后台运行，不受影响）",
+            "source_domain": "research",
+            "source_item_id": "exp_psm_cox_main",
+            "status": "ACTIVE"
+          }
+        ]
+      }
+    ],
+    "schedule_review": []
+  }
+}

@@ -1,0 +1,98 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_task_16",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "毕业去向摸底问卷口径处理",
+      "content": "就业办临时要求做毕业去向摸底，问卷分签约、拟升学、求职中等选项；需处理双路径学生被同时计入两个汇总口径导致百分比超过一百、班长默认把未回复者归入求职中等问题。",
+      "status": "ACTIVE",
+      "status_reason": "用户提出就业办临时摸底及问卷口径问题",
+      "evidence": "就业办今天临时要毕业去向摸底，系统分成签约、拟升学、求职中几个选项",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_task_17",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "双路径学生汇总口径去重",
+      "content": "学院有一批准备作品集的学生问卷前后回答不一致（前半段想找工作、后面写有意读研），同事把这类人同时放进两个汇总口径，图表百分比超过一百；需明确双路径学生的汇总口径。",
+      "status": "ACTIVE",
+      "status_reason": "用户指出双路径学生重复计入问题",
+      "evidence": "有同事把这类人同时放进两个汇总口径，图表百分比加起来超过一百了",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_task_18",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "纠正未回复者默认归入求职中",
+      "content": "有的班长为赶进度默认把未回复的人放进求职中，未回复列无人；需纠正该默认归类做法。",
+      "status": "ACTIVE",
+      "status_reason": "用户指出班长默认归类导致未回复列失真",
+      "evidence": "有的班长为了赶进度默认把没回的人放进求职中，未回复列反倒一个人都没有",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_deliverable_02",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "毕业去向摸底一页说明",
+      "content": "用一页说明把问卷口径与回答交到就业办手上。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确要产出该交付物",
+      "evidence": "我想用一页说明把这些回答交到就业办手上",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_task_19",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "班长追问口径避免像追签约证明",
+      "content": "让班长下次追问时不会像是在追最后的签约证明；就业联络员担心只报一个人数会让老师把未确定去向的同学当作没参加求职。",
+      "status": "ACTIVE",
+      "status_reason": "用户提出追问口径与联络员顾虑",
+      "evidence": "同时让班长下次追问时不会像是在追最后的签约证明",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_task_20",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "一周后核对方式交给班长",
+      "content": "不因选项单选替大家锁死后续选择，把一周后再核对的方式交给班长；兼顾已收到意向邀请但未签正式文件、升学同时投简历等情况。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确希望提供一周后核对方式",
+      "evidence": "班里不该因为选项只能单选就替大家锁死后续选择，我想把一周后再核对的方式也交给他们",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  }
+]

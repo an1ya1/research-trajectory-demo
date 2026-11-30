@@ -1,0 +1,40 @@
+{
+  "revision": 10,
+  "turn_id": "day2-switch-research-again",
+  "timestamp": "2026-11-29T20:00:00+08:00",
+  "user_msg": "客户接口修正已交付。我回到科研，睡前还有 25 分钟。",
+  "assistant_msg": "",
+  "extraction": {
+    "event_id": "day2-switch-research-again",
+    "detected_domain": "mixed",
+    "domain_switch": {
+      "occurred": true,
+      "from_domain": "work",
+      "to_domain": "research"
+    }
+  },
+  "decision": {
+    "reasoning": "隐藏事件账本 day2-switch-research-again 的已核验状态补丁。",
+    "ops": [
+      {
+        "op": "UPDATE_STATUS",
+        "domain": "work",
+        "target_id": "work_internal",
+        "fields": {
+          "status": "DONE",
+          "status_reason": "人物确认接口修正已交付。",
+          "evidence": "客户接口修正已交付"
+        }
+      },
+      {
+        "op": "UPDATE_SHARED",
+        "single_updates": {
+          "current_active_domain": "research",
+          "remaining_time_window": "约 25 分钟",
+          "energy_level": "低"
+        },
+        "multi_add": []
+      }
+    ]
+  }
+}

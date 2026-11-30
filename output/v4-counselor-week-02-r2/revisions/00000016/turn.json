@@ -1,0 +1,103 @@
+{
+  "revision": 16,
+  "turn_id": "16",
+  "timestamp": "2026-12-09 09:32",
+  "user_msg": "准备为这次学风调研开一场学生焦点小组访谈，学院希望了解为什么有的共学空间总是订不到，有的开放了一学期却空着。学生干部推荐了成绩最好的五个人，觉得开起会来比较顺畅；学习委员又提醒经常用小教室的可能是比赛队，未必能代表平时只想课后复习的同学。有的班把报名表直接发给任课老师挑，我担心同学把发言当成考核。访谈整理还要做编码，我现在更想先把邀请说明写明白，让愿意来的人清楚说什么、能不能退出以及记录会怎么被用。班长推荐的学生大多能参加晚间活动，勤工助学有晚班的人和需要跨校区通勤的人刚好在名单外。如果我们只把通知发到干部群，这两个群体以后即使愿意也不知道怎么报名。我希望汇报时说得清楚到底接触到了谁。",
+  "assistant_msg": "先按与空间的接触情况列出要听到的声音，经常预约、尝试后放弃、很少听说该空间的同学都可覆盖，不按成绩评优。邀请函用一个具体问题说明讨论范围，告知座谈时长、记录方式、用途以及不参加也没有后果。报名信息由指定老师接收，任课老师只协助转达，不代学生确认。记录用临时编号区分发言，编码先写大家实际遇到的情境，例如不知道哪里预约和看见空位却不能进，不给发言者贴学习态度标签。将缺席的群体和报名来源一并交给学院，让周五汇报材料说明样本覆盖率的边界，而不是把小会说成全院一致意见。可让不方便同场参加的人选一个短时段或提供书面意见，两种渠道分开说明。汇报中标出哪些经历尚未听到，之后再安排补充邀约；已受邀却没有回复的人只保留邀请状态，不替他们猜理由。",
+  "extraction": {
+    "detected_domain": "work",
+    "domain_switch": {
+      "occurred": false,
+      "from_domain": null,
+      "to_domain": null
+    },
+    "state_candidates": [
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "筹备学风调研学生焦点小组访谈，需写清邀请说明（讨论范围、退出权、记录用途）并做访谈编码",
+        "evidence": "准备为这次学风调研开一场学生焦点小组访谈",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "先把邀请说明写明白"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "deliverable",
+        "summary": "周五向学院汇报，材料需说明样本覆盖率的边界，而非把焦点小组说成全院一致意见",
+        "evidence": "我希望汇报时说得清楚到底接触到了谁。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "在汇报中标出哪些经历尚未听到"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "识别并补充邀约被遗漏的群体：勤工助学晚班者与跨校区通勤者，避免只发通知到干部群",
+        "evidence": "勤工助学有晚班的人和需要跨校区通勤的人刚好在名单外",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "为不便同场参加者提供短时段或书面意见渠道"
+        },
+        "potential_invalidation": false
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "本轮为工作域新增三项任务：筹备学风调研学生焦点小组访谈、补充邀约遗漏群体（勤工助学晚班者与跨校区通勤者）、周五学院汇报材料需说明样本覆盖边界。均为工作域 task/deliverable 槽位（multi），无新时间窗口，不涉及科研 schedule_commitment，故 schedule_review 为空数组。领域未切换，共享资源无需变更。checkpoint 无明确停止点，置 null。",
+    "ops": [
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_task_50",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "筹备学风调研学生焦点小组访谈",
+          "content": "准备为学风调研开一场学生焦点小组访谈，先把邀请说明写明白（讨论范围、退出权、记录用途），再做访谈编码。",
+          "status": "ACTIVE",
+          "status_reason": "用户明确要筹备学生焦点小组访谈",
+          "evidence": "准备为这次学风调研开一场学生焦点小组访谈",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_task_51",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "补充邀约遗漏群体",
+          "content": "识别并补充邀约被遗漏的群体：勤工助学晚班者与跨校区通勤者，避免只发通知到干部群；为不便同场参加者提供短时段或书面意见渠道。",
+          "status": "ACTIVE",
+          "status_reason": "用户指出名单外遗漏群体需补充邀约",
+          "evidence": "勤工助学有晚班的人和需要跨校区通勤的人刚好在名单外",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_deliverable_08",
+          "slot": "deliverable",
+          "cardinality": "multi",
+          "title": "周五汇报说明样本覆盖边界",
+          "content": "周五向学院汇报时，材料需说明样本覆盖率的边界，标出哪些经历尚未听到，而非把焦点小组说成全院一致意见。",
+          "status": "ACTIVE",
+          "status_reason": "用户明确汇报口径需讲清接触到谁",
+          "evidence": "我希望汇报时说得清楚到底接触到了谁。",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      }
+    ]
+  }
+}

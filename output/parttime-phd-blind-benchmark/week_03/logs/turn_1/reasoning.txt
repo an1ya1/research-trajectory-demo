@@ -1,0 +1,1 @@
+用户明确启动具名课题（SCI 论文大修），建立 active_project 并挂接实验方案、写作里程碑、执行窗口与稿件要求。本轮无工作占用，周四晚窗口与周五中午截止均无冲突，保持 ACTIVE。schedule_review 按输入 schedule_review_ids（空清单）返回空数组。

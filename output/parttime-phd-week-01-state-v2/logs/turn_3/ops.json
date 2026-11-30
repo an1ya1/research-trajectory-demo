@@ -1,0 +1,71 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_freight_review_findings",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "运费试算需求评审结论梳理",
+      "content": "需求评审已完成：买家免邮（下单不收运费）与商家按合同结算履约费用为两层含义，现有接口仅一个运费金额字段，客服后台同时当作买家实付与商家成本，平台补贴时出现一头显示零、一头要求开票的矛盾。已从历史订单梳理出商家自行包邮、平台补贴部分、超配送范围人工改价三种情形；部分老单未存补贴来源，靠今日活动表反推会算入已下线活动。下一步：整理本期必须回答的问题、可延后的数据修复、前端历史缺项展示结论。",
+      "status": "ACTIVE",
+      "status_reason": "用户刚完成运费试算需求评审并梳理出字段语义矛盾与历史缺项",
+      "evidence": "刚参加完运费试算的需求评审，产品和财务说的免运费其实有两层意思",
+      "checkpoint": {
+        "stopped_at": "需求评审已完成，三种历史情形与老单补贴来源缺项已确认",
+        "next_action": "整理本期必须回答的问题、可延后的数据修复及前端历史缺项展示结论",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_settlement_api_migration",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "结算接口迁移与字段冻结日期确认",
+      "content": "评审中有人建议顺带迁移结算接口，尚未与结算团队约定字段冻结日期，属待确认依赖。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确尚未与结算团队约好字段冻结日期",
+      "evidence": "评审当时有人建议顺手把结算接口也迁走，我还没有同结算团队约好字段冻结的日期",
+      "checkpoint": {
+        "stopped_at": "尚未与结算团队约定字段冻结日期",
+        "next_action": "与结算团队确认字段冻结日期及兼容期",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_freight_conclusion_doc",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "运费试算三部分结论文档",
+      "content": "输出本期必须回答的问题、可延后的数据修复、前端遇到历史缺项时如何展示三部分结论，并说明容易被误读之处。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确准备撰写三部分结论",
+      "evidence": "准备先把本期必须回答的问题、可以延后的数据修复、以及前端遇到历史缺项时如何展示写成结论",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "UPDATE_SHARED",
+    "multi_add": [
+      {
+        "slot": "compute_or_env_constraints",
+        "id": "env_settlement_field_freeze_pending",
+        "description": "结算接口迁移的字段冻结日期尚未与结算团队约定，兼容期未定，属待确认依赖",
+        "source_domain": "work",
+        "source_item_id": "work_settlement_api_migration",
+        "status": "ACTIVE"
+      }
+    ]
+  }
+]

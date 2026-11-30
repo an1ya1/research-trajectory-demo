@@ -1,0 +1,50 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_task_10",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "团支部周末校外参访审批材料整理",
+      "content": "团支部周末校外参访拟与兄弟学院拼车；审批附件为上学期同一车队报价，写两辆车而本次预计一辆，集合点由东门改为新校区。需在审批栏分开写清车辆数量与报价有效期、集合点变更、停车条件、两院带队分工、收款与退费口径，并把日期、集合点、预计人数、带队教师、用车需求落在同一页。",
+      "status": "ACTIVE",
+      "status_reason": "用户提出周末校外参访审批需整理本次版本",
+      "evidence": "团支部报上来一个周末校外参访，说要跟兄弟学院拼车。审批附件是上学期同一家车队的报价，里面写了两辆车，本次预计只有一辆；集合地又从东门换到了新校区。",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_task_11",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "拼车联络走办公室对接",
+      "content": "对方只同意走办公室对接，未同意公开个人联系方式，不能直接沿用上次联系人发班群；下一步通过办公室对接渠道联络供车方。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确对方联络方式限制",
+      "evidence": "本次对方只同意走办公室对接，未同意公开个人联系方式。",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_task_12",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "上下车人数分列签到",
+      "content": "另一学院希望在回程提前下车，出发与回程人数未必相同，签到表不能只打一列钩；需把需确认的回程点和下车人数提前交车队评估，上下车分别点名。",
+      "status": "ACTIVE",
+      "status_reason": "用户提出回程下车与人数不一致问题",
+      "evidence": "另一个学院还想在回程提前下车，出发时的人数和回程时的人数未必相同，签到表不能只打一列钩。",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  }
+]

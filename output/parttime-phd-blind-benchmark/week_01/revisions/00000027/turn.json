@@ -1,0 +1,203 @@
+{
+  "revision": 27,
+  "turn_id": "28",
+  "timestamp": "2026-12-04 14:20",
+  "user_msg": "轮值交接会上出现个小分歧，大家都说自己的服务绿了，但接班的人不知道哪些绿灯只是告警暂时消停。订单索引最近做过一次在线重建，业务查询已经切到新索引，旧索引还留着，重建后补写的那批变更也有独立的核对清单。支付通知的告警则是因为供应商缩小了维护范围，重试流量自然降下来了，代码和配置都没有动。值班记录里两件事目前都只写了恢复正常。接班同学想让我把核对点全塞进一张表，我担心表格太长，真正出问题时还找不到先看哪一项。我准备给这两件事各保留一个最短的复核路径，包括能看到现象的入口、什么算已经恢复、要是同类告警再起应该找谁。你帮我用这两个例子把交接写得具体一些，不要把还没发生的复测写成已经通过。",
+  "assistant_msg": "订单索引在交接首页可以写成查询流量已切换，补写核对待完成。点进对应记录后先看新索引上的查询量，再按清单抽取切换前后发生变化的业务行，对比主库与索引中的版本。只有补写范围核对完且查询错误保持在约定范围内，负责人才能评估旧索引的退出时间。支付通知可以写成告警恢复，期间未发布变更，把供应商维护单号、重试队列深度和最早未完成通知的时刻放在同一条记录里。若流量再次升高，先请值班人核实维护窗口和受影响的渠道，然后把记录转给支付接口负责人。每条交接都保留最后一次实际观察的时间和观察人，待做的复测另列负责人。接班人照这两条路径走一遍，比对着满页绿灯逐项猜测更容易发现遗漏。为了验证这份交接能被第二个人用起来，请接班同学当场演示如何找到最近一笔补写记录和一条尚未确认的支付通知。演示结束后把找错的入口改成直接链接，保留必要的访问权限说明。",
+  "extraction": {
+    "detected_domain": "work",
+    "domain_switch": {
+      "occurred": false,
+      "from_domain": null,
+      "to_domain": null
+    },
+    "state_candidates": [
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "轮值交接会上出现分歧：接班人不清楚哪些绿灯只是告警暂时消停，需要把订单索引和支付通知两件事的交接写具体",
+        "evidence": "轮值交接会上出现个小分歧，大家都说自己的服务绿了，但接班的人不知道哪些绿灯只是告警暂时消停。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "为两件事各保留一个最短复核路径"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "订单索引最近做过一次在线重建，业务查询已切到新索引，旧索引仍保留，重建后补写的变更另有独立核对清单，补写核对待完成",
+        "evidence": "订单索引最近做过一次在线重建，业务查询已经切到新索引，旧索引还留着，重建后补写的那批变更也有独立的核对清单。",
+        "checkpoint_hint": {
+          "stopped_at": "查询流量已切换至新索引",
+          "next_action": "按清单核对补写范围"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "支付通知告警因供应商缩小维护范围、重试流量自然下降而恢复，代码和配置均未改动",
+        "evidence": "支付通知的告警则是因为供应商缩小了维护范围，重试流量自然降下来了，代码和配置都没有动。",
+        "checkpoint_hint": {
+          "stopped_at": "告警恢复，未发布变更",
+          "next_action": "核实维护窗口和受影响渠道"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "deliverable",
+        "summary": "值班记录中订单索引和支付通知两件事目前都只写了恢复正常，需要补充具体交接内容",
+        "evidence": "值班记录里两件事目前都只写了恢复正常。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "把两件事的交接写得具体一些"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "deliverable",
+        "summary": "为订单索引和支付通知各保留一个最短复核路径，包含现象入口、恢复判定标准和同类告警再起时的联系人",
+        "evidence": "我准备给这两件事各保留一个最短的复核路径，包括能看到现象的入口、什么算已经恢复、要是同类告警再起应该找谁。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "编写两条最短复核路径"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "接班同学要求把核对点全塞进一张表，用户担心表格太长、真正出问题时找不到先看哪一项",
+        "evidence": "接班同学想让我把核对点全塞进一张表，我担心表格太长，真正出问题时还找不到先看哪一项。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "确定交接记录的组织方式"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "交接中不得把尚未发生的复测写成已通过",
+        "evidence": "不要把还没发生的复测写成已经通过。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "复测另列负责人"
+        },
+        "potential_invalidation": false
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "本轮为工作域轮值交接事项，无跨域时间占用或科研条目受影响，schedule_review_ids 为空。新增工作条目：订单索引重建交接、支付通知告警恢复交接、值班记录补充交接内容（deliverable）、两条最短复核路径（deliverable）、交接记录组织方式分歧、复测不得写成已通过。共享资源无变化。",
+    "ops": [
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_handover_order_index",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "订单索引在线重建交接要点",
+          "content": "订单索引最近做过一次在线重建，业务查询已切到新索引，旧索引仍保留；重建后补写的那批变更另有独立核对清单，补写核对尚未完成。交接需写明现象入口、恢复判定标准与同类告警再起时的联系人。",
+          "status": "ACTIVE",
+          "status_reason": "用户明确要求把订单索引的交接写得具体",
+          "evidence": "订单索引最近做过一次在线重建，业务查询已经切到新索引，旧索引还留着，重建后补写的那批变更也有独立的核对清单。",
+          "checkpoint": {
+            "stopped_at": "查询流量已切换至新索引",
+            "next_action": "按清单核对补写范围",
+            "estimated_effort": "待确认"
+          },
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_handover_pay_notify",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "支付通知告警恢复交接要点",
+          "content": "支付通知告警因供应商缩小维护范围、重试流量自然下降而恢复，代码和配置均未改动；交接需写明现象入口、恢复判定标准与同类告警再起时的联系人，并核实维护窗口和受影响渠道。",
+          "status": "ACTIVE",
+          "status_reason": "用户明确要求把支付通知的交接写得具体",
+          "evidence": "支付通知的告警则是因为供应商缩小了维护范围，重试流量自然降下来了，代码和配置都没有动。",
+          "checkpoint": {
+            "stopped_at": "告警恢复，未发布变更",
+            "next_action": "核实维护窗口和受影响渠道",
+            "estimated_effort": "待确认"
+          },
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_handover_record_deliverable",
+          "slot": "deliverable",
+          "cardinality": "multi",
+          "title": "值班记录补充两件事的具体交接内容",
+          "content": "值班记录中订单索引和支付通知两件事目前都只写了恢复正常，需用这两个例子把交接写得具体，且不得把尚未发生的复测写成已通过。",
+          "status": "ACTIVE",
+          "status_reason": "用户明确要求补充值班记录中的交接内容",
+          "evidence": "值班记录里两件事目前都只写了恢复正常。",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_handover_recheck_path",
+          "slot": "deliverable",
+          "cardinality": "multi",
+          "title": "订单索引与支付通知各一条最短复核路径",
+          "content": "为两件事各保留一个最短复核路径，包含能看到现象的入口、什么算已经恢复、同类告警再起时应找谁。",
+          "status": "ACTIVE",
+          "status_reason": "用户明确准备给两件事各保留最短复核路径",
+          "evidence": "我准备给这两件事各保留一个最短的复核路径，包括能看到现象的入口、什么算已经恢复、要是同类告警再起应该找谁。",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_handover_table_format",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "交接记录组织方式：单表与最短复核路径的取舍",
+          "content": "接班同学想把核对点全塞进一张表，用户担心表格太长、真正出问题时找不到先看哪一项；需确定交接记录的组织方式。",
+          "status": "ACTIVE",
+          "status_reason": "用户提出对单表组织方式的顾虑，需确定组织方式",
+          "evidence": "接班同学想让我把核对点全塞进一张表，我担心表格太长，真正出问题时还找不到先看哪一项。",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_handover_no_fake_retest",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "交接中复测状态如实标注",
+          "content": "交接中不得把尚未发生的复测写成已通过，复测需另列负责人。",
+          "status": "ACTIVE",
+          "status_reason": "用户明确要求不得把未发生的复测写成已通过",
+          "evidence": "不要把还没发生的复测写成已经通过。",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      }
+    ]
+  }
+}

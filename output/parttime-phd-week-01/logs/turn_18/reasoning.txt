@@ -1,0 +1,1 @@
+本轮为工作域，用户要求拟短版复核方案（保留预热过程、按机房拆分视图、机器代际影响），并下午把结论放进周六封板材料。新增 research experiment_plan 短版复核方案条目，替代现有 ACTIVE 的 res_exp_cache_partition（同槽 single，标 STALE 并 superseded_by）。新增 writing_milestone 与 schedule_commitment（下午 12:00-18:00 窗口）。工作域新增按机房拆分视图任务。共享资源新增下午占用块引用新 schedule_commitment。schedule_review_ids 为空，返回空数组。checkpoint 均使用 null 或完整三字段。

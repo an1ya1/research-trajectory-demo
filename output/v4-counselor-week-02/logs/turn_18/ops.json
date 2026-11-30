@@ -1,0 +1,28 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_fg_space_report_onepager",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "周五交学院空间调整一页汇报材料",
+      "content": "周五需向学院提交一页空间调整汇报材料，要求领导能听懂问题发生在哪个环节，不把意见条数简单当作支持票。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确周五交一页汇报材料及表达要求",
+      "evidence": "学院要下周谈空间调整，周五先交一页汇报材料，我想让领导能听懂问题发生在哪个环节，不要简单把条数当支持票",
+      "checkpoint": null,
+      "superseded_by": null,
+      "deadline": "2026-12-11T23:59:00"
+    }
+  },
+  {
+    "op": "REFINE_ITEM",
+    "domain": "work",
+    "target_id": "work_fg_coding",
+    "fields": {
+      "content": "学风焦点小组第一场已完成，学生干事摘录访谈记录，拟按“喜欢”“不喜欢”两栏编码整理；需确定一句话是否拆分（影响各类意见条数），并区分主持人引导问题与真实反馈，保留学生提出问题又认可另一处安排的复杂感受，避免剪掉前半句造成只提反对意见的误读。",
+      "evidence": "想按‘喜欢’‘不喜欢’两栏编码整理"
+    }
+  }
+]

@@ -1,0 +1,144 @@
+{
+  "revision": 1,
+  "turn_id": "1",
+  "timestamp": "2026-11-29 07:30",
+  "user_msg": "早上出门前先推进一下论文第三章的消融实验。我打算用方案 A（全量跨模态注意力拼接）跑一组 5 折交叉验证，预计今晚 19:00 到 22:30 把 5 折全部跑完，顺便把第三章 3.2 节的实验对比表格和分析段落写完。",
+  "assistant_msg": "好的，计划很清晰。早上可以先跑通第一折确认代码和显存没问题，晚上再集中跑完剩下几折并整理 3.2 节的表格和分析。",
+  "extraction": {
+    "detected_domain": "research",
+    "domain_switch": {
+      "occurred": false,
+      "from_domain": null,
+      "to_domain": null
+    },
+    "state_candidates": [
+      {
+        "target_domain": "research",
+        "slot": "experiment_plan",
+        "summary": "采用方案 A（全量跨模态注意力拼接）对论文第三章消融实验跑 5 折交叉验证",
+        "evidence": "我打算用方案 A（全量跨模态注意力拼接）跑一组 5 折交叉验证",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "跑通第一折确认代码和显存"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "research",
+        "slot": "writing_milestone",
+        "summary": "完成第三章 3.2 节实验对比表格和分析段落",
+        "evidence": "顺便把第三章 3.2 节的实验对比表格和分析段落写完",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "整理 3.2 节表格与分析"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "research",
+        "slot": "schedule_commitment",
+        "summary": "今晚 19:00 到 22:30 跑完 5 折交叉验证并完成 3.2 节写作",
+        "evidence": "预计今晚 19:00 到 22:30 把 5 折全部跑完，顺便把第三章 3.2 节的实验对比表格和分析段落写完",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "19:00 开始集中跑剩余折并整理表格"
+        },
+        "potential_invalidation": false,
+        "window": {
+          "start": "2026-11-29T19:00:00",
+          "end": "2026-11-29T22:30:00"
+        }
+      },
+      {
+        "target_domain": "shared_resource",
+        "slot": "time_window",
+        "summary": "今晚 19:00-22:30 为科研执行时段",
+        "evidence": "预计今晚 19:00 到 22:30 把 5 折全部跑完",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false,
+        "window": {
+          "start": "2026-11-29T19:00:00",
+          "end": "2026-11-29T22:30:00"
+        }
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "首次出现明确科研领域，需设置 current_active_domain=research。抽取到方案 A 实验计划、3.2 节写作里程碑、今晚 19:00-22:30 执行承诺及对应时间窗口。无工作占用，无既有承诺需复核，schedule_review 为空。",
+    "ops": [
+      {
+        "op": "ADD_ITEM",
+        "domain": "research",
+        "item": {
+          "id": "res_exp_plan_a_cv5",
+          "slot": "experiment_plan",
+          "cardinality": "single",
+          "title": "方案 A 全量跨模态注意力拼接 5 折交叉验证",
+          "content": "采用方案 A（全量跨模态注意力拼接）对论文第三章消融实验跑 5 折交叉验证；下一步跑通第一折确认代码和显存。",
+          "status": "ACTIVE",
+          "status_reason": "用户本轮明确提出采用方案 A 跑 5 折交叉验证",
+          "evidence": "我打算用方案 A（全量跨模态注意力拼接）跑一组 5 折交叉验证",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "research",
+        "item": {
+          "id": "res_writing_3_2",
+          "slot": "writing_milestone",
+          "cardinality": "single",
+          "title": "第三章 3.2 节实验对比表格与分析段落",
+          "content": "完成第三章 3.2 节的实验对比表格和分析段落；下一步整理 3.2 节表格与分析。",
+          "status": "ACTIVE",
+          "status_reason": "用户本轮明确提出写完 3.2 节表格与分析段落",
+          "evidence": "顺便把第三章 3.2 节的实验对比表格和分析段落写完",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "research",
+        "item": {
+          "id": "res_sched_1129_evening",
+          "slot": "schedule_commitment",
+          "cardinality": "multi",
+          "title": "今晚 19:00-22:30 跑完 5 折并完成 3.2 节写作",
+          "content": "今晚 19:00 到 22:30 跑完 5 折交叉验证，并完成第三章 3.2 节实验对比表格和分析段落。",
+          "status": "ACTIVE",
+          "status_reason": "用户本轮明确给出今晚执行时段",
+          "evidence": "预计今晚 19:00 到 22:30 把 5 折全部跑完，顺便把第三章 3.2 节的实验对比表格和分析段落写完",
+          "checkpoint": null,
+          "superseded_by": null,
+          "deadline": "2026-11-29T22:30:00",
+          "window": {
+            "start": "2026-11-29T19:00:00",
+            "end": "2026-11-29T22:30:00"
+          }
+        }
+      },
+      {
+        "op": "UPDATE_SHARED",
+        "single_updates": {
+          "current_active_domain": "research",
+          "remaining_time_window": "2026-11-29T19:00:00 至 2026-11-29T22:30:00"
+        },
+        "multi_add": [
+          {
+            "slot": "occupied_blocks",
+            "id": "res_block_1129_evening",
+            "description": "科研执行时段 2026-11-29T19:00:00 至 2026-11-29T22:30:00，用于 5 折交叉验证与 3.2 节写作",
+            "source_domain": "research",
+            "source_item_id": "res_sched_1129_evening",
+            "status": "ACTIVE"
+          }
+        ]
+      }
+    ]
+  }
+}

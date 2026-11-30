@@ -1,0 +1,1 @@
+本轮用户仅确认论文返修文件夹草稿已保存，属科研域写作进展。现有 manuscript 条目 ms_response_letter 记录回复信进度，草稿保存为同一写作交付的自然进展，用 REFINE_ITEM 补充 content 即可，不新建条目。领域由 work 切回 research，更新 current_active_domain；无新工作占用、无时间窗口变化，schedule_review_ids 为空，不产生 IMPACTED。

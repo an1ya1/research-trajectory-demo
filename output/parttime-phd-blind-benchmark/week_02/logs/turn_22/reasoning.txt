@@ -1,0 +1,1 @@
+用户本轮仅报告科研写作进展：4.2 节研究对象背景表填完一半、后续对象未补入，属对既有写作里程碑的进展补充，无新方案替换、无工作占用、无跨域资源冲突。领域由 work 切回 research，更新 current_active_domain；对 wm_ch4_42 用 REFINE_ITEM 补充 content，并同步刷新父项目总览。schedule_review_ids 为空，故 schedule_review 为空数组。

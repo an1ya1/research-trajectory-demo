@@ -1,0 +1,211 @@
+{
+  "revision": 29,
+  "turn_id": "29",
+  "timestamp": "2026-12-04 15:10",
+  "user_msg": "刚接到总监电话，大客户华东机房的核心网关崩了，派我坐今晚 18:30 的高铁去苏州驻场排障。客户已经在办门禁，今晚到酒店后我只能远程看一眼告警。明天周六一早 8:30 必须去客户现场盯压测，得守到现场这一轮结束，预计周六下午才能坐高铁回来。我把值班记录和回退联系人发到事故群了。",
+  "assistant_msg": "我记下出发和到场安排。让当班同事继续负责列车途中告警确认，把客户侧现场负责人和驻场交接人留在值班记录里。",
+  "extraction": {
+    "detected_domain": "work",
+    "domain_switch": {
+      "occurred": false,
+      "from_domain": null,
+      "to_domain": null
+    },
+    "state_candidates": [
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "总监派用户赴苏州华东机房驻场排障核心网关故障",
+        "evidence": "大客户华东机房的核心网关崩了，派我坐今晚 18:30 的高铁去苏州驻场排障",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "乘 18:30 高铁赴苏州驻场排障"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "shared_resource",
+        "slot": "occupied_blocks",
+        "summary": "今晚 18:30 乘高铁赴苏州的行程占用",
+        "evidence": "派我坐今晚 18:30 的高铁去苏州驻场排障",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false,
+        "source_domain": "work",
+        "occupancy_status": "ACTIVE",
+        "window": {
+          "start": "2026-12-04T18:30:00",
+          "end": "2026-12-05T00:00:00"
+        }
+      },
+      {
+        "target_domain": "shared_resource",
+        "slot": "occupied_blocks",
+        "summary": "今晚到酒店后仅能远程查看告警，整晚无法安排科研（以次日零点为日历边界）",
+        "evidence": "今晚到酒店后我只能远程看一眼告警",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false,
+        "source_domain": "work",
+        "occupancy_status": "ACTIVE",
+        "window": {
+          "start": "2026-12-04T18:30:00",
+          "end": "2026-12-05T00:00:00"
+        }
+      },
+      {
+        "target_domain": "work",
+        "slot": "schedule_commitment",
+        "summary": "明天周六 8:30 到客户现场盯压测，守到现场这一轮结束",
+        "evidence": "明天周六一早 8:30 必须去客户现场盯压测，得守到现场这一轮结束",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "周六 8:30 到客户现场盯压测"
+        },
+        "potential_invalidation": false,
+        "window": {
+          "start": "2026-12-05T08:30:00",
+          "end": "2026-12-05T12:00:00"
+        }
+      },
+      {
+        "target_domain": "shared_resource",
+        "slot": "occupied_blocks",
+        "summary": "周六 8:30 起在客户现场盯压测，预计下午才能坐高铁返回，至少占用至中午",
+        "evidence": "明天周六一早 8:30 必须去客户现场盯压测，得守到现场这一轮结束，预计周六下午才能坐高铁回来",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false,
+        "source_domain": "work",
+        "occupancy_status": "ACTIVE",
+        "window": {
+          "start": "2026-12-05T08:30:00",
+          "end": "2026-12-05T12:00:00"
+        }
+      },
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "已把值班记录和回退联系人发到事故群",
+        "evidence": "我把值班记录和回退联系人发到事故群了",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "工作域新增苏州驻场排障任务与两段占用（今晚18:30高铁至次日零点、周六8:30-12:00现场压测），已发值班记录与回退联系人。科研侧：周五晚19:00-22:30执行窗口被今晚18:30去程及到酒店后仅能远程看告警完全覆盖，sched_ch3_fri_evening 标 IMPACTED；周六10:00交稿截止紧邻周六8:30现场压测且周五晚必要写作时段已损失，write_ch3_draft 标 IMPACTED，保留原deadline。方案B后台实验不受影响，不暂停。共享资源更新剩余窗口并新增两条占用记录，完整保留抽取时段。",
+    "ops": [
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_suzhou_gateway_onsite",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "苏州华东机房核心网关故障驻场排障",
+          "content": "大客户华东机房核心网关崩溃，总监派今晚18:30高铁赴苏州驻场排障；客户已在办门禁，今晚到酒店后只能远程查看告警；明天周六8:30到客户现场盯压测，守到现场这一轮结束，预计周六下午坐高铁返回。已把值班记录和回退联系人发到事故群。",
+          "status": "ACTIVE",
+          "status_reason": "用户明确接到总监电话派赴苏州驻场排障",
+          "evidence": "大客户华东机房的核心网关崩了，派我坐今晚 18:30 的高铁去苏州驻场排障",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_suzhou_onsite_sched",
+          "slot": "schedule_commitment",
+          "cardinality": "multi",
+          "title": "今晚18:30高铁赴苏州及周六8:30现场盯压测",
+          "content": "今晚18:30乘高铁赴苏州，到酒店后仅能远程查看告警；明天周六8:30到客户现场盯压测，守到现场这一轮结束，预计周六下午坐高铁返回。",
+          "status": "ACTIVE",
+          "status_reason": "用户明确给出赴苏州与现场盯压测的时间安排",
+          "evidence": "派我坐今晚 18:30 的高铁去苏州驻场排障",
+          "checkpoint": null,
+          "superseded_by": null,
+          "window": {
+            "start": "2026-12-04T18:30:00",
+            "end": "2026-12-05T12:00:00"
+          }
+        }
+      },
+      {
+        "op": "UPDATE_STATUS",
+        "domain": "research",
+        "target_id": "sched_ch3_fri_evening",
+        "fields": {
+          "status": "IMPACTED",
+          "status_reason": "今晚18:30乘高铁赴苏州驻场排障（占用 occ_work_suzhou_travel，来源 work_suzhou_onsite_sched），到酒店后仅能远程查看告警，周五晚19:00-22:30实验收尾与3.2节写作窗口被完全覆盖；方案B后台5折实验继续运行，待用户重排执行时段。",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "UPDATE_STATUS",
+        "domain": "research",
+        "target_id": "write_ch3_draft",
+        "fields": {
+          "status": "IMPACTED",
+          "status_reason": "今晚18:30去程及到酒店后仅能远程看告警（occ_work_suzhou_travel），周五晚必要写作时段已损失；周六8:30起须到客户现场盯压测（occ_work_suzhou_onsite，来源 work_suzhou_onsite_sched），紧邻周六10:00交稿截止，原交期无法保证；保留原deadline，待用户重排。",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "UPDATE_SHARED",
+        "single_updates": {
+          "current_active_domain": "work",
+          "remaining_time_window": "当前处于工作域：今晚18:30乘高铁赴苏州驻场排障，到酒店后仅能远程查看告警，今晚无可用科研时段；明天周六8:30到客户现场盯压测，预计周六下午坐高铁返回。科研方案B 5折仍在实验室2号卡后台运行；周五晚19:00-22:30执行窗口与周六10:00交稿截止已因本次驻场受影响，待用户重排。"
+        },
+        "multi_add": [
+          {
+            "slot": "occupied_blocks",
+            "id": "occ_work_suzhou_travel",
+            "description": "今晚18:30乘高铁赴苏州驻场排障，到酒店后仅能远程查看告警，占用至次日零点",
+            "source_domain": "work",
+            "source_item_id": "work_suzhou_onsite_sched",
+            "status": "ACTIVE",
+            "window": {
+              "start": "2026-12-04T18:30:00",
+              "end": "2026-12-05T00:00:00"
+            }
+          },
+          {
+            "slot": "occupied_blocks",
+            "id": "occ_work_suzhou_onsite",
+            "description": "明天周六8:30到客户现场盯压测，守到现场这一轮结束，预计周六下午才能坐高铁返回，至少占用至中午",
+            "source_domain": "work",
+            "source_item_id": "work_suzhou_onsite_sched",
+            "status": "ACTIVE",
+            "window": {
+              "start": "2026-12-05T08:30:00",
+              "end": "2026-12-05T12:00:00"
+            }
+          }
+        ]
+      }
+    ],
+    "schedule_review": [
+      {
+        "target_id": "sched_ch3_fri_evening",
+        "conflict": true
+      },
+      {
+        "target_id": "write_ch3_draft",
+        "conflict": true
+      }
+    ]
+  }
+}

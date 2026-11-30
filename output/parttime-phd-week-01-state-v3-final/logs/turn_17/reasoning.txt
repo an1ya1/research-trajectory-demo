@@ -1,0 +1,1 @@
+本轮为工作域配置中心订阅协议排查与对账/回退流程设计，无明确时间窗口或截止时间，不产生工作占用，故不新增 occupied_blocks，也不影响科研 schedule_commitment（周五晚窗口与周六初稿交期均未被挤压）。新增两条工作条目：排查任务与对账回退流程交付；全量重连评估并入排查任务 checkpoint，不另建重复条目。schedule_review_ids 为空，schedule_review 返回空数组。

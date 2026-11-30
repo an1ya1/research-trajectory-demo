@@ -1,0 +1,1 @@
+本轮为工作域：新增面向决策人的短版材料结构（deliverable）、下午继续收推荐召回封板清单（task）、周六封板风险关注（milestone，已有 work_milestone_freeze_sat_1205 可细化）。无新时间窗口，schedule_review_ids 为空，不触发科研时间承诺变更。

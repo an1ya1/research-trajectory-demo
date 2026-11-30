@@ -1,0 +1,1 @@
+本轮用户从工作域切回科研域（detected_domain=research，domain_switch occurred），需在共享资源中把 current_active_domain 更新为 research；用户仅报告 4.2 节研究对象背景表填完一半、后续对象未补，属既有写作里程碑 wm_ch4_42 的进展补充，用 REFINE_ITEM 更新 content 与 checkpoint，不新建条目、不改状态；无新的工作占用或时间窗口变化，schedule_review_ids 为空，故 schedule_review 为空数组。

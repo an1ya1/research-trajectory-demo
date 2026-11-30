@@ -1,0 +1,59 @@
+{
+  "domain": "shared_resource",
+  "last_updated": "2026-12-10 16:00",
+  "single_slots": {
+    "current_active_domain": {
+      "value": "work",
+      "updated_at": "2026-12-10 16:00"
+    },
+    "remaining_time_window": {
+      "value": "周四 16:00 起需赶赴宿舍区通宵陪护至次日 00:00，周五 8:00–17:00 全程参加本科评估现场迎检；期间无可用科研时段，下一个可安排窗口待用户确认。",
+      "updated_at": "2026-12-10 16:00"
+    }
+  },
+  "multi_slots": {
+    "occupied_blocks": [
+      {
+        "id": "occ_volunteer_report_noon",
+        "status": "ACTIVE",
+        "description": "今天中午前需完成各班志愿服务参与情况上报，占用 10:05–12:00。",
+        "source_domain": "work",
+        "source_item_id": "work_volunteer_headcount_report",
+        "updated_at": "2026-12-07 10:05"
+      },
+      {
+        "id": "occ_studyroom_negotiation_pm",
+        "status": "ACTIVE",
+        "description": "周二下午与两边老师协商自习室共用事宜，占用 13:00–18:00。",
+        "source_domain": "work",
+        "source_item_id": "work_studyroom_negotiation_afternoon",
+        "updated_at": "2026-12-08 15:12"
+      },
+      {
+        "id": "occ_student_crisis_night",
+        "status": "ACTIVE",
+        "description": "周四 16:00 起赶赴宿舍区处理学生情绪危机并通宵陪护、联络家长交接，占用 2026-12-10T16:00:00–2026-12-11T00:00:00。",
+        "source_domain": "work",
+        "source_item_id": "work_student_crisis_night",
+        "window": {
+          "start": "2026-12-10T16:00:00",
+          "end": "2026-12-11T00:00:00"
+        },
+        "updated_at": "2026-12-10 16:00"
+      },
+      {
+        "id": "occ_undergrad_eval_onsite",
+        "status": "ACTIVE",
+        "description": "周五 8:00–17:00 全程参加学校本科评估现场迎检，占用 2026-12-11T08:00:00–2026-12-11T17:00:00。",
+        "source_domain": "work",
+        "source_item_id": "work_undergrad_eval_onsite",
+        "window": {
+          "start": "2026-12-11T08:00:00",
+          "end": "2026-12-11T17:00:00"
+        },
+        "updated_at": "2026-12-10 16:00"
+      }
+    ],
+    "compute_or_env_constraints": []
+  }
+}

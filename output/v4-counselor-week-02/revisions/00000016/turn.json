@@ -1,0 +1,131 @@
+{
+  "revision": 16,
+  "turn_id": "16",
+  "timestamp": "2026-12-09 09:32",
+  "user_msg": "准备为这次学风调研开一场学生焦点小组访谈，学院希望了解为什么有的共学空间总是订不到，有的开放了一学期却空着。学生干部推荐了成绩最好的五个人，觉得开起会来比较顺畅；学习委员又提醒经常用小教室的可能是比赛队，未必能代表平时只想课后复习的同学。有的班把报名表直接发给任课老师挑，我担心同学把发言当成考核。访谈整理还要做编码，我现在更想先把邀请说明写明白，让愿意来的人清楚说什么、能不能退出以及记录会怎么被用。班长推荐的学生大多能参加晚间活动，勤工助学有晚班的人和需要跨校区通勤的人刚好在名单外。如果我们只把通知发到干部群，这两个群体以后即使愿意也不知道怎么报名。我希望汇报时说得清楚到底接触到了谁。",
+  "assistant_msg": "先按与空间的接触情况列出要听到的声音，经常预约、尝试后放弃、很少听说该空间的同学都可覆盖，不按成绩评优。邀请函用一个具体问题说明讨论范围，告知座谈时长、记录方式、用途以及不参加也没有后果。报名信息由指定老师接收，任课老师只协助转达，不代学生确认。记录用临时编号区分发言，编码先写大家实际遇到的情境，例如不知道哪里预约和看见空位却不能进，不给发言者贴学习态度标签。将缺席的群体和报名来源一并交给学院，让周五汇报材料说明样本覆盖率的边界，而不是把小会说成全院一致意见。可让不方便同场参加的人选一个短时段或提供书面意见，两种渠道分开说明。汇报中标出哪些经历尚未听到，之后再安排补充邀约；已受邀却没有回复的人只保留邀请状态，不替他们猜理由。",
+  "extraction": {
+    "detected_domain": "work",
+    "domain_switch": {
+      "occurred": false,
+      "from_domain": null,
+      "to_domain": null
+    },
+    "state_candidates": [
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "筹备学风调研学生焦点小组访谈，先写清邀请说明（讨论范围、退出方式、记录用途）",
+        "evidence": "我现在更想先把邀请说明写明白，让愿意来的人清楚说什么、能不能退出以及记录会怎么被用",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "撰写邀请说明"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "访谈记录需做编码，按实际情境编码而非给发言者贴学习态度标签",
+        "evidence": "访谈整理还要做编码",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "设计编码方案"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "deliverable",
+        "summary": "周五汇报材料需说明样本覆盖边界，标出尚未听到的经历，不把小会说成全院一致意见",
+        "evidence": "我希望汇报时说得清楚到底接触到了谁",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "整理汇报材料中的样本覆盖说明"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "报名渠道需覆盖勤工助学晚班和跨校区通勤等缺席群体，不能只发干部群",
+        "evidence": "如果我们只把通知发到干部群，这两个群体以后即使愿意也不知道怎么报名",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "扩展报名通知渠道"
+        },
+        "potential_invalidation": false
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "本轮为工作域学风调研焦点小组筹备，新增邀请说明、编码、汇报样本覆盖说明、报名渠道扩展四项工作条目；无明确执行时段或截止时间，不新增 occupied_blocks，不触发科研 schedule_commitment 冲突，schedule_review 为空。",
+    "ops": [
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_fg_invite_note",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "焦点小组邀请说明撰写",
+          "content": "先写清邀请说明：讨论范围、能否退出、记录用途，让愿意参加的同学清楚发言不会被当作考核。",
+          "status": "ACTIVE",
+          "status_reason": "用户本轮明确优先撰写邀请说明",
+          "evidence": "我现在更想先把邀请说明写明白，让愿意来的人清楚说什么、能不能退出以及记录会怎么被用",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_fg_coding",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "焦点小组访谈记录编码",
+          "content": "访谈整理后需做编码，按实际情境编码，而非给发言者贴学习态度标签。",
+          "status": "ACTIVE",
+          "status_reason": "用户本轮提出访谈整理需编码",
+          "evidence": "访谈整理还要做编码",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_fg_report_coverage",
+          "slot": "deliverable",
+          "cardinality": "multi",
+          "title": "汇报材料样本覆盖边界说明",
+          "content": "周五汇报材料需说明到底接触到了谁，标出尚未听到的经历，不把小会结论说成全院一致意见。",
+          "status": "ACTIVE",
+          "status_reason": "用户本轮明确汇报需说清样本覆盖",
+          "evidence": "我希望汇报时说得清楚到底接触到了谁",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_fg_recruit_channels",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "报名渠道覆盖勤工助学晚班与跨校区通勤群体",
+          "content": "报名通知不能只发干部群，需覆盖勤工助学晚班和跨校区通勤等缺席群体，避免其以后即使愿意也不知道怎么报名。",
+          "status": "ACTIVE",
+          "status_reason": "用户本轮指出报名渠道覆盖不足",
+          "evidence": "如果我们只把通知发到干部群，这两个群体以后即使愿意也不知道怎么报名",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      }
+    ],
+    "schedule_review": []
+  }
+}

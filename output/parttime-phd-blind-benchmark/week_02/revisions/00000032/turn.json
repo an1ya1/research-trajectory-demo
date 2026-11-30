@@ -1,0 +1,20 @@
+{
+  "revision": 32,
+  "turn_id": "32",
+  "timestamp": "2026-12-11 00:01",
+  "user_msg": "年级公共邮箱的材料签收回执已转给接班同事，不用再给班长抄送第二份。",
+  "assistant_msg": "收到，交接记录里保留这一次转发即可。",
+  "extraction": {
+    "detected_domain": "work",
+    "domain_switch": {
+      "occurred": false,
+      "from_domain": null,
+      "to_domain": null
+    },
+    "state_candidates": []
+  },
+  "decision": {
+    "ops": [],
+    "reasoning": "本轮没有状态变化。"
+  }
+}

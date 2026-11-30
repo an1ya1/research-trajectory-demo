@@ -1,0 +1,1 @@
+首次出现明确科研领域，设置 current_active_domain=research。新增方案 A 实验计划、两条写作里程碑、周五晚执行窗口及远程 GPU 算力约束。checkpoint 中 stopped_at 需非空文本，故填“尚未开始”。无工作域事件，schedule_review_ids 为空，返回空数组。

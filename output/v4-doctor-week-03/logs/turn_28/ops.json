@@ -1,0 +1,73 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "wk_notice_signoff_note",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "下周出诊公示签字说明",
+      "content": "撰写签字说明：区分排班委员会已通过的固定时段、科内互换的机动时段、因楼层维护可能临时关闭的入口三个层次；明确授权发布的日期、诊区、时段和经办岗位，保留内部流转安排，不影响仍然有效的原预约，不对临时调整作过度承诺。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确下午需对下周出诊公示先签字并询问签字说明写法",
+      "evidence": "门诊办公室问下午能否对下周的出诊公示先签字",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "wk_notice_public_export",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "给宣传组的可放心使用公示内容",
+      "content": "尽快向宣传组提供可放心使用的那部分公示内容；公开材料需删除颜色以外的字段，确认尚未批准的候补时段不导出，不推送具体人名。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确希望尽快给宣传组能放心用的那部分",
+      "evidence": "我们希望尽快给宣传组能放心用的那一部分，同时让内部还在流转的安排有人接手",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "wk_notice_campus_contact",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "宣传稿补充院区栏、岗位联系人及适用日期",
+      "content": "两家院区共用公众号，周一和周四门诊时间相同但可办理业务窗口不同；宣传稿须保留院区一栏，联系人写岗位名称，并印上通知适用哪几天，避免轮岗后电话被转走。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确要求宣传稿保留院区栏、岗位联系人及适用日期",
+      "evidence": "公示的另一个麻烦是两家院区共用一个公众号，周一和周四的门诊时间相同，但可办理业务的窗口不同",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "wk_notice_booked_notify",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "已预约者由有权限业务窗口核对并通知",
+      "content": "平台已有预约者仅改公示栏不一定能通知到，需由有权限的业务窗口核对受影响预约并按既定渠道通知，公告不披露其身份。",
+      "status": "ACTIVE",
+      "status_reason": "用户指出已预约者光改公示栏不一定能通知到",
+      "evidence": "还有些人已经在平台预约，光改公示栏不一定能通知到他们",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "UPDATE_SHARED",
+    "single_updates": {
+      "current_active_domain": "work",
+      "remaining_time_window": "当前 2026-12-17 14:12 处于工作域，处理下周出诊公示签字说明与公开材料整理；科研写作与实验执行时段待重排"
+    }
+  }
+]

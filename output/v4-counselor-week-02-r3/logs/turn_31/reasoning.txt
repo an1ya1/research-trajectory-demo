@@ -1,0 +1,1 @@
+用户从工作切回科研（“先瞄一眼论文这边吧”），需更新 current_active_domain 为 research；自述“脑子木了”反映精力偏低，更新 energy_level；“手机热点很不稳”为环境约束，新增 compute_or_env_constraints 记录。本轮无新的工作占用窗口，schedule_review_ids 为空，不改变任何科研时间承诺状态。

@@ -1,0 +1,66 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "wk_guide_foldout_split",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "楼层指引折页改版：长期版与现场小卡片信息拆分",
+      "content": "门诊办公室拟将楼层指引折页改小一号，并有人提议直接印一张新的“内科分诊流程”替换各科自印彩页。旧版存在工作日缴费点与周末开放窗口混排、架上无版本日期的问题；行政称逐科征求意见会赶不上下月印刷期；分诊护士指出不同楼层电梯开门方向相反，单一平面图易致走错；还需兼顾视力差者持纸问询与电子地图随临时封闭通道更新的差异。需列清哪些信息适合印在长期版、哪些留给现场可更换小卡片。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确要求拆分长期版与现场小卡片信息",
+      "evidence": "请帮我把哪些信息适合印在长期版、哪些留给现场更换的小卡片列清楚",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "wk_guide_field_walk",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "下午带两份样纸与志愿者实地试走",
+      "content": "下午拿两份样纸与志愿者实地走一遍，在纸上标出转弯时看得到的招牌，并提醒宣传处不要用只有内勤认识的科室缩写。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确下午实地试走安排",
+      "evidence": "方便我下午拿着两份样纸去和志愿者走一遍",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "wk_guide_corridor_direction",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "核实连廊双向图示问题",
+      "content": "电梯厅原指路牌把连廊画成双向，实际下午关门后只能从对面楼绕回；折页不能把该线路画死，否则临时关门时人无处问询，需实地确认通行方向并调整图示。",
+      "status": "ACTIVE",
+      "status_reason": "用户指出指路牌与实际通行方向不符",
+      "evidence": "电梯厅原来的指路牌把一个连廊画成双向，实际上下午关门后只能从对面楼绕回来",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "wk_guide_old_version_recycle",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "方案中写明旧版折页回收责任与防混用措施",
+      "content": "方案需写明试用后由谁负责把旧版从各盖章窗口收回，避免新旧两批长期混用。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确要求写入方案",
+      "evidence": "试用以后谁负责把旧版从各盖章窗口收回来，别让新旧两批长期混在一起，这一点也想写进方案",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  }
+]

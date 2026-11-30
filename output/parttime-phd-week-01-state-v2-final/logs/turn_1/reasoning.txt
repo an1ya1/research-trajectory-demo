@@ -1,0 +1,1 @@
+本轮为科研域首次明确课题，需建立 active_project、experiment_plan（方案 A）、周五晚执行窗口 schedule_commitment、周六 10:00 交稿的 writing_milestone（含 deadline）。无工作占用证据，无冲突，故 schedule_review 为空。experiment_plan 尚无暂停点，checkpoint 置 null。

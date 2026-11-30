@@ -1,0 +1,72 @@
+{
+  "revision": 31,
+  "turn_id": "31",
+  "timestamp": "2026-12-10 22:30",
+  "user_msg": "刚安顿好家长在值班室歇口气，手机热点很不稳，脑子木了，先瞄一眼论文这边吧。",
+  "assistant_msg": "可以先看手头已经有的文档，响铃时随时放下。",
+  "extraction": {
+    "detected_domain": "research",
+    "domain_switch": {
+      "occurred": true,
+      "from_domain": "work",
+      "to_domain": "research"
+    },
+    "state_candidates": [
+      {
+        "target_domain": "shared_resource",
+        "slot": "current_active_domain",
+        "summary": "用户从工作状态切换到论文/科研任务，表示先看论文这边",
+        "evidence": "先瞄一眼论文这边吧",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "查看论文相关文档"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "shared_resource",
+        "slot": "energy_level",
+        "summary": "用户自述脑子木了，精力状态偏低",
+        "evidence": "脑子木了",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "shared_resource",
+        "slot": "compute_or_env_constraints",
+        "summary": "手机热点很不稳，网络环境受限",
+        "evidence": "手机热点很不稳",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "用户从工作切到科研（“先瞄一眼论文这边吧”），需更新 current_active_domain 为 research；精力低（“脑子木了”）与网络受限（“手机热点很不稳”）写入共享资源。本轮无新工作占用窗口，schedule_review_ids 为空，不改变任何科研时间承诺状态。",
+    "ops": [
+      {
+        "op": "UPDATE_SHARED",
+        "single_updates": {
+          "current_active_domain": "research",
+          "energy_level": "偏低（自述脑子木了）"
+        },
+        "multi_add": [
+          {
+            "slot": "compute_or_env_constraints",
+            "id": "env_constraint_03",
+            "description": "网络环境受限：手机热点很不稳，影响在线协作与云端访问",
+            "source_domain": "research",
+            "source_item_id": "res_active_project_01",
+            "status": "ACTIVE"
+          }
+        ]
+      }
+    ]
+  }
+}

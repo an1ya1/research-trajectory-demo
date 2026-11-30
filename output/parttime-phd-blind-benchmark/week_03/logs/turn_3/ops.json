@@ -1,0 +1,82 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "wk_cost_variance_explain",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "医保费用差异表：周会说明内科月度支出突增",
+      "content": "医保办经三个科室转来费用差异表，需在周会上说明内科月度支出为何突增。先拆出账期差（就诊日期 vs 结算日期、月末周末单据次月首个工作日入账、跨月红字调整仅有冲销总数无原凭证号），再决定是否找病区解释实际领用。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确接到费用差异表并需在周会说明",
+      "evidence": "医保办隔着三个科室转给我一份费用差异表，要我在周会上说明内科的月度支出为什么突然多了一截",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "wk_cost_recon_sheet",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "一页对照纸/正式说明稿（三日期口径重算凭证）",
+      "content": "准备一页对照纸或正式说明稿：把自然日、结算日、记账月三个日期列在例子里，用不同截点重算同一叠凭证，并标明差额留到哪一期核回，避免下一班为追平数字重复上报。同事草拟稿中“某病区耗材用量增加”一句未放入正式稿。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确要准备对照材料并说明三日期口径",
+      "evidence": "准备材料时我会把三个日期都列在例子里，希望帮我解释怎样用不同截点重算同一叠凭证，差的那一部分要留到哪一期核回",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "wk_weekly_meeting_report",
+      "slot": "meeting",
+      "cardinality": "multi",
+      "title": "周会五分钟口头汇报（内科支出差异）",
+      "content": "周会上向科主任做五分钟口头汇报，说明内科月度支出差异。",
+      "status": "ACTIVE",
+      "status_reason": "科主任限定五分钟口头汇报时间",
+      "evidence": "科主任只给了五分钟口头汇报时间",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "wk_period_diff_check",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "核对账期差异：月末周末单据与跨月红字调整",
+      "content": "核对账期差异：月底最后一个周末积压单据在次月第一个工作日入账；一笔红字调整跨月，仅有冲销总数无原凭证号；库房按领用日记、财务按冲销完成日记，两数均真但口径不同。",
+      "status": "ACTIVE",
+      "status_reason": "用户已定位具体账期差异点",
+      "evidence": "发现月底最后一个周末积着的一批单子在次月第一个工作日才入账",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "wk_consumable_verify",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "核实病区耗材用量是否实际增加",
+      "content": "同事草拟说明中写了某病区耗材用量增加，未放入正式稿，需核实后再决定是否采用。",
+      "status": "ACTIVE",
+      "status_reason": "用户指出该句未采用需核实",
+      "evidence": "有位同事草拟的说明里已经写了某病区耗材用量增加，我没把那句话放进正式稿",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  }
+]

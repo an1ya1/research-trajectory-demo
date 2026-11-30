@@ -1,0 +1,1 @@
+本轮为工作域排查客服工具异步导出问题，新增两条工作条目（task 与 deliverable），无科研时间承诺受影响，schedule_review_ids 为空。deliverable 尚无明确停点，checkpoint 置 null。

@@ -1,0 +1,7 @@
+{
+  "26": {
+    "timestamp": "2026-12-17 10:45",
+    "error": "模型输出连续 3 次未通过校验：Expecting ',' delimiter: line 1 column 2367 (char 2366)",
+    "revision": 25
+  }
+}

@@ -1,0 +1,50 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_task_handover_green_check",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "整理订单索引与支付通知两件事的交接核对点",
+      "content": "轮值交接会上接班人不清楚哪些绿灯只是告警暂时消停。需把订单索引在线重建（业务查询已切新索引、旧索引保留、补写变更待按清单核对）与支付通知告警恢复（供应商缩小维护范围、重试流量自然下降、代码配置未改动）两件事的核对点整理成可用的交接内容。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确交接会上出现该分歧，需整理两件事的核对点",
+      "evidence": "轮值交接会上出现个小分歧，大家都说自己的服务绿了，但接班的人不知道哪些绿灯只是告警暂时消停。",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_deliv_handover_short_path",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "订单索引与支付通知各一条最短复核路径",
+      "content": "为订单索引和支付通知各保留一条最短复核路径，包含能看到现象的入口、什么算已经恢复、同类告警再起时应找谁。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确要各保留一条最短复核路径",
+      "evidence": "我准备给这两件事各保留一个最短的复核路径，包括能看到现象的入口、什么算已经恢复、要是同类告警再起应该找谁。",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_deliv_handover_concrete",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "用订单索引与支付通知两例写具体交接内容",
+      "content": "用订单索引和支付通知两个例子把交接写得具体，且不把未发生的复测写成已通过。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确要求用这两个例子写具体交接",
+      "evidence": "你帮我用这两个例子把交接写得具体一些，不要把还没发生的复测写成已经通过。",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  }
+]

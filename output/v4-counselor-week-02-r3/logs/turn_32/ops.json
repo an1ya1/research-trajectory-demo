@@ -1,0 +1,24 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_task_79",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "材料签收回执转交接班同事",
+      "content": "年级公共邮箱的材料签收回执已转给接班同事，无需再抄送班长第二份。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确回执已转交接班同事并取消抄送班长第二份。",
+      "evidence": "年级公共邮箱的材料签收回执已转给接班同事，不用再给班长抄送第二份。",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "UPDATE_SHARED",
+    "single_updates": {
+      "current_active_domain": "work"
+    }
+  }
+]

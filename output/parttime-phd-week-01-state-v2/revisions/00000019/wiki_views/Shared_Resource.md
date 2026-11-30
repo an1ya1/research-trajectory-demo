@@ -1,0 +1,26 @@
+# Shared Resource
+
+最后更新：2026-12-03 10:56
+
+## 当前资源
+
+- `current_active_domain`：work
+- `remaining_time_window`：当前处于工作域：今天下午需给产品讲解版本可测内容并拆清指标口径；周六封板冻结公司项目候选包（非开满流量）。科研域方案 B 5 折仍在实验室 2 号卡后台运行，周五晚 19:00-22:30 窗口与周六 10:00 交稿截止未变，本轮无新增科研占用
+
+## occupied_blocks
+
+- **ACTIVE** `occ_work_pool_expand_pending` 运维提议今晚将库存服务连接池扩大一倍，尚待按样例核对后决定，未确认执行时段（来源：`work_inv_conn_timeout`）
+- **ACTIVE** `occ_work_recall_product_brief` 今天下午给产品讲解召回版本可测内容并拆清指标口径，占用工作时段（来源：`work_recall_product_brief`）
+- **ACTIVE** `occ_work_recall_ab_eod` 今天 15:02-18:00 工作时段用于推荐项目 A/B 分桶核对流程并排掉一种可能性（来源：`work_recall_ab_eod_commit`）
+- **ACTIVE** `occ_work_recall_p99_pm` 今天下午工作时段用于完成方案B/A延迟复核结论并放入周六封板材料（来源：`work_recall_p99_pm_commit`）
+
+## compute_or_env_constraints
+
+- **ACTIVE** `env_lab_gpu_home` 周五晚 19:00-22:30 在家远程连接实验室 GPU 执行实验收尾（来源：`sched_ch3_fri_evening`）
+- **ACTIVE** `env_settlement_field_freeze_pending` 结算接口迁移的字段冻结日期尚未与结算团队约定，兼容期未定，属待确认依赖（来源：`work_settlement_api_migration`）
+- **ACTIVE** `env_delivery_eta_retry_pending` 配送预估超时重试是否开到三次待定，需先取得同一请求完整时间线，属待确认依赖（来源：`work_delivery_eta_retry_budget`）
+- **ACTIVE** `env_notify_online_count_pending` 线上空字符串渠道旧记录数量未统计，影响范围待只读计数确认（来源：`work_notify_online_empty_count`）
+- **ACTIVE** `env_lab_gpu_card2_planB` 实验室 2 号卡后台运行方案 B 5 折交叉验证，单卡显存约 11G，延迟较方案 A 降一半（来源：`exp_ch3_planB`）
+- **ACTIVE** `env_work_recall_freeze` 周六封板冻结公司项目候选包，需完成构建号、候选版本、开关默认值、回退负责人检查（来源：`work_recall_freeze_milestone`）
+- **ACTIVE** `env_recall_sample_confidential` 测试商户主动提供的样本数据，候选内容不得贴到公共频道，排查与选样需限制候选内容外泄（来源：`work_recall_cache_partition_bug`）
+- **ACTIVE** `env_member_benefit_state_pending` 权益发放存在已拿外部券号但本地状态仍为处理中的记录，需纳入对账列表由有权限的人核实后收敛，核对口径待定（来源：`work_member_benefit_dupkey`）

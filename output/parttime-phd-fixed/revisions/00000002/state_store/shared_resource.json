@@ -1,0 +1,36 @@
+{
+  "domain": "shared_resource",
+  "last_updated": "2026-11-29 08:20",
+  "single_slots": {
+    "current_active_domain": {
+      "value": "research",
+      "updated_at": "2026-11-29 07:30"
+    },
+    "remaining_time_window": {
+      "value": "2026-11-29T19:00:00 至 2026-11-29T22:30:00",
+      "updated_at": "2026-11-29 07:30"
+    }
+  },
+  "multi_slots": {
+    "occupied_blocks": [
+      {
+        "id": "res_block_1129_evening",
+        "status": "ACTIVE",
+        "description": "科研执行时段 2026-11-29T19:00:00 至 2026-11-29T22:30:00，用于 5 折交叉验证与 3.2 节写作",
+        "source_domain": "research",
+        "source_item_id": "res_sched_1129_evening",
+        "updated_at": "2026-11-29 07:30"
+      }
+    ],
+    "compute_or_env_constraints": [
+      {
+        "id": "res_compute_plan_a_oom",
+        "status": "ACTIVE",
+        "description": "方案 A 显存占满、推理延迟为基线 3 倍，本地无法运行，已改用轻量方案 B 并转服务器后台",
+        "source_domain": "research",
+        "source_item_id": "res_exp_plan_a_cv5",
+        "updated_at": "2026-11-29 08:20"
+      }
+    ]
+  }
+}

@@ -1,0 +1,136 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_su_budget_advice",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "学生会团建可照改意见（预算讲实、保留学生自主）",
+      "content": "给学生会一份能照着改的意见：把预算讲实，同时保留同学自己做方案的空间，不替学生做决定。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确要求出具可照改的意见",
+      "evidence": "我要给学生会一份能照着改的意见，既把预算讲实，也保留同学自己做方案的空间，别什么都变成我替他们决定。",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_su_alumni_online",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "校友改为在线连线后的宣传与设备同步",
+      "content": "校友临时只能在线连线，宣传稿仍写亲临现场；需同步更新邀请确认、海报表述与设备配置。",
+      "status": "ACTIVE",
+      "status_reason": "用户报告校友改为在线连线与宣传稿不一致",
+      "evidence": "校友临时只能在线连线，宣传稿还写着校友亲临现场",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_su_audio_rental",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "核实无线麦租赁需求与报价构成",
+      "content": "器材组另租一组无线麦，供应商为婚庆音响套餐且报价含舞台布景；需先问场馆借用，仍需租借时只询满足要求的设备并单列运输调试费用。",
+      "status": "ACTIVE",
+      "status_reason": "用户报告租赁报价含无关项目需核实",
+      "evidence": "器材组另租了一组无线麦，供应商用的是婚庆音响套餐，报价里含舞台布景",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_su_budget_versions",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "统一场地申请与费用说明版本",
+      "content": "预算老师质疑场地申请与费用说明版本不一致；需标注旧预算撤回，补充变化环节及与最初方案的合理性说明。",
+      "status": "ACTIVE",
+      "status_reason": "用户报告预算版本不一致被质疑",
+      "evidence": "预算老师问场地申请和费用说明为什么不是同一个版本",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_su_headcount_recalc",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "按三十余人及线上参与重算场地与费用",
+      "content": "参加人数由六十调整到三十多，部分人只参加线上部分；需按实际人数与线上参与情况重算场地与费用。",
+      "status": "ACTIVE",
+      "status_reason": "用户报告人数与参与方式变化",
+      "evidence": "现在参加人数也由六十调整到三十多，有的人只参加线上部分",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_su_route_construction",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "施工路段讲解路线通行确认",
+      "content": "老校区有一段在施工，原讲解路线会绕到机动车道；需请场地管理方确认通行条件后再标最终示意图。",
+      "status": "ACTIVE",
+      "status_reason": "用户报告施工导致路线需重新确认",
+      "evidence": "老校区这两天有一段在施工，原来的讲解路线会绕到机动车道",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_su_poster_route",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "海报底图与路线表述处理",
+      "content": "学生想用去年路线图当海报底图，但校友不了解最近围挡；海报应先只写已确认集合点和大致时长，具体转弯由带队人当天提醒。",
+      "status": "ACTIVE",
+      "status_reason": "用户报告海报底图与现状不符",
+      "evidence": "学生想拿去年的路线图当海报底图",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_su_midway_join",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "中途加入组集合点与签到安排",
+      "content": "有一组同学打算中途加入，只看海报可能在封闭路段门口等；需单独约定开放地标并跟队签到。",
+      "status": "ACTIVE",
+      "status_reason": "用户报告中途加入组可能等错地点",
+      "evidence": "还有一组同学打算中途加入，只看海报可能会在封闭路段的门口等",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "UPDATE_SHARED",
+    "single_updates": {
+      "current_active_domain": "work"
+    }
+  }
+]

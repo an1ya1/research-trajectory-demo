@@ -1,0 +1,1 @@
+本轮为工作域客服工具异步导出排查，新增两条工作 task 与一条 deliverable；无科研执行窗口或写作截止被本轮工作占用，schedule_review_ids 为空，故不改科研条目与共享时间窗口。checkpoint 仅在证据支持时填写，重试覆盖条目无已定位进展故用 null。

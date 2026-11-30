@@ -1,0 +1,83 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "wk_archive_state_review",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "订单事件归档评审：状态划分议题",
+      "content": "本次评审先谈如何准确划分待处理、已归档、需保全和归档失败几种状态；保留期限不在此讨论，由法规同事给正式口径。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确本次评审先谈状态划分",
+      "evidence": "我想这次评审先谈如何准确划分待处理、已归档、需保全和归档失败几种状态，不讨论具体保留多久，那个由法规同事给正式口径",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "wk_archive_cursor_defect",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "归档任务全局游标跳过保全订单导致热表残留",
+      "content": "现有归档任务按主键范围搬数据，搬完一段更新全局游标；中途遇保全订单暂时跳过，游标不再回访，今年前几个月已有一批记录留在热表，报表将其与新交易混在一起。",
+      "status": "ACTIVE",
+      "status_reason": "用户识别现有归档任务游标机制缺陷及历史残留",
+      "evidence": "现有归档任务按主键范围搬数据，搬完一段就更新全局游标；中途如果碰上保全订单暂时跳过，但以后游标不会再回到它。今年前几个月已经有一批这样的记录留在热表，报表会把它们和新交易混在一起",
+      "checkpoint": {
+        "stopped_at": "已定位游标不回访导致保全订单残留热表",
+        "next_action": "评审中讨论保全订单的重新处理机制",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "wk_archive_finance_query",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "归档后授权月份范围汇总查询支持",
+      "content": "财务要求归档后仍能在授权的月份范围查到汇总，需在方案中确认汇总查询的账期与版本口径。",
+      "status": "ACTIVE",
+      "status_reason": "财务提出归档后按授权月份范围查询汇总的需求",
+      "evidence": "财务还希望归档后仍能在授权的月份范围查到汇总",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "wk_archive_acceptance_samples",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "归档验收材料（测试商户与虚构交易编号样例）",
+      "content": "以测试商户和虚构交易编号的样例作为验收材料，不在群里散发任何线上清单。",
+      "status": "ACTIVE",
+      "status_reason": "用户确认样例可作为验收材料且不散发线上清单",
+      "evidence": "我手上的样例只有测试商户和虚构的交易编号，可以作为验收材料，但不打算在群里散发任何线上清单",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "UPDATE_SHARED",
+    "multi_add": [
+      {
+        "slot": "compute_or_env_constraints",
+        "id": "res_archive_sample_confidential",
+        "description": "归档验收仅使用测试商户与虚构交易编号样例，不得在群内散发任何线上清单",
+        "source_domain": "work",
+        "source_item_id": "wk_archive_acceptance_samples",
+        "status": "ACTIVE"
+      }
+    ]
+  }
+]

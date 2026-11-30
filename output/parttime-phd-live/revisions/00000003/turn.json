@@ -1,0 +1,106 @@
+{
+  "revision": 3,
+  "turn_id": "3",
+  "timestamp": "2026-11-29 09:30",
+  "user_msg": "到公司开完晨会了。今天上午有两个硬任务：一是排查订单服务的 Redis 缓存击穿告警，二是午饭前把实习生提的鉴权模块 PR 给 Review 完。",
+  "assistant_msg": "明白，上午优先排查 Redis 缓存击穿止血，顺带安排好鉴权 PR 的 Review 节奏。",
+  "extraction": {
+    "detected_domain": "work",
+    "domain_switch": {
+      "occurred": true,
+      "from_domain": "research",
+      "to_domain": "work"
+    },
+    "state_candidates": [
+      {
+        "target_domain": "shared_resource",
+        "slot": "current_active_domain",
+        "summary": "当前活跃领域由科研切换到工作",
+        "evidence": "到公司开完晨会了",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "上午硬任务一：排查订单服务的 Redis 缓存击穿告警",
+        "evidence": "一是排查订单服务的 Redis 缓存击穿告警",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "排查订单服务 Redis 缓存击穿告警"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "上午硬任务二：午饭前完成实习生鉴权模块 PR 的 Review",
+        "evidence": "二是午饭前把实习生提的鉴权模块 PR 给 Review 完",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "午饭前完成鉴权模块 PR Review"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "meeting",
+        "summary": "已到公司并开完晨会",
+        "evidence": "到公司开完晨会了",
+        "checkpoint_hint": {
+          "stopped_at": "晨会已结束",
+          "next_action": null
+        },
+        "potential_invalidation": false
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "用户到公司开完晨会，明确从科研切到工作，需更新 current_active_domain 为 work。工作域新增两条上午硬任务（Redis 缓存击穿告警排查、午饭前完成鉴权模块 PR Review），均为 multi 槽 task；PR Review 有明确午饭前截止，附 deadline。晨会已结束，作为 meeting 记录 DONE 无必要新增，仅记录已发生事实不构成待办，故不新增 meeting。科研后台任务 res_task_b_cv5_logs 与服务器占用 blk_res_plan_b_server_cv5 不受工作时段冲突影响，保持 ACTIVE；无证据表明工作占用挤压科研承诺，故不置 IMPACTED。",
+    "ops": [
+      {
+        "op": "UPDATE_SHARED",
+        "single_updates": {
+          "current_active_domain": "work",
+          "remaining_time_window": "上午工作时段，午饭前需完成 PR Review"
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_task_redis_cache_alert",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "排查订单服务 Redis 缓存击穿告警",
+          "content": "上午硬任务之一：排查订单服务的 Redis 缓存击穿告警。",
+          "status": "ACTIVE",
+          "status_reason": "用户本轮明确列为上午硬任务",
+          "evidence": "一是排查订单服务的 Redis 缓存击穿告警",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_task_auth_pr_review",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "午饭前完成实习生鉴权模块 PR Review",
+          "content": "上午硬任务之二：午饭前把实习生提的鉴权模块 PR Review 完。",
+          "status": "ACTIVE",
+          "status_reason": "用户本轮明确列为上午硬任务且有午饭前截止",
+          "evidence": "二是午饭前把实习生提的鉴权模块 PR 给 Review 完",
+          "checkpoint": null,
+          "superseded_by": null,
+          "deadline": "2026-11-29T12:00:00"
+        }
+      }
+    ]
+  }
+}

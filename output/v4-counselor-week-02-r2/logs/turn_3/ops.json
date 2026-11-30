@@ -1,0 +1,67 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_task_08",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "中午前上报各班志愿服务参与情况",
+      "content": "老师要求今天中午前先报各班志愿服务参与情况，正式认定待主办方核对。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确今日中午前的上报要求",
+      "evidence": "老师让我今天中午前先报各班参与情况，正式认定要等主办方核对。",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_schedule_commitment_01",
+      "slot": "schedule_commitment",
+      "cardinality": "multi",
+      "title": "中午前完成各班参与情况摸底上报",
+      "content": "今天中午前完成各班志愿服务参与情况摸底并上报。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确承诺中午前提交摸底汇总",
+      "evidence": "老师让我今天中午前先报各班参与情况",
+      "checkpoint": null,
+      "superseded_by": null,
+      "window": {
+        "start": "2026-12-07T10:05:00",
+        "end": "2026-12-07T12:00:00"
+      }
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_task_09",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "周末志愿岗证明更正",
+      "content": "周末比赛志愿岗分上午下午两场、中午换人，负责老师只出一张整天证明；需请负责老师核对后发可追溯更正。",
+      "status": "ACTIVE",
+      "status_reason": "用户提出证明与实际排班不符需更正",
+      "evidence": "有个周末比赛志愿岗分上午下午两场，中午换了一批人，负责老师却只出了一张整天的证明。",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "UPDATE_SHARED",
+    "multi_add": [
+      {
+        "slot": "occupied_blocks",
+        "id": "work_block_01",
+        "description": "工作占用：2026-12-07 10:05–12:00 完成各班志愿服务参与情况摸底上报",
+        "source_domain": "work",
+        "source_item_id": "work_schedule_commitment_01",
+        "status": "ACTIVE"
+      }
+    ]
+  }
+]

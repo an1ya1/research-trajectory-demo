@@ -1,0 +1,31 @@
+[
+  {
+    "op": "UPDATE_SHARED",
+    "single_updates": {
+      "current_active_domain": "research",
+      "remaining_time_window": "2026-12-04 21:40 起为酒店睡前碎片时段，房间 Wi-Fi 断断续续、精力较差，仅适合轻量查看论文；次日 8:30 需赴客户现场盯压测，预计占用至周六下午返回，期间无科研可用窗口",
+      "energy_level": "一路折腾后脑子嗡嗡响，精力较差，仅能支撑睡前轻量工作"
+    },
+    "multi_add": [
+      {
+        "slot": "compute_or_env_constraints",
+        "id": "res_hotel_wifi_unstable",
+        "description": "苏州酒店房间 Wi-Fi 断断续续，网络不稳定，不适合依赖远程 GPU 或大流量操作",
+        "source_domain": "research",
+        "source_item_id": "sc_fri_evening",
+        "status": "ACTIVE"
+      }
+    ]
+  },
+  {
+    "op": "UPDATE_STATUS",
+    "domain": "research",
+    "target_id": "wm_ch3_draft",
+    "fields": {
+      "status": "IMPACTED",
+      "status_reason": "首次跨域触发记录（2026-12-04 15:10，周五下午）：刚接到总监电话，派我坐今晚 18:30 的高铁去苏州驻场排障，明天周六一早 8:30 必须去客户现场盯压测，得守到现场这一轮结束，预计周六下午才能坐高铁回来。裁决依据：2026-12-04 15:10 接总监电话派往苏州驻场排障，今晚18:30高铁出发（res_suzhou_travel_1204），周六8:30到客户现场盯压测至下午返回（res_suzhou_onsite_1205），覆盖周六10:00初稿交稿点，原deadline保留待重排。补充（2026-12-04 21:40，周五晚）：已入住苏州酒店，房间 Wi-Fi 断断续续（res_hotel_wifi_unstable），睡前仅剩碎片时段且精力较差，无法补写初稿，交期仍需返程后重排。",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  }
+]

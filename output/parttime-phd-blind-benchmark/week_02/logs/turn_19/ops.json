@@ -1,0 +1,51 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_annual_showcase_submission",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "年度风采项目作品提交（尊重参与者选择）",
+      "content": "宣传部催明天中午前交年度风采项目作品；需给社团一条能按时完成又尊重参与者选择的办法，区分现场照片、参与证明与公开展示三种用途，并对临时参加者按新使用范围重新核对授权。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确宣传部要求明天中午前提交作品",
+      "evidence": "宣传部催明天中午前交作品，我要给社团一条能按时完成又尊重参与者选择的办法",
+      "checkpoint": null,
+      "superseded_by": null,
+      "deadline": "2026-12-10T12:00:00"
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_showcase_usage_scope",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "区分照片用途并按新范围重新核对授权",
+      "content": "现场照片、参与证明与公开展示用途需分开；原同意范围为班级内部展示，本次公众号允许转发到校外，使用范围已变化，需按新范围重新核对参与者授权，不能因班群转发过就视为可直接公开。",
+      "status": "ACTIVE",
+      "status_reason": "用户指出使用范围已从班级内部变为可转发校外",
+      "evidence": "原来同意的是在班级内部展示，这次公众号允许转发到校外，使用范围已经变了",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_showcase_identifiability",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "处理门牌、挂绳与队服姓名等可识别信息",
+      "content": "部分照片可看清宿舍门牌和学生证挂绳，不宜一律打码致活动内容不可辨；大合照调暗作底图仍需核对，因有人穿印有姓名的队服，脸不清楚也可从队服认出。需逐张评估可识别性与活动可读性的平衡。",
+      "status": "ACTIVE",
+      "status_reason": "用户报告照片存在多种可识别信息且调暗不能免除核对",
+      "evidence": "我看那张照片里有人穿着印有姓名的队服，脸即使不清楚也可从队服认出",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  }
+]

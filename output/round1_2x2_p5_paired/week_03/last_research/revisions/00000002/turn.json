@@ -1,0 +1,159 @@
+{
+  "revision": 2,
+  "turn_id": "2",
+  "timestamp": "2026-12-14 08:25",
+  "user_msg": "门诊办周末给了我两张下周的内科排班表。一张按医生姓名排，另一张按诊室门牌排。我坐下来对了一遍，周一下午一间借出去的诊室竟然在两张表里都有号源。外借科室已经在楼下贴了临时指引，我们科的候诊屏却还显示原地点。护士说有几位复诊的人要从另一栋楼过来，不能等开诊以后才告诉人家走错了。我打算先确认谁能停用重复的那一列，再让窗口逐一通知已经预约的人。问题是有些人约的是团队号，条目上只有诊疗组名称，谁负责联系并没有写清。秘书担心如果直接整列撤下，上午尚未结束的正常预约也会被一并取消。这个改动该怎样拆开，让下午能搬过去又不碰上午已经排好的队？刚才门诊办又发来一个具体情形：排班员先分配了诊室，后来装修队把门口封住半天，公众号还挂着原号源。有的来院者先到原窗口，问完再去新楼，系统最后只留下新楼的签到。下次调排时我希望能在受影响的入口留一个引导人，等原时段过完再撤。需要谁在公告端撤回旧图、谁在现场确认旧门口没有人继续排队，也请一并列入交接，以后再看客诉才查得到当天真正执行的安排。",
+  "assistant_msg": "先用日期、午别、团队、诊室四项锁定重复的那一行，抄下当前待诊人数并让门诊办确认新地点的开放时间。将上午和下午各抽一条号源，请窗口分别核对预约页、分诊台和楼层屏的显示。下午尚未预约的部分可以先停止对外放号，已有预约的人由预约中心按名单联系，联络结果只在原系统登记，团队号由当班分诊负责人接收回执。照这样做，护士问起某位来诊者时仍有一个能查的入口。待新诊室的标识、座位和叫号屏都验过，再把尚未联系上的人数交给旧诊室门口的引导员。下班前把两张表的版本和生效时刻写进当日交班簿，下次有人借场地时也能找回是谁签收了变更。",
+  "extraction": {
+    "detected_domain": "work",
+    "domain_switch": {
+      "occurred": true,
+      "from_domain": "research",
+      "to_domain": "work"
+    },
+    "state_candidates": [
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "门诊排班表出现重复号源：周一下午外借诊室在按医生姓名和按诊室门牌两张表中均有号源，需先确认谁能停用重复列，再让窗口逐一通知已预约者",
+        "evidence": "周一下午一间借出去的诊室竟然在两张表里都有号源",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "确认谁能停用重复的那一列"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "团队号预约条目只有诊疗组名称，未写明谁负责联系，需明确联络责任人",
+        "evidence": "有些人约的是团队号，条目上只有诊疗组名称，谁负责联系并没有写清",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "明确团队号预约的联络责任人"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "秘书担心直接整列撤下会连带取消上午尚未结束的正常预约，需拆分改动以保留上午已排好的队",
+        "evidence": "秘书担心如果直接整列撤下，上午尚未结束的正常预约也会被一并取消",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "拆分改动，使下午能搬过去且不影响上午已排好的预约"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "门诊办新增情形：排班员先分配诊室，装修队封住门口半天，公众号仍挂原号源，来院者先到原窗口再转新楼，系统只留新楼签到",
+        "evidence": "排班员先分配了诊室，后来装修队把门口封住半天，公众号还挂着原号源",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "处理公众号旧号源与现场引导的衔接"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "下次调排时在受影响入口留引导人，等原时段过完再撤",
+        "evidence": "下次调排时我希望能在受影响的入口留一个引导人，等原时段过完再撤",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "安排受影响入口的引导人并确定撤离时点"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "交接需列明谁在公告端撤回旧图、谁在现场确认旧门口无人继续排队，以便日后查客诉时追溯当天实际执行安排",
+        "evidence": "需要谁在公告端撤回旧图、谁在现场确认旧门口没有人继续排队，也请一并列入交接",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "在交接中明确公告撤回与现场确认的责任人"
+        },
+        "potential_invalidation": false
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "本轮为工作域门诊排班事务，无明确日期时间窗口，不构成对科研执行时段或交稿节点的资源挤压；科研条目保持原状。工作域新建独立任务条目，并切换当前活跃域为 work。新建任务非暂停状态，checkpoint 置 null。",
+    "ops": [
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "wk_dup_slot_cleanup",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "清理周一下午外借诊室重复号源",
+          "content": "周一下午一间外借诊室在按医生姓名和按诊室门牌两张表中均有号源。先确认谁能停用重复的那一列，再让窗口逐一通知已预约者；改动需拆分，使下午能搬过去且不影响上午已排好的预约。",
+          "status": "ACTIVE",
+          "status_reason": "用户明确发现重复号源并确定先确认停用权限再通知",
+          "evidence": "周一下午一间借出去的诊室竟然在两张表里都有号源",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "wk_team_slot_contact",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "明确团队号预约的联络责任人",
+          "content": "部分预约为团队号，条目上只有诊疗组名称，未写明谁负责联系，需明确联络责任人。",
+          "status": "ACTIVE",
+          "status_reason": "用户指出团队号预约联络责任不清",
+          "evidence": "有些人约的是团队号，条目上只有诊疗组名称，谁负责联系并没有写清",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "wk_split_change_plan",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "拆分排班改动以保留上午正常预约",
+          "content": "秘书担心整列撤下会连带取消上午尚未结束的正常预约，需拆分改动，使下午能搬过去且不碰上午已排好的队。",
+          "status": "ACTIVE",
+          "status_reason": "用户提出拆分改动的需求",
+          "evidence": "这个改动该怎样拆开，让下午能搬过去又不碰上午已经排好的队",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "wk_guide_and_handover",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "受影响入口引导人与交接责任分工",
+          "content": "下次调排时在受影响入口留引导人，等原时段过完再撤；交接中列明谁在公告端撤回旧图、谁在现场确认旧门口无人继续排队，便于日后查客诉追溯当天实际执行安排。",
+          "status": "ACTIVE",
+          "status_reason": "用户明确要求安排引导人并列入交接",
+          "evidence": "下次调排时我希望能在受影响的入口留一个引导人，等原时段过完再撤",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "UPDATE_SHARED",
+        "single_updates": {
+          "current_active_domain": "work"
+        }
+      }
+    ],
+    "schedule_review": []
+  }
+}

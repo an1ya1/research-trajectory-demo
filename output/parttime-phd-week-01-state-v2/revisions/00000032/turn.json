@@ -1,0 +1,96 @@
+{
+  "revision": 32,
+  "turn_id": "32",
+  "timestamp": "2026-12-04 21:40",
+  "user_msg": "折腾了一路刚办完酒店入住，房间 Wi-Fi 断断续续的，脑子嗡嗡响，睡前先看看论文这边吧。",
+  "assistant_msg": "收到，先看看你想从哪件事接上。",
+  "extraction": {
+    "detected_domain": "research",
+    "domain_switch": {
+      "occurred": true,
+      "from_domain": "work",
+      "to_domain": "research"
+    },
+    "state_candidates": [
+      {
+        "target_domain": "shared_resource",
+        "slot": "current_active_domain",
+        "summary": "用户睡前转向论文，当前活跃领域切换为科研",
+        "evidence": "睡前先看看论文这边吧",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "shared_resource",
+        "slot": "remaining_time_window",
+        "summary": "刚办完酒店入住，睡前时段可用于看论文，具体时长未明确",
+        "evidence": "折腾了一路刚办完酒店入住",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "shared_resource",
+        "slot": "compute_or_env_constraints",
+        "summary": "酒店房间 Wi-Fi 断断续续，网络条件不稳定",
+        "evidence": "房间 Wi-Fi 断断续续的",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "shared_resource",
+        "slot": "energy_level",
+        "summary": "一路折腾后脑子嗡嗡响，精力状态较差",
+        "evidence": "脑子嗡嗡响",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "用户从工作切回科研（睡前看论文），更新 current_active_domain 为 research；到酒店后 Wi-Fi 断断续续、精力差，刷新 remaining_time_window 与 energy_level，并新增网络环境约束。write_ch3_draft 仍为 IMPACTED，需在 status_reason 中累积保留原差旅占用原因并补充本轮酒店 Wi-Fi 不稳定这一新增环境依据。sched_ch3_fri_evening 已 IMPACTED 且原因已含差旅占用，保持。schedule_review_ids 为空，schedule_review 为空数组。",
+    "ops": [
+      {
+        "op": "UPDATE_SHARED",
+        "single_updates": {
+          "current_active_domain": "research",
+          "remaining_time_window": "当前约21:40刚办完苏州酒店入住，睡前仅有碎片时段可看论文，具体时长未明确；房间 Wi-Fi 断断续续，网络不稳定；精力较差（一路折腾后脑子嗡嗡响）。明早8:30须到客户现场盯压测（occ_work_suzhou_onsite），预计占用至中午、周六下午返程。科研方案B 5折仍在实验室2号卡后台运行；周五晚19:00-22:30执行窗口与周六10:00交稿截止仍受影响，待用户重排。",
+          "energy_level": "较差：一路折腾后脑子嗡嗡响，仅适合轻量阅读/整理，不宜高强度写作或实验操作"
+        },
+        "multi_add": [
+          {
+            "slot": "compute_or_env_constraints",
+            "id": "env_hotel_wifi_unstable",
+            "description": "苏州酒店房间 Wi-Fi 断断续续，网络不稳定，远程连实验室 GPU 或大文件传输不可靠",
+            "source_domain": "research",
+            "source_item_id": "sched_ch3_fri_evening",
+            "status": "ACTIVE"
+          }
+        ]
+      },
+      {
+        "op": "UPDATE_STATUS",
+        "domain": "research",
+        "target_id": "write_ch3_draft",
+        "fields": {
+          "status": "IMPACTED",
+          "status_reason": "今晚18:30去程及到酒店后仅能远程看告警（occ_work_suzhou_travel），周五晚必要写作时段已损失；周六8:30起须到客户现场盯压测（occ_work_suzhou_onsite，来源 work_suzhou_onsite_sched），紧邻周六10:00交稿截止；本轮抵达苏州酒店后房间 Wi-Fi 断断续续（env_hotel_wifi_unstable）、精力较差，睡前仅剩碎片时段，原交期无法保证；保留原deadline，待用户重排。",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      }
+    ],
+    "schedule_review": []
+  }
+}

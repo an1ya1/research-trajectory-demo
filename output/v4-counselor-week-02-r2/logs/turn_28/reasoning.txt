@@ -1,0 +1,1 @@
+本轮用户明确周五需交学风调研汇报材料、周五上午参会且副院长仅几分钟讲该部分，属工作域新增交付与会议/时间承诺；未发生领域切换，科研侧无新证据，schedule_review_ids 为空。新增 work deliverable、meeting、schedule_commitment，并在共享资源登记周五上午占用时段。

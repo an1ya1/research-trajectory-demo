@@ -1,0 +1,1 @@
+本轮 extraction 未输出 research.experiment_plan 候选，缺少同一课题方法替换的抽取证据，故不将 exp_thematic_analysis 标 STALE，也不新增扎根理论方案。仅将用户报告的编码进展细化到既有实验方案与项目总览，并切回科研领域。无新工作占用，schedule_review 为空。

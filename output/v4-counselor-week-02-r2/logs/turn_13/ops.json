@@ -1,0 +1,114 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_task_44",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "今天动手调整班费与代收款混账",
+      "content": "给班委一个今天能动手调整的安排：单列代收部分，并逐笔对应收款与转出记录。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确要给班委今天可执行的调整安排",
+      "evidence": "我得给班委一个能今天动手调整的安排",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_task_45",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "混合转出补拆分说明并复核",
+      "content": "一笔转出同时带有两种性质费用，需请经手人补拆分说明，并由另一位同学复核。",
+      "status": "ACTIVE",
+      "status_reason": "用户指出混合转出需拆分说明与复核",
+      "evidence": "一笔转出同时带有两种性质的费用，后面财务来查还要猜哪一部分是什么",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_deliverable_05",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "自愿捐助边界说明",
+      "content": "起草向同学说明自愿捐助边界的材料，公开材料不做宿舍排名、不列个人明细。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确要把自愿边界告诉同学",
+      "evidence": "也想把自愿的边界告诉同学",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_deliverable_06",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "学院汇总组织情况与款项流向",
+      "content": "按学院口径汇总活动组织情况和款项流向，不提交个人明细。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确学院只需组织情况与款项流向",
+      "evidence": "院里只需要活动的组织情况和款项流向，不要求把个人明细交上去",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_task_46",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "核对班级汇总是否重复登记",
+      "content": "真正需解决的是班级汇总是否重复登记，而非公开个人捐款数额。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确当前核心问题是重复登记",
+      "evidence": "真正需要解决的是班级汇总是否重复登记，并没有必要让全班知道谁捐了多少",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_task_47",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "按本人意愿口径登记并保留匿名",
+      "content": "有学生转账只有昵称、不愿告知家庭常用账户名，需按本人愿意提供的汇总口径登记，不二次收取。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确尊重匿名意愿的登记口径",
+      "evidence": "有学生提出自己的转账只有昵称，不愿意告诉班委家庭常用账户名",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_task_48",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "取消宿舍参与率比较与排名",
+      "content": "避免将自愿捐助做成班级或宿舍之间的排名指标，取消宿舍参与率比较与排名做法。",
+      "status": "ACTIVE",
+      "status_reason": "用户与老师均担心自愿捐助被做成排名指标",
+      "evidence": "老师也担心自愿捐助最后被做成班级之间的排名指标",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  }
+]

@@ -1,0 +1,33 @@
+{
+  "domain": "research",
+  "last_updated": "2026-11-29 07:30",
+  "active_project": null,
+  "items": [
+    {
+      "id": "res_exp_plan_a_cv5",
+      "slot": "experiment_plan",
+      "cardinality": "single",
+      "title": "方案A全量跨模态注意力拼接5折交叉验证",
+      "content": "用方案A（全量跨模态注意力拼接）跑论文第三章消融实验，5折交叉验证；下一步跑通第一折确认代码和显存。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确采用方案A启动第三章消融实验",
+      "evidence": "我打算用方案 A（全量跨模态注意力拼接）跑一组 5 折交叉验证",
+      "checkpoint": null,
+      "superseded_by": null,
+      "updated_at": "2026-11-29 07:30"
+    },
+    {
+      "id": "res_manuscript_ch3_2",
+      "slot": "manuscript",
+      "cardinality": "single",
+      "title": "第三章3.2节实验对比表格与分析段落",
+      "content": "完成第三章3.2节实验对比表格和分析段落；下一步整理3.2节表格和分析。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确要写第三章3.2节表格与分析",
+      "evidence": "顺便把第三章 3.2 节的实验对比表格和分析段落写完",
+      "checkpoint": null,
+      "superseded_by": null,
+      "updated_at": "2026-11-29 07:30"
+    }
+  ]
+}

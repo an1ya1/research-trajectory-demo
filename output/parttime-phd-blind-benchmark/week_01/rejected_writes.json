@@ -1,0 +1,7 @@
+{
+  "12": {
+    "timestamp": "2026-12-01 22:10",
+    "error": "模型输出连续 3 次未通过校验：resource source changed",
+    "revision": 11
+  }
+}

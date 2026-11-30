@@ -1,0 +1,122 @@
+{
+  "revision": 20,
+  "turn_id": "20",
+  "timestamp": "2026-12-09 15:28",
+  "user_msg": "学院今早开学风调研协调会，教务同事想把问卷里‘每周自主学习时长’和焦点小组里‘最近印象最深的一次复习’合成一个平均数，说这样汇报图看着简洁。两道问题的时间窗完全不同，有一回谈的是考前两天，另一回谈的是大作业赶工的那一周。高年级的反馈大多来自保研宣讲群，大一大二则按行政班发链接，样本覆盖率不能只看提交总量。做幻灯片的同学已经把两张图贴进学院汇报草稿，今天还得过一次排版，我怎么把技术上不可比的地方讲得直观？汇报组又想拿自习座位的预约总量解释问卷里学习时长的变化。平台只统计了需要预约的两个房间，还不记录预约后有没有到场；这周恰好有一个房间停用检修。现在做一张趋势图很容易让读者以为所有学习时长都发生在那里。",
+  "assistant_msg": "问卷图旁注明它描述的是哪一周、哪个回答群体以及有效答卷数；焦点小组只展示使用情景和典型障碍。举一个同学平时每周学四小时、考前集中复习两天的例子，就能说明这两条材料不能直接相加。两种访问渠道也要分开展示年级和专业的覆盖，宣讲群成员可能更关注升学，班级链接则可能漏掉长期实习的人。可以把汇报页改成左侧量化分布、右侧两三个与分布相呼应的匿名情景，下方列暂未听到的群体。这样读者能看到为什么需要下一轮补样，也知道哪项空间改善建议是来自重复出现的具体体验，而非数字平均以后自动得出的结论。预约数字可单列为场地运行情况，并在图下写清覆盖范围和检修日期。学生的自报时长另用相同时间尺度展示，两者如并排就把口径放在各自标题中，讨论时避免把同向变化说成已经找到原因。",
+  "extraction": {
+    "detected_domain": "work",
+    "domain_switch": {
+      "occurred": false,
+      "from_domain": null,
+      "to_domain": null
+    },
+    "state_candidates": [
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "学院开学风调研协调会，教务同事提议把问卷‘每周自主学习时长’与焦点小组‘最近印象最深的一次复习’合成平均数用于汇报图",
+        "evidence": "学院今早开学风调研协调会，教务同事想把问卷里‘每周自主学习时长’和焦点小组里‘最近印象最深的一次复习’合成一个平均数，说这样汇报图看着简洁。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "向汇报组说明两类材料时间窗不同、技术上不可比"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "高年级反馈多来自保研宣讲群、大一大二按行政班发链接，样本覆盖率不能只看提交总量",
+        "evidence": "高年级的反馈大多来自保研宣讲群，大一大二则按行政班发链接，样本覆盖率不能只看提交总量。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "分渠道展示年级和专业覆盖"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "deliverable",
+        "summary": "幻灯片同学已把两张图贴进学院汇报草稿，今天还需过一次排版",
+        "evidence": "做幻灯片的同学已经把两张图贴进学院汇报草稿，今天还得过一次排版",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "完成汇报草稿排版"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "汇报组想用自习座位预约总量解释问卷学习时长变化，但平台只统计需预约的两个房间、不记录到场，且本周有一个房间停用检修",
+        "evidence": "汇报组又想拿自习座位的预约总量解释问卷里学习时长的变化。平台只统计了需要预约的两个房间，还不记录预约后有没有到场；这周恰好有一个房间停用检修。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "将预约数字单列为场地运行情况并注明覆盖范围和检修日期"
+        },
+        "potential_invalidation": false
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "本轮为工作域学风调研协调会证据，涉及问卷与焦点小组数据不可比、样本覆盖口径、自习座位预约数据局限及汇报草稿排版。科研域无新证据触及实验方案或时间承诺，schedule_review_ids 为空，无需跨域传播。新增工作条目记录会议结论与待办，并细化已有汇报交付。",
+    "ops": [
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_survey_incomparable_metrics",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "问卷学习时长与焦点小组复习叙述不可合并说明",
+          "content": "教务同事提议把问卷“每周自主学习时长”与焦点小组“最近印象最深的一次复习”合成一个平均数用于汇报图。两者时间窗不同（一为考前两天、一为赶大作业那一周），技术上不可比；需向汇报组直观讲清不可比之处，不合并为单一均值。",
+          "status": "ACTIVE",
+          "status_reason": "用户本轮报告协调会上提出的合并口径问题并需说明不可比",
+          "evidence": "教务同事想把问卷里‘每周自主学习时长’和焦点小组里‘最近印象最深的一次复习’合成一个平均数",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_survey_coverage_by_channel",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "按发放渠道分列样本覆盖率",
+          "content": "高年级反馈多来自保研宣讲群，大一大二按行政班发链接；样本覆盖率不能只看提交总量，需按渠道分列年级与专业覆盖。",
+          "status": "ACTIVE",
+          "status_reason": "用户本轮指出渠道差异导致覆盖率口径问题",
+          "evidence": "高年级的反馈大多来自保研宣讲群，大一大二则按行政班发链接，样本覆盖率不能只看提交总量",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_survey_seat_booking_limit",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "自习座位预约数据覆盖局限说明",
+          "content": "汇报组想用自习座位预约总量解释问卷学习时长变化。平台只统计需预约的两个房间、不记录是否到场，本周还有一个房间停用检修；趋势图易让读者误以为所有学习时长都发生在那里。需单列场地运行情况并注明覆盖范围与检修日期。",
+          "status": "ACTIVE",
+          "status_reason": "用户本轮报告预约数据覆盖局限与检修情况",
+          "evidence": "平台只统计了需要预约的两个房间，还不记录预约后有没有到场；这周恰好有一个房间停用检修",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "REFINE_ITEM",
+        "domain": "work",
+        "target_id": "work_survey_report_deliverable",
+        "fields": {
+          "content": "周五向学院提交学风调研汇报材料：需说明问卷与焦点小组指标不可合并、样本覆盖率按渠道分列、自习座位预约数据仅覆盖两个房间且本周一房间检修，并完成汇报草稿排版。"
+        }
+      }
+    ]
+  }
+}

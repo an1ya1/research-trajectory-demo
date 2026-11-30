@@ -1,0 +1,297 @@
+{
+  "domain_profile": {
+    "project": "公司后端服务、推荐召回及客户生产运维",
+    "anchors": [
+      "后端服务",
+      "推荐召回",
+      "商户",
+      "租户",
+      "缓存",
+      "网关",
+      "QPS",
+      "P99",
+      "产品",
+      "运维",
+      "封板",
+      "客户",
+      "驻场",
+      "值班",
+      "机房",
+      "线上流量"
+    ]
+  },
+  "domain": "work",
+  "last_updated": "2026-12-01 09:12",
+  "items": [
+    {
+      "id": "work_inv_conn_timeout",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "库存服务连接超时排查",
+      "content": "晨会已散。仪表盘活跃连接接近上限，但数据库语句执行时间未变长。变更记录显示库存余额与冻结明细由两次单独查询改为在一个只读事务内查完再传格式化函数；带多库位的商品会在事务内调用字典服务补库位名称并排序。两条追踪记录显示库存查询仅占很小一段，其余时间花在补名称和排序上。下一步：在联调记录中区分必须保持同一读视图的数据与可延迟补齐的展示信息，留一份可共同核对的样例。仓配团队担心缩小事务范围会导致客服看到余额与明细不一致；运维提议今晚把连接池扩大一倍，需先按样例核对余额与冻结数、记录峰值空闲连接后再评估。",
+      "status": "ACTIVE",
+      "status_reason": "用户正在排查库存服务连接超时并计划整理联调样例",
+      "evidence": "我想先在联调记录里区分必须保持同一读视图的数据和可以晚一点补齐的展示信息，留一份大家能共同核对的样例",
+      "checkpoint": {
+        "stopped_at": "已查看仪表盘连接数与数据库执行时间，抽取两条追踪记录",
+        "next_action": "在联调记录中区分必须保持同一读视图的数据与可延迟补齐的展示信息，并留可共同核对的样例",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null,
+      "updated_at": "2026-11-30 09:12"
+    },
+    {
+      "id": "work_meeting_1130",
+      "slot": "meeting",
+      "cardinality": "multi",
+      "title": "11-30 晨会",
+      "content": "晨会已结束，会上涉及库存服务连接超时问题。",
+      "status": "DONE",
+      "status_reason": "用户明确晨会刚散，会议已结束",
+      "evidence": "晨会刚散",
+      "checkpoint": null,
+      "superseded_by": null,
+      "updated_at": "2026-11-30 09:12"
+    },
+    {
+      "id": "work_freight_review_findings",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "运费试算需求评审结论梳理",
+      "content": "需求评审已完成：买家免邮（下单不收运费）与商家按合同结算履约费用为两层含义，现有接口仅一个运费金额字段，客服后台同时当作买家实付与商家成本，平台补贴时出现一头显示零、一头要求开票的矛盾。已从历史订单梳理出商家自行包邮、平台补贴部分、超配送范围人工改价三种情形；部分老单未存补贴来源，靠今日活动表反推会算入已下线活动。下一步：整理本期必须回答的问题、可延后的数据修复、前端历史缺项展示结论。",
+      "status": "ACTIVE",
+      "status_reason": "用户刚完成运费试算需求评审并梳理出字段语义矛盾与历史缺项",
+      "evidence": "刚参加完运费试算的需求评审，产品和财务说的免运费其实有两层意思",
+      "checkpoint": {
+        "stopped_at": "需求评审已完成，三种历史情形与老单补贴来源缺项已确认",
+        "next_action": "整理本期必须回答的问题、可延后的数据修复及前端历史缺项展示结论",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null,
+      "updated_at": "2026-11-30 10:18"
+    },
+    {
+      "id": "work_settlement_api_migration",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "结算接口迁移与字段冻结日期确认",
+      "content": "评审中有人建议顺带迁移结算接口，尚未与结算团队约定字段冻结日期，属待确认依赖。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确尚未与结算团队约好字段冻结日期",
+      "evidence": "评审当时有人建议顺手把结算接口也迁走，我还没有同结算团队约好字段冻结的日期",
+      "checkpoint": {
+        "stopped_at": "尚未与结算团队约定字段冻结日期",
+        "next_action": "与结算团队确认字段冻结日期及兼容期",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null,
+      "updated_at": "2026-11-30 10:18"
+    },
+    {
+      "id": "work_freight_conclusion_doc",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "运费试算三部分结论文档",
+      "content": "输出本期必须回答的问题、可延后的数据修复、前端遇到历史缺项时如何展示三部分结论，并说明容易被误读之处。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确准备撰写三部分结论",
+      "evidence": "准备先把本期必须回答的问题、可以延后的数据修复、以及前端遇到历史缺项时如何展示写成结论",
+      "checkpoint": null,
+      "superseded_by": null,
+      "updated_at": "2026-11-30 10:18"
+    },
+    {
+      "id": "work_dashboard_slowquery",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "仓储看板慢查询工单排查",
+      "content": "已核对值班同学附的执行计划与现场筛选条件：看板默认只看未出库包裹，运营导出勾选全部状态，两入口复用同一条查询。默认条件走租户与状态联合索引快速取最近一页；导出放宽后按更新时间排序导致大量回表读取最终被丢弃的记录。测试库状态分布均匀，实际老租户已出库包裹占绝大多数，同一筛选条件在不同租户差异大。已从数据平台按租户分组的匿名分布中保留覆盖面最小和最大两个样本，准备与数据库同事一起看。需求方另问能否每页显示准确总条数，若与列表绑定则每次翻页可能需再做一次聚合，待评估。",
+      "status": "ACTIVE",
+      "status_reason": "用户正在排查仓储看板慢查询工单并已定位索引/回表与租户分布差异",
+      "evidence": "仓储看板有一条慢查询工单，我把值班同学附的执行计划和现场的筛选条件对了一遍",
+      "checkpoint": {
+        "stopped_at": "已核对执行计划与筛选条件，定位索引与排序回表差异及租户分布差异，保留两个样本",
+        "next_action": "与数据库同事一起看样本，并评估总条数需求与列表绑定的聚合开销",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null,
+      "updated_at": "2026-11-30 11:36"
+    },
+    {
+      "id": "work_dashboard_verify_steps",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "慢查询工单验证步骤",
+      "content": "撰写工单的验证步骤，需解释部分用户更慢的原因，且不得把测试库刚跑通的结果说成已解决线上问题。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确现在要写工单的验证步骤",
+      "evidence": "现在要写工单的验证步骤，既要解释为什么某些用户更慢，又要避免把测试库上刚跑通的结果说成已经解决线上问题",
+      "checkpoint": null,
+      "superseded_by": null,
+      "updated_at": "2026-11-30 11:36"
+    },
+    {
+      "id": "work_msg_contract_compat",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "消息中心合同生效事件新旧版本兼容排查",
+      "content": "试运行环境订阅方解析器报字段类型不一致：新版事件生效范围由字符串扩为数组，旧版解析器遇左中括号将整条消息丢入异常队列。测试同事已标记这批试运行消息起止位置，保留失败样本和一条正常旧消息。发布方希望保留数组以支持跨区域合同，订阅方担心需一次改完所有程序、无法答应一起上线，发布顺序存在分歧。下一步：确定兼容发布先后顺序与回退安排，并基于保留样本设计新旧版本兼容验证方法。",
+      "status": "ACTIVE",
+      "status_reason": "用户报告试运行环境合同生效事件字段类型不一致并已保留样本",
+      "evidence": "消息中心把一条合同生效事件投到试运行环境后，订阅方的解析器报了字段类型不一致",
+      "checkpoint": {
+        "stopped_at": "已定位新版数组与旧版解析器不兼容，测试同事已标记消息起止位置并保留失败样本与正常旧消息",
+        "next_action": "确定兼容发布先后顺序与回退安排，设计新旧版本兼容验证方法",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null,
+      "updated_at": "2026-11-30 14:08"
+    },
+    {
+      "id": "work_msg_stats_backfill",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "统计脚本解析失败静默与统计文件补齐责任",
+      "content": "统计脚本遇解析失败仅记一行警告，日汇总仍产出文件，导致看起来像某些客户当天没有新增合同。需明确谁负责补齐该统计文件，并区分技术上能重放与业务上已经补齐。",
+      "status": "ACTIVE",
+      "status_reason": "用户指出统计脚本静默失败并需明确补齐责任",
+      "evidence": "同一批订阅里还有一个做统计的脚本，它看到解析失败只记一行警告，日汇总仍然会产出文件",
+      "checkpoint": {
+        "stopped_at": "已确认统计脚本对解析失败仅记警告且日汇总照常产出",
+        "next_action": "指定统计文件补齐责任人并建立技术重放与业务补齐的区分校验",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null,
+      "updated_at": "2026-11-30 14:08"
+    },
+    {
+      "id": "work_msg_compat_doc",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "兼容发布说明与新旧版本互读测试方法",
+      "content": "输出一段可贴到评审纪要的兼容发布先后关系说明，以及一套能证明新旧版本都能读懂各自消息的测试方法。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确要求撰写评审纪要段落与测试验证方法",
+      "evidence": "请帮我把兼容发布的先后关系写成一段能贴到评审纪要里的话，再给测试同学一套能证明新旧版本都能看懂各自消息的方法",
+      "checkpoint": null,
+      "superseded_by": null,
+      "updated_at": "2026-11-30 14:08"
+    },
+    {
+      "id": "work_sms_tz_offset",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "商户预约配送短信跨日偏差排查",
+      "content": "商户反映预约配送短信比选定时段早一天，订单详情页日期正确。订单库保存门店所在地区营业日期与时段编号，排程服务拼成时间戳计算通知时刻，短信队列只剩最终时间戳。支持海外门店后同一测试用例在开发机与打包机因默认时区不同而时好时坏。已确认偏差发生在门店日期转换为通知时刻这一段，尚不能确定哪个服务取了主机默认配置。",
+      "status": "ACTIVE",
+      "status_reason": "用户正在排查短信跨日偏差并已定位到日期转时间戳环节",
+      "evidence": "目前只能确定偏差发生在从门店日期转换成通知时刻那一段，不能确定是哪一个服务取了主机默认配置",
+      "checkpoint": {
+        "stopped_at": "已确认偏差发生在门店日期转换为通知时刻这一段",
+        "next_action": "缩小到读取主机默认时区的服务边界",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null,
+      "updated_at": "2026-11-30 16:42"
+    },
+    {
+      "id": "work_sms_desensitized_record",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "脱敏记录核对预约日期与派单",
+      "content": "客服保留一笔商户允许排查的脱敏记录；业务确认预约日期未被改过，物流侧也未重新派单。下一步基于该记录核对字段。",
+      "status": "ACTIVE",
+      "status_reason": "用户已让客服保留脱敏记录并完成业务侧确认",
+      "evidence": "我让客服保留一笔商户允许排查的脱敏记录，业务确认它的预约日期没被改过，物流侧也没有重新派单",
+      "checkpoint": {
+        "stopped_at": "脱敏记录已保留，业务确认预约日期未改、物流未重新派单",
+        "next_action": "基于脱敏记录核对字段",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null,
+      "updated_at": "2026-11-30 16:42"
+    },
+    {
+      "id": "work_sms_repro_samples",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "构造跨日差异复现样例",
+      "content": "测试需搭建一组能真正复现跨日差异的样例，覆盖开发机与打包机默认时区不同导致的问题，例如当地营业日期相同而世界时日期不同的门店样本。",
+      "status": "ACTIVE",
+      "status_reason": "测试明确询问如何搭建可复现跨日差异的样例",
+      "evidence": "测试问怎样搭一组真正能复现跨日差异的样例",
+      "checkpoint": null,
+      "superseded_by": null,
+      "updated_at": "2026-11-30 16:42"
+    },
+    {
+      "id": "work_sms_other_stores_scope",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "其他门店错误通知影响范围筛查",
+      "content": "产品经理关注其他门店是否还会收到错误通知，需按门店时区与预约时段筛查未来待发通知范围。",
+      "status": "ACTIVE",
+      "status_reason": "产品经理提出其他门店影响范围问题",
+      "evidence": "产品经理想知道其他门店还会不会收到错误通知",
+      "checkpoint": null,
+      "superseded_by": null,
+      "updated_at": "2026-11-30 16:42"
+    },
+    {
+      "id": "work_sms_handover_doc",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "短信跨日偏差排查交接单",
+      "content": "撰写排查交接单，保护商户联系方式，使下一位值班同学明天接手时知道哪些字段该一起核对。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确要求写一份排查交接",
+      "evidence": "麻烦你给我写一份排查交接，既保护商户联系方式，也能让下一位值班同学在明天接手的时候知道哪些字段该一起核对",
+      "checkpoint": null,
+      "superseded_by": null,
+      "updated_at": "2026-11-30 16:42"
+    },
+    {
+      "id": "work_delivery_eta_timeout",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "配送预估接口 ReadTimeout 排查",
+      "content": "值班发现配送预估接口 ReadTimeout 错误增多，依赖团队服务耗时曲线近乎直线。测试城市人工回放显示从进入订单服务到建立下游连接之间约两秒无业务日志；同一实例仅预估接口受影响，查地址请求正常，两接口同域名。上周改动显示两接口各自建连接池，一个按主机复用，一个每次拼带端口目的地址；不凭此直接改池大小。下一步：拆分排队等待、建立连接、对端处理三段，先观察现有调用次数。",
+      "status": "ACTIVE",
+      "status_reason": "用户正在值班排查配送预估接口超时并已定位等待位置",
+      "evidence": "今天值班看见配送预估接口的错误突然多了一批，日志最上面是 ReadTimeout",
+      "checkpoint": {
+        "stopped_at": "已定位进入订单服务到建立下游连接间约两秒无业务日志，仅预估接口受影响",
+        "next_action": "拆分排队等待、建立连接和对端处理三段，先观察现有调用次数",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null,
+      "updated_at": "2026-12-01 09:12"
+    },
+    {
+      "id": "work_delivery_eta_conclusion",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "配送组可继续排查结论（三段拆分）",
+      "content": "今天上午向配送组给出可继续排查的结论：拆分排队等待、建立连接、对端处理三段，且不把用户地址写入日志。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确今天上午要给配送组结论",
+      "evidence": "今天上午要给配送组一个能继续排查的结论",
+      "checkpoint": null,
+      "superseded_by": null,
+      "updated_at": "2026-12-01 09:12"
+    },
+    {
+      "id": "work_delivery_eta_retry_budget",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "超时重试三次诉求与截图核对",
+      "content": "业务提供截图显示超时订单后来又有预估价格，并询问是否把超时重试开到三次。需先说明仍在定位等待位置，单凭截图不能证明重试救回原请求；待拿到同一请求完整时间线后再讨论重试预算。",
+      "status": "ACTIVE",
+      "status_reason": "业务提出重试三次诉求，需先核对完整时间线",
+      "evidence": "业务还给了一张截图，上面超时订单后来又有了预估价格，他们已经在问要不要把超时重试开到三次",
+      "checkpoint": null,
+      "superseded_by": null,
+      "updated_at": "2026-12-01 09:12"
+    }
+  ]
+}

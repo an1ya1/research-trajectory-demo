@@ -1,0 +1,44 @@
+{
+  "domain": "shared_resource",
+  "last_updated": "2026-11-29 08:20",
+  "single_slots": {
+    "current_active_domain": {
+      "value": "research",
+      "updated_at": "2026-11-29 07:30"
+    },
+    "remaining_time_window": {
+      "value": "快到上班时间，用户先出门，剩余窗口待确认",
+      "updated_at": "2026-11-29 08:20"
+    }
+  },
+  "multi_slots": {
+    "occupied_blocks": [
+      {
+        "id": "blk_res_cv5_tonight",
+        "status": "DONE",
+        "description": "原今晚19:00-22:30方案A交叉验证时段，方案A已废弃",
+        "source_domain": "research",
+        "source_item_id": "res_exp_plan_a_cv5",
+        "updated_at": "2026-11-29 08:20"
+      },
+      {
+        "id": "blk_res_plan_b_server_cv5",
+        "status": "ACTIVE",
+        "description": "实验室服务器后台占用，运行5折交叉验证",
+        "source_domain": "research",
+        "source_item_id": "res_exp_plan_b_gated_adapter",
+        "updated_at": "2026-11-29 08:20"
+      }
+    ],
+    "compute_or_env_constraints": [
+      {
+        "id": "cmp_res_plan_a_oom",
+        "status": "ACTIVE",
+        "description": "方案A显存占满、推理延迟为基线3倍，本地无法运行，需改用轻量方案",
+        "source_domain": "research",
+        "source_item_id": "res_exp_plan_b_gated_adapter",
+        "updated_at": "2026-11-29 08:20"
+      }
+    ]
+  }
+}

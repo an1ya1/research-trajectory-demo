@@ -1,0 +1,123 @@
+{
+  "revision": 12,
+  "turn_id": "12",
+  "timestamp": "2026-12-01 22:10",
+  "user_msg": "刚测了一把，把训练脚本里的默认融合模块切成了轻量的 GatedResidualAdapter（方案 B），单卡显存压到了 11G，延迟也降了一半，5 折已经挂在实验室 2 号卡后台跑着了，打算等周末回来统一导日志、核指标、画消融图。",
+  "assistant_msg": "收到，先让后台任务继续跑，等日志出来再核对结果。",
+  "extraction": {
+    "detected_domain": "research",
+    "domain_switch": {
+      "occurred": true,
+      "from_domain": "work",
+      "to_domain": "research"
+    },
+    "state_candidates": [
+      {
+        "target_domain": "research",
+        "slot": "experiment_plan",
+        "summary": "训练脚本默认融合模块切换为轻量 GatedResidualAdapter（方案 B），单卡显存压到 11G、延迟降一半",
+        "evidence": "把训练脚本里的默认融合模块切成了轻量的 GatedResidualAdapter（方案 B），单卡显存压到了 11G，延迟也降了一半",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "等周末回来统一导日志、核指标、画消融图"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "research",
+        "slot": "task",
+        "summary": "5 折实验已在实验室 2 号卡后台运行中",
+        "evidence": "5 折已经挂在实验室 2 号卡后台跑着了",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "等周末回来统一导日志、核指标、画消融图"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "research",
+        "slot": "schedule_commitment",
+        "summary": "计划周末回来统一导日志、核指标、画消融图",
+        "evidence": "打算等周末回来统一导日志、核指标、画消融图",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "周末回来导日志、核指标、画消融图"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "shared_resource",
+        "slot": "compute_constraint",
+        "summary": "实验占用实验室 2 号卡后台运行，单卡显存 11G",
+        "evidence": "单卡显存压到了 11G，延迟也降了一半，5 折已经挂在实验室 2 号卡后台跑着了",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "用户明确把训练脚本默认融合模块从方案 A（CrossModalAttn 全量）换成方案 B（GatedResidualAdapter），属同一实验实现的方法替换，故新增方案 B 的 experiment_plan 并将 exp_ch3_planA 标 STALE、superseded_by 指向新条目；5 折后台运行状态与周末导日志/核指标/画消融图属同一实验的自然下一步，合并进新条目 checkpoint，不另建 task。周末计划无具体时刻，不新建 schedule_commitment，仅细化既有周五晚窗口内容。写作里程碑与交稿截止未受影响，保持 ACTIVE。共享资源新增实验室 2 号卡占用记录，领域切回 research。",
+    "ops": [
+      {
+        "op": "ADD_ITEM",
+        "domain": "research",
+        "item": {
+          "id": "exp_ch3_planB",
+          "slot": "experiment_plan",
+          "cardinality": "single",
+          "title": "方案 B：GatedResidualAdapter 轻量融合模块 5 折交叉验证",
+          "content": "训练脚本默认融合模块已切换为轻量 GatedResidualAdapter（方案 B），单卡显存压到 11G、延迟降一半；5 折已挂在实验室 2 号卡后台运行，待周末回来统一导日志、核指标、画消融图。",
+          "status": "ACTIVE",
+          "status_reason": "用户明确将默认融合模块切换为方案 B 并已在实验室 2 号卡后台跑 5 折",
+          "evidence": "把训练脚本里的默认融合模块切成了轻量的 GatedResidualAdapter（方案 B），单卡显存压到了 11G，延迟也降了一半，5 折已经挂在实验室 2 号卡后台跑着了",
+          "checkpoint": {
+            "stopped_at": "方案 B 已切换，5 折在实验室 2 号卡后台运行中",
+            "next_action": "周末回来统一导日志、核指标、画消融图",
+            "estimated_effort": "待确认"
+          },
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "UPDATE_STATUS",
+        "domain": "research",
+        "target_id": "exp_ch3_planA",
+        "fields": {
+          "status": "STALE",
+          "status_reason": "用户在同一训练脚本中将默认融合模块由 CrossModalAttn 全量方案 A 替换为 GatedResidualAdapter 方案 B，原方案被替代",
+          "checkpoint": null,
+          "superseded_by": "exp_ch3_planB"
+        }
+      },
+      {
+        "op": "REFINE_ITEM",
+        "domain": "research",
+        "target_id": "sched_ch3_fri_evening",
+        "fields": {
+          "content": "周五晚 19:00-22:30 在家连实验室 GPU 执行方案 B（GatedResidualAdapter）实验收尾，并写完第三章 3.2 节全文；周末回来统一导日志、核指标、画消融图。",
+          "evidence": "打算等周末回来统一导日志、核指标、画消融图"
+        }
+      },
+      {
+        "op": "UPDATE_SHARED",
+        "single_updates": {
+          "current_active_domain": "research",
+          "remaining_time_window": "当前处于科研域：方案 B 5 折在实验室 2 号卡后台运行；可用窗口为周五晚 19:00-22:30 在家远程连实验室 GPU，周六 10:00 前交第三章初稿截止未变，本轮无新增工作占用"
+        },
+        "multi_add": [
+          {
+            "slot": "compute_or_env_constraints",
+            "id": "env_lab_gpu_card2_planB",
+            "description": "实验室 2 号卡后台运行方案 B 5 折交叉验证，单卡显存约 11G，延迟较方案 A 降一半",
+            "source_domain": "research",
+            "source_item_id": "exp_ch3_planB",
+            "status": "ACTIVE"
+          }
+        ]
+      }
+    ]
+  }
+}

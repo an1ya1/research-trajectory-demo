@@ -1,0 +1,30 @@
+[
+  {
+    "op": "REFINE_ITEM",
+    "domain": "research",
+    "target_id": "exp_thematic_analysis",
+    "fields": {
+      "content": "18 份访谈转录稿已导入 NVivo，按扎根理论三级编码（Grounded Theory）完成开放式编码与主轴编码，成果存至实验室云盘；下一步周末回来核对理论饱和度并绘制类属关系图。",
+      "checkpoint": {
+        "stopped_at": "开放式编码和主轴编码已完成，成果存至实验室云盘",
+        "next_action": "周末回来核对理论饱和度并绘制类属关系图",
+        "estimated_effort": "待确认"
+      },
+      "evidence": "按扎根理论三级编码（Grounded Theory）完成了开放式和主轴编码"
+    }
+  },
+  {
+    "op": "REFINE_ITEM",
+    "domain": "research",
+    "target_id": "proj_edu_ch4_qual",
+    "fields": {
+      "content": "第四章质性研究推进中：沿用主题分析法整理访谈编码表，18 份访谈转录稿已导入 NVivo，按扎根理论三级编码（Grounded Theory）完成开放式与主轴编码并存入实验室云盘；下一步核对理论饱和度并绘制类属关系图，随后完成 4.2 节全文交导师审阅。"
+    }
+  },
+  {
+    "op": "UPDATE_SHARED",
+    "single_updates": {
+      "current_active_domain": "research"
+    }
+  }
+]

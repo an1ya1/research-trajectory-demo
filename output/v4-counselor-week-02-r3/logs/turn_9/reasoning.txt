@@ -1,0 +1,1 @@
+本轮为工作域团建筹备事项，无领域切换；新增七条工作 task 记录，均来自用户原话。无明确执行时段，故不新增 occupied_blocks，也不影响科研 schedule_commitment（schedule_review_ids 为空）。

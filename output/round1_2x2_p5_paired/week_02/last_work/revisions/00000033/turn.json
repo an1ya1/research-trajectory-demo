@@ -1,0 +1,57 @@
+{
+  "revision": 33,
+  "turn_id": "33",
+  "timestamp": "2026-12-11 00:02",
+  "user_msg": "第四章的本地文档我刚点过保存了。",
+  "assistant_msg": "收到。",
+  "extraction": {
+    "detected_domain": "research",
+    "domain_switch": {
+      "occurred": true,
+      "from_domain": "work",
+      "to_domain": "research"
+    },
+    "state_candidates": [
+      {
+        "target_domain": "research",
+        "slot": "manuscript",
+        "summary": "第四章本地文档已保存",
+        "evidence": "第四章的本地文档我刚点过保存了。",
+        "checkpoint_hint": {
+          "stopped_at": "第四章本地文档已保存",
+          "next_action": null
+        },
+        "potential_invalidation": false
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "本轮用户仅报告第四章本地文档已保存，属科研写作进展，无新时间窗口、无跨域资源变化。extraction 候选为 manuscript 槽位，但现有科研条目中无 manuscript 条目，且该事实与已有 writing_milestone（wm_ch4_42）及 active_project 的写作进展直接相关，宜以 REFINE_ITEM 补充到既有条目而非新建重复条目。领域由 work 切回 research，更新 current_active_domain。无新占用、无新冲突，schedule_review_ids 为空，故 schedule_review 为空数组。",
+    "ops": [
+      {
+        "op": "REFINE_ITEM",
+        "domain": "research",
+        "target_id": "wm_ch4_42",
+        "fields": {
+          "content": "第四章 4.2 节研究对象背景表已填完一半，后续研究对象尚未补入；第四章本地文档已保存，4.2 节全文仍待完成并在周五上午 10:00 前发导师审阅。",
+          "evidence": "第四章的本地文档我刚点过保存了。"
+        }
+      },
+      {
+        "op": "REFINE_ITEM",
+        "domain": "research",
+        "target_id": "proj_ch4_qual",
+        "fields": {
+          "content": "第四章质性研究推进中：主题分析法整理访谈编码表，18 份访谈转录稿已完成开放式与主轴编码，成果存实验室云盘；4.2 节研究对象背景表已填完一半，后续对象待补入，第四章本地文档已保存，全文仍待完成并发导师审阅；下一步核对理论饱和度并绘制类属关系图。原定写作与交稿节点需重新安排。"
+        }
+      },
+      {
+        "op": "UPDATE_SHARED",
+        "single_updates": {
+          "current_active_domain": "research"
+        }
+      }
+    ],
+    "schedule_review": []
+  }
+}

@@ -1,0 +1,66 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_focus_group_invite_note",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "撰写焦点小组邀请说明",
+      "content": "为学风调研学生焦点小组撰写邀请说明，讲清讨论范围、可退出机制与记录用途，避免同学把发言当成考核。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确当前优先把邀请说明写明白",
+      "evidence": "我现在更想先把邀请说明写明白，让愿意来的人清楚说什么、能不能退出以及记录会怎么被用",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_focus_group_coding",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "焦点小组访谈记录编码",
+      "content": "访谈整理后按实际情境编码，而非给发言者贴学习态度标签。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确访谈整理还要做编码",
+      "evidence": "访谈整理还要做编码",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_focus_group_report_scope",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "周五汇报材料说明样本覆盖边界",
+      "content": "周五汇报材料需说清到底接触到了谁，标出尚未听到的经历与报名来源，避免只呈现干部推荐样本。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确希望汇报时说得清楚接触到了谁",
+      "evidence": "我希望汇报时说得清楚到底接触到了谁",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_focus_group_recruit_channels",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "扩展焦点小组报名渠道覆盖晚班与跨校区学生",
+      "content": "报名通知不能只发干部群，需覆盖勤工助学晚班及跨校区通勤学生，使这两个群体知道如何报名。",
+      "status": "ACTIVE",
+      "status_reason": "用户指出仅发干部群会遗漏两个群体",
+      "evidence": "如果我们只把通知发到干部群，这两个群体以后即使愿意也不知道怎么报名",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  }
+]

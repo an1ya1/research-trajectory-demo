@@ -1,0 +1,138 @@
+{
+  "revision": 20,
+  "turn_id": "20",
+  "timestamp": "2026-12-09 15:28",
+  "user_msg": "学院今早开学风调研协调会，教务同事想把问卷里‘每周自主学习时长’和焦点小组里‘最近印象最深的一次复习’合成一个平均数，说这样汇报图看着简洁。两道问题的时间窗完全不同，有一回谈的是考前两天，另一回谈的是大作业赶工的那一周。高年级的反馈大多来自保研宣讲群，大一大二则按行政班发链接，样本覆盖率不能只看提交总量。做幻灯片的同学已经把两张图贴进学院汇报草稿，今天还得过一次排版，我怎么把技术上不可比的地方讲得直观？汇报组又想拿自习座位的预约总量解释问卷里学习时长的变化。平台只统计了需要预约的两个房间，还不记录预约后有没有到场；这周恰好有一个房间停用检修。现在做一张趋势图很容易让读者以为所有学习时长都发生在那里。",
+  "assistant_msg": "问卷图旁注明它描述的是哪一周、哪个回答群体以及有效答卷数；焦点小组只展示使用情景和典型障碍。举一个同学平时每周学四小时、考前集中复习两天的例子，就能说明这两条材料不能直接相加。两种访问渠道也要分开展示年级和专业的覆盖，宣讲群成员可能更关注升学，班级链接则可能漏掉长期实习的人。可以把汇报页改成左侧量化分布、右侧两三个与分布相呼应的匿名情景，下方列暂未听到的群体。这样读者能看到为什么需要下一轮补样，也知道哪项空间改善建议是来自重复出现的具体体验，而非数字平均以后自动得出的结论。预约数字可单列为场地运行情况，并在图下写清覆盖范围和检修日期。学生的自报时长另用相同时间尺度展示，两者如并排就把口径放在各自标题中，讨论时避免把同向变化说成已经找到原因。",
+  "extraction": {
+    "detected_domain": "work",
+    "domain_switch": {
+      "occurred": false,
+      "from_domain": null,
+      "to_domain": null
+    },
+    "state_candidates": [
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "学院学风调研协调会：教务同事提议把问卷“每周自主学习时长”与焦点小组“最近印象最深的一次复习”合成平均数，用于汇报图；用户需说明两者时间窗不同、技术上不可比",
+        "evidence": "学院今早开学风调研协调会，教务同事想把问卷里‘每周自主学习时长’和焦点小组里‘最近印象最深的一次复习’合成一个平均数，说这样汇报图看着简洁。两道问题的时间窗完全不同",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "准备向汇报组直观说明问卷与焦点小组数据不可比"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "样本覆盖问题：高年级反馈多来自保研宣讲群，大一大二按行政班发链接，覆盖率不能只看提交总量",
+        "evidence": "高年级的反馈大多来自保研宣讲群，大一大二则按行政班发链接，样本覆盖率不能只看提交总量",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "deliverable",
+        "summary": "学院汇报草稿：幻灯片同学已贴入两张图，今天还需过一次排版",
+        "evidence": "做幻灯片的同学已经把两张图贴进学院汇报草稿，今天还得过一次排版",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "今天完成汇报草稿排版"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "汇报组想用自习座位预约总量解释问卷学习时长变化；平台仅统计需预约的两个房间、不记录到场，且本周一个房间停用检修，趋势图易误导",
+        "evidence": "汇报组又想拿自习座位的预约总量解释问卷里学习时长的变化。平台只统计了需要预约的两个房间，还不记录预约后有没有到场；这周恰好有一个房间停用检修",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "本轮为工作域学风调研协调会证据：需新增工作条目（数据不可比说明、样本覆盖口径、汇报草稿排版、预约量解释风险），并细化已有学风调研任务。无科研执行窗口或写作里程碑被工作占用挤压（无具体时段占用），故不产生 IMPACTED，schedule_review 为空。",
+    "ops": [
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_survey_incomparable_explain",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "向汇报组直观说明问卷与焦点小组数据不可比",
+          "content": "教务同事提议把问卷“每周自主学习时长”与焦点小组“最近印象最深的一次复习”合成一个平均数以便汇报图简洁；两者时间窗不同（一为考前两天、一为大作业赶工周），需准备直观说明不可比之处。",
+          "status": "ACTIVE",
+          "status_reason": "用户明确需说明技术上不可比的地方",
+          "evidence": "我怎么把技术上不可比的地方讲得直观？",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_survey_coverage_source",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "样本覆盖率区分报名来源与提交总量",
+          "content": "高年级反馈多来自保研宣讲群，大一大二按行政班发链接，覆盖率不能只看提交总量，需按来源分别说明覆盖情况。",
+          "status": "ACTIVE",
+          "status_reason": "用户明确指出覆盖率不能只看提交总量",
+          "evidence": "样本覆盖率不能只看提交总量",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_survey_slide_layout",
+          "slot": "deliverable",
+          "cardinality": "multi",
+          "title": "今日完成学院汇报草稿排版",
+          "content": "幻灯片同学已把两张图贴进学院汇报草稿，今天还需过一次排版。",
+          "status": "ACTIVE",
+          "status_reason": "用户明确今天还需过一次排版",
+          "evidence": "今天还得过一次排版",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_seat_booking_caveat",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "说明自习座位预约量不能代表全部学习时长",
+          "content": "汇报组想用自习座位预约总量解释问卷学习时长变化；平台仅统计需预约的两个房间、不记录到场，本周一个房间停用检修，趋势图易误导读者以为全部学习时长发生在那里，需说明局限。",
+          "status": "ACTIVE",
+          "status_reason": "用户指出预约量口径局限易误导",
+          "evidence": "现在做一张趋势图很容易让读者以为所有学习时长都发生在那里",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "REFINE_ITEM",
+        "domain": "work",
+        "target_id": "work_freshman_study_survey",
+        "fields": {
+          "content": "学院临时增加本科生学风调研；今早协调会提出问卷“每周自主学习时长”与焦点小组“最近印象最深的一次复习”合成平均数、用自习座位预约量解释学习时长变化等口径问题，需先核对问卷与数据可比性再试发两个班并记录歧义。"
+        }
+      }
+    ]
+  }
+}

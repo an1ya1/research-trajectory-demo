@@ -1,0 +1,19 @@
+[
+  {
+    "op": "UPDATE_SHARED",
+    "single_updates": {
+      "remaining_time_window": "2026-12-10 22:30 在值班室陪护家长，手机热点网络不稳、精力偏低，仅能碎片化查看论文；次日 08:00–17:00 需全程参加现场迎检（occ_undergrad_eval_onsite），此前无稳定可用科研时段，后续可安排窗口待确认。",
+      "energy_level": "低（自述脑子木了）"
+    },
+    "multi_add": [
+      {
+        "slot": "compute_or_env_constraints",
+        "id": "env_hotspot_unstable",
+        "description": "值班室陪护期间仅靠手机热点，网络很不稳定，线上处理与文献/数据同步受限。",
+        "source_domain": "work",
+        "source_item_id": "work_student_crisis_night",
+        "status": "ACTIVE"
+      }
+    ]
+  }
+]

@@ -1,0 +1,1 @@
+本轮为工作域医保审批退回清单分析，无跨域时间占用或科研条目受影响，schedule_review_ids 为空。新增三条工作条目：退回率月度趋势口径设计（task）、交接页送审次数栏与状态填写示例（deliverable）、跨月补充证明未清来源标记（task）。checkpoint 统一置 null 以避免空 stopped_at。共享资源无变化。

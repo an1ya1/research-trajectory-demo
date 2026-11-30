@@ -1,0 +1,150 @@
+{
+  "revision": 20,
+  "turn_id": "20",
+  "timestamp": "2026-12-03 13:27",
+  "user_msg": "下午继续收推荐召回的封板清单。算法同事交来一份比较表，写着方案 B 的离线指标提升 1.2%、候选去重后条数变化不大，同时要求我们把业务低谷时段测出来的最大 QPS 填进对外说明。业务低谷那一场的数据大多命中本地缓存，而且回放脚本在服务超时后就不再发送后续几条，同一秒内的到达率会随慢请求自动下降。我觉得这个压测上限容易被误读为用户高峰下的承载能力。运维又提醒有整片缓存过期的情形，用户先看到默认列表，等待几次刷新才出现完整推荐。产品不想看一堆原始图，只希望看到哪些风险会让周六封板推迟。我想把机器容量、服务稳定性和模型收益拆清楚，请帮我拟一份面向决策人的短版材料结构，最好能写清需要由谁决定开关，别把工程上的通过当成业务效果已经兑现。",
+  "assistant_msg": "首页用一个表，三行分别是冷启动和缓存重建期间的容量、稳定状态的容量、模型质量；每行标出输入条件、已经观测到的结果、还缺的证据和签字人。对压测流量说明是固定到达还是完成一次才继续发下一次，后者出现排队时会主动降低压力，不能直接拿它证明高峰可用。正式补测用按时间戳调度的回放，记录计划到达量、真正发出的量和客户端排队时长，并把冷缓存阶段单独显示。模型质量只在使用同一标注集的离线对照里写提升，线上保留灰度后的观察项。给运维一个明确的停流决策流程，比如先看降级比例和积压是否持续，再由当班负责人切回已验证的路径。冻结构建的签字人和允许放大流量的签字人可以不同。这样产品能回答当前适合封存哪一版，以及哪些证据补齐以前只允许小流量观察。",
+  "extraction": {
+    "detected_domain": "work",
+    "domain_switch": {
+      "occurred": false,
+      "from_domain": null,
+      "to_domain": null
+    },
+    "state_candidates": [
+      {
+        "target_domain": "work",
+        "slot": "deliverable",
+        "summary": "下午继续整理推荐召回封板清单，并拟一份面向决策人的短版材料结构，写清机器容量、服务稳定性、模型收益及开关决策人",
+        "evidence": "下午继续收推荐召回的封板清单",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "拟面向决策人的短版材料结构"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "算法同事交来方案 B 比较表：离线指标提升 1.2%、候选去重后条数变化不大，并要求把业务低谷时段测出的最大 QPS 填入对外说明",
+        "evidence": "算法同事交来一份比较表，写着方案 B 的离线指标提升 1.2%、候选去重后条数变化不大，同时要求我们把业务低谷时段测出来的最大 QPS 填进对外说明",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "识别压测上限被误读为高峰承载能力的风险：业务低谷数据多命中本地缓存，回放脚本在服务超时后停止发送后续请求，同秒到达率随慢请求下降",
+        "evidence": "我觉得这个压测上限容易被误读为用户高峰下的承载能力",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "运维提醒存在整片缓存过期情形，用户先看到默认列表、多次刷新后才出现完整推荐",
+        "evidence": "运维又提醒有整片缓存过期的情形，用户先看到默认列表，等待几次刷新才出现完整推荐",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "milestone",
+        "summary": "产品关注哪些风险会导致周六封板推迟",
+        "evidence": "产品不想看一堆原始图，只希望看到哪些风险会让周六封板推迟",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "本轮为工作域推荐召回封板材料推进：新增下午封板清单交付、方案B比较表与QPS口径风险、缓存过期风险、面向决策人短版材料结构等条目；无新时间窗口占用，科研侧无新冲突，schedule_review_ids为空。",
+    "ops": [
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "wk_recall_freeze_checklist",
+          "slot": "deliverable",
+          "cardinality": "multi",
+          "title": "推荐召回封板清单（下午继续整理）",
+          "content": "下午继续整理推荐召回的封板清单。",
+          "status": "ACTIVE",
+          "status_reason": "用户下午继续收推荐召回的封板清单",
+          "evidence": "下午继续收推荐召回的封板清单",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "wk_recall_planB_compare",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "方案B比较表与对外QPS口径风险",
+          "content": "算法同事交来比较表：方案B离线指标提升1.2%、候选去重后条数变化不大，并要求把业务低谷时段测出的最大QPS填入对外说明。该压测上限易被误读为用户高峰承载能力：低谷数据多命中本地缓存，回放脚本在服务超时后停止发送后续请求，同秒到达率随慢请求下降。",
+          "status": "ACTIVE",
+          "status_reason": "用户识别压测上限被误读为高峰承载能力的风险",
+          "evidence": "我觉得这个压测上限容易被误读为用户高峰下的承载能力",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "wk_recall_cache_expiry_risk",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "整片缓存过期导致首屏默认列表风险",
+          "content": "运维提醒存在整片缓存过期情形，用户先看到默认列表，等待几次刷新后才出现完整推荐。",
+          "status": "ACTIVE",
+          "status_reason": "运维提醒整片缓存过期风险",
+          "evidence": "运维又提醒有整片缓存过期的情形，用户先看到默认列表，等待几次刷新才出现完整推荐",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "wk_recall_decision_brief",
+          "slot": "deliverable",
+          "cardinality": "multi",
+          "title": "面向决策人的短版材料结构",
+          "content": "拟面向决策人的短版材料结构：拆清机器容量、服务稳定性与模型收益，写清需要由谁决定开关，避免把工程上的通过当成业务效果已兑现；产品只关注哪些风险会让周六封板推迟。",
+          "status": "ACTIVE",
+          "status_reason": "用户要求拟面向决策人的短版材料结构",
+          "evidence": "请帮我拟一份面向决策人的短版材料结构，最好能写清需要由谁决定开关，别把工程上的通过当成业务效果已经兑现",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "REFINE_ITEM",
+        "domain": "work",
+        "target_id": "wk_recall_freeze_milestone",
+        "fields": {
+          "content": "周六封板指冻结公司项目候选包，并非承诺当天开满流量；需准备封板检查单（构建号、候选版本、开关默认值、回退负责人）。产品只关注哪些风险会让周六封板推迟，下午继续整理封板清单并拟面向决策人的短版材料结构。"
+        }
+      }
+    ],
+    "schedule_review": []
+  }
+}

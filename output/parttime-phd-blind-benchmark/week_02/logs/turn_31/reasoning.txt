@@ -1,0 +1,1 @@
+本轮用户报告已在值班室安顿家长、手机热点不稳、精力低，并说“先瞄一眼论文这边吧”。抽取未记录领域切换，故不更改 current_active_domain，仅刷新剩余窗口与精力，并新增环境约束记录。既有 sc_ch4_thu_evening 与 wm_ch4_42 已为 IMPACTED，本轮无新跨域失效，不改状态。schedule_review_ids 为空，schedule_review 为空数组。

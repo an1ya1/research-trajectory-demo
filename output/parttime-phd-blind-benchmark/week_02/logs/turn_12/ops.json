@@ -1,0 +1,71 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_studyroom_negotiation_draft",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "自习室共用协商草案（统一标准）",
+      "content": "准备一张能用同一把尺子谈的协商草案，覆盖英语角与职业模拟面试共用自习室的时间、布置与撤场、隔音与安静录音需求、可移动隔断隔音不足、以及不替参加者假设“全程站着”等事项。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确要先准备协商草案",
+      "evidence": "我想先准备一张能用同一把尺子谈的协商草案",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_studyroom_unified_notice",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "指定统一发布更新消息的负责人",
+      "content": "确定一个统一发更新消息的人，避免取消的场次仍出现在签到中，不让两个负责人轮流碰运气。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确希望有统一发更新消息的人",
+      "evidence": "希望有个统一发更新消息的人，免得取消的场次还在签到",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_studyroom_negotiation_afternoon",
+      "slot": "schedule_commitment",
+      "cardinality": "multi",
+      "title": "下午与两边老师协商自习室共用",
+      "content": "两边老师下午才有空，下午推进自习室共用协商。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确两边老师下午才有空",
+      "evidence": "两边老师下午才都有空",
+      "checkpoint": null,
+      "superseded_by": null,
+      "window": {
+        "start": "2026-12-08T13:00:00",
+        "end": "2026-12-08T18:00:00"
+      }
+    }
+  },
+  {
+    "op": "UPDATE_SHARED",
+    "single_updates": {
+      "current_active_domain": "work",
+      "remaining_time_window": "周二下午 13:00–18:00 用于与两边老师协商自习室共用；此后无已确认的科研可用窗口。"
+    },
+    "multi_add": [
+      {
+        "slot": "occupied_blocks",
+        "id": "occ_studyroom_negotiation_pm",
+        "description": "周二下午与两边老师协商自习室共用事宜，占用 13:00–18:00。",
+        "source_domain": "work",
+        "source_item_id": "work_studyroom_negotiation_afternoon",
+        "status": "ACTIVE"
+      }
+    ]
+  }
+]

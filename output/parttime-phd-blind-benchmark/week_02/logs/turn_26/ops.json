@@ -1,0 +1,70 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_scholarship_review_intake",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "设计奖学金复核受理方式",
+      "content": "设计复核受理方式，把计算错误、名次异议和学生对流程的意见区分开，并引导申请人说明具体质疑项。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确要设计复核受理方式",
+      "evidence": "我得设计一个复核受理方式，把计算错误、名次异议和学生对流程的意见区分开，也让这位同学愿意说清楚自己在质疑哪一项",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_scholarship_revision_check",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "核查原始获奖表团队统计改个人统计的修订",
+      "content": "已查备份，原始获奖表确有一次从团队统计改成个人统计的修订，改表人尚未确认，需继续核实。",
+      "status": "ACTIVE",
+      "status_reason": "用户报告已发现修订但改表人未确认",
+      "evidence": "我查了备份，原始获奖表的确有一次从团队统计改成个人统计的修订，但改表的人是哪位还没有确认",
+      "checkpoint": {
+        "stopped_at": "已查备份并发现修订",
+        "next_action": "确认改表人",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_scholarship_group_statement",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "应对群内“故意少算”转述与贴原始表提议",
+      "content": "班群已有人把问题转述成有人故意少算，有老师想先在群里贴所有原始表自证清白；需确定群内说明口径。",
+      "status": "ACTIVE",
+      "status_reason": "用户报告群内转述与老师提议需确定口径",
+      "evidence": "班群已经有人把这个问题转述成有人故意少算，有老师想先在群里贴所有原始表自证清白",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_scholarship_applicant_reply",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "答复当事人复核对其他条目及发放时间的影响",
+      "content": "当事人担心复核影响已公示的其他条目、被同学归咎奖学金晚发；办公室尚未决定公示时间是否延长，不能许诺结果，只能先告知申请受理人与预计首次进度反馈时间。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确只能先告知受理人与首次反馈时间",
+      "evidence": "办公室还没决定公示时间是否延长，我不能现在许诺结果，只能先告诉他申请会被谁接收、预计何时有第一条进度反馈",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  }
+]

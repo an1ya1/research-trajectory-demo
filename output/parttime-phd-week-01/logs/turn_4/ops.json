@@ -1,0 +1,82 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_task_warehouse_slowquery",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "排查仓储看板慢查询工单",
+      "content": "已核对值班同学附的执行计划与现场筛选条件，确认看板默认未出库与导出全状态复用同一查询，导致回表与排序差异。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮正在排查该慢查询工单并给出核对结论",
+      "evidence": "仓储看板有一条慢查询工单，我把值班同学附的执行计划和现场的筛选条件对了一遍。",
+      "checkpoint": {
+        "stopped_at": "已核对执行计划与筛选条件，确认两入口复用同一查询",
+        "next_action": "同数据库同事一起看按租户分组的匿名分布样本",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_task_tenant_samples",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "保留按租户分组匿名分布的两个样本",
+      "content": "数据平台提供按租户分组的匿名分布，已保留覆盖面最小和最大两个样本，准备与数据库同事共同分析。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮说明已保留两个样本待共同分析",
+      "evidence": "数据平台给了一份按租户分组的匿名分布，我保留了覆盖面最小和最大两个样本，准备同数据库同事一起看。",
+      "checkpoint": {
+        "stopped_at": "已保留覆盖面最小和最大两个样本",
+        "next_action": "与数据库同事一起看样本",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_deliv_verify_steps",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "工单验证步骤",
+      "content": "编写工单验证步骤，需解释部分用户更慢的原因，且不得把测试库刚跑通的结果表述为线上问题已解决。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确要写工单验证步骤",
+      "evidence": "现在要写工单的验证步骤，既要解释为什么某些用户更慢，又要避免把测试库上刚跑通的结果说成已经解决线上问题。",
+      "checkpoint": {
+        "stopped_at": "尚未开始撰写验证步骤",
+        "next_action": "编写工单验证步骤",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_task_total_count_req",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "评估每页准确总条数需求",
+      "content": "需求方询问能否每页显示准确总条数；若与列表绑定，每次翻页可能需再做一次聚合，待评估。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮提出该需求并指出潜在聚合开销",
+      "evidence": "需求方同时问能不能给每页都显示准确总条数，这一项如果跟列表绑在一起，每一次翻页可能都得再做一次聚合。",
+      "checkpoint": {
+        "stopped_at": "尚未开始评估",
+        "next_action": "评估总条数需求与列表绑定的聚合开销",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null
+    }
+  }
+]

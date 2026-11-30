@@ -1,0 +1,54 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "research",
+    "item": {
+      "id": "res_experiment_plan_02",
+      "slot": "experiment_plan",
+      "cardinality": "single",
+      "title": "编码整理办法：区分原话、直接经历与转述",
+      "content": "采用编码整理办法：区分原话、说话者直接经历与转述对象，建立相似情形关联标记，引用时保留转述措辞，不把附和声计为表态人数。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮提出新的编码整理办法，替代原主题分析法方案。",
+      "evidence": "有没有一种做编码整理的办法，能让引用时保留学生的意思，同时防止听起来大声的人变成六票？",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "UPDATE_STATUS",
+    "domain": "research",
+    "target_id": "res_experiment_plan_01",
+    "fields": {
+      "status": "STALE",
+      "status_reason": "用户本轮改用编码整理办法，原主题分析法方案被替代。",
+      "checkpoint": null,
+      "superseded_by": "res_experiment_plan_02"
+    }
+  },
+  {
+    "op": "REFINE_ITEM",
+    "domain": "research",
+    "target_id": "res_writing_milestone_01",
+    "fields": {
+      "content": "论文4.2节研究对象背景表已填完一半，后续研究对象尚未补入；仍需完成4.2节全文并在周五上午10:00前发导师审阅。另需在学风调研汇报中给出学生抱怨最多的三件事，并交代计数口径（场次或发言片段），不写成全院学生偏好名次。",
+      "evidence": "教务负责老师希望能在学风调研汇报里给出学生抱怨最多的三件事"
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "research",
+    "item": {
+      "id": "res_task_03",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "复核第二组学生焦点访谈记录",
+      "content": "复核昨晚第二组学生焦点访谈记录，处理样本覆盖率清单中六人被勾选及“全组同意”标注的问题。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确要复核该访谈记录。",
+      "evidence": "院里叫我复核昨晚第二组学生焦点访谈",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  }
+]

@@ -1,0 +1,26 @@
+[
+  {
+    "op": "REFINE_ITEM",
+    "domain": "research",
+    "target_id": "wm_ch4_42",
+    "fields": {
+      "content": "第四章 4.2 节研究对象背景表已填完一半，后续研究对象尚未补入；仍需完成 4.2 节全文并在周五上午 10:00 前发导师审阅。",
+      "evidence": "论文 4.2 节研究对象背景表刚填完一半，后面的对象还没补进去"
+    }
+  },
+  {
+    "op": "REFINE_ITEM",
+    "domain": "research",
+    "target_id": "proj_ch4_qual",
+    "fields": {
+      "content": "第四章质性研究推进中：主题分析法整理访谈编码表，18 份访谈转录稿已完成开放式与主轴编码，成果存实验室云盘；4.2 节研究对象背景表已填完一半，后续对象待补入，全文仍待完成并发导师审阅；下一步核对理论饱和度并绘制类属关系图。"
+    }
+  },
+  {
+    "op": "UPDATE_SHARED",
+    "single_updates": {
+      "current_active_domain": "research",
+      "remaining_time_window": "周三晚 22:35 起可继续补 4.2 节研究对象背景表；周四晚 19:30–23:00 为已约定的编码表整理与 4.2 节写作窗口，周五上午 10:00 前需发导师审阅。"
+    }
+  }
+]

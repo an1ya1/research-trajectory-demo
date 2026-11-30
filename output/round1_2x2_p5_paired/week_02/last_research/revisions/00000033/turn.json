@@ -1,0 +1,33 @@
+{
+  "revision": 33,
+  "turn_id": "33",
+  "timestamp": "2026-12-11 00:02",
+  "user_msg": "值班交接备注我已同步登记好了。",
+  "assistant_msg": "收到。",
+  "extraction": {
+    "detected_domain": "work",
+    "domain_switch": {
+      "occurred": false,
+      "from_domain": null,
+      "to_domain": null
+    },
+    "state_candidates": [
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "值班交接备注已同步登记完成",
+        "evidence": "值班交接备注我已同步登记好了。",
+        "checkpoint_hint": {
+          "stopped_at": "值班交接备注登记完成",
+          "next_action": null
+        },
+        "potential_invalidation": false
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "本轮用户仅报告值班交接备注已同步登记完成，属工作域既有交接事项的进展，无新时间窗口、无跨域资源变化，不触发科研条目状态变更。extraction 的 state_candidate 为工作域 task 摘要，但未给出可定位的既有条目 ID，且无独立可验收的新行动，故不新增条目；共享资源与科研条目均无需更新。schedule_review_ids 为空，返回空数组。",
+    "ops": [],
+    "schedule_review": []
+  }
+}

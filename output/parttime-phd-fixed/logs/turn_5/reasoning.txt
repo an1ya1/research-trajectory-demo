@@ -1,0 +1,1 @@
+本轮工作域新增紧急事故处理任务、复盘报告交付和作战会，并产生 14:15-21:30 的公司占用（occupied_blocks 新记录 work_block_1129_incident，完整保留 window）。该占用与科研 schedule_commitment res_sched_1129_evening（19:00-22:30）重叠，19:00-21:30 被完全占用，仅剩 21:30-22:30 一小时，严重压缩，故置 IMPACTED。科研实验方案 B 后台运行与写作目标不受影响，保留 ACTIVE。领域仍为 work，不切换。

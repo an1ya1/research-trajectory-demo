@@ -1,0 +1,1 @@
+本轮为工作域库存服务直播间流量入口限流争议，无明确时间窗口或截止时间，不触发科研 schedule_commitment/writing_milestone 冲突；新增一条工作 task 记录评审表整理任务，其余背景事实并入 content。

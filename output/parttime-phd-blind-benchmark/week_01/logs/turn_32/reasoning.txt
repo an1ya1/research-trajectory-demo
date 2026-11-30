@@ -1,0 +1,1 @@
+用户已抵达苏州酒店，明确转向科研（睡前看论文），需更新 current_active_domain 为 research，并按当前原话刷新 remaining_time_window（当前时刻/地点、Wi-Fi 不稳、精力差、睡前碎片窗口），新增网络环境约束记录。科研侧 sched_ch3_fri 与 wm_ch3_draft 已因出差占用为 IMPACTED；本轮新增网络约束需在 wm_ch3_draft 的 status_reason 中累积保留原差旅占用原因并补充本轮环境依据，状态保持 IMPACTED。父卡 proj_ch3_ablation 已反映待重排，无需再改。schedule_review_ids 为空，返回空数组。

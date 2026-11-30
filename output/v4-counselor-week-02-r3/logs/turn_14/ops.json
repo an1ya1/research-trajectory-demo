@@ -1,0 +1,59 @@
+[
+  {
+    "op": "UPDATE_SHARED",
+    "single_updates": {
+      "current_active_domain": "research"
+    }
+  },
+  {
+    "op": "UPDATE_STATUS",
+    "domain": "research",
+    "target_id": "res_active_project_01",
+    "fields": {
+      "status": "ACTIVE",
+      "status_reason": "用户本轮切回科研主线，继续推进第四章质性研究。",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "research",
+    "item": {
+      "id": "res_task_02",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "完成访谈转录稿扎根理论编码",
+      "content": "已将18份访谈转录稿导入NVivo，按扎根理论三级编码完成开放式与主轴编码，成果存至实验室云盘；下一步周末统一核对理论饱和度并绘制类属关系图。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮报告已完成开放式与主轴编码并说明下一步。",
+      "evidence": "刚把 18 份访谈转录稿导进 NVivo，按扎根理论三级编码（Grounded Theory）完成了开放式和主轴编码，成果已经存到实验室云盘。",
+      "checkpoint": {
+        "stopped_at": "开放式与主轴编码已完成并存入实验室云盘",
+        "next_action": "周末回来统一核对理论饱和度，再画类属关系图",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "research",
+    "item": {
+      "id": "res_schedule_commitment_02",
+      "slot": "schedule_commitment",
+      "cardinality": "multi",
+      "title": "周末核对理论饱和度并绘制类属关系图",
+      "content": "周末回来统一核对理论饱和度，再绘制类属关系图。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确安排周末执行该核对与绘图。",
+      "evidence": "等周末回来统一核对理论饱和度，再把类属关系图画出来。",
+      "checkpoint": null,
+      "superseded_by": null,
+      "window": {
+        "start": "2026-12-12T00:00:00",
+        "end": "2026-12-13T23:59:59"
+      }
+    }
+  }
+]

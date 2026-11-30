@@ -1,0 +1,1 @@
+用户到公司开完晨会，明确切换到工作领域，并给出两项工作任务：排查订单服务 Redis 缓存击穿告警、午饭前完成实习生鉴权模块 PR Review。工作域当前为空，需新增两条 task 条目；共享资源需将 current_active_domain 切为 work。科研侧无新时间占用或算力变化，schedule_review_ids 为空，不调整科研条目。

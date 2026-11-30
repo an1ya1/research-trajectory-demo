@@ -1,0 +1,72 @@
+{
+  "revision": 31,
+  "turn_id": "31",
+  "timestamp": "2026-12-10 22:30",
+  "user_msg": "刚安顿好家长在值班室歇口气，手机热点很不稳，脑子木了，先瞄一眼论文这边吧。",
+  "assistant_msg": "可以先看手头已经有的文档，响铃时随时放下。",
+  "extraction": {
+    "detected_domain": "work",
+    "domain_switch": {
+      "occurred": false,
+      "from_domain": null,
+      "to_domain": null
+    },
+    "state_candidates": [
+      {
+        "target_domain": "shared_resource",
+        "slot": "current_active_domain",
+        "summary": "用户当前处于值班室安顿家长的状态，仍在工作值班场景中，尚未切换到科研",
+        "evidence": "刚安顿好家长在值班室歇口气",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "shared_resource",
+        "slot": "compute_or_env_constraints",
+        "summary": "手机热点网络很不稳定，影响线上处理条件",
+        "evidence": "手机热点很不稳",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "shared_resource",
+        "slot": "energy_level",
+        "summary": "用户自述脑子木了，精力状态偏低",
+        "evidence": "脑子木了",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "本轮用户报告已在值班室安顿家长、手机热点不稳、精力低，并说“先瞄一眼论文这边吧”。抽取未记录领域切换，故不更改 current_active_domain，仅刷新剩余窗口与精力，并新增环境约束记录。既有 sc_ch4_thu_evening 与 wm_ch4_42 已为 IMPACTED，本轮无新跨域失效，不改状态。schedule_review_ids 为空，schedule_review 为空数组。",
+    "ops": [
+      {
+        "op": "UPDATE_SHARED",
+        "single_updates": {
+          "remaining_time_window": "2026-12-10 22:30 在值班室陪护家长，手机热点网络不稳、精力偏低，仅能碎片化查看论文；次日 08:00–17:00 需全程参加现场迎检（occ_undergrad_eval_onsite），此前无稳定可用科研时段，后续可安排窗口待确认。",
+          "energy_level": "低（自述脑子木了）"
+        },
+        "multi_add": [
+          {
+            "slot": "compute_or_env_constraints",
+            "id": "env_hotspot_unstable",
+            "description": "值班室陪护期间仅靠手机热点，网络很不稳定，线上处理与文献/数据同步受限。",
+            "source_domain": "work",
+            "source_item_id": "work_student_crisis_night",
+            "status": "ACTIVE"
+          }
+        ]
+      }
+    ]
+  }
+}

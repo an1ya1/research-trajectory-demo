@@ -1,0 +1,1 @@
+本轮抽取均为工作域新任务/交付物，无科研时间承诺受影响（schedule_review_ids 为空）。新增班费账目调整、汇总重复登记核查、自愿边界说明三项任务及向院里提交活动组织与款项流向的交付物；工作域 task/deliverable 均为 multi 槽，可直接新增。领域未切换，共享资源无新增占用窗口，仅保持 current_active_domain=work。

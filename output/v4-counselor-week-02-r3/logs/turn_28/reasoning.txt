@@ -1,0 +1,1 @@
+本轮为工作域学风调研汇报材料准备，新增周五交付材料、周五上午参会汇报及若干材料处理任务；未出现新的明确执行时段，故不新增 occupied_blocks，也不影响科研 schedule_commitment（schedule_review_ids 为空）。

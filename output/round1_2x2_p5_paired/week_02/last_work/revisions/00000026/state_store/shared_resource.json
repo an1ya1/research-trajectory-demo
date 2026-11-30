@@ -1,0 +1,35 @@
+{
+  "domain": "shared_resource",
+  "last_updated": "2026-12-10 08:05",
+  "single_slots": {
+    "current_active_domain": {
+      "value": "work",
+      "updated_at": "2026-12-10 08:05"
+    },
+    "remaining_time_window": {
+      "value": "周三晚 22:35 起可继续补 4.2 节研究对象背景表；周四晚 19:30–23:00 为已约定的编码表整理与 4.2 节写作窗口，周五上午 10:00 前需发导师审阅。",
+      "updated_at": "2026-12-09 22:35"
+    }
+  },
+  "multi_slots": {
+    "occupied_blocks": [
+      {
+        "id": "occ_volunteer_report_noon",
+        "status": "ACTIVE",
+        "description": "今天中午前需完成各班志愿服务参与情况上报，占用 10:05–12:00。",
+        "source_domain": "work",
+        "source_item_id": "work_volunteer_headcount_report",
+        "updated_at": "2026-12-07 10:05"
+      },
+      {
+        "id": "occ_studyroom_negotiation_pm",
+        "status": "ACTIVE",
+        "description": "周二下午与两边老师协商自习室共用事宜，占用 13:00–18:00。",
+        "source_domain": "work",
+        "source_item_id": "work_studyroom_negotiation_afternoon",
+        "updated_at": "2026-12-08 15:12"
+      }
+    ],
+    "compute_or_env_constraints": []
+  }
+}

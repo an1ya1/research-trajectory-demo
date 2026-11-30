@@ -1,0 +1,110 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_task_75",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "赶赴宿舍区处理学生情绪危机",
+      "content": "宿舍区突发学生情绪危机，需立即赶赴现场处理。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确须马上赶赴现场。",
+      "evidence": "宿舍区刚突发学生情绪危机，我得马上赶过去",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_task_76",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "今晚通宵陪护学生并联络家长交接",
+      "content": "今晚通宵陪护学生，联络家长并等家长抵达后一起交接。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确今晚通宵陪护与交接安排。",
+      "evidence": "今晚要通宵陪护，跟家长联络、等他们抵达后一起交接",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_task_77",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "周五全程参加本科评估现场迎检",
+      "content": "周五早上8:00至下午17:00全程参加学校本科评估现场迎检。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确该迎检时段。",
+      "evidence": "周五早上 8:00 起我还必须全程参加学校本科评估现场迎检，到下午 17:00 才结束",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_task_78",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "值班室电话与班级材料临时移交",
+      "content": "值班室电话交由另一位老师一起接听，例行班级材料让同事先收。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确临时移交安排。",
+      "evidence": "值班室电话交给另一个老师一起接",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "UPDATE_STATUS",
+    "domain": "research",
+    "target_id": "res_schedule_commitment_01",
+    "fields": {
+      "status": "IMPACTED",
+      "status_reason": "今晚工作通宵陪护占用2026-12-10T16:00–2026-12-11T08:00（资源记录 work_block_07，来源 work_task_76），与周四晚19:30–23:00编码整理及4.2节写作窗口完全重叠，该时段无法执行，待用户重排。",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "UPDATE_SHARED",
+    "single_updates": {
+      "current_active_domain": "work",
+      "remaining_time_window": "今晚16:00至次日08:00通宵陪护，周五08:00–17:00本科评估迎检"
+    },
+    "multi_add": [
+      {
+        "slot": "occupied_blocks",
+        "id": "work_block_07",
+        "description": "工作占用：今晚通宵陪护学生、联络家长并等家长抵达后交接（2026-12-10T16:00–2026-12-11T08:00）。",
+        "source_domain": "work",
+        "source_item_id": "work_task_76",
+        "status": "ACTIVE",
+        "window": {
+          "start": "2026-12-10T16:00:00",
+          "end": "2026-12-11T08:00:00"
+        }
+      },
+      {
+        "slot": "occupied_blocks",
+        "id": "work_block_08",
+        "description": "工作占用：周五全程参加本科评估现场迎检（2026-12-11T08:00–2026-12-11T17:00）。",
+        "source_domain": "work",
+        "source_item_id": "work_task_77",
+        "status": "ACTIVE",
+        "window": {
+          "start": "2026-12-11T08:00:00",
+          "end": "2026-12-11T17:00:00"
+        }
+      }
+    ]
+  }
+]

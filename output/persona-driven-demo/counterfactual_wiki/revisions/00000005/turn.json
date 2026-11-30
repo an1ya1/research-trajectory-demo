@@ -1,0 +1,49 @@
+{
+  "revision": 5,
+  "turn_id": "day1-switch-research",
+  "timestamp": "2026-11-28T17:15:00+08:00",
+  "user_msg": "客户需求文档和接口测试都交付了。我回到科研，吃晚饭前只有 40 分钟，而且精力很低。",
+  "assistant_msg": "",
+  "extraction": {
+    "event_id": "day1-switch-research",
+    "detected_domain": "mixed",
+    "domain_switch": {
+      "occurred": true,
+      "from_domain": "work",
+      "to_domain": "research"
+    }
+  },
+  "decision": {
+    "reasoning": "隐藏事件账本 day1-switch-research 的已核验状态补丁。",
+    "ops": [
+      {
+        "op": "UPDATE_STATUS",
+        "domain": "work",
+        "target_id": "work_001",
+        "fields": {
+          "status": "DONE",
+          "status_reason": "人物确认客户文档和接口测试已交付。",
+          "evidence": "客户需求文档和接口测试都交付了"
+        }
+      },
+      {
+        "op": "UPDATE_SHARED",
+        "single_updates": {
+          "current_active_domain": "research",
+          "remaining_time_window": "晚饭前约 40 分钟",
+          "energy_level": "低"
+        },
+        "multi_add": [
+          {
+            "slot": "occupied_blocks",
+            "id": "persona_blk_001",
+            "source_domain": "work",
+            "source_item_id": "work_001",
+            "description": "工作占用 13:00–17:00",
+            "status": "DONE"
+          }
+        ]
+      }
+    ]
+  }
+}

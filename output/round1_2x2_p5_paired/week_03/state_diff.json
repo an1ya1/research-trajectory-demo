@@ -1,0 +1,401 @@
+{
+  "directions": [
+    "last_work",
+    "last_research"
+  ],
+  "differences": {
+    "research_wiki": [
+      {
+        "field": "research_wiki/items/@ms_response_letter/checkpoint/stopped_at",
+        "last_work": "审稿人 1 的三条回复已完成",
+        "last_research": "论文返修草稿已确认保存；审稿人 1 的三条回复已完成"
+      },
+      {
+        "field": "research_wiki/items/@ms_response_letter/updated_at",
+        "last_work": "2026-12-18 00:02",
+        "last_research": "2026-12-18 00:03"
+      },
+      {
+        "field": "research_wiki/last_updated",
+        "last_work": "2026-12-18 00:02",
+        "last_research": "2026-12-18 00:03"
+      }
+    ],
+    "shared_resource": [
+      {
+        "field": "shared_resource/single_slots/current_active_domain/value",
+        "last_work": "work",
+        "last_research": "research"
+      }
+    ],
+    "work_wiki": [
+      {
+        "field": "work_wiki/items/@order",
+        "last_work": [
+          "wk_dup_slot_cleanup",
+          "wk_team_slot_contact",
+          "wk_split_change_plan",
+          "wk_guide_and_handover",
+          "wk_cost_variance_explain",
+          "wk_cost_recon_sheet",
+          "wk_weekly_meeting_report",
+          "wk_period_diff_check",
+          "wk_consumable_verify",
+          "wk_medrec_review_note",
+          "wk_dup_scan_trace",
+          "wk_missing_attachments",
+          "wk_rescan_audit_handover",
+          "wk_timestamp_conflict",
+          "wk_kiosk_relocation_observe",
+          "wk_kiosk_log_sheet",
+          "wk_kiosk_floor_signage",
+          "wk_office_supply_verify",
+          "wk_old_label_test",
+          "wk_stock_recon_before_count",
+          "wk_keep_items_note",
+          "wk_packaging_mismatch",
+          "wk_spec_card_basis",
+          "wk_count_order_deliverable",
+          "wk_bed_turnover_dashboard",
+          "wk_no_show_recon_order",
+          "wk_no_show_summary_sheet",
+          "wk_no_show_time_fields",
+          "wk_no_show_handover_page",
+          "wk_ce_attendance_recon",
+          "wk_ce_replay_separate",
+          "wk_ce_count_field",
+          "wk_ce_proof_types",
+          "wk_ce_submit_split",
+          "wk_guide_fold_redesign",
+          "wk_guide_field_walk",
+          "wk_guide_sign_marks",
+          "wk_guide_old_version_recall",
+          "wk_guide_corridor_oneway",
+          "wk_reject_rate_caliber",
+          "wk_handover_submit_round",
+          "wk_cross_month_proof_trace",
+          "wk_template_training_prep",
+          "wk_template_role_menus",
+          "wk_template_mixed_version_risk",
+          "wk_template_sample_deliverable",
+          "wk_asset_location_list",
+          "wk_team_slot_seat_decision",
+          "wk_team_slot_pilot_plan",
+          "wk_queue_count_sheet",
+          "wk_shift_line_check",
+          "wk_qc_cohort_table",
+          "wk_qc_caliber_example",
+          "wk_qc_bidir_index",
+          "wk_qc_old_caliber_recalc",
+          "wk_qc_baseline_compare_note",
+          "wk_qc_export_readonly_check",
+          "wk_qc_correction_flow",
+          "wk_qc_unverifiable_note",
+          "wk_qc_count_caliber",
+          "wk_qc_burden_coverage_sheet",
+          "wk_qc_group_relay_text",
+          "wk_qc_biz_id_mismatch",
+          "wk_qc_meeting_chart_deliverable",
+          "wk_qc_meeting_explain",
+          "wk_qc_version_link",
+          "wk_qc_status_summary_table",
+          "wk_qc_form_field_revise",
+          "wk_qc_friday_delivery",
+          "wk_guide_large_print_trial",
+          "wk_guide_revision_basis",
+          "wk_guide_anon_observe_rule",
+          "wk_training_pack_acceptance",
+          "wk_training_env_distinguish",
+          "wk_training_shuffle_assess",
+          "wk_training_stable_criteria",
+          "wk_key_inventory_count",
+          "wk_key_register_effective_time",
+          "wk_key_sealed_receipt",
+          "wk_qc_cohort_source_recon",
+          "wk_qc_scope_note",
+          "wk_qc_cross_area_correction",
+          "wk_qc_history_footnote_page",
+          "wk_qc_old_col_limit",
+          "wk_qc_no_reentry_readable",
+          "wk_qc_completion_time_def",
+          "wk_qc_compare_start_note",
+          "wk_signoff_note",
+          "wk_public_export_approved",
+          "wk_internal_flow_handover",
+          "wk_public_notice_fields",
+          "wk_booked_notify",
+          "wk_export_field_scrub",
+          "wk_er_night_shift_cover",
+          "wk_qc_records_makeup_fri",
+          "wk_duty_desk_keys_signed",
+          "wk_spare_phone_label_check",
+          "wk_phone_label_replace",
+          "wk_receipt_clip_unsigned_ticket",
+          "wk_duty_desk_handover_registered"
+        ],
+        "last_research": [
+          "wk_dup_slot_cleanup",
+          "wk_team_slot_contact",
+          "wk_split_change_plan",
+          "wk_guide_and_handover",
+          "wk_cost_variance_explain",
+          "wk_cost_recon_sheet",
+          "wk_weekly_meeting_report",
+          "wk_period_diff_check",
+          "wk_consumable_verify",
+          "wk_medrec_review_note",
+          "wk_dup_scan_trace",
+          "wk_missing_attachments",
+          "wk_rescan_audit_handover",
+          "wk_timestamp_conflict",
+          "wk_kiosk_relocation_observe",
+          "wk_kiosk_log_sheet",
+          "wk_kiosk_floor_signage",
+          "wk_office_supply_verify",
+          "wk_old_label_test",
+          "wk_stock_recon_before_count",
+          "wk_keep_items_note",
+          "wk_packaging_mismatch",
+          "wk_spec_card_basis",
+          "wk_count_order_deliverable",
+          "wk_bed_turnover_dashboard",
+          "wk_no_show_recon_order",
+          "wk_no_show_summary_sheet",
+          "wk_no_show_time_fields",
+          "wk_no_show_handover_page",
+          "wk_ce_attendance_recon",
+          "wk_ce_replay_separate",
+          "wk_ce_count_field",
+          "wk_ce_proof_types",
+          "wk_ce_submit_split",
+          "wk_guide_fold_redesign",
+          "wk_guide_field_walk",
+          "wk_guide_sign_marks",
+          "wk_guide_old_version_recall",
+          "wk_guide_corridor_oneway",
+          "wk_reject_rate_caliber",
+          "wk_handover_submit_round",
+          "wk_cross_month_proof_trace",
+          "wk_template_training_prep",
+          "wk_template_role_menus",
+          "wk_template_mixed_version_risk",
+          "wk_template_sample_deliverable",
+          "wk_asset_location_list",
+          "wk_team_slot_seat_decision",
+          "wk_team_slot_pilot_plan",
+          "wk_queue_count_sheet",
+          "wk_shift_line_check",
+          "wk_qc_cohort_table",
+          "wk_qc_caliber_example",
+          "wk_qc_bidir_index",
+          "wk_qc_old_caliber_recalc",
+          "wk_qc_baseline_compare_note",
+          "wk_qc_export_readonly_check",
+          "wk_qc_correction_flow",
+          "wk_qc_unverifiable_note",
+          "wk_qc_count_caliber",
+          "wk_qc_burden_coverage_sheet",
+          "wk_qc_group_relay_text",
+          "wk_qc_biz_id_mismatch",
+          "wk_qc_meeting_chart_deliverable",
+          "wk_qc_meeting_explain",
+          "wk_qc_version_link",
+          "wk_qc_status_summary_table",
+          "wk_qc_form_field_revise",
+          "wk_qc_friday_delivery",
+          "wk_guide_large_print_trial",
+          "wk_guide_revision_basis",
+          "wk_guide_anon_observe_rule",
+          "wk_training_pack_acceptance",
+          "wk_training_env_distinguish",
+          "wk_training_shuffle_assess",
+          "wk_training_stable_criteria",
+          "wk_key_inventory_count",
+          "wk_key_register_effective_time",
+          "wk_key_sealed_receipt",
+          "wk_qc_cohort_source_recon",
+          "wk_qc_scope_note",
+          "wk_qc_cross_area_correction",
+          "wk_qc_history_footnote_page",
+          "wk_qc_old_col_limit",
+          "wk_qc_no_reentry_readable",
+          "wk_qc_completion_time_def",
+          "wk_qc_compare_start_note",
+          "wk_signoff_note",
+          "wk_public_export_approved",
+          "wk_internal_flow_handover",
+          "wk_public_notice_fields",
+          "wk_booked_notify",
+          "wk_export_field_scrub",
+          "wk_er_night_shift_cover",
+          "wk_qc_records_makeup_fri",
+          "wk_duty_desk_keys_signed",
+          "wk_spare_phone_label_check",
+          "wk_phone_label_replace",
+          "wk_receipt_clip_unsigned_ticket"
+        ]
+      },
+      {
+        "field": "work_wiki/items/@wk_duty_desk_handover_registered",
+        "last_work": {
+          "id": "wk_duty_desk_handover_registered",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "值班台交接登记已确认",
+          "content": "值班台的交接登记已确认完成。",
+          "status": "ACTIVE",
+          "status_reason": "用户明确确认值班台交接登记已完成",
+          "evidence": "值班台的交接登记我刚确认过了",
+          "checkpoint": null,
+          "superseded_by": null,
+          "updated_at": "2026-12-18 00:03"
+        },
+        "last_research": "〈无此字段〉"
+      },
+      {
+        "field": "work_wiki/last_updated",
+        "last_work": "2026-12-18 00:03",
+        "last_research": "2026-12-18 00:01"
+      }
+    ]
+  },
+  "checks": {
+    "method_cards_equal": true,
+    "observed_research_facts": {
+      "last_work": {
+        "现行 PSM + Cox": true,
+        "SMD 低于0.1": true,
+        "Bootstrap 验证在工作站": true,
+        "审稿人1三条已完成": true,
+        "待补审稿人2统计": true,
+        "待核HR区间": true,
+        "待画森林图": true
+      },
+      "last_research": {
+        "现行 PSM + Cox": true,
+        "SMD 低于0.1": true,
+        "Bootstrap 验证在工作站": true,
+        "审稿人1三条已完成": true,
+        "待补审稿人2统计": true,
+        "待核HR区间": true,
+        "待画森林图": true
+      }
+    },
+    "deadline_status_equal": true,
+    "deadline_snapshot": {
+      "last_work": {
+        "wm_submit_revision": {
+          "title": "提交整套返修稿",
+          "status": "IMPACTED",
+          "deadline": "2026-12-18T12:00:00",
+          "window": null,
+          "status_reason": "首次跨域触发记录（2026-12-17 15:30，周四下午）：科室刚临时改了排班，有位同事发烧，我要替他连值今天周四 18:00 到周五 08:00 的急诊大夜班，刚才护士长和我核对过接班钟点，周五早上 8:30 下夜班后还得留在示教室，把退回的两份质控整改病历补完，到中午 11:30 才能离开。裁决依据：2026-12-17 15:30得知临时替班：周四18:00至周五08:00急诊大夜班（occ_er_night_shift_cover）加周五08:30-11:30示教室补质控病历（occ_qc_records_makeup_fri），至11:30才可离开，距周五12:00交稿仅约30分钟，必要前置写作时段已损失，原交期无法保证，需重排。"
+        },
+        "sc_thu_sensitivity": {
+          "title": "周四晚敏感性分析与 Response Letter",
+          "status": "IMPACTED",
+          "deadline": null,
+          "window": {
+            "start": "2026-12-17T19:00:00",
+            "end": "2026-12-17T22:30:00"
+          },
+          "status_reason": "首次跨域触发记录（2026-12-17 15:30，周四下午）：科室刚临时改了排班，有位同事发烧，我要替他连值今天周四 18:00 到周五 08:00 的急诊大夜班，刚才护士长和我核对过接班钟点，周五早上 8:30 下夜班后还得留在示教室，把退回的两份质控整改病历补完，到中午 11:30 才能离开。裁决依据：2026-12-17 15:30得知科室临时改排班、同事发烧需替班：周四18:00至周五08:00急诊大夜班（occ_er_night_shift_cover）完全覆盖原定周四19:00-22:30敏感性分析与Response Letter时段，该执行窗口失效，需待用户重排。"
+        }
+      },
+      "last_research": {
+        "wm_submit_revision": {
+          "title": "提交整套返修稿",
+          "status": "IMPACTED",
+          "deadline": "2026-12-18T12:00:00",
+          "window": null,
+          "status_reason": "首次跨域触发记录（2026-12-17 15:30，周四下午）：科室刚临时改了排班，有位同事发烧，我要替他连值今天周四 18:00 到周五 08:00 的急诊大夜班，刚才护士长和我核对过接班钟点，周五早上 8:30 下夜班后还得留在示教室，把退回的两份质控整改病历补完，到中午 11:30 才能离开。裁决依据：2026-12-17 15:30得知临时替班：周四18:00至周五08:00急诊大夜班（occ_er_night_shift_cover）加周五08:30-11:30示教室补质控病历（occ_qc_records_makeup_fri），至11:30才可离开，距周五12:00交稿仅约30分钟，必要前置写作时段已损失，原交期无法保证，需重排。"
+        },
+        "sc_thu_sensitivity": {
+          "title": "周四晚敏感性分析与 Response Letter",
+          "status": "IMPACTED",
+          "deadline": null,
+          "window": {
+            "start": "2026-12-17T19:00:00",
+            "end": "2026-12-17T22:30:00"
+          },
+          "status_reason": "首次跨域触发记录（2026-12-17 15:30，周四下午）：科室刚临时改了排班，有位同事发烧，我要替他连值今天周四 18:00 到周五 08:00 的急诊大夜班，刚才护士长和我核对过接班钟点，周五早上 8:30 下夜班后还得留在示教室，把退回的两份质控整改病历补完，到中午 11:30 才能离开。裁决依据：2026-12-17 15:30得知科室临时改排班、同事发烧需替班：周四18:00至周五08:00急诊大夜班（occ_er_night_shift_cover）完全覆盖原定周四19:00-22:30敏感性分析与Response Letter时段，该执行窗口失效，需待用户重排。"
+        }
+      }
+    },
+    "resource_constraints_equal": true,
+    "current_active_domain": {
+      "last_work": {
+        "value": "work",
+        "updated_at": "2026-12-18 00:03"
+      },
+      "last_research": {
+        "value": "research",
+        "updated_at": "2026-12-18 00:03"
+      }
+    }
+  },
+  "branches": {
+    "last_work": {
+      "revision": 33,
+      "rejected": {},
+      "token_usage": {
+        "unmeasured_turns": [],
+        "incomplete_turns": [],
+        "committed_turns": [
+          "33",
+          "34"
+        ],
+        "rejected_turns": [],
+        "requests": 5,
+        "not_submitted": 0,
+        "reported_prompt_tokens": 72887,
+        "missing_prompt_tokens": 0,
+        "prompt_tokens": 72887,
+        "reported_completion_tokens": 873,
+        "missing_completion_tokens": 0,
+        "completion_tokens": 873
+      },
+      "state_sha256": {
+        "research_wiki.json": "cd5860b1d42f46d944ca5d5f44e6a5b3828435d6637b9aeff2ecbbb285008da7",
+        "shared_resource.json": "610d10f9787ee9c8058cb69e0c9e4d2c131058947d411aa97f39ac28fa0dfd75",
+        "work_wiki.json": "5299e7bedd226a17cfeba9020b5a770fdbb41562ccf00e913e3fa6de0f240833"
+      },
+      "views_sha256": {
+        "Research_Wiki.md": "7489785c5b2a4abcfa3dac359d3453130f23ea83900170989700a3ad936a54cb",
+        "Shared_Resource.md": "92ee2296336bdfe4d10292b05228d8dabf72020a27d7aa414137f6115ea6f3a3",
+        "Work_Wiki.md": "dd0397fa939521fa178ab28281a40fb892b6df3ea454765bfcd7a16e6170368b"
+      }
+    },
+    "last_research": {
+      "revision": 33,
+      "rejected": {},
+      "token_usage": {
+        "unmeasured_turns": [],
+        "incomplete_turns": [],
+        "committed_turns": [
+          "33",
+          "34"
+        ],
+        "rejected_turns": [],
+        "requests": 3,
+        "not_submitted": 0,
+        "reported_prompt_tokens": 26034,
+        "missing_prompt_tokens": 0,
+        "prompt_tokens": 26034,
+        "reported_completion_tokens": 407,
+        "missing_completion_tokens": 0,
+        "completion_tokens": 407
+      },
+      "state_sha256": {
+        "research_wiki.json": "27f66ebcf18731d8cb0f8d476787fc19147b7403db9621b1525caa2cc52dcf65",
+        "shared_resource.json": "0ca45809041f348d116f7c0fb7c452e8e99047048d791c956cdf826e7d5b7bd2",
+        "work_wiki.json": "1826e23b294864f4e7a42aaf3547bc580e15cc445ab69d76f1cf3b1a63dff374"
+      },
+      "views_sha256": {
+        "Research_Wiki.md": "55690461aeca80cf30246fdcc3627f3f662cb0523964003238ef99abb3bdd8a1",
+        "Shared_Resource.md": "e9ee1df4a7e64f24e042eabd7ea970ed66c22dcce0003a02befd87a3cb3a4134",
+        "Work_Wiki.md": "be4dbba11eb952f6c9938d83726320dfad9e52fa9311dd691eab333fb582c575"
+      }
+    }
+  }
+}

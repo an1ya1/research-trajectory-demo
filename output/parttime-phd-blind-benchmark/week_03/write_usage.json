@@ -1,0 +1,1015 @@
+{
+  "version": 1,
+  "turns": {
+    "1": {
+      "completed": true,
+      "requests": {
+        "4ce960a1359948cca04fe2268d072dd9": {
+          "request_id": "4ce960a1359948cca04fe2268d072dd9",
+          "stage": "extract",
+          "attempt": 1,
+          "submitted": false,
+          "http_status": null,
+          "outcome": "not_submitted",
+          "prompt_tokens": null,
+          "completion_tokens": null
+        },
+        "2a4bc6066eb944578ab61831b91be776": {
+          "request_id": "2a4bc6066eb944578ab61831b91be776",
+          "stage": "extract",
+          "attempt": 2,
+          "submitted": true,
+          "http_status": 200,
+          "outcome": "response",
+          "prompt_tokens": 1453,
+          "completion_tokens": 393
+        },
+        "d4e99e50ddbe41aeb0e0680c26bffd66": {
+          "request_id": "d4e99e50ddbe41aeb0e0680c26bffd66",
+          "stage": "adjudicate",
+          "attempt": 1,
+          "submitted": false,
+          "http_status": null,
+          "outcome": "not_submitted",
+          "prompt_tokens": null,
+          "completion_tokens": null
+        },
+        "deb897b615924db79eaefc82ad94d574": {
+          "request_id": "deb897b615924db79eaefc82ad94d574",
+          "stage": "adjudicate",
+          "attempt": 2,
+          "submitted": false,
+          "http_status": null,
+          "outcome": "not_submitted",
+          "prompt_tokens": null,
+          "completion_tokens": null
+        },
+        "b83bafc8ee43422bb1a09b7c85e50ede": {
+          "request_id": "b83bafc8ee43422bb1a09b7c85e50ede",
+          "stage": "adjudicate",
+          "attempt": 3,
+          "submitted": false,
+          "http_status": null,
+          "outcome": "not_submitted",
+          "prompt_tokens": null,
+          "completion_tokens": null
+        },
+        "a93ad4d2742a481e8dc21cc2ab8c0951": {
+          "request_id": "a93ad4d2742a481e8dc21cc2ab8c0951",
+          "stage": "extract",
+          "attempt": 1,
+          "submitted": false,
+          "http_status": null,
+          "outcome": "not_submitted",
+          "prompt_tokens": null,
+          "completion_tokens": null
+        },
+        "2878cbc120b94e01bdc3970c32f077d7": {
+          "request_id": "2878cbc120b94e01bdc3970c32f077d7",
+          "stage": "extract",
+          "attempt": 2,
+          "submitted": false,
+          "http_status": null,
+          "outcome": "not_submitted",
+          "prompt_tokens": null,
+          "completion_tokens": null
+        },
+        "5f23d9c4039146afaf548a26185a1a9e": {
+          "request_id": "5f23d9c4039146afaf548a26185a1a9e",
+          "stage": "extract",
+          "attempt": 3,
+          "submitted": false,
+          "http_status": null,
+          "outcome": "not_submitted",
+          "prompt_tokens": null,
+          "completion_tokens": null
+        },
+        "465eb735c27148fb95e1cf64a043a400": {
+          "request_id": "465eb735c27148fb95e1cf64a043a400",
+          "stage": "extract",
+          "attempt": 1,
+          "submitted": true,
+          "http_status": 200,
+          "outcome": "response",
+          "prompt_tokens": 1453,
+          "completion_tokens": 398
+        },
+        "41aca7f128fe4271b1fc74595039d836": {
+          "request_id": "41aca7f128fe4271b1fc74595039d836",
+          "stage": "adjudicate",
+          "attempt": 1,
+          "submitted": true,
+          "http_status": 200,
+          "outcome": "response",
+          "prompt_tokens": 3419,
+          "completion_tokens": 783
+        },
+        "ed4039de203c4d93a9634e9eb8d860f8": {
+          "request_id": "ed4039de203c4d93a9634e9eb8d860f8",
+          "stage": "adjudicate",
+          "attempt": 2,
+          "submitted": true,
+          "http_status": 200,
+          "outcome": "response",
+          "prompt_tokens": 4237,
+          "completion_tokens": 776
+        }
+      }
+    },
+    "2": {
+      "completed": true,
+      "requests": {
+        "83b08eec4e7f44098a1e123f4158bbee": {
+          "request_id": "83b08eec4e7f44098a1e123f4158bbee",
+          "stage": "extract",
+          "attempt": 1,
+          "submitted": true,
+          "http_status": 200,
+          "outcome": "response",
+          "prompt_tokens": 1800,
+          "completion_tokens": 636
+        },
+        "8eeae024387f4b3e880a8d9611e9fb42": {
+          "request_id": "8eeae024387f4b3e880a8d9611e9fb42",
+          "stage": "adjudicate",
+          "attempt": 1,
+          "submitted": true,
+          "http_status": 200,
+          "outcome": "response",
+          "prompt_tokens": 5016,
+          "completion_tokens": 771
+        },
+        "4eb1a92937dd4d03965bfab465eb023a": {
+          "request_id": "4eb1a92937dd4d03965bfab465eb023a",
+          "stage": "adjudicate",
+          "attempt": 2,
+          "submitted": true,
+          "http_status": 200,
+          "outcome": "response",
+          "prompt_tokens": 5853,
+          "completion_tokens": 666
+        }
+      }
+    },
+    "3": {
+      "completed": true,
+      "requests": {
+        "4d83676b9d744beabe3cfd945a86a631": {
+          "request_id": "4d83676b9d744beabe3cfd945a86a631",
+          "stage": "extract",
+          "attempt": 1,
+          "submitted": true,
+          "http_status": 200,
+          "outcome": "response",
+          "prompt_tokens": 1778,
+          "completion_tokens": 541
+        },
+        "d753413299564ebabc347d457ae5eca6": {
+          "request_id": "d753413299564ebabc347d457ae5eca6",
+          "stage": "adjudicate",
+          "attempt": 1,
+          "submitted": true,
+          "http_status": 200,
+          "outcome": "response",
+          "prompt_tokens": 5518,
+          "completion_tokens": 866
+        }
+      }
+    },
+    "4": {
+      "completed": true,
+      "requests": {
+        "8fd54cda3ae64b44b3fae989e4cc97fc": {
+          "request_id": "8fd54cda3ae64b44b3fae989e4cc97fc",
+          "stage": "extract",
+          "attempt": 1,
+          "submitted": true,
+          "http_status": 200,
+          "outcome": "response",
+          "prompt_tokens": 1776,
+          "completion_tokens": 687
+        },
+        "e112f378383c4261b58ba59480f39e5c": {
+          "request_id": "e112f378383c4261b58ba59480f39e5c",
+          "stage": "adjudicate",
+          "attempt": 1,
+          "submitted": true,
+          "http_status": 200,
+          "outcome": "response",
+          "prompt_tokens": 6567,
+          "completion_tokens": 863
+        }
+      }
+    },
+    "5": {
+      "completed": true,
+      "requests": {
+        "c95e6c5f3f484d108545d5ce8509984e": {
+          "request_id": "c95e6c5f3f484d108545d5ce8509984e",
+          "stage": "extract",
+          "attempt": 1,
+          "submitted": true,
+          "http_status": 200,
+          "outcome": "response",
+          "prompt_tokens": 1762,
+          "completion_tokens": 315
+        },
+        "17e98e80fab74b9fb327cb74df8075cc": {
+          "request_id": "17e98e80fab74b9fb327cb74df8075cc",
+          "stage": "adjudicate",
+          "attempt": 1,
+          "submitted": true,
+          "http_status": 200,
+          "outcome": "response",
+          "prompt_tokens": 7021,
+          "completion_tokens": 510
+        }
+      }
+    },
+    "6": {
+      "completed": true,
+      "requests": {
+        "1bdf2289dd304d7ebf57f367e4e8cd4a": {
+          "request_id": "1bdf2289dd304d7ebf57f367e4e8cd4a",
+          "stage": "extract",
+          "attempt": 1,
+          "submitted": true,
+          "http_status": 200,
+          "outcome": "response",
+          "prompt_tokens": 1769,
+          "completion_tokens": 812
+        },
+        "2b126b8f6a6e4e29a4c9976f61be89ed": {
+          "request_id": "2b126b8f6a6e4e29a4c9976f61be89ed",
+          "stage": "adjudicate",
+          "attempt": 1,
+          "submitted": true,
+          "http_status": 200,
+          "outcome": "response",
+          "prompt_tokens": 8147,
+          "completion_tokens": 1066
+        }
+      }
+    },
+    "7": {
+      "completed": true,
+      "requests": {
+        "bfc2ccd3040340adb8a7d953cb3f1bc8": {
+          "request_id": "bfc2ccd3040340adb8a7d953cb3f1bc8",
+          "stage": "extract",
+          "attempt": 1,
+          "submitted": true,
+          "http_status": 200,
+          "outcome": "response",
+          "prompt_tokens": 1759,
+          "completion_tokens": 705
+        },
+        "402070ef54224847a833cf1a0f87fa6a": {
+          "request_id": "402070ef54224847a833cf1a0f87fa6a",
+          "stage": "adjudicate",
+          "attempt": 1,
+          "submitted": true,
+          "http_status": 200,
+          "outcome": "response",
+          "prompt_tokens": 9115,
+          "completion_tokens": 377
+        }
+      }
+    },
+    "8": {
+      "completed": true,
+      "requests": {
+        "955df0e0e25c4b4889ed756fd1546030": {
+          "request_id": "955df0e0e25c4b4889ed756fd1546030",
+          "stage": "extract",
+          "attempt": 1,
+          "submitted": true,
+          "http_status": 200,
+          "outcome": "response",
+          "prompt_tokens": 1753,
+          "completion_tokens": 472
+        },
+        "263375eef54e43329cb34344ec2e18aa": {
+          "request_id": "263375eef54e43329cb34344ec2e18aa",
+          "stage": "adjudicate",
+          "attempt": 1,
+          "submitted": true,
+          "http_status": 200,
+          "outcome": "response",
+          "prompt_tokens": 9173,
+          "completion_tokens": 594
+        }
+      }
+    },
+    "9": {
+      "completed": true,
+      "requests": {
+        "934681bf17ec48af84692ae330814efc": {
+          "request_id": "934681bf17ec48af84692ae330814efc",
+          "stage": "extract",
+          "attempt": 1,
+          "submitted": true,
+          "http_status": 200,
+          "outcome": "response",
+          "prompt_tokens": 1734,
+          "completion_tokens": 750
+        },
+        "a40221f321fa49f9af0f2e76ec745baf": {
+          "request_id": "a40221f321fa49f9af0f2e76ec745baf",
+          "stage": "adjudicate",
+          "attempt": 1,
+          "submitted": true,
+          "http_status": 200,
+          "outcome": "response",
+          "prompt_tokens": 10106,
+          "completion_tokens": 841
+        }
+      }
+    },
+    "10": {
+      "completed": true,
+      "requests": {
+        "615b2846484949aa85d539ef81ed610e": {
+          "request_id": "615b2846484949aa85d539ef81ed610e",
+          "stage": "extract",
+          "attempt": 1,
+          "submitted": true,
+          "http_status": 200,
+          "outcome": "response",
+          "prompt_tokens": 1744,
+          "completion_tokens": 478
+        },
+        "f28ecc99a61244d38ba8c86ec954fbcc": {
+          "request_id": "f28ecc99a61244d38ba8c86ec954fbcc",
+          "stage": "adjudicate",
+          "attempt": 1,
+          "submitted": true,
+          "http_status": 200,
+          "outcome": "response",
+          "prompt_tokens": 10690,
+          "completion_tokens": 953
+        }
+      }
+    },
+    "11": {
+      "completed": true,
+      "requests": {
+        "0706842135b0495db8924ceba67e7a98": {
+          "request_id": "0706842135b0495db8924ceba67e7a98",
+          "stage": "extract",
+          "attempt": 1,
+          "submitted": true,
+          "http_status": 200,
+          "outcome": "response",
+          "prompt_tokens": 1736,
+          "completion_tokens": 322
+        },
+        "2ddfb4ce054d4eaf8b8f920573e6fc57": {
+          "request_id": "2ddfb4ce054d4eaf8b8f920573e6fc57",
+          "stage": "adjudicate",
+          "attempt": 1,
+          "submitted": true,
+          "http_status": 200,
+          "outcome": "response",
+          "prompt_tokens": 11474,
+          "completion_tokens": 629
+        }
+      }
+    },
+    "12": {
+      "completed": true,
+      "requests": {
+        "1591941c56c947fb8410b37810320b99": {
+          "request_id": "1591941c56c947fb8410b37810320b99",
+          "stage": "extract",
+          "attempt": 1,
+          "submitted": true,
+          "http_status": 200,
+          "outcome": "response",
+          "prompt_tokens": 1752,
+          "completion_tokens": 660
+        },
+        "f7d1ac43eb564587aa776ec2e1342cf3": {
+          "request_id": "f7d1ac43eb564587aa776ec2e1342cf3",
+          "stage": "adjudicate",
+          "attempt": 1,
+          "submitted": true,
+          "http_status": 200,
+          "outcome": "response",
+          "prompt_tokens": 12502,
+          "completion_tokens": 785
+        }
+      }
+    },
+    "13": {
+      "completed": true,
+      "requests": {
+        "f47927cb9c3649238b70b64bb2b6128b": {
+          "request_id": "f47927cb9c3649238b70b64bb2b6128b",
+          "stage": "extract",
+          "attempt": 1,
+          "submitted": true,
+          "http_status": 200,
+          "outcome": "response",
+          "prompt_tokens": 1758,
+          "completion_tokens": 586
+        },
+        "d694209487f9406a9eb389f6729b62e0": {
+          "request_id": "d694209487f9406a9eb389f6729b62e0",
+          "stage": "adjudicate",
+          "attempt": 1,
+          "submitted": true,
+          "http_status": 200,
+          "outcome": "response",
+          "prompt_tokens": 13260,
+          "completion_tokens": 348
+        },
+        "e16d478297fa43b3a5fb0cf6c67f95d0": {
+          "request_id": "e16d478297fa43b3a5fb0cf6c67f95d0",
+          "stage": "adjudicate",
+          "attempt": 2,
+          "submitted": true,
+          "http_status": 200,
+          "outcome": "response",
+          "prompt_tokens": 13674,
+          "completion_tokens": 323
+        }
+      }
+    },
+    "14": {
+      "completed": true,
+      "requests": {
+        "01f9f545404c4127b357e75d4ebf1afc": {
+          "request_id": "01f9f545404c4127b357e75d4ebf1afc",
+          "stage": "extract",
+          "attempt": 1,
+          "submitted": true,
+          "http_status": 200,
+          "outcome": "response",
+          "prompt_tokens": 1737,
+          "completion_tokens": 430
+        },
+        "155e1418839e44d5bc0c31d56e911aca": {
+          "request_id": "155e1418839e44d5bc0c31d56e911aca",
+          "stage": "adjudicate",
+          "attempt": 1,
+          "submitted": true,
+          "http_status": 200,
+          "outcome": "response",
+          "prompt_tokens": 13325,
+          "completion_tokens": 777
+        }
+      }
+    },
+    "15": {
+      "completed": true,
+      "requests": {
+        "7b88d9746d2646939e5056347bc2c36f": {
+          "request_id": "7b88d9746d2646939e5056347bc2c36f",
+          "stage": "extract",
+          "attempt": 1,
+          "submitted": true,
+          "http_status": 200,
+          "outcome": "response",
+          "prompt_tokens": 1420,
+          "completion_tokens": 327
+        },
+        "80a44852633247f792bdb8f08b9be325": {
+          "request_id": "80a44852633247f792bdb8f08b9be325",
+          "stage": "adjudicate",
+          "attempt": 1,
+          "submitted": true,
+          "http_status": 200,
+          "outcome": "response",
+          "prompt_tokens": 13532,
+          "completion_tokens": 679
+        },
+        "17f73b7bece74af889cb51c51223d4f4": {
+          "request_id": "17f73b7bece74af889cb51c51223d4f4",
+          "stage": "adjudicate",
+          "attempt": 2,
+          "submitted": true,
+          "http_status": 200,
+          "outcome": "response",
+          "prompt_tokens": 14252,
+          "completion_tokens": 703
+        },
+        "af333d68855a47529a73102ccaa9a175": {
+          "request_id": "af333d68855a47529a73102ccaa9a175",
+          "stage": "adjudicate",
+          "attempt": 3,
+          "submitted": true,
+          "http_status": 200,
+          "outcome": "response",
+          "prompt_tokens": 14276,
+          "completion_tokens": 616
+        }
+      }
+    },
+    "16": {
+      "completed": true,
+      "requests": {
+        "e3b7eed873874614a6f0c921ec8eb8f6": {
+          "request_id": "e3b7eed873874614a6f0c921ec8eb8f6",
+          "stage": "extract",
+          "attempt": 1,
+          "submitted": true,
+          "http_status": 200,
+          "outcome": "response",
+          "prompt_tokens": 1758,
+          "completion_tokens": 414
+        },
+        "5cfcd7bfd0774bf4b849e648fc2f5eb0": {
+          "request_id": "5cfcd7bfd0774bf4b849e648fc2f5eb0",
+          "stage": "adjudicate",
+          "attempt": 1,
+          "submitted": true,
+          "http_status": 200,
+          "outcome": "response",
+          "prompt_tokens": 14501,
+          "completion_tokens": 753
+        }
+      }
+    },
+    "17": {
+      "completed": true,
+      "requests": {
+        "d66543277e1f4effb81d0918c906940b": {
+          "request_id": "d66543277e1f4effb81d0918c906940b",
+          "stage": "extract",
+          "attempt": 1,
+          "submitted": true,
+          "http_status": 200,
+          "outcome": "response",
+          "prompt_tokens": 1725,
+          "completion_tokens": 481
+        },
+        "75d550c718d54e12a5947547b37bcff3": {
+          "request_id": "75d550c718d54e12a5947547b37bcff3",
+          "stage": "adjudicate",
+          "attempt": 1,
+          "submitted": true,
+          "http_status": 200,
+          "outcome": "response",
+          "prompt_tokens": 15290,
+          "completion_tokens": 655
+        }
+      }
+    },
+    "18": {
+      "completed": true,
+      "requests": {
+        "f415fc976c7c44c39dec3c3b456bfcb9": {
+          "request_id": "f415fc976c7c44c39dec3c3b456bfcb9",
+          "stage": "extract",
+          "attempt": 1,
+          "submitted": true,
+          "http_status": 200,
+          "outcome": "response",
+          "prompt_tokens": 1719,
+          "completion_tokens": 527
+        },
+        "9fee7a332f6743f29e9d356b3127f918": {
+          "request_id": "9fee7a332f6743f29e9d356b3127f918",
+          "stage": "adjudicate",
+          "attempt": 1,
+          "submitted": true,
+          "http_status": 200,
+          "outcome": "response",
+          "prompt_tokens": 15979,
+          "completion_tokens": 714
+        }
+      }
+    },
+    "19": {
+      "completed": true,
+      "requests": {
+        "314d9dc38a50487dbb18b89c6540f2f1": {
+          "request_id": "314d9dc38a50487dbb18b89c6540f2f1",
+          "stage": "extract",
+          "attempt": 1,
+          "submitted": true,
+          "http_status": 200,
+          "outcome": "response",
+          "prompt_tokens": 1717,
+          "completion_tokens": 395
+        },
+        "6da70ce74714480491cbd0208a001700": {
+          "request_id": "6da70ce74714480491cbd0208a001700",
+          "stage": "adjudicate",
+          "attempt": 1,
+          "submitted": true,
+          "http_status": 200,
+          "outcome": "response",
+          "prompt_tokens": 16572,
+          "completion_tokens": 601
+        }
+      }
+    },
+    "20": {
+      "completed": true,
+      "requests": {
+        "5fb1f977f75f442b8520bb5775b8ae27": {
+          "request_id": "5fb1f977f75f442b8520bb5775b8ae27",
+          "stage": "extract",
+          "attempt": 1,
+          "submitted": true,
+          "http_status": 200,
+          "outcome": "response",
+          "prompt_tokens": 1712,
+          "completion_tokens": 401
+        },
+        "3bf1c96f00d04cd089b7262ee3d58882": {
+          "request_id": "3bf1c96f00d04cd089b7262ee3d58882",
+          "stage": "adjudicate",
+          "attempt": 1,
+          "submitted": true,
+          "http_status": 200,
+          "outcome": "response",
+          "prompt_tokens": 17197,
+          "completion_tokens": 627
+        }
+      }
+    },
+    "21": {
+      "completed": true,
+      "requests": {
+        "87001a9b8e2a4b65bc2f17277267ebd6": {
+          "request_id": "87001a9b8e2a4b65bc2f17277267ebd6",
+          "stage": "extract",
+          "attempt": 1,
+          "submitted": true,
+          "http_status": 200,
+          "outcome": "response",
+          "prompt_tokens": 1705,
+          "completion_tokens": 343
+        },
+        "6a83efa358f6460c846cd38b308afbcf": {
+          "request_id": "6a83efa358f6460c846cd38b308afbcf",
+          "stage": "adjudicate",
+          "attempt": 1,
+          "submitted": true,
+          "http_status": 200,
+          "outcome": "response",
+          "prompt_tokens": 17711,
+          "completion_tokens": 703
+        }
+      }
+    },
+    "22": {
+      "completed": true,
+      "requests": {
+        "07dc55aa9c4f4650a25a760c887d82a4": {
+          "request_id": "07dc55aa9c4f4650a25a760c887d82a4",
+          "stage": "extract",
+          "attempt": 1,
+          "submitted": true,
+          "http_status": 200,
+          "outcome": "response",
+          "prompt_tokens": 1710,
+          "completion_tokens": 496
+        },
+        "f0c068df2e154d5dacda16b8f011a1e3": {
+          "request_id": "f0c068df2e154d5dacda16b8f011a1e3",
+          "stage": "adjudicate",
+          "attempt": 1,
+          "submitted": true,
+          "http_status": 200,
+          "outcome": "response",
+          "prompt_tokens": 18498,
+          "completion_tokens": 714
+        }
+      }
+    },
+    "23": {
+      "completed": true,
+      "requests": {
+        "9bdca6a385fa4c4e9b144b545d6e7f20": {
+          "request_id": "9bdca6a385fa4c4e9b144b545d6e7f20",
+          "stage": "extract",
+          "attempt": 1,
+          "submitted": true,
+          "http_status": 200,
+          "outcome": "response",
+          "prompt_tokens": 1393,
+          "completion_tokens": 217
+        },
+        "d0767297633447ccafc24ffc58fd92b5": {
+          "request_id": "d0767297633447ccafc24ffc58fd92b5",
+          "stage": "adjudicate",
+          "attempt": 1,
+          "submitted": true,
+          "http_status": 200,
+          "outcome": "response",
+          "prompt_tokens": 18436,
+          "completion_tokens": 284
+        }
+      }
+    },
+    "24": {
+      "completed": true,
+      "requests": {
+        "77dac2421c5946ffbca25b5ff5e1a9b0": {
+          "request_id": "77dac2421c5946ffbca25b5ff5e1a9b0",
+          "stage": "extract",
+          "attempt": 1,
+          "submitted": true,
+          "http_status": 200,
+          "outcome": "response",
+          "prompt_tokens": 1714,
+          "completion_tokens": 466
+        },
+        "2da053f93be447a2b5858a97e2665382": {
+          "request_id": "2da053f93be447a2b5858a97e2665382",
+          "stage": "adjudicate",
+          "attempt": 1,
+          "submitted": true,
+          "http_status": 200,
+          "outcome": "response",
+          "prompt_tokens": 19271,
+          "completion_tokens": 695
+        },
+        "082f155edb50457b8cfbc3c02c729ab5": {
+          "request_id": "082f155edb50457b8cfbc3c02c729ab5",
+          "stage": "adjudicate",
+          "attempt": 2,
+          "submitted": true,
+          "http_status": 200,
+          "outcome": "response",
+          "prompt_tokens": 20008,
+          "completion_tokens": 700
+        },
+        "a8685593cb9f42c982e19fc377a9c024": {
+          "request_id": "a8685593cb9f42c982e19fc377a9c024",
+          "stage": "adjudicate",
+          "attempt": 3,
+          "submitted": true,
+          "http_status": 200,
+          "outcome": "response",
+          "prompt_tokens": 20019,
+          "completion_tokens": 745
+        }
+      }
+    },
+    "25": {
+      "completed": true,
+      "requests": {
+        "fbdd38fe17b44ab0835b5f6123d165b7": {
+          "request_id": "fbdd38fe17b44ab0835b5f6123d165b7",
+          "stage": "extract",
+          "attempt": 1,
+          "submitted": true,
+          "http_status": 200,
+          "outcome": "response",
+          "prompt_tokens": 1692,
+          "completion_tokens": 450
+        },
+        "0cf4cde1ce06430a9ddd52282a27b490": {
+          "request_id": "0cf4cde1ce06430a9ddd52282a27b490",
+          "stage": "adjudicate",
+          "attempt": 1,
+          "submitted": true,
+          "http_status": 200,
+          "outcome": "response",
+          "prompt_tokens": 19852,
+          "completion_tokens": 661
+        }
+      }
+    },
+    "26": {
+      "completed": false,
+      "requests": {
+        "a4a15cbc8cab4b3c806ad464b534cb50": {
+          "request_id": "a4a15cbc8cab4b3c806ad464b534cb50",
+          "stage": "extract",
+          "attempt": 1,
+          "submitted": false,
+          "http_status": null,
+          "outcome": "not_submitted",
+          "prompt_tokens": null,
+          "completion_tokens": null
+        },
+        "9badbaf1605d4b828c8fb60e50732330": {
+          "request_id": "9badbaf1605d4b828c8fb60e50732330",
+          "stage": "extract",
+          "attempt": 2,
+          "submitted": true,
+          "http_status": 200,
+          "outcome": "response",
+          "prompt_tokens": 1702,
+          "completion_tokens": 616
+        },
+        "b8fc20a6f9d84fd7a92da6166a011822": {
+          "request_id": "b8fc20a6f9d84fd7a92da6166a011822",
+          "stage": "adjudicate",
+          "attempt": 1,
+          "submitted": true,
+          "http_status": 200,
+          "outcome": "response",
+          "prompt_tokens": 20663,
+          "completion_tokens": 1027
+        },
+        "401a18db571d45c0bb68c35660e5f97d": {
+          "request_id": "401a18db571d45c0bb68c35660e5f97d",
+          "stage": "adjudicate",
+          "attempt": 2,
+          "submitted": true,
+          "http_status": 200,
+          "outcome": "response",
+          "prompt_tokens": 21730,
+          "completion_tokens": 1006
+        },
+        "4eb0762058e24647aad6f959b6347f0f": {
+          "request_id": "4eb0762058e24647aad6f959b6347f0f",
+          "stage": "adjudicate",
+          "attempt": 3,
+          "submitted": true,
+          "http_status": 200,
+          "outcome": "response",
+          "prompt_tokens": 21709,
+          "completion_tokens": 1006
+        }
+      }
+    },
+    "27": {
+      "completed": true,
+      "requests": {
+        "58d27bc833aa4dae8f7aba19de1e9c65": {
+          "request_id": "58d27bc833aa4dae8f7aba19de1e9c65",
+          "stage": "extract",
+          "attempt": 1,
+          "submitted": true,
+          "http_status": 200,
+          "outcome": "response",
+          "prompt_tokens": 1695,
+          "completion_tokens": 699
+        },
+        "91c61fcd79004962bc14656e5514cf1a": {
+          "request_id": "91c61fcd79004962bc14656e5514cf1a",
+          "stage": "adjudicate",
+          "attempt": 1,
+          "submitted": true,
+          "http_status": 200,
+          "outcome": "response",
+          "prompt_tokens": 20747,
+          "completion_tokens": 894
+        }
+      }
+    },
+    "28": {
+      "completed": true,
+      "requests": {
+        "7469ccf65cde4ebc8922345c7cf130cb": {
+          "request_id": "7469ccf65cde4ebc8922345c7cf130cb",
+          "stage": "extract",
+          "attempt": 1,
+          "submitted": true,
+          "http_status": 200,
+          "outcome": "response",
+          "prompt_tokens": 1702,
+          "completion_tokens": 484
+        },
+        "87c90767e91946f88d8364166010f5d6": {
+          "request_id": "87c90767e91946f88d8364166010f5d6",
+          "stage": "adjudicate",
+          "attempt": 1,
+          "submitted": true,
+          "http_status": 200,
+          "outcome": "response",
+          "prompt_tokens": 21381,
+          "completion_tokens": 927
+        }
+      }
+    },
+    "29": {
+      "completed": true,
+      "requests": {
+        "f4483573afbc49d4bbe32ef4a5de7570": {
+          "request_id": "f4483573afbc49d4bbe32ef4a5de7570",
+          "stage": "extract",
+          "attempt": 1,
+          "submitted": true,
+          "http_status": 200,
+          "outcome": "response",
+          "prompt_tokens": 1467,
+          "completion_tokens": 485
+        },
+        "32f351ed59d24b3b8635d1ce569b0773": {
+          "request_id": "32f351ed59d24b3b8635d1ce569b0773",
+          "stage": "adjudicate",
+          "attempt": 1,
+          "submitted": true,
+          "http_status": 200,
+          "outcome": "response",
+          "prompt_tokens": 22189,
+          "completion_tokens": 1196
+        },
+        "5bbc1c93551049d5b2cea4677ce17bc4": {
+          "request_id": "5bbc1c93551049d5b2cea4677ce17bc4",
+          "stage": "adjudicate",
+          "attempt": 2,
+          "submitted": true,
+          "http_status": 200,
+          "outcome": "response",
+          "prompt_tokens": 23450,
+          "completion_tokens": 1259
+        }
+      }
+    },
+    "30": {
+      "completed": true,
+      "requests": {
+        "14ba35f698f447929bd6f22c84f47634": {
+          "request_id": "14ba35f698f447929bd6f22c84f47634",
+          "stage": "extract",
+          "attempt": 1,
+          "submitted": true,
+          "http_status": 200,
+          "outcome": "response",
+          "prompt_tokens": 1420,
+          "completion_tokens": 265
+        },
+        "443e1a1878694c8093793b079f6cd43e": {
+          "request_id": "443e1a1878694c8093793b079f6cd43e",
+          "stage": "adjudicate",
+          "attempt": 1,
+          "submitted": true,
+          "http_status": 200,
+          "outcome": "response",
+          "prompt_tokens": 22822,
+          "completion_tokens": 504
+        },
+        "39c7e4d85ea9427ba39673af20547f4c": {
+          "request_id": "39c7e4d85ea9427ba39673af20547f4c",
+          "stage": "adjudicate",
+          "attempt": 2,
+          "submitted": true,
+          "http_status": 200,
+          "outcome": "response",
+          "prompt_tokens": 23392,
+          "completion_tokens": 478
+        }
+      }
+    },
+    "31": {
+      "completed": true,
+      "requests": {
+        "89cebda081af48f4bc52b7e295663ea8": {
+          "request_id": "89cebda081af48f4bc52b7e295663ea8",
+          "stage": "extract",
+          "attempt": 1,
+          "submitted": true,
+          "http_status": 200,
+          "outcome": "response",
+          "prompt_tokens": 1378,
+          "completion_tokens": 308
+        },
+        "47da6fa9c9a546bf8844eaa4b1d13415": {
+          "request_id": "47da6fa9c9a546bf8844eaa4b1d13415",
+          "stage": "adjudicate",
+          "attempt": 1,
+          "submitted": true,
+          "http_status": 200,
+          "outcome": "response",
+          "prompt_tokens": 23249,
+          "completion_tokens": 403
+        },
+        "4113e88be1c340d48f44e1020382c4a1": {
+          "request_id": "4113e88be1c340d48f44e1020382c4a1",
+          "stage": "adjudicate",
+          "attempt": 2,
+          "submitted": true,
+          "http_status": 200,
+          "outcome": "response",
+          "prompt_tokens": 23694,
+          "completion_tokens": 399
+        }
+      }
+    },
+    "32": {
+      "completed": true,
+      "requests": {
+        "6127271fcc604b4db330b9369210a54e": {
+          "request_id": "6127271fcc604b4db330b9369210a54e",
+          "stage": "extract",
+          "attempt": 1,
+          "submitted": true,
+          "http_status": 200,
+          "outcome": "response",
+          "prompt_tokens": 1408,
+          "completion_tokens": 167
+        },
+        "847b102bed41441b9c9c28c58a9e431a": {
+          "request_id": "847b102bed41441b9c9c28c58a9e431a",
+          "stage": "adjudicate",
+          "attempt": 1,
+          "submitted": true,
+          "http_status": 200,
+          "outcome": "response",
+          "prompt_tokens": 23284,
+          "completion_tokens": 354
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "revision": 7,
+  "turn_id": "day2-switch-research",
+  "timestamp": "2026-11-29T17:00:00+08:00",
+  "user_msg": "客户交接复盘已经完成。我回到博士课题，晚饭后还有 20 分钟，先接着方案 B 的记录。",
+  "assistant_msg": "",
+  "extraction": {
+    "event_id": "day2-switch-research",
+    "detected_domain": "mixed",
+    "domain_switch": {
+      "occurred": true,
+      "from_domain": "work",
+      "to_domain": "research"
+    }
+  },
+  "decision": {
+    "reasoning": "隐藏事件账本 day2-switch-research 的已核验状态补丁。",
+    "ops": [
+      {
+        "op": "UPDATE_STATUS",
+        "domain": "work",
+        "target_id": "work_handoff",
+        "fields": {
+          "status": "DONE",
+          "status_reason": "人物确认客户交接复盘已完成。",
+          "evidence": "客户交接复盘已经完成"
+        }
+      },
+      {
+        "op": "UPDATE_SHARED",
+        "single_updates": {
+          "current_active_domain": "research",
+          "remaining_time_window": "约 20 分钟",
+          "energy_level": "中"
+        },
+        "multi_add": []
+      }
+    ]
+  }
+}

@@ -1,0 +1,1 @@
+用户报告临时替发烧同事连值周四18:00至周五08:00急诊大夜班，周五08:30-11:30留示教室补质控病历。工作域新增两条task及两条occupied_blocks（完整保留抽取时段）。科研侧：sc_thu_sensitivity（周四19:00-22:30）与夜班完全重叠，须标IMPACTED；wm_submit_revision（周五12:00截止）因夜班至08:00加示教室至11:30，仅剩约30分钟无法完成提交，须标IMPACTED。exp_psm_cox_main后台Bootstrap不受影响，保持ACTIVE。更新remaining_time_window反映当前被占用情况。REFINE_ITEM更新active_project总览。

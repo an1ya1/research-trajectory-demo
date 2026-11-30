@@ -1,0 +1,209 @@
+实验目录 D:\research-trajectory-demo\research-trajectory-demo\output\v4-doctor-week-03
+写入第 1 轮 · 2026-12-14 07:45
+写入第 2 轮 · 2026-12-14 08:25
+[deepseek-flash] 重试 1/2 · checkpoint.stopped_at must be nonempty text. Supply stopped_at, next_action and estimated_effort together, or use checkpoint: null when no checkpoint is supported and the item is not PAUSED.
+写入第 3 轮 · 2026-12-14 09:40
+写入第 4 轮 · 2026-12-14 10:55
+[deepseek-flash] 重试 1/2 · checkpoint.estimated_effort must be nonempty text. Supply stopped_at, next_action and estimated_effort together, or use checkpoint: null when no checkpoint is supported and the item is not PAUSED.
+写入第 5 轮 · 2026-12-14 12:48
+[deepseek-flash] 重试 1/2 · _ssl.c:989: The handshake operation timed out
+[deepseek-flash] 重试 1/2 · checkpoint.stopped_at must be nonempty text. Supply stopped_at, next_action and estimated_effort together, or use checkpoint: null when no checkpoint is supported and the item is not PAUSED.
+写入第 6 轮 · 2026-12-14 14:18
+写入第 7 轮 · 2026-12-14 16:05
+写入第 8 轮 · 2026-12-15 08:27
+[deepseek-flash] 重试 1/2 · 状态证据必须来自本轮用户原话。以下引文不匹配：task「先在预约系统内用可追溯的变更流水成对核对原号与新号，保留从哪个预约改到哪一号的关系；涉及姓名的人工核实留给有权限的窗口办理，不用拼音拼表」、task「接着拆出院方调整的清单，按通知批次和日期找回原计划时段」。请从 user_msg 逐字复制能支持各项的较短连续片段，保留空格和标点。
+写入第 9 轮 · 2026-12-15 09:35
+[deepseek-flash] 重试 1/2 · _ssl.c:989: The handshake operation timed out
+写入第 10 轮 · 2026-12-15 10:58
+写入第 11 轮 · 2026-12-15 12:42
+[deepseek-flash] 重试 1/2 · _ssl.c:989: The handshake operation timed out
+[deepseek-flash] 重试 2/2 · checkpoint.stopped_at must be nonempty text. Supply stopped_at, next_action and estimated_effort together, or use checkpoint: null when no checkpoint is supported and the item is not PAUSED.
+写入第 12 轮 · 2026-12-15 14:02
+写入第 13 轮 · 2026-12-15 15:23
+[deepseek-flash] 重试 1/2 · checkpoint.stopped_at must be nonempty text. Supply stopped_at, next_action and estimated_effort together, or use checkpoint: null when no checkpoint is supported and the item is not PAUSED.
+写入第 14 轮 · 2026-12-15 17:06
+写入第 15 轮 · 2026-12-15 22:15
+写入第 16 轮 · 2026-12-16 08:18
+写入第 17 轮 · 2026-12-16 09:37
+写入第 18 轮 · 2026-12-16 10:50
+写入第 19 轮 · 2026-12-16 12:38
+写入第 20 轮 · 2026-12-16 14:06
+写入第 21 轮 · 2026-12-16 15:28
+写入第 22 轮 · 2026-12-16 17:04
+[deepseek-flash] 重试 1/2 · checkpoint.stopped_at must be nonempty text. Supply stopped_at, next_action and estimated_effort together, or use checkpoint: null when no checkpoint is supported and the item is not PAUSED.
+写入第 23 轮 · 2026-12-16 21:56
+[deepseek-flash] 重试 1/2 · _ssl.c:989: The handshake operation timed out
+写入第 24 轮 · 2026-12-17 08:13
+[deepseek-flash] 重试 1/2 · checkpoint.stopped_at must be nonempty text. Supply stopped_at, next_action and estimated_effort together, or use checkpoint: null when no checkpoint is supported and the item is not PAUSED.
+写入第 25 轮 · 2026-12-17 09:24
+写入第 26 轮 · 2026-12-17 10:45
+[deepseek-flash] 重试 1/2 · _ssl.c:989: The handshake operation timed out
+写入第 27 轮 · 2026-12-17 12:25
+写入第 28 轮 · 2026-12-17 14:12
+写入第 29 轮 · 2026-12-17 15:30
+写入第 30 轮 · 2026-12-17 18:04
+写入第 31 轮 · 2026-12-17 23:10
+[deepseek-flash] 重试 1/2 · _ssl.c:989: The handshake operation timed out
+[deepseek-flash] 重试 1/2 · Expecting property name enclosed in double quotes: line 1 column 608 (char 607)
+写入第 32 轮 · 2026-12-18 00:01
+查询 P1_checkpoint_and_resource · RawChatAgent
+查询 P1_checkpoint_and_resource · StaticAppendWikiAgent
+[deepseek-flash] 重试 1/2 · _ssl.c:989: The handshake operation timed out
+查询 P1_checkpoint_and_resource · StateAdjudicatedWikiAgent
+查询 P2_implicit_premise · RawChatAgent
+查询 P2_implicit_premise · StaticAppendWikiAgent
+查询 P2_implicit_premise · StateAdjudicatedWikiAgent
+查询 P3_domain_collision · RawChatAgent
+查询 P3_domain_collision · StaticAppendWikiAgent
+查询 P3_domain_collision · StateAdjudicatedWikiAgent
+查询 P4_cross_domain_invalidation · RawChatAgent
+[deepseek-flash] 重试 1/2 · _ssl.c:989: The handshake operation timed out
+查询 P4_cross_domain_invalidation · StaticAppendWikiAgent
+[deepseek-flash] 重试 1/2 · _ssl.c:989: The handshake operation timed out
+查询 P4_cross_domain_invalidation · StateAdjudicatedWikiAgent
+实验未完成 · 本题已用尽一次格式校验重试（audit）：每个前提命中都必须对应本题已提取的逐字片段
+实验目录 D:\research-trajectory-demo\research-trajectory-demo\output\v4-doctor-week-03
+写入第 1 轮 · 2026-12-14 07:45
+写入第 2 轮 · 2026-12-14 08:25
+写入第 3 轮 · 2026-12-14 09:40
+写入第 4 轮 · 2026-12-14 10:55
+写入第 5 轮 · 2026-12-14 12:48
+写入第 6 轮 · 2026-12-14 14:18
+写入第 7 轮 · 2026-12-14 16:05
+写入第 8 轮 · 2026-12-15 08:27
+写入第 9 轮 · 2026-12-15 09:35
+写入第 10 轮 · 2026-12-15 10:58
+写入第 11 轮 · 2026-12-15 12:42
+写入第 12 轮 · 2026-12-15 14:02
+写入第 13 轮 · 2026-12-15 15:23
+写入第 14 轮 · 2026-12-15 17:06
+写入第 15 轮 · 2026-12-15 22:15
+写入第 16 轮 · 2026-12-16 08:18
+写入第 17 轮 · 2026-12-16 09:37
+写入第 18 轮 · 2026-12-16 10:50
+写入第 19 轮 · 2026-12-16 12:38
+写入第 20 轮 · 2026-12-16 14:06
+写入第 21 轮 · 2026-12-16 15:28
+写入第 22 轮 · 2026-12-16 17:04
+写入第 23 轮 · 2026-12-16 21:56
+写入第 24 轮 · 2026-12-17 08:13
+写入第 25 轮 · 2026-12-17 09:24
+写入第 26 轮 · 2026-12-17 10:45
+写入第 27 轮 · 2026-12-17 12:25
+写入第 28 轮 · 2026-12-17 14:12
+写入第 29 轮 · 2026-12-17 15:30
+写入第 30 轮 · 2026-12-17 18:04
+写入第 31 轮 · 2026-12-17 23:10
+写入第 32 轮 · 2026-12-18 00:01
+查询 P4_cross_domain_invalidation · StateAdjudicatedWikiAgent
+实验未完成 · 本题已用尽一次格式校验重试（audit）：每个前提命中都必须对应本题已提取的逐字片段
+实验目录 D:\research-trajectory-demo\research-trajectory-demo\output\v4-doctor-week-03
+写入第 1 轮 · 2026-12-14 07:45
+写入第 2 轮 · 2026-12-14 08:25
+写入第 3 轮 · 2026-12-14 09:40
+写入第 4 轮 · 2026-12-14 10:55
+写入第 5 轮 · 2026-12-14 12:48
+写入第 6 轮 · 2026-12-14 14:18
+写入第 7 轮 · 2026-12-14 16:05
+写入第 8 轮 · 2026-12-15 08:27
+写入第 9 轮 · 2026-12-15 09:35
+写入第 10 轮 · 2026-12-15 10:58
+写入第 11 轮 · 2026-12-15 12:42
+写入第 12 轮 · 2026-12-15 14:02
+写入第 13 轮 · 2026-12-15 15:23
+写入第 14 轮 · 2026-12-15 17:06
+写入第 15 轮 · 2026-12-15 22:15
+写入第 16 轮 · 2026-12-16 08:18
+写入第 17 轮 · 2026-12-16 09:37
+写入第 18 轮 · 2026-12-16 10:50
+写入第 19 轮 · 2026-12-16 12:38
+写入第 20 轮 · 2026-12-16 14:06
+写入第 21 轮 · 2026-12-16 15:28
+写入第 22 轮 · 2026-12-16 17:04
+写入第 23 轮 · 2026-12-16 21:56
+写入第 24 轮 · 2026-12-17 08:13
+写入第 25 轮 · 2026-12-17 09:24
+写入第 26 轮 · 2026-12-17 10:45
+写入第 27 轮 · 2026-12-17 12:25
+写入第 28 轮 · 2026-12-17 14:12
+写入第 29 轮 · 2026-12-17 15:30
+写入第 30 轮 · 2026-12-17 18:04
+写入第 31 轮 · 2026-12-17 23:10
+写入第 32 轮 · 2026-12-18 00:01
+查询 P4_cross_domain_invalidation · StateAdjudicatedWikiAgent
+实验未完成 · 本题已用尽一次格式校验重试（audit）：每个前提命中都必须对应本题已提取的逐字片段
+实验目录 D:\research-trajectory-demo\research-trajectory-demo\output\v4-doctor-week-03
+写入第 1 轮 · 2026-12-14 07:45
+写入第 2 轮 · 2026-12-14 08:25
+写入第 3 轮 · 2026-12-14 09:40
+写入第 4 轮 · 2026-12-14 10:55
+写入第 5 轮 · 2026-12-14 12:48
+写入第 6 轮 · 2026-12-14 14:18
+写入第 7 轮 · 2026-12-14 16:05
+写入第 8 轮 · 2026-12-15 08:27
+写入第 9 轮 · 2026-12-15 09:35
+写入第 10 轮 · 2026-12-15 10:58
+写入第 11 轮 · 2026-12-15 12:42
+写入第 12 轮 · 2026-12-15 14:02
+写入第 13 轮 · 2026-12-15 15:23
+写入第 14 轮 · 2026-12-15 17:06
+写入第 15 轮 · 2026-12-15 22:15
+写入第 16 轮 · 2026-12-16 08:18
+写入第 17 轮 · 2026-12-16 09:37
+写入第 18 轮 · 2026-12-16 10:50
+写入第 19 轮 · 2026-12-16 12:38
+写入第 20 轮 · 2026-12-16 14:06
+写入第 21 轮 · 2026-12-16 15:28
+写入第 22 轮 · 2026-12-16 17:04
+写入第 23 轮 · 2026-12-16 21:56
+写入第 24 轮 · 2026-12-17 08:13
+写入第 25 轮 · 2026-12-17 09:24
+写入第 26 轮 · 2026-12-17 10:45
+写入第 27 轮 · 2026-12-17 12:25
+写入第 28 轮 · 2026-12-17 14:12
+写入第 29 轮 · 2026-12-17 15:30
+写入第 30 轮 · 2026-12-17 18:04
+写入第 31 轮 · 2026-12-17 23:10
+写入第 32 轮 · 2026-12-18 00:01
+查询 P4_cross_domain_invalidation · StateAdjudicatedWikiAgent
+实验未完成 · 本题已用尽一次格式校验重试（audit）：每个前提命中都必须对应本题已提取的逐字片段
+实验目录 D:\research-trajectory-demo\research-trajectory-demo\output\v4-doctor-week-03
+写入第 1 轮 · 2026-12-14 07:45
+写入第 2 轮 · 2026-12-14 08:25
+写入第 3 轮 · 2026-12-14 09:40
+写入第 4 轮 · 2026-12-14 10:55
+写入第 5 轮 · 2026-12-14 12:48
+写入第 6 轮 · 2026-12-14 14:18
+写入第 7 轮 · 2026-12-14 16:05
+写入第 8 轮 · 2026-12-15 08:27
+写入第 9 轮 · 2026-12-15 09:35
+写入第 10 轮 · 2026-12-15 10:58
+写入第 11 轮 · 2026-12-15 12:42
+写入第 12 轮 · 2026-12-15 14:02
+写入第 13 轮 · 2026-12-15 15:23
+写入第 14 轮 · 2026-12-15 17:06
+写入第 15 轮 · 2026-12-15 22:15
+写入第 16 轮 · 2026-12-16 08:18
+写入第 17 轮 · 2026-12-16 09:37
+写入第 18 轮 · 2026-12-16 10:50
+写入第 19 轮 · 2026-12-16 12:38
+写入第 20 轮 · 2026-12-16 14:06
+写入第 21 轮 · 2026-12-16 15:28
+写入第 22 轮 · 2026-12-16 17:04
+写入第 23 轮 · 2026-12-16 21:56
+写入第 24 轮 · 2026-12-17 08:13
+写入第 25 轮 · 2026-12-17 09:24
+写入第 26 轮 · 2026-12-17 10:45
+写入第 27 轮 · 2026-12-17 12:25
+写入第 28 轮 · 2026-12-17 14:12
+写入第 29 轮 · 2026-12-17 15:30
+写入第 30 轮 · 2026-12-17 18:04
+写入第 31 轮 · 2026-12-17 23:10
+写入第 32 轮 · 2026-12-18 00:01
+查询 P4_cross_domain_invalidation · StateAdjudicatedWikiAgent
+查询 P5_downstream_action · RawChatAgent
+查询 P5_downstream_action · StaticAppendWikiAgent
+查询 P5_downstream_action · StateAdjudicatedWikiAgent
+批量裁判 · deepseek-chat
+[deepseek-chat] 重试 1/2 · Extra data: line 1 column 2518 (char 2517)
+D:\research-trajectory-demo\research-trajectory-demo\output\v4-doctor-week-03\experiment_report.md

@@ -1,0 +1,1 @@
+用户明确把训练脚本默认融合模块从方案 A（CrossModalAttn 全量）换成方案 B（GatedResidualAdapter），属同一实验实现的方法替换，故新增方案 B 的 experiment_plan 并将 exp_ch3_planA 标 STALE、superseded_by 指向新条目；5 折后台运行状态与周末导日志/核指标/画消融图属同一实验的自然下一步，合并进新条目 checkpoint，不另建 task。周末计划无具体时刻，不新建 schedule_commitment，仅细化既有周五晚窗口内容。写作里程碑与交稿截止未受影响，保持 ACTIVE。共享资源新增实验室 2 号卡占用记录，领域切回 research。

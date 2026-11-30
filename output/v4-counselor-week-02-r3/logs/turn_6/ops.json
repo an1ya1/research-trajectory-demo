@@ -1,0 +1,83 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_deliverable_03",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "毕业去向摸底一页说明",
+      "content": "制作一页说明，将毕业去向摸底回答交到就业办手上。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确要求用一页说明把回答交到就业办。",
+      "evidence": "我想用一页说明把这些回答交到就业办手上",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_task_13",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "设计班长追问话术",
+      "content": "设计班长下次追问的话术，避免像是在追最后的签约证明。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确要求让班长追问不显得在追签约证明。",
+      "evidence": "同时让班长下次追问时不会像是在追最后的签约证明",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_task_14",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "向班长交付一周后复核方式",
+      "content": "把一周后再核对的方式整理好交给班长。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确要把一周后复核方式交给班长。",
+      "evidence": "我想把一周后再核对的方式也交给他们",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_schedule_commitment_01",
+      "slot": "schedule_commitment",
+      "cardinality": "multi",
+      "title": "一周后进行去向记录复核",
+      "content": "一周后对发生变化的去向记录进行复核。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确安排一周后复核。",
+      "evidence": "我想把一周后再核对的方式也交给他们",
+      "checkpoint": null,
+      "superseded_by": null,
+      "window": {
+        "start": "2026-12-14T00:00:00",
+        "end": "2026-12-14T23:59:59"
+      }
+    }
+  },
+  {
+    "op": "UPDATE_SHARED",
+    "multi_add": [
+      {
+        "slot": "occupied_blocks",
+        "id": "work_block_02",
+        "description": "工作占用：一周后进行去向记录复核（2026-12-14 全天窗口）。",
+        "source_domain": "work",
+        "source_item_id": "work_schedule_commitment_01",
+        "status": "ACTIVE"
+      }
+    ]
+  }
+]

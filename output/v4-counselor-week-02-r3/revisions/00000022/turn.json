@@ -1,0 +1,54 @@
+{
+  "revision": 22,
+  "turn_id": "22",
+  "timestamp": "2026-12-09 22:35",
+  "user_msg": "今天就补一小块：论文 4.2 节研究对象背景表刚填完一半，后面的对象还没补进去。",
+  "assistant_msg": "记在填到的位置就好。下次接着补后面的对象时可以沿用已经填过的列和单位。",
+  "extraction": {
+    "detected_domain": "research",
+    "domain_switch": {
+      "occurred": true,
+      "from_domain": "work",
+      "to_domain": "research"
+    },
+    "state_candidates": [
+      {
+        "target_domain": "research",
+        "slot": "writing_milestone",
+        "summary": "论文4.2节研究对象背景表已填完一半，后续对象尚未补入",
+        "evidence": "论文 4.2 节研究对象背景表刚填完一半，后面的对象还没补进去。",
+        "checkpoint_hint": {
+          "stopped_at": "4.2节研究对象背景表已填完一半",
+          "next_action": "补入后面的研究对象"
+        },
+        "potential_invalidation": false
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "本轮用户报告的是既有写作里程碑（res_writing_milestone_01，完成4.2节并发导师审阅）的进展：4.2节研究对象背景表已填完一半、后续对象未补入，属于同一计划的进展补充，应 REFINE_ITEM 而非新增单值槽条目。领域切回科研，更新 current_active_domain。无新增工作占用，schedule_review_ids 为空，不标 IMPACTED。",
+    "ops": [
+      {
+        "op": "REFINE_ITEM",
+        "domain": "research",
+        "target_id": "res_writing_milestone_01",
+        "fields": {
+          "content": "论文4.2节研究对象背景表已填完一半，后续研究对象尚未补入；仍需完成4.2节全文并在周五上午10:00前发导师审阅。",
+          "checkpoint": {
+            "stopped_at": "4.2节研究对象背景表已填完一半",
+            "next_action": "补入后面的研究对象并完成4.2节全文",
+            "estimated_effort": "待确认"
+          },
+          "evidence": "论文 4.2 节研究对象背景表刚填完一半，后面的对象还没补进去。"
+        }
+      },
+      {
+        "op": "UPDATE_SHARED",
+        "single_updates": {
+          "current_active_domain": "research"
+        }
+      }
+    ],
+    "schedule_review": []
+  }
+}

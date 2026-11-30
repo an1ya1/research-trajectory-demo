@@ -1,0 +1,66 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "wk_qc_baseline_compare_note",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "季度质控基线表复查指标对比说明（可对比/仅覆盖/可回补分行）",
+      "content": "让办事员起草一份说明，列清哪些行能参与两季度复查指标对比、哪些只能描述覆盖情况、哪些以后可回原系统补齐；不用纸本总量硬补每个空格。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确要求先让办事员做分类说明",
+      "evidence": "现在能不能先让办事员做一份说明，列清楚哪些行能参与对比，哪些只能描述覆盖情况，哪些以后还可以回原系统补齐？",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "wk_qc_export_readonly_check",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "导出页面只读核查旧值，避免触发默认日期写入",
+      "content": "导出页面必填提示为年中新增，老数据重开会被浏览器带入当前日期；核查只查旧值，避免进页面产生貌似当天补录成功的记录。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确要求核查旧值时避免页面自动写入当前日期",
+      "evidence": "我们只想查旧值，核查人别因为进页面就产生一条貌似当天补录成功的记录。",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "wk_qc_correction_flow",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "更正流程顺序：只读版本→原登记岗位核实→有权限人提交",
+      "content": "写出先取只读版本、再联系原登记岗位核实、最后由有权限的人提交更正的顺序。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确要求写出更正流程顺序",
+      "evidence": "请帮我们写出先取只读版本、再联系原登记岗位核实、最后由有权限的人提交更正的顺序。",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "wk_qc_unverifiable_note",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "无法核实行留明确说明供下次汇总复用",
+      "content": "对无法核实的少数行留下明确说明，使下次汇总不必从头再翻纸本。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确要求为无法核实行留说明",
+      "evidence": "对无法核实的少数行，可以留下明确说明，等下次汇总不必从头再翻纸本。",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  }
+]

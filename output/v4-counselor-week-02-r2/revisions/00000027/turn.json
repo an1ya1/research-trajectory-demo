@@ -1,0 +1,103 @@
+{
+  "revision": 27,
+  "turn_id": "27",
+  "timestamp": "2026-12-10 13:05",
+  "user_msg": "团建参访回来的同学送来一袋餐费票据。有一张总餐单里既有参加集体用餐的同学，也有带队教师当天自行加点的部分，签收表却按出发人数填满，实际上有几个人提前去车站没留下吃饭。学生干部先用自己的钱垫了大半，看到有人不愿在整张总额上签名，就打算把饭钱按人头平摊给所有报名者。我们之前批准的是按实际参加情况处理，审批材料只给了就餐上限，没有授权向没参加的学生收钱。怎么整理这笔账才能让学生不用在群里互相追问谁点了什么？我看还有两张票来自同一桌，商家说一张是订金收据一张是结清后的餐费，但两张都写了同样的活动名。负责垫款的同学只记得总共付过两次，不确定最后那笔是否已经抵掉订金。要逐笔对账，不能靠把票面金额直接求和。",
+  "assistant_msg": "请负责人先找商家核对集体用餐和另行加点的明细，再以现场签收和缺席说明核实实际用餐人数。垫付者可以提交付款证明，但先保留待核金额，别把未核实的差额分摊给其他人。给财务的报销页保留活动编号、批准上限、实际发生额和说明，谁另付了什么在受限附件里对账。给学生的公告只说核实后逐笔处理，多收的原路退回，并给不能及时签字的人一个独立确认渠道。能报销多少应由财务按审批口径确认，学生不必为赶结项在含糊的总额上签字。请商家出一张写明总价、订金和尾款的结算明细，用付款时间与学生回执对应。票据按同一笔消费装订，供财务判断可报部分。暂时核不清的款项记录经办人和预计反馈日期，先处理有依据的项目。",
+  "extraction": {
+    "detected_domain": "work",
+    "domain_switch": {
+      "occurred": false,
+      "from_domain": null,
+      "to_domain": null
+    },
+    "state_candidates": [
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "整理团建参访餐费票据，逐笔对账，区分集体用餐与带队教师自行加点部分，核实实际用餐人数与缺席情况",
+        "evidence": "要逐笔对账，不能靠把票面金额直接求和。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "找商家核对集体用餐和另行加点的明细，以现场签收和缺席说明核实实际用餐人数"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "处理垫款与分摊问题：垫款同学只记得付过两次，需核对订金收据与结清餐费是否已抵订金，不得将未核实差额分摊给未参加学生",
+        "evidence": "负责垫款的同学只记得总共付过两次，不确定最后那笔是否已经抵掉订金。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "请商家出具写明总价、订金和尾款的结算明细，用付款时间与学生回执对应"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "按批准口径处理报销：审批材料只给就餐上限、未授权向未参加学生收钱，报销金额由财务按审批口径确认",
+        "evidence": "我们之前批准的是按实际参加情况处理，审批材料只给了就餐上限，没有授权向没参加的学生收钱。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "给财务的报销页保留活动编号、批准上限、实际发生额和说明"
+        },
+        "potential_invalidation": false
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "本轮为工作域团建餐费票据对账与报销口径，新增三条工作 task；无明确执行时段，不新增 occupied_blocks，不涉及科研 schedule_commitment，故 schedule_review 为空。",
+    "ops": [
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_task_76",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "团建参访餐费票据逐笔对账",
+          "content": "整理团建参访餐费票据，逐笔对账，区分集体用餐与带队教师自行加点部分，核实实际用餐人数与缺席情况；下一步找商家核对明细，以现场签收和缺席说明核实人数。",
+          "status": "ACTIVE",
+          "status_reason": "用户明确要求逐笔对账而非票面求和",
+          "evidence": "要逐笔对账，不能靠把票面金额直接求和。",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_task_77",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "核对垫款与订金抵充",
+          "content": "垫款同学只记得付过两次，需核对订金收据与结清餐费是否已抵订金，不得将未核实差额分摊给未参加学生；下一步请商家出具写明总价、订金和尾款的结算明细。",
+          "status": "ACTIVE",
+          "status_reason": "用户提出垫款与订金抵充待核实",
+          "evidence": "负责垫款的同学只记得总共付过两次，不确定最后那笔是否已经抵掉订金。",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_task_78",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "按批准口径处理报销",
+          "content": "审批材料只给就餐上限、未授权向未参加学生收钱，报销金额由财务按审批口径确认；报销页保留活动编号、批准上限、实际发生额和说明。",
+          "status": "ACTIVE",
+          "status_reason": "用户明确报销须按批准口径处理",
+          "evidence": "我们之前批准的是按实际参加情况处理，审批材料只给了就餐上限，没有授权向没参加的学生收钱。",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      }
+    ]
+  }
+}

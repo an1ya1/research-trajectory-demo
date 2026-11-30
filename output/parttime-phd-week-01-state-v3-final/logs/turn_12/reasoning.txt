@@ -1,0 +1,1 @@
+用户明确把训练脚本默认融合模块从方案 A（CrossModalAttn 全量跨模态注意力）换成方案 B（GatedResidualAdapter），属同一实验实现的方法替换，故新增方案 B 实验条目、将 exp_ch3_planA 标 STALE 并 superseded_by 指向新条目；5 折后台运行与周末导日志核指标画图归入同一实验条目的 checkpoint，不另建重复 task；周末统一处理属自然下一步，未给出具体时段，不新建 schedule_commitment；领域切回 research，更新 current_active_domain；原周五晚窗口与写作里程碑未受本轮证据影响，保持 ACTIVE；active_project 总览需移除已废弃方案 A 名称并反映方案 B 与后台运行状态。

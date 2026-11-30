@@ -1,0 +1,48 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_task_08",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "中午前上报各班志愿服务参与情况",
+      "content": "老师要求今天中午前先报各班志愿服务参与情况，正式认定等主办方核对。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确该截止任务。",
+      "evidence": "老师让我今天中午前先报各班参与情况，正式认定要等主办方核对。",
+      "checkpoint": null,
+      "superseded_by": null,
+      "deadline": "2026-12-07T12:00:00"
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_deliverable_02",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "可追溯的更正确认单",
+      "content": "按活动上午/下午分时段记录，主办方核实后一次反馈，避免每个学生单独找老师盖章。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确要求该可追溯更正产出。",
+      "evidence": "我想让老师核一次后发一份可追溯的更正，不想每个学生都得单独跑去找老师盖章。",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "UPDATE_SHARED",
+    "multi_add": [
+      {
+        "slot": "occupied_blocks",
+        "id": "work_block_01",
+        "description": "工作占用：今天中午前完成各班志愿服务参与情况摸底上报（10:05–12:00）。",
+        "source_domain": "work",
+        "source_item_id": "work_task_08",
+        "status": "ACTIVE"
+      }
+    ]
+  }
+]

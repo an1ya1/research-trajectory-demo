@@ -1,0 +1,20 @@
+{
+  "revision": 32,
+  "turn_id": "33",
+  "timestamp": "2026-12-18 00:02",
+  "user_msg": "值班台的交接登记我刚确认过了。",
+  "assistant_msg": "收到。",
+  "extraction": {
+    "detected_domain": "work",
+    "domain_switch": {
+      "occurred": false,
+      "from_domain": null,
+      "to_domain": null
+    },
+    "state_candidates": []
+  },
+  "decision": {
+    "ops": [],
+    "reasoning": "本轮没有状态变化。"
+  }
+}

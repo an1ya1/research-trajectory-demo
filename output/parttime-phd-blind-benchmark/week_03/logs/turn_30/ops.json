@@ -1,0 +1,50 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "wk_duty_desk_keys_signed",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "值班台钥匙与纸质登记夹已签收",
+      "content": "值班台的钥匙和纸质登记夹已经签收。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确值班台钥匙与纸质登记夹已签收",
+      "evidence": "值班台的钥匙和纸质登记夹已经签收。",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "wk_spare_phone_label_check",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "夜间备用电话标签卷边、末位号码已核对",
+      "content": "夜间备用电话标签卷边，号码最后一位看不清，接班同事已用内部通讯录核对。",
+      "status": "ACTIVE",
+      "status_reason": "用户报告标签问题并说明接班同事已核对",
+      "evidence": "夜间备用电话的标签有点卷边，号码最后一位看不清，接班同事拿内部通讯录核对过了。",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "wk_phone_label_replace",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "号码牌背面写清分机号，明早交还综合办换牌",
+      "content": "先把清楚的分机号写在号码牌背面，明早交还综合办正式换一张。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确先手写分机号并于明早交还综合办换牌",
+      "evidence": "我先把清楚的分机号写在号码牌背面，明早交还给综合办正式换一张。",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  }
+]

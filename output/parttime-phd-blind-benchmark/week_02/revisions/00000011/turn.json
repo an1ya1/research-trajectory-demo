@@ -1,0 +1,157 @@
+{
+  "revision": 11,
+  "turn_id": "11",
+  "timestamp": "2026-12-08 13:30",
+  "user_msg": "我把上学期勤工助学的岗位表拿出来准备续聘，有三类重名岗位都叫资料整理，一个是在图书阅览室理架，一个是实验中心做耗材入库，一个是在院办公室扫描旧文件。学生填申请只看到同一个名字，入岗后才发现值班时段不一样。有位同学只能周二、周四中午做，岗位老师却以为只要在两天里随便来就行。负责经费的老师只肯按实际出勤算工时，同时要求不能把一次培训再按两岗重复计费。我们得在报名通知里讲明基本信息，但也不能用一段大而全的岗位说明把人劝退。还有一名学生假期结束换了校区，名册上仍是原岗位，负责老师不清楚是人没来还是调岗没办完。财务问下月预算能不能直接沿用上学期的人数，我觉得那样会把暂缺的岗位也算成已经续聘。实在要报，可以说明这是预算上限。",
+  "assistant_msg": "先给三个岗位配清晰的地点和任务短名，用两句能想象出来的典型工作替代抽象的资料整理。申请时展示固定值班窗、能否换班、需要哪类入岗培训以及实际工时的确认方式。允许学生提交不可上岗的时间，由用岗老师在录取前逐项确认，不凭‘中午有空’猜一整周。共通培训单独登记，若同学调去另一岗，告诉新老师已有的培训记录和仍要补的岗位培训。经费端从签收工时生成清单，报名人数只能用于预估。首周安排一次简短回访，看申请描述和真实工作有没有差异，下一次招募时对照反馈改岗位文案。预算表先写岗位额度和预计月份，实际人员在用工确认时补录。对于跨校区调整，分别向原接收单位和新单位核一次起止时间，避免一天产生两条有效记录；学生核对自己的计时单后再移交核算。",
+  "extraction": {
+    "detected_domain": "work",
+    "domain_switch": {
+      "occurred": false,
+      "from_domain": null,
+      "to_domain": null
+    },
+    "state_candidates": [
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "用户准备续聘勤工助学岗位，需在报名通知中说明三类重名岗位（图书阅览室理架、实验中心耗材入库、院办公室扫描旧文件）的基本信息，并避免大而全的岗位说明劝退学生",
+        "evidence": "我把上学期勤工助学的岗位表拿出来准备续聘，有三类重名岗位都叫资料整理，一个是在图书阅览室理架，一个是实验中心做耗材入库，一个是在院办公室扫描旧文件。学生填申请只看到同一个名字，入岗后才发现值班时段不一样。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "需在岗位说明中明确固定值班时段与换班规则，避免老师误以为学生两天内随便来即可；学生只能周二、周四中午做",
+        "evidence": "有位同学只能周二、周四中午做，岗位老师却以为只要在两天里随便来就行。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "经费老师要求按实际出勤计算工时，且一次培训不能按两岗重复计费",
+        "evidence": "负责经费的老师只肯按实际出勤算工时，同时要求不能把一次培训再按两岗重复计费。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "需处理学生假期结束换校区后名册仍为原岗位的问题，核实是人未到还是调岗未办完",
+        "evidence": "还有一名学生假期结束换了校区，名册上仍是原岗位，负责老师不清楚是人没来还是调岗没办完。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "deliverable",
+        "summary": "财务询问下月预算能否沿用上学期人数；用户认为直接沿用会把暂缺岗位算成已续聘，若报可注明为预算上限",
+        "evidence": "财务问下月预算能不能直接沿用上学期的人数，我觉得那样会把暂缺的岗位也算成已经续聘。实在要报，可以说明这是预算上限。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "本轮为工作域勤工助学续聘事务，无明确执行时段或截止时间，不产生 occupied_blocks 或科研时间冲突；科研侧无新证据，保持原状。新增工作条目：重名岗位说明、值班时段与换班规则、经费按实际出勤与培训不重复计费、换校区名册核实、下月预算口径（deliverable）。",
+    "ops": [
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_pt_job_naming",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "重名岗位在报名通知中区分说明",
+          "content": "三类岗位都叫“资料整理”：图书阅览室理架、实验中心耗材入库、院办公室扫描旧文件。需在报名通知中讲明各自基本信息，避免学生只看到同一名称、入岗后才发现值班时段不同；同时不能用一段大而全的岗位说明把人劝退。",
+          "status": "ACTIVE",
+          "status_reason": "用户明确需在报名通知中区分重名岗位并讲明基本信息",
+          "evidence": "有三类重名岗位都叫资料整理，一个是在图书阅览室理架，一个是实验中心做耗材入库，一个是在院办公室扫描旧文件。",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_pt_shift_rules",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "明确固定值班时段与换班规则",
+          "content": "有位同学只能周二、周四中午做，岗位老师却以为两天里随便来即可。需在岗位说明中写明固定值班时段与换班规则。",
+          "status": "ACTIVE",
+          "status_reason": "用户报告值班时段理解不一致需明确规则",
+          "evidence": "有位同学只能周二、周四中午做，岗位老师却以为只要在两天里随便来就行。",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_pt_funding_rules",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "按实际出勤计工时且培训不重复计费",
+          "content": "负责经费的老师只肯按实际出勤算工时，同时要求不能把一次培训再按两岗重复计费。需在续聘安排中落实该口径。",
+          "status": "ACTIVE",
+          "status_reason": "用户明确经费老师的工时与计费口径",
+          "evidence": "负责经费的老师只肯按实际出勤算工时，同时要求不能把一次培训再按两岗重复计费。",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_pt_campus_transfer",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "核实换校区学生名册岗位归属",
+          "content": "一名学生假期结束换了校区，名册上仍是原岗位，负责老师不清楚是人没来还是调岗没办完，需核实。",
+          "status": "ACTIVE",
+          "status_reason": "用户报告名册与换校区情况不符需核实",
+          "evidence": "还有一名学生假期结束换了校区，名册上仍是原岗位，负责老师不清楚是人没来还是调岗没办完。",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_pt_budget_headcount",
+          "slot": "deliverable",
+          "cardinality": "multi",
+          "title": "下月预算人数口径说明",
+          "content": "财务询问下月预算能否沿用上学期人数；直接沿用会把暂缺岗位算成已续聘。若需上报，注明该人数为预算上限。",
+          "status": "ACTIVE",
+          "status_reason": "用户明确预算人数口径并需向财务说明",
+          "evidence": "财务问下月预算能不能直接沿用上学期的人数，我觉得那样会把暂缺的岗位也算成已经续聘。实在要报，可以说明这是预算上限。",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      }
+    ]
+  }
+}

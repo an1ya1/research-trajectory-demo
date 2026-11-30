@@ -1,0 +1,1 @@
+本轮用户仅报告 3.2 节写作进展（表头与基线数据填了一半，缺新模块 5 折结果与文字分析），属科研域写作里程碑的进展细化，无新时间窗口、无工作占用、无方法替换。已有 wm_ch3_draft 为第三章初稿发送导师的写作里程碑，本轮进展应细化其 content 与 checkpoint，不新建重复条目。领域由 work 切回 research，更新 current_active_domain；无跨域冲突，schedule_review_ids 为空，故 schedule_review 为空数组。

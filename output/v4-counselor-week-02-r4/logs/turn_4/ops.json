@@ -1,0 +1,56 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_visit_approval_items",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "整理周末校外参访审批栏分项事项",
+      "content": "需在审批栏分开写清：集合点由东门改为新校区、车辆由两辆变为一辆、新校区最后一段路停车条件待确认、预付款按满员收取及临时请假退费口径未定、两院带队分工；并澄清办公室仅同意先问情况而非同意出发。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确询问审批栏应分项写清的事项",
+      "evidence": "究竟该把哪些事情在审批栏里分开写？",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_carpool_office_channel",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "拼车联络走办公室对接",
+      "content": "对方只同意走办公室对接，未同意公开个人联系方式，不能沿用上次联系人直接发班群。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确对方仅同意办公室对接",
+      "evidence": "本次对方只同意走办公室对接，未同意公开个人联系方式。",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_return_boarding_check",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "回程提前下车与上下车分列点名",
+      "content": "另一学院希望在回程提前下车，出发与回程人数可能不同，签到表需分列上下车点名，并将回程点与下车人数提前交车队评估。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确签到表不能只打一列钩",
+      "evidence": "签到表不能只打一列钩。",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "UPDATE_SHARED",
+    "single_updates": {
+      "current_active_domain": "work"
+    }
+  }
+]

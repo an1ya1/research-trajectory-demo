@@ -1,0 +1,150 @@
+{
+  "revision": 13,
+  "turn_id": "13",
+  "timestamp": "2026-12-02 09:05",
+  "user_msg": "今天推荐平台把我拉进召回服务优化会，方案 A 是继续让线上旧召回器串行取多个候选集，方案 B 是把热点候选预取到服务本地，合并以后一次返回。算法组说昨天的离线指标提升 1.2%，运营马上在群里写成点击率提升了。我问清楚才知道那是固定验证集上的召回覆盖率，没经过线上 A/B 实验。平台同事同时贴了两个延迟图，一个按整个推荐请求统计 P99 延迟，另一个只量服务进程内合并候选的耗时，第二张确实低很多。我下午要给产品讲这个版本能测什么，帮我把这些口径拆清楚。会上还反复说周六封板，意思是冻结这个公司项目的候选包，并不是已经答应那天把流量开满。业务还在催一个能公开的数字，但每秒请求量 QPS 和曝光量他们有时混成一个数。",
+  "assistant_msg": "先给纪要画一条从请求到曝光的路径，在对应位置标清离线覆盖率、服务内部耗时、完整请求延迟和最终曝光。离线的分子是命中的标注候选，线上点击率的分子是点击，两者的分母和采样人群也不同，不能把百分比移到另一列。对于两张耗时图，让平台补充起止时刻、超时是否作为一笔样本，以及扇出调用最后一条返回是否算在内。比较 A 和 B 时固定流量成分，给出各自承受的 QPS、端到端 P99 和超时比例；保留候选去重后的数量，防止少返回结果换来更短的延迟。产品会上可以原样报告离线变化和测量条件，把线上收益留给灰度后验证。周六封板的检查单应写必须归档的构建号、候选版本、开关默认值和回退负责人，开流量则是独立决定。这样每个数字都能追到原始测量，不必让业务猜哪张图代表用户。",
+  "extraction": {
+    "detected_domain": "work",
+    "domain_switch": {
+      "occurred": true,
+      "from_domain": "research",
+      "to_domain": "work"
+    },
+    "state_candidates": [
+      {
+        "target_domain": "work",
+        "slot": "meeting",
+        "summary": "今天被推荐平台拉进召回服务优化会，讨论方案A串行取候选集与方案B热点候选预取本地合并一次返回",
+        "evidence": "今天推荐平台把我拉进召回服务优化会，方案 A 是继续让线上旧召回器串行取多个候选集，方案 B 是把热点候选预取到服务本地，合并以后一次返回。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "下午给产品讲这个版本能测什么，拆清指标口径"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "下午需向产品讲清版本可测内容，并拆清离线覆盖率、服务内部耗时、完整请求延迟、曝光与点击率等指标口径",
+        "evidence": "我下午要给产品讲这个版本能测什么，帮我把这些口径拆清楚。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "整理指标口径并准备产品讲解"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "milestone",
+        "summary": "周六封板指冻结公司项目候选包，并非承诺当天开满流量；封板检查单需归档构建号、候选版本、开关默认值和回退负责人，开流量为独立决定",
+        "evidence": "会上还反复说周六封板，意思是冻结这个公司项目的候选包，并不是已经答应那天把流量开满。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "准备周六封板检查单"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "业务催要可公开数字，需区分每秒请求量QPS与曝光量，避免混为一个数",
+        "evidence": "业务还在催一个能公开的数字，但每秒请求量 QPS 和曝光量他们有时混成一个数。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "明确QPS与曝光量口径并给出可公开数字"
+        },
+        "potential_invalidation": false
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "本轮用户明确从科研切换到工作领域，需更新 current_active_domain 为 work。新增召回服务优化会（meeting）、下午产品讲解指标口径任务（task）、周六封板里程碑（milestone）、QPS与曝光量口径任务（task）。周六封板为工作里程碑，与科研周五晚窗口不重叠，科研 schedule_commitment 不受影响。",
+    "ops": [
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_meeting_recall_optim_1202",
+          "slot": "meeting",
+          "cardinality": "multi",
+          "title": "召回服务优化会（2026-12-02）",
+          "content": "推荐平台拉入召回服务优化会，讨论方案A（线上旧召回器串行取多个候选集）与方案B（热点候选预取到服务本地，合并后一次返回）。",
+          "status": "ACTIVE",
+          "status_reason": "用户本轮说明今天被拉进该会议并讨论两个方案",
+          "evidence": "今天推荐平台把我拉进召回服务优化会，方案 A 是继续让线上旧召回器串行取多个候选集，方案 B 是把热点候选预取到服务本地，合并以后一次返回。",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_task_metric_caliber_1202",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "下午向产品讲清版本可测内容并拆清指标口径",
+          "content": "下午给产品讲这个版本能测什么，拆清离线覆盖率、服务内部耗时、完整请求延迟、曝光与点击率等指标口径。",
+          "status": "ACTIVE",
+          "status_reason": "用户本轮明确下午要给产品讲解并拆清指标口径",
+          "evidence": "我下午要给产品讲这个版本能测什么，帮我把这些口径拆清楚。",
+          "checkpoint": {
+            "stopped_at": "尚未开始整理指标口径",
+            "next_action": "整理指标口径并准备产品讲解",
+            "estimated_effort": "待确认"
+          },
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_milestone_freeze_sat_1205",
+          "slot": "milestone",
+          "cardinality": "multi",
+          "title": "周六封板：冻结公司项目候选包",
+          "content": "周六封板指冻结公司项目候选包，并非承诺当天开满流量；封板检查单需归档构建号、候选版本、开关默认值和回退负责人，开流量为独立决定。",
+          "status": "ACTIVE",
+          "status_reason": "用户本轮明确周六封板含义及检查单内容",
+          "evidence": "会上还反复说周六封板，意思是冻结这个公司项目的候选包，并不是已经答应那天把流量开满。",
+          "checkpoint": {
+            "stopped_at": "尚未开始准备封板检查单",
+            "next_action": "准备周六封板检查单",
+            "estimated_effort": "待确认"
+          },
+          "superseded_by": null,
+          "deadline": "2026-12-05T23:59:59"
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_task_qps_exposure_caliber_1202",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "区分QPS与曝光量口径并给出可公开数字",
+          "content": "业务催要可公开数字，需区分每秒请求量QPS与曝光量，避免混为一个数。",
+          "status": "ACTIVE",
+          "status_reason": "用户本轮指出业务催要数字且QPS与曝光量被混用",
+          "evidence": "业务还在催一个能公开的数字，但每秒请求量 QPS 和曝光量他们有时混成一个数。",
+          "checkpoint": {
+            "stopped_at": "尚未开始明确口径",
+            "next_action": "明确QPS与曝光量口径并给出可公开数字",
+            "estimated_effort": "待确认"
+          },
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "UPDATE_SHARED",
+        "single_updates": {
+          "current_active_domain": "work"
+        }
+      }
+    ],
+    "schedule_review": []
+  }
+}

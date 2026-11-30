@@ -1,0 +1,131 @@
+{
+  "revision": 22,
+  "turn_id": "22",
+  "timestamp": "2026-12-16 17:04",
+  "user_msg": "病区给实习秘书安排轮转时遇到一个流程麻烦。原来的训练包附了十张脱敏的截图，每张上面都有箭头，可上周界面调整，原来检查签章的按钮换到了页底。昨晚有同事照截图找不到，就把按时打开页面当作完成检查。教学秘书想重新拍一组图，不过年底还会改版，图太多很容易又过时。我们希望保留两个最容易漏掉的环节，其余内容尽量写成能迁移到新界面的描述。你帮我想想怎样验收一份训练包，既能说明新人真的完成了查验，又不用让他们在有真实数据的系统里反复练手。带教组还希望学员会分辨培训系统和生产系统，上一轮有新人记住了菜单位置，却认不出当前正在处理的是样例。演示账号的页边有固定提示，教学截图上应当保留这段字。为了防止有人把标准答案抄下来当完成，考核可以打乱虚构文书的顺序，让学员解释需要找谁补齐文书。工作包改版以后仍使用相同判定条件，主任才容易判断教学变更有没有用。",
+  "assistant_msg": "在练习环境准备三份虚构文书，一份完整、一份等待签章、一份有过更正。训练包先交代学员要确认的结果和哪里能看到有效凭证，再用简图标明入口，配图只放关键动作。请新人用每份样例复述当前状态、下一个负责岗位和能作为完成凭据的一栏，带教者核对结果后登记，不用录屏或截取真实界面。更新时把发生变化的流程及对应练习编号写进清单，以后换按钮位置只要改该页。安排一位熟悉旧版、一位第一次使用的同事各走一次，记录他们停下的位置，验收时用时间与错项说明为什么保留那两张图。",
+  "extraction": {
+    "detected_domain": "work",
+    "domain_switch": {
+      "occurred": false,
+      "from_domain": null,
+      "to_domain": null
+    },
+    "state_candidates": [
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "病区实习秘书轮转训练包因界面调整导致截图失效，需重新设计训练包验收方式，保留两个最易漏环节，其余写成可迁移到新界面的描述",
+        "evidence": "病区给实习秘书安排轮转时遇到一个流程麻烦。原来的训练包附了十张脱敏的截图，每张上面都有箭头，可上周界面调整，原来检查签章的按钮换到了页底。昨晚有同事照截图找不到，就把按时打开页面当作完成检查。教学秘书想重新拍一组图，不过年底还会改版，图太多很容易又过时。我们希望保留两个最容易漏掉的环节，其余内容尽量写成能迁移到新界面的描述。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "设计训练包验收方式"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "训练包需让学员分辨培训系统与生产系统，演示账号页边固定提示应保留在教学截图上",
+        "evidence": "带教组还希望学员会分辨培训系统和生产系统，上一轮有新人记住了菜单位置，却认不出当前正在处理的是样例。演示账号的页边有固定提示，教学截图上应当保留这段字。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "考核可打乱虚构文书顺序，让学员解释需要找谁补齐文书，防止抄标准答案",
+        "evidence": "为了防止有人把标准答案抄下来当完成，考核可以打乱虚构文书的顺序，让学员解释需要找谁补齐文书。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "工作包改版后仍使用相同判定条件，便于主任判断教学变更是否有用",
+        "evidence": "工作包改版以后仍使用相同判定条件，主任才容易判断教学变更有没有用。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "本轮为工作域病区实习秘书训练包改版事项，与科研域无时间/算力冲突；科研 schedule_commitment 无新占用证据，不标 IMPACTED。新增工作条目：训练包验收设计、培训/生产系统辨识、考核打乱顺序、判定条件保持一致。无明确执行窗口，不新增 occupied_blocks。",
+    "ops": [
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "wk_training_pack_acceptance",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "实习秘书训练包验收方式设计（保留两个易漏环节+可迁移描述）",
+          "content": "原训练包十张脱敏截图带箭头，上周界面调整后检查签章按钮移至页底，昨晚有同事照截图找不到就把按时打开页面当作完成检查。教学秘书想重拍图但年底还会改版、图多易过时。方案：保留两个最容易漏掉的环节，其余写成能迁移到新界面的描述；验收需能说明新人真的完成了查验，且不用在有真实数据的系统里反复练手。",
+          "status": "ACTIVE",
+          "status_reason": "用户明确要求设计训练包验收方式并保留两个易漏环节",
+          "evidence": "你帮我想想怎样验收一份训练包，既能说明新人真的完成了查验，又不用让他们在有真实数据的系统里反复练手",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "wk_training_env_distinguish",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "训练包需让学员分辨培训系统与生产系统并保留演示账号页边提示",
+          "content": "带教组希望学员会分辨培训系统和生产系统；上一轮有新人记住菜单位置却认不出当前处理的是样例。演示账号页边有固定提示，教学截图上应保留这段字。",
+          "status": "ACTIVE",
+          "status_reason": "用户明确要求学员能分辨培训与生产系统并保留页边提示",
+          "evidence": "带教组还希望学员会分辨培训系统和生产系统",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "wk_training_shuffle_assess",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "考核打乱虚构文书顺序并要求解释找谁补齐",
+          "content": "为防止把标准答案抄下来当完成，考核可打乱虚构文书顺序，让学员解释需要找谁补齐文书。",
+          "status": "ACTIVE",
+          "status_reason": "用户明确考核方式为打乱虚构文书顺序并解释补齐责任人",
+          "evidence": "考核可以打乱虚构文书的顺序，让学员解释需要找谁补齐文书",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "wk_training_stable_criteria",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "工作包改版后沿用相同判定条件",
+          "content": "工作包改版以后仍使用相同判定条件，便于主任判断教学变更是否有用。",
+          "status": "ACTIVE",
+          "status_reason": "用户明确要求改版后判定条件保持一致",
+          "evidence": "工作包改版以后仍使用相同判定条件，主任才容易判断教学变更有没有用",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      }
+    ],
+    "schedule_review": []
+  }
+}

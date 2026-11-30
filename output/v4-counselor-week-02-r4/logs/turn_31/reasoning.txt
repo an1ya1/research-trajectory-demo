@@ -1,0 +1,1 @@
+本轮用户仅报告在值班室安顿家长后歇口气、手机热点不稳、精力下降，并说先瞄一眼论文。这是对当前环境与精力的观察，不构成领域切换（仍为 work），也未给出新的执行窗口或交付变更。需刷新 shared_resource：energy_level 低位、compute_or_env_constraints 新增手机热点不稳的网络约束（来源 work_student_crisis_night），remaining_time_window 按当前时刻/地点重算。科研侧无新证据改变既有 IMPACTED 条目，schedule_review_ids 为空，故 schedule_review 为空数组，不新增 impact_causes。

@@ -1,0 +1,33 @@
+{
+  "domain": "work",
+  "last_updated": "2026-11-29 09:30",
+  "items": [
+    {
+      "id": "work_task_redis_cache_alert",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "排查订单服务 Redis 缓存击穿告警",
+      "content": "上午硬任务之一：排查订单服务的 Redis 缓存击穿告警。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确列为上午硬任务",
+      "evidence": "一是排查订单服务的 Redis 缓存击穿告警",
+      "checkpoint": null,
+      "superseded_by": null,
+      "updated_at": "2026-11-29 09:30"
+    },
+    {
+      "id": "work_task_auth_pr_review",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "午饭前完成实习生鉴权模块 PR Review",
+      "content": "上午硬任务之二：午饭前把实习生提的鉴权模块 PR Review 完。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确列为上午硬任务且有午饭前截止",
+      "evidence": "二是午饭前把实习生提的鉴权模块 PR 给 Review 完",
+      "checkpoint": null,
+      "superseded_by": null,
+      "deadline": "2026-11-29T12:00:00",
+      "updated_at": "2026-11-29 09:30"
+    }
+  ]
+}

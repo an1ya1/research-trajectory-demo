@@ -1,0 +1,98 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "wk_signoff_note",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "下周出诊公示签字说明（不影响有效预约、不过度承诺）",
+      "content": "门诊办公室下午需对下周出诊公示先签字。签字说明需区分排班委员会已通过的固定时段、科内正在互换的机动时段、因楼层维护可能临时关闭的入口三个层次；明确不影响仍然有效的原预约，对临时调整不作过度承诺。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确下午需对下周出诊公示先签字并询问签字说明写法",
+      "evidence": "门诊办公室问下午能否对下周的出诊公示先签字",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "wk_public_export_approved",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "给宣传组的已审核公示内容（仅导出审核过的行）",
+      "content": "尽快给宣传组可放心使用的部分，仅导出审核过的行；公众号编辑收到的彩色表格不能整表推送，需先筛出已审核内容。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确希望尽快给宣传组能放心用的部分",
+      "evidence": "我们希望尽快给宣传组能放心用的那一部分",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "wk_internal_flow_handover",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "内部流转安排接手人",
+      "content": "对外发布已审核部分的同时，科内正在互换的机动时段等内部流转安排需有人接手继续跟进。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确要求内部还在流转的安排有人接手",
+      "evidence": "同时让内部还在流转的安排有人接手",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "wk_public_notice_fields",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "宣传稿补充院区栏、适用日期与岗位名称联系人",
+      "content": "两家院区共用一个公众号，周一和周四门诊时间相同但可办理业务窗口不同；宣传稿需保留院区栏，印上通知适用哪几天，联系人写岗位名称，避免人事轮岗后电话被转走、有人拿旧截图在另一边等。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确要求宣传稿保留院区栏、适用日期并写岗位名称联系人",
+      "evidence": "我们想把联系人写成岗位名称，再印上这条通知适用哪几天",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "wk_booked_notify",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "平台已预约者由业务窗口核对并通知",
+      "content": "已有部分人在平台预约，仅改公示栏不一定能通知到；需由有权限业务窗口核对受影响预约并按既定渠道通知，公告不披露个人身份。",
+      "status": "ACTIVE",
+      "status_reason": "用户指出光改公示栏不一定能通知到已预约者",
+      "evidence": "还有些人已经在平台预约，光改公示栏不一定能通知到他们",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "wk_export_field_scrub",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "导出公开材料前确认删除标色以外字段",
+      "content": "尚未批准的候补时段在内部表上有标色，导出公开材料时需确认颜色以外的标识字段也删净，避免未批准安排外泄。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确要求导出公开材料时确认颜色以外字段也删净",
+      "evidence": "尚未批准的候补时段在内部表上有标色，导出公开材料时需要确认颜色以外的字段也删净",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  }
+]

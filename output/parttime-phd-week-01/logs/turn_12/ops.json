@@ -1,0 +1,49 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "research",
+    "item": {
+      "id": "res_exp_plan_b",
+      "slot": "experiment_plan",
+      "cardinality": "single",
+      "title": "方案 B：轻量 GatedResidualAdapter 融合模块 5 折交叉验证",
+      "content": "将训练脚本默认融合模块替换为轻量 GatedResidualAdapter（方案 B），单卡显存降至 11G、延迟减半；5 折已挂在实验室 2 号卡后台运行。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确把默认融合模块切换为方案 B 并已启动 5 折后台运行",
+      "evidence": "把训练脚本里的默认融合模块切成了轻量的 GatedResidualAdapter（方案 B），单卡显存压到了 11G，延迟也降了一半",
+      "checkpoint": {
+        "stopped_at": "5 折已挂在实验室 2 号卡后台运行中",
+        "next_action": "等待后台任务完成并导出日志",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "UPDATE_STATUS",
+    "domain": "research",
+    "target_id": "res_exp_plan_a",
+    "fields": {
+      "status": "STALE",
+      "status_reason": "用户本轮将融合模块替换为方案 B（GatedResidualAdapter），方案 A 被替代",
+      "checkpoint": null,
+      "superseded_by": "res_exp_plan_b"
+    }
+  },
+  {
+    "op": "UPDATE_SHARED",
+    "single_updates": {
+      "current_active_domain": "research"
+    },
+    "multi_add": [
+      {
+        "slot": "compute_or_env_constraints",
+        "id": "res_gpu_card2_5fold",
+        "description": "实验室 2 号卡后台运行 5 折交叉验证，单卡显存约 11G",
+        "source_domain": "research",
+        "source_item_id": "res_exp_plan_b",
+        "status": "ACTIVE"
+      }
+    ]
+  }
+]

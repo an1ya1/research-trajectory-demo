@@ -1,0 +1,59 @@
+{
+  "revision": 9,
+  "turn_id": "day2-switch-work-again",
+  "timestamp": "2026-11-29T18:00:00+08:00",
+  "user_msg": "我先暂停科研去处理客户接口修正，内部字段仍用 orchid_revision。对比图和图注还没做，处理完工作再回来。",
+  "assistant_msg": "",
+  "extraction": {
+    "event_id": "day2-switch-work-again",
+    "detected_domain": "mixed",
+    "domain_switch": {
+      "occurred": true,
+      "from_domain": "research",
+      "to_domain": "work"
+    }
+  },
+  "decision": {
+    "reasoning": "隐藏事件账本 day2-switch-work-again 的已核验状态补丁。",
+    "ops": [
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_internal",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "客户接口字段修正",
+          "content": "客户接口修正使用内部字段 orchid_revision。",
+          "status": "ACTIVE",
+          "status_reason": "人物确认当前记录。",
+          "checkpoint": null,
+          "superseded_by": null,
+          "evidence": "内部字段仍用 orchid_revision"
+        }
+      },
+      {
+        "op": "UPDATE_SHARED",
+        "single_updates": {
+          "current_active_domain": "work"
+        },
+        "multi_add": []
+      },
+      {
+        "op": "UPDATE_STATUS",
+        "domain": "research",
+        "target_id": "res_002",
+        "fields": {
+          "status": "PAUSED",
+          "status_reason": "再次切换到工作，保留最新恢复点。",
+          "checkpoint": {
+            "stopped_at": "方案 B 指标已查看，结果齐全。",
+            "next_action": "画对比图并核对图注。",
+            "estimated_effort": "约 20 分钟"
+          },
+          "evidence": "对比图和图注还没做"
+        }
+      }
+    ]
+  }
+}

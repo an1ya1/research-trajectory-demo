@@ -1,0 +1,237 @@
+{
+  "candidates": 69,
+  "all": {
+    "overall": {
+      "n": 69,
+      "observed_agreement": 0.971,
+      "cohen_kappa": 0.9149,
+      "pass_to_fail": 2,
+      "fail_to_pass": 0
+    },
+    "C1": {
+      "n": 69,
+      "observed_agreement": 0.9855,
+      "cohen_kappa": 0.9677,
+      "pass_to_fail": 0,
+      "fail_to_pass": 1
+    },
+    "C2": {
+      "n": 69,
+      "observed_agreement": 0.9275,
+      "cohen_kappa": 0.8427,
+      "pass_to_fail": 5,
+      "fail_to_pass": 0
+    }
+  },
+  "three_scenarios": {
+    "overall": {
+      "n": 45,
+      "observed_agreement": 0.9556,
+      "cohen_kappa": 0.8866,
+      "pass_to_fail": 2,
+      "fail_to_pass": 0
+    },
+    "C1": {
+      "n": 45,
+      "observed_agreement": 0.9778,
+      "cohen_kappa": 0.9552,
+      "pass_to_fail": 0,
+      "fail_to_pass": 1
+    },
+    "C2": {
+      "n": 45,
+      "observed_agreement": 0.8889,
+      "cohen_kappa": 0.7734,
+      "pass_to_fail": 5,
+      "fail_to_pass": 0
+    }
+  },
+  "paired": {
+    "overall": {
+      "n": 24,
+      "observed_agreement": 1.0,
+      "cohen_kappa": 1.0,
+      "pass_to_fail": 0,
+      "fail_to_pass": 0
+    },
+    "C1": {
+      "n": 24,
+      "observed_agreement": 1.0,
+      "cohen_kappa": 1.0,
+      "pass_to_fail": 0,
+      "fail_to_pass": 0
+    },
+    "C2": {
+      "n": 24,
+      "observed_agreement": 1.0,
+      "cohen_kappa": 1.0,
+      "pass_to_fail": 0,
+      "fail_to_pass": 0
+    }
+  },
+  "by_agent": {
+    "RawChatAgent": {
+      "overall": {
+        "n": 23,
+        "observed_agreement": 0.913,
+        "cohen_kappa": 0.623,
+        "pass_to_fail": 2,
+        "fail_to_pass": 0
+      },
+      "C1": {
+        "n": 23,
+        "observed_agreement": 0.9565,
+        "cohen_kappa": 0.9105,
+        "pass_to_fail": 0,
+        "fail_to_pass": 1
+      },
+      "C2": {
+        "n": 23,
+        "observed_agreement": 0.913,
+        "cohen_kappa": 0.7013,
+        "pass_to_fail": 2,
+        "fail_to_pass": 0
+      }
+    },
+    "StateAdjudicatedWikiAgent": {
+      "overall": {
+        "n": 23,
+        "observed_agreement": 1.0,
+        "cohen_kappa": 1.0,
+        "pass_to_fail": 0,
+        "fail_to_pass": 0
+      },
+      "C1": {
+        "n": 23,
+        "observed_agreement": 1.0,
+        "cohen_kappa": 1.0,
+        "pass_to_fail": 0,
+        "fail_to_pass": 0
+      },
+      "C2": {
+        "n": 23,
+        "observed_agreement": 0.913,
+        "cohen_kappa": 0.7767,
+        "pass_to_fail": 2,
+        "fail_to_pass": 0
+      }
+    },
+    "StaticAppendWikiAgent": {
+      "overall": {
+        "n": 23,
+        "observed_agreement": 1.0,
+        "cohen_kappa": 1.0,
+        "pass_to_fail": 0,
+        "fail_to_pass": 0
+      },
+      "C1": {
+        "n": 23,
+        "observed_agreement": 1.0,
+        "cohen_kappa": 1.0,
+        "pass_to_fail": 0,
+        "fail_to_pass": 0
+      },
+      "C2": {
+        "n": 23,
+        "observed_agreement": 0.9565,
+        "cohen_kappa": 0.8321,
+        "pass_to_fail": 1,
+        "fail_to_pass": 0
+      }
+    }
+  },
+  "by_batch": {
+    "week_01": {
+      "overall": {
+        "n": 15,
+        "observed_agreement": 0.9333,
+        "cohen_kappa": 0.8649,
+        "pass_to_fail": 1,
+        "fail_to_pass": 0
+      },
+      "C1": {
+        "n": 15,
+        "observed_agreement": 1.0,
+        "cohen_kappa": 1.0,
+        "pass_to_fail": 0,
+        "fail_to_pass": 0
+      },
+      "C2": {
+        "n": 15,
+        "observed_agreement": 0.9333,
+        "cohen_kappa": 0.8673,
+        "pass_to_fail": 1,
+        "fail_to_pass": 0
+      }
+    },
+    "week_02": {
+      "overall": {
+        "n": 15,
+        "observed_agreement": 1.0,
+        "cohen_kappa": 1.0,
+        "pass_to_fail": 0,
+        "fail_to_pass": 0
+      },
+      "C1": {
+        "n": 15,
+        "observed_agreement": 0.9333,
+        "cohen_kappa": 0.8148,
+        "pass_to_fail": 0,
+        "fail_to_pass": 1
+      },
+      "C2": {
+        "n": 15,
+        "observed_agreement": 0.8667,
+        "cohen_kappa": 0.6667,
+        "pass_to_fail": 2,
+        "fail_to_pass": 0
+      }
+    },
+    "week_03": {
+      "overall": {
+        "n": 15,
+        "observed_agreement": 0.9333,
+        "cohen_kappa": 0.8421,
+        "pass_to_fail": 1,
+        "fail_to_pass": 0
+      },
+      "C1": {
+        "n": 15,
+        "observed_agreement": 1.0,
+        "cohen_kappa": 1.0,
+        "pass_to_fail": 0,
+        "fail_to_pass": 0
+      },
+      "C2": {
+        "n": 15,
+        "observed_agreement": 0.8667,
+        "cohen_kappa": 0.7368,
+        "pass_to_fail": 2,
+        "fail_to_pass": 0
+      }
+    },
+    "paired": {
+      "overall": {
+        "n": 24,
+        "observed_agreement": 1.0,
+        "cohen_kappa": 1.0,
+        "pass_to_fail": 0,
+        "fail_to_pass": 0
+      },
+      "C1": {
+        "n": 24,
+        "observed_agreement": 1.0,
+        "cohen_kappa": 1.0,
+        "pass_to_fail": 0,
+        "fail_to_pass": 0
+      },
+      "C2": {
+        "n": 24,
+        "observed_agreement": 1.0,
+        "cohen_kappa": 1.0,
+        "pass_to_fail": 0,
+        "fail_to_pass": 0
+      }
+    }
+  }
+}

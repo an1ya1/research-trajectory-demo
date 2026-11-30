@@ -1,0 +1,1 @@
+本轮为工作域学风问卷试发后的数据核对问题，抽取到多条工作任务候选，均无明确执行时段或截止时间，不产生新的 occupied_blocks，也不影响科研 schedule_commitment（schedule_review_ids 为空）。新增工作条目：问卷提交数异常核对、多份提交保留规则、未填写名单是否发群、覆盖率与有效率分开统计、匿名导出无设备信息、演示答案是否提交的辨认。领域未切换，current_active_domain 保持 work。

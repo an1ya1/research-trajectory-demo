@@ -1,0 +1,82 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "wk_ce_attendance_recon",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "季度继续教育签到表地点与口径核对",
+      "content": "签到表培训地点与通知地点不一致：原订大会议室，因设备维修分到两个小教室；存在大会议室扫码后到小教室重复签到，表内出现两组重复时间。需按同一活动核验合并重复签到，保留两个教室使用记录。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确发现签到表地点不符与重复签到",
+      "evidence": "培训地点和通知上的地点却对不上",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "wk_ce_replay_separate",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "回放学习人员单列，不计现场座位占用",
+      "content": "外出轮转医生通过回放学习未到现场，不宜为报销计入占用座位；回放以课程完成记录单列，不并入现场座位数。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确回放人员不应算作现场占用",
+      "evidence": "另有几位外出轮转的医生通过回放学习，没有到现场，不宜为了报销把他们也算成占用座位",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "wk_ce_count_field",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "报销系统参加人数口径说明",
+      "content": "报销系统只允许填一个参加人数，需向财务说明实际采集口径：财务要会议实际占用、教学办要完成学习人数，两数不能互相顶替；既不过度合并也不为匹配发票补数。请财务在活动说明上明确字段含义后再转录小计。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确需要讲清采集口径",
+      "evidence": "现在报销系统只让填一个参加人数，我该怎样把实际采集口径讲清楚，既不过度合并也不为了匹配发票把名单补成一个数？",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "wk_ce_proof_types",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "区分两种证明与纸质补签未录平台",
+      "content": "会议中心提供两种证明：活动签到截止时打印的名单与会后统一盖章的参加证明；临时换教室时报到台纸质补签，当天不一定补录平台，需区分可立即提交部分与仍等原件部分。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确两种证明及补签未录平台情况",
+      "evidence": "会议中心提供了两种证明，一张是活动签到截止时打印的名单，另一张是会后统一盖章的参加证明",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "wk_ce_submit_split",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "报销清单：立即交付与待原件分列，保留原申报时点",
+      "content": "培训负责人希望月底统一拍照上传，财务要求按每笔实际费用归期；先分出能立即交的部分和仍等原件的部分，允许行政人员在同一清单上更新补证日期，同时保留原申报时点。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确要求拆分交付并保留原申报时点",
+      "evidence": "我想先分出能立即交的部分和仍等原件的部分，允许行政人员在同一清单上更新补证日期，又能看到原申报时点",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  }
+]

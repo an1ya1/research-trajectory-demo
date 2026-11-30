@@ -1,0 +1,50 @@
+{
+  "revision": 23,
+  "turn_id": "23",
+  "timestamp": "2026-12-03 23:00",
+  "user_msg": "3.2 节的实验对比表头和基线数据刚填了一半，还差新模块跑完的 5 折结果和文字分析。",
+  "assistant_msg": "收到，表头和基线数据都还有一半需要补齐。",
+  "extraction": {
+    "detected_domain": "research",
+    "domain_switch": {
+      "occurred": true,
+      "from_domain": "work",
+      "to_domain": "research"
+    },
+    "state_candidates": [
+      {
+        "target_domain": "research",
+        "slot": "writing_milestone",
+        "summary": "3.2 节实验对比表头与基线数据已填一半，尚缺新模块 5 折结果与文字分析",
+        "evidence": "3.2 节的实验对比表头和基线数据刚填了一半，还差新模块跑完的 5 折结果和文字分析。",
+        "checkpoint_hint": {
+          "stopped_at": "表头和基线数据填了一半",
+          "next_action": "补齐新模块 5 折结果和文字分析"
+        },
+        "potential_invalidation": false
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "用户切回科研域并报告 3.2 节写作进展：表头与基线数据已填一半，缺新模块 5 折结果与文字分析。这属于已有写作里程碑 write_ch3_draft 的进展补充，用 REFINE_ITEM 更新 content，不新建条目。领域切换为 research，更新 current_active_domain。方案 B 5 折仍在后台运行，周五晚执行窗口与周六 10:00 截止未受本轮证据影响，无需 IMPACTED。schedule_review_ids 为空，返回空数组。",
+    "ops": [
+      {
+        "op": "REFINE_ITEM",
+        "domain": "research",
+        "target_id": "write_ch3_draft",
+        "fields": {
+          "content": "3.2 节实验对比表头与基线数据已填一半，尚缺新模块（方案 B GatedResidualAdapter）跑完的 5 折结果与文字分析；周六上午 10:00 前把第三章初稿发给导师。",
+          "evidence": "3.2 节的实验对比表头和基线数据刚填了一半，还差新模块跑完的 5 折结果和文字分析。"
+        }
+      },
+      {
+        "op": "UPDATE_SHARED",
+        "single_updates": {
+          "current_active_domain": "research",
+          "remaining_time_window": "当前处于科研域：3.2 节表头与基线数据已填一半，待方案 B 5 折结果与文字分析；方案 B 5 折仍在实验室 2 号卡后台运行，周五晚 19:00-22:30 在家连实验室 GPU 执行窗口与周六 10:00 交稿截止未受本轮影响"
+        }
+      }
+    ],
+    "schedule_review": []
+  }
+}

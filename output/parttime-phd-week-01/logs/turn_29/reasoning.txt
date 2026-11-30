@@ -1,0 +1,1 @@
+本轮用户被派往苏州驻场排障：今晚18:30高铁、周六8:30至下午客户现场盯压测，均为工作占用。新增工作task与两条schedule_commitment，并在occupied_blocks记录两个占用窗口（完整保留抽取时段）。科研侧：res_sched_fri_evening（周五19:00-22:30）与今晚18:30起高铁占用重叠，标IMPACTED；res_sched_cache_proof_1202与res_sched_review_conclusion_1203窗口均已过期且与本次占用无重叠，不冲突。

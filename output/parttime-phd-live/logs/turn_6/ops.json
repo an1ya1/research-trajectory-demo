@@ -1,0 +1,20 @@
+[
+  {
+    "op": "REFINE_ITEM",
+    "domain": "work",
+    "target_id": "work_task_api_gateway_timeout_fix",
+    "fields": {
+      "content": "限流补丁已发到预发环境，压测 QPS 稳定在 4500 且无超时；下一步推进生产验证。",
+      "evidence": "限流补丁已经发到预发环境了，压测 QPS 稳在 4500 没再超时"
+    }
+  },
+  {
+    "op": "REFINE_ITEM",
+    "domain": "work",
+    "target_id": "work_deliverable_incident_review_vp",
+    "fields": {
+      "content": "正在撰写给客户 VP 的事故复盘文档和后续防呆整改项。",
+      "evidence": "现在正在赶写给客户 VP 的事故复盘文档和后续防呆整改项"
+    }
+  }
+]

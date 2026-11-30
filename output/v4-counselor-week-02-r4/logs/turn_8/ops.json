@@ -1,0 +1,130 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_freshman_accessible_room",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "预订可容纳轮椅的新生适应交流活动教室",
+      "content": "为几个班联合的新生适应交流预订一间可容纳轮椅的无障碍活动教室；审批系统显示教学楼二层为无障碍教室，但需现场核实实际通行条件后再定。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确今天要订可容纳轮椅的活动教室",
+      "evidence": "今天要订一间可以容下轮椅的活动教室，给几个班联合做新生适应交流",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_accessible_route_check",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "现场走查入口到座位的完整无障碍路线",
+      "content": "需按活动实际日期和时段走查从入口到座位的完整路线，包括门禁、电梯、扶手、卫生间和休息位置，而不是只问管理员“能不能进”。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确询问如何核实路线更可靠",
+      "evidence": "怎么核实路线比单问管理员‘能不能进’更可靠？",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_elevator_gate_access",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "核验电梯周末刷卡权限与后门坡道门禁",
+      "content": "实际查看发现教学楼二层无障碍教室电梯刷卡权限周末不开，后门有小坡道但门禁常锁；需请管理员现场测试刷卡权限并安排备用门值班。",
+      "status": "ACTIVE",
+      "status_reason": "用户报告实际查看发现门禁与电梯权限问题",
+      "evidence": "实际去看才知道电梯刷卡权限周末不开，后门有小坡道但门禁常锁",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_table_seating_layout",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "确认活动桌可挪动与轮椅/志愿者/靠门休息座位",
+      "content": "管理员照片看不出活动桌能否挪动；需现场确认桌子可挪动及入口通道旁能否放讨论桌，并安排轮椅使用者、同来志愿者及一位需靠门休息同学的座位，确保学生能正常参加整场小组讨论而非在门外看投影。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确需现场确认桌子和座位安排",
+      "evidence": "教室管理员给我的照片里看不出活动桌能不能挪",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_text_only_notice",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "以文字形式同步集合与场地信息",
+      "content": "有两位同学需要文字版信息，不方便通过临时语音通知集合，需以文字形式同步发送确认信息。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确两位同学需要文字版信息",
+      "evidence": "还有两位同学需要文字版信息，不方便通过临时语音通知集合",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_poster_deadline_pressure",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "尽早定场地以免已印海报作废",
+      "content": "院里愿意调教室，但确认过晚会令已印好的海报全部作废，需尽早确认教室并决定海报内容。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确确认过晚海报作废",
+      "evidence": "院里愿意调教室，但如果确认得太晚印好的海报就全部作废",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_freshman_notice_deliverable",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "明日向全班发出现场可用的通知",
+      "content": "明天向全班发一份到现场真能用的通知，公开报名表不收集同学身体情况；需在完成现场核验后发出。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确明天要发可用通知",
+      "evidence": "明天我只想向全班发一份到了现场真能用的通知，不想在公开报名表里让同学写自己的身体情况",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "UPDATE_SHARED",
+    "single_updates": {
+      "current_active_domain": "work"
+    },
+    "multi_add": [
+      {
+        "slot": "occupied_blocks",
+        "id": "occ_freshman_room_visit",
+        "description": "工作占用：今日需现场核验教学楼二层无障碍教室的电梯刷卡权限、后门坡道门禁、活动桌可挪动性与入口到座位路线，并据此尽早确认场地以免海报作废。",
+        "source_domain": "work",
+        "source_item_id": "work_accessible_route_check",
+        "status": "ACTIVE"
+      }
+    ]
+  }
+]

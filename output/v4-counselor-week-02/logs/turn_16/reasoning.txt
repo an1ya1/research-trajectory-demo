@@ -1,0 +1,1 @@
+本轮为工作域学风调研焦点小组筹备，新增邀请说明、编码、汇报样本覆盖说明、报名渠道扩展四项工作条目；无明确执行时段或截止时间，不新增 occupied_blocks，不触发科研 schedule_commitment 冲突，schedule_review 为空。

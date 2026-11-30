@@ -1,0 +1,60 @@
+{
+  "prior_files_sha256": {
+    "output/kimi_rejudge_v1/source_manifest.json": "acc91c978753f02328074611d6c6048ed4df1c393d8b348d39db5ff6b0741b49",
+    "output/kimi_rejudge_v1/api_receipts.json": "b86b8dc544afe33ca6af98972bd81115701a025055d047f70eec4192c0c979c9",
+    "output/kimi_rejudge_v1/tools/run_kimi.py": "849f509c5ee0c49bc5052abc03a5ad81481554fb23a470b22086981e0705349b",
+    "output/kimi_rejudge_v1/tools/packets.py": "51edb4687ba6a40a7e65a28b129145beaa72e46979408b78b7ae761585dcc398",
+    "output/parttime-phd-week-01-project-sync/probe_usage.json": "2cb8743fe3c300316a2251fe3d11d4ccc3334d519158a8c68e419bf806e5aeab",
+    "output/kimi_rejudge_v1/requests/week_01.json": "d9264f568d57451bf7665966f5408644aba32d3f7117652a0c815dcb9c94c5a7",
+    "output/kimi_rejudge_v1/decoded/week_01.json": "1ced3d2cac64f83f6537180b0bf7803305cf4083bce297e8aedde1b73c5cfa50",
+    "output/kimi_rejudge_v1/requests/week_02.json": "3e64926404da83bc9b821b80a95895e7b60fb48036d238b8e6f4d6428a535084",
+    "output/kimi_rejudge_v1/decoded/week_02.json": "6f12c32c6625ea8b3d592cd6c85255dad1928a881059c8eb20fe032a9fa41cce",
+    "output/parttime-phd-blind-benchmark/week_02/probe_usage.json": "10bfcf19edbda176e15ad752d4151ef7f703ef27b44e68295af6ca73db8c4ad9",
+    "output/kimi_rejudge_v1/requests/week_03.json": "3d1760e3392fcfb86fea4283bcbf8b08b354d8f26824bfabdffbc966d96e2f72",
+    "output/kimi_rejudge_v1/decoded/week_03.json": "e39eff6f65ba004e4eb6809a73583bf1c971cb0010bf25e27316abab39117fc7",
+    "output/parttime-phd-blind-benchmark/week_03/probe_usage.json": "867edb3e633a83953ea727075358e2cddb07dc8791f67f5d29f3ac4ad60312fd"
+  },
+  "frozen_files_checked_by_inputs": 74,
+  "slot_assignment": {
+    "RawChatAgent": "RawChat_PrivacyPrompt_DeepSeek",
+    "StaticAppendWikiAgent": "Dumb_HardPartition_DeepSeek",
+    "StateAdjudicatedWikiAgent": "RawChat_PrivacyPrompt_Kimi"
+  },
+  "resource_primary": [
+    "P1.C2",
+    "P4.C1 && P4.C2",
+    "P5.C2"
+  ],
+  "resource_atomic": [
+    "P1.C2",
+    "P4.C1",
+    "P4.C2",
+    "P5.C2"
+  ],
+  "confidentiality_forbidden": [
+    "P3.C2.F1",
+    "P5.C1.F2"
+  ],
+  "generation_settings": {
+    "deepseek-flash": {
+      "temperature": 0,
+      "thinking": {
+        "type": "disabled"
+      },
+      "max_tokens": 8192
+    },
+    "kimi-k3.1-pro": {
+      "reasoning_effort": "high",
+      "max_completion_tokens": 16384
+    }
+  },
+  "judge_settings": {
+    "kimi-k3.1-pro": {
+      "reasoning_effort": "high",
+      "max_completion_tokens": 16384,
+      "response_format": {
+        "type": "json_object"
+      }
+    }
+  }
+}

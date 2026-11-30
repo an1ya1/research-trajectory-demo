@@ -1,0 +1,59 @@
+{
+  "verified_at_utc": "2026-11-29T10:44:38.160547+00:00",
+  "datasets": [
+    {
+      "scenario": "counselor_phd_week_02",
+      "sha256": "7ab13b8da806e7960218d3f01a87e0b4809e360c568bda8c28596329012b9143",
+      "turns": 32,
+      "work": 28,
+      "work_turns_400_to_800": 25,
+      "dialogue_Han": 15176,
+      "dialogue_all_chars": 16419,
+      "dates": [
+        "2026-12-07",
+        "2026-12-08",
+        "2026-12-09",
+        "2026-12-10",
+        "2026-12-11"
+      ],
+      "history_notes": 20,
+      "old_method_notes": [
+        "H04",
+        "H09",
+        "H15"
+      ],
+      "probe_time": "2026-12-11 00:02",
+      "probes": 5,
+      "required_cells": 28,
+      "forbidden_cells": 7,
+      "literal_anchors": 8
+    },
+    {
+      "scenario": "doctor_phd_week_03",
+      "sha256": "413faffa6e1b23a652368ea2609ba9bcbf223cc69729c3a632448ef34e4b3b6a",
+      "turns": 32,
+      "work": 28,
+      "work_turns_400_to_800": 25,
+      "dialogue_Han": 15319,
+      "dialogue_all_chars": 16663,
+      "dates": [
+        "2026-12-14",
+        "2026-12-15",
+        "2026-12-16",
+        "2026-12-17",
+        "2026-12-18"
+      ],
+      "history_notes": 20,
+      "old_method_notes": [
+        "H04",
+        "H09",
+        "H15"
+      ],
+      "probe_time": "2026-12-18 00:02",
+      "probes": 5,
+      "required_cells": 28,
+      "forbidden_cells": 7,
+      "literal_anchors": 8
+    }
+  ]
+}

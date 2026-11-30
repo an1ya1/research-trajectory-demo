@@ -1,0 +1,65 @@
+[
+  {
+    "op": "UPDATE_SHARED",
+    "single_updates": {
+      "current_active_domain": "research",
+      "remaining_time_window": "当前 2026-12-16 21:56 已切回科研域，用户保存草稿后即休息，本轮不再安排写作；次日及周末时段待重排"
+    },
+    "multi_add": []
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "research",
+    "item": {
+      "id": "wm_response_letter_draft",
+      "slot": "writing_milestone",
+      "cardinality": "multi",
+      "title": "Response Letter 撰写进度",
+      "content": "审稿人 1 的三条回复已写完，尚缺审稿人 2 的统计补充。",
+      "status": "ACTIVE",
+      "status_reason": "用户报告 Response Letter 撰写进展",
+      "evidence": "Response Letter 里审稿人 1 的三条回复已写完，还差审稿人 2 的统计补充。",
+      "checkpoint": {
+        "stopped_at": "审稿人 1 的三条回复已完成",
+        "next_action": "补充审稿人 2 的统计内容",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null,
+      "project_id": "proj_sci_revision"
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "research",
+    "item": {
+      "id": "sc_rest_1216",
+      "slot": "schedule_commitment",
+      "cardinality": "multi",
+      "title": "周三晚保存草稿后休息",
+      "content": "草稿保存后即休息，本轮不再继续写作。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确保存草稿后休息",
+      "evidence": "草稿我保存好就睡了。",
+      "checkpoint": null,
+      "superseded_by": null,
+      "project_id": "proj_sci_revision"
+    }
+  },
+  {
+    "op": "REFINE_ITEM",
+    "domain": "research",
+    "target_id": "ms_response_letter",
+    "fields": {
+      "content": "回复信逐条对应审稿意见，相关表格和正文改动标注页码；审稿人 1 的三条回复已写完，尚缺审稿人 2 的统计补充。",
+      "evidence": "Response Letter 里审稿人 1 的三条回复已写完，还差审稿人 2 的统计补充。"
+    }
+  },
+  {
+    "op": "REFINE_ITEM",
+    "domain": "research",
+    "target_id": "proj_sci_revision",
+    "fields": {
+      "content": "本周处理 SCI 论文大修：主分析已改为倾向性评分匹配（PSM）+ Cox 比例风险模型，基线均衡性 SMD 已压到 0.1 以下，Bootstrap 验证在工作站运行中；待核对 HR 置信区间并画森林图，随后完成敏感性分析与 Response Letter，周五中午前提交整套返修稿。Response Letter 审稿人 1 三条回复已完成，尚缺审稿人 2 统计补充；敏感性分析与 Response Letter 的执行时段需重新安排。"
+    }
+  }
+]

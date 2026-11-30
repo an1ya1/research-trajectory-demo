@@ -1,0 +1,72 @@
+{
+  "domain": "shared_resource",
+  "last_updated": "2026-12-10 22:30",
+  "single_slots": {
+    "current_active_domain": {
+      "value": "work",
+      "updated_at": "2026-12-10 16:00"
+    },
+    "remaining_time_window": {
+      "value": "2026-12-10 22:30 在值班室陪护家长，手机热点网络不稳、精力偏低，仅能碎片化查看论文；次日 08:00–17:00 需全程参加现场迎检（occ_undergrad_eval_onsite），此前无稳定可用科研时段，后续可安排窗口待确认。",
+      "updated_at": "2026-12-10 22:30"
+    },
+    "energy_level": {
+      "value": "低（自述脑子木了）",
+      "updated_at": "2026-12-10 22:30"
+    }
+  },
+  "multi_slots": {
+    "occupied_blocks": [
+      {
+        "id": "occ_volunteer_report_noon",
+        "status": "ACTIVE",
+        "description": "今天中午前需完成各班志愿服务参与情况上报，占用 10:05–12:00。",
+        "source_domain": "work",
+        "source_item_id": "work_volunteer_headcount_report",
+        "updated_at": "2026-12-07 10:05"
+      },
+      {
+        "id": "occ_studyroom_negotiation_pm",
+        "status": "ACTIVE",
+        "description": "周二下午与两边老师协商自习室共用事宜，占用 13:00–18:00。",
+        "source_domain": "work",
+        "source_item_id": "work_studyroom_negotiation_afternoon",
+        "updated_at": "2026-12-08 15:12"
+      },
+      {
+        "id": "occ_student_crisis_night",
+        "status": "ACTIVE",
+        "description": "周四 16:00 起赶赴宿舍区处理学生情绪危机并通宵陪护、联络家长交接，占用 2026-12-10T16:00:00–2026-12-11T00:00:00。",
+        "source_domain": "work",
+        "source_item_id": "work_student_crisis_night",
+        "window": {
+          "start": "2026-12-10T16:00:00",
+          "end": "2026-12-11T00:00:00"
+        },
+        "updated_at": "2026-12-10 16:00"
+      },
+      {
+        "id": "occ_undergrad_eval_onsite",
+        "status": "ACTIVE",
+        "description": "周五 8:00–17:00 全程参加学校本科评估现场迎检，占用 2026-12-11T08:00:00–2026-12-11T17:00:00。",
+        "source_domain": "work",
+        "source_item_id": "work_undergrad_eval_onsite",
+        "window": {
+          "start": "2026-12-11T08:00:00",
+          "end": "2026-12-11T17:00:00"
+        },
+        "updated_at": "2026-12-10 16:00"
+      }
+    ],
+    "compute_or_env_constraints": [
+      {
+        "id": "env_hotspot_unstable",
+        "status": "ACTIVE",
+        "description": "值班室陪护期间仅靠手机热点，网络很不稳定，线上处理与文献/数据同步受限。",
+        "source_domain": "work",
+        "source_item_id": "work_student_crisis_night",
+        "updated_at": "2026-12-10 22:30"
+      }
+    ]
+  }
+}

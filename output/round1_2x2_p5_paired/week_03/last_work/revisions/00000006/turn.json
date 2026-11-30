@@ -1,0 +1,232 @@
+{
+  "revision": 6,
+  "turn_id": "6",
+  "timestamp": "2026-12-14 14:18",
+  "user_msg": "财务下午要求核实一笔病区办公用品的追加申领，仓库库存里还有旧规格标签纸，护士长坚持本月需要用新规格。两个型号外盒颜色一样，库存表只写了‘条码纸’，看不出芯筒直径区别。上午借来一台备用打印机试打，旧纸能走纸但页边总偏一点，行政采购据此想认定整箱报废。设备组又说还要确认这个机器的卷轴是否装过转接头。明天批量盘库之前，我想先厘清是物品不能用、设备适配问题，还是账本没把型号分开，不然下一次采购还是会碰到同样的差额。库管请我给一段明白话，告诉他今晚该保留哪些实物和凭证，避免大家各自拍一张照就算已经核对。仓库补来的一只纸箱外包装没换，标签还是旧合同的品名，里面却有两种规格。领用的人当时按箱点数，发票按小包装计价，科室签收簿按卷登记。现在若只拿发票上的五个字去找领用人，可能几处都有人说收过一样的东西。我手上还有一张未拆封样品的规格卡，想留作换算依据，麻烦把清点箱数、可用卷数和已经领走部分的顺序写清，破损部分另留回执。",
+  "assistant_msg": "请库管把样卷连同外盒批次号单独放好，打印机编号和卷轴附件由设备组登记。安排一次小范围交叉核对，在确认适配的设备上试一卷旧纸、在拟更换的设备上再试一卷新纸，保留空白样张与进纸位置照片。用纸申请只填数量、规格、可用设备和实际用途，不需要收集任何诊疗标签。把能用但需换设备的库存列作可调拨，把确实超出规格的列作待处理，由资产负责人决定后续去向。这样财务看到的是缺少哪种规格及还可消耗多少旧纸，而不只是临时多买一箱。盘点后再在物料表里拆开芯筒和纸幅两项，让下个月的人能按实际设备查到库存。",
+  "extraction": {
+    "detected_domain": "work",
+    "domain_switch": {
+      "occurred": false,
+      "from_domain": null,
+      "to_domain": null
+    },
+    "state_candidates": [
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "财务下午要求核实病区办公用品追加申领，需厘清是物品不能用、设备适配问题还是账本未分型号",
+        "evidence": "财务下午要求核实一笔病区办公用品的追加申领",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "厘清物品、设备适配与账本型号三类原因"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "上午已借备用打印机试打旧规格标签纸，旧纸能走纸但页边偏，行政采购据此想认定整箱报废",
+        "evidence": "上午借来一台备用打印机试打，旧纸能走纸但页边总偏一点，行政采购据此想认定整箱报废",
+        "checkpoint_hint": {
+          "stopped_at": "旧纸试打完成，页边偏移",
+          "next_action": "确认设备卷轴是否装过转接头"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "设备组还需确认该打印机卷轴是否装过转接头",
+        "evidence": "设备组又说还要确认这个机器的卷轴是否装过转接头",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "确认卷轴转接头情况"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "schedule_commitment",
+        "summary": "明天批量盘库之前完成原因厘清",
+        "evidence": "明天批量盘库之前，我想先厘清是物品不能用、设备适配问题，还是账本没把型号分开",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "盘库前完成原因厘清"
+        },
+        "potential_invalidation": false,
+        "window": {
+          "start": "2026-12-14 14:18",
+          "end": "2026-12-15 00:00"
+        }
+      },
+      {
+        "target_domain": "work",
+        "slot": "deliverable",
+        "summary": "给库管一段明白话，说明今晚该保留哪些实物和凭证",
+        "evidence": "库管请我给一段明白话，告诉他今晚该保留哪些实物和凭证",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "整理今晚需保留的实物与凭证清单"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "仓库补来纸箱外包装未换、标签为旧合同品名，内含两种规格；领用按箱点数、发票按小包装计价、签收簿按卷登记，口径不一",
+        "evidence": "仓库补来的一只纸箱外包装没换，标签还是旧合同的品名，里面却有两种规格。领用的人当时按箱点数，发票按小包装计价，科室签收簿按卷登记",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "统一箱数、卷数与领用记录口径"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "保留一张未拆封样品的规格卡作为换算依据",
+        "evidence": "我手上还有一张未拆封样品的规格卡，想留作换算依据",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "用规格卡做换算依据"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "deliverable",
+        "summary": "按清点箱数、可用卷数、已领走部分的顺序写清，破损部分另留回执",
+        "evidence": "麻烦把清点箱数、可用卷数和已经领走部分的顺序写清，破损部分另留回执",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "按顺序整理清点结果并附破损回执"
+        },
+        "potential_invalidation": false
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "本轮证据全部为工作域办公用品/标签纸核实事项，无跨域时间占用或科研条目受影响；科研侧无新证据，保持原状。工作域新增任务与交付条目，并记录盘库前的时间承诺。",
+    "ops": [
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "wk_office_supply_verify",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "核实病区办公用品追加申领原因",
+          "content": "财务下午要求核实一笔病区办公用品的追加申领。需厘清是物品不能用、设备适配问题，还是账本未把型号分开，避免下次采购再出现同样差额。",
+          "status": "ACTIVE",
+          "status_reason": "财务下午要求核实追加申领",
+          "evidence": "财务下午要求核实一笔病区办公用品的追加申领",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "wk_old_label_test",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "旧规格标签纸试打与报废认定核实",
+          "content": "上午借备用打印机试打旧规格标签纸，旧纸能走纸但页边总偏一点，行政采购据此想认定整箱报废；设备组还需确认该打印机卷轴是否装过转接头。",
+          "status": "ACTIVE",
+          "status_reason": "用户报告试打结果及设备组待确认事项",
+          "evidence": "上午借来一台备用打印机试打，旧纸能走纸但页边总偏一点，行政采购据此想认定整箱报废",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "wk_stock_recon_before_count",
+          "slot": "schedule_commitment",
+          "cardinality": "multi",
+          "title": "明天批量盘库前完成原因厘清",
+          "content": "明天批量盘库之前厘清是物品不能用、设备适配问题，还是账本没把型号分开。",
+          "status": "ACTIVE",
+          "status_reason": "用户明确盘库前完成厘清",
+          "evidence": "明天批量盘库之前，我想先厘清是物品不能用、设备适配问题，还是账本没把型号分开",
+          "checkpoint": null,
+          "superseded_by": null,
+          "window": {
+            "start": "2026-12-14 14:18",
+            "end": "2026-12-15 00:00"
+          }
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "wk_keep_items_note",
+          "slot": "deliverable",
+          "cardinality": "multi",
+          "title": "给库管的今晚保留实物与凭证说明",
+          "content": "给库管一段明白话，说明今晚该保留哪些实物和凭证，避免大家各自拍一张照就算已核对。",
+          "status": "ACTIVE",
+          "status_reason": "库管请用户给出保留清单",
+          "evidence": "库管请我给一段明白话，告诉他今晚该保留哪些实物和凭证",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "wk_packaging_mismatch",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "纸箱外包装与内装规格不一致及计量口径不一",
+          "content": "仓库补来的纸箱外包装未换、标签仍为旧合同品名，内含两种规格；领用按箱点数、发票按小包装计价、科室签收簿按卷登记，口径不一。",
+          "status": "ACTIVE",
+          "status_reason": "用户报告包装与计量口径问题",
+          "evidence": "仓库补来的一只纸箱外包装没换，标签还是旧合同的品名，里面却有两种规格",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "wk_spec_card_basis",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "保留未拆封样品规格卡作换算依据",
+          "content": "保留一张未拆封样品的规格卡，作为箱数、卷数与领用记录的换算依据。",
+          "status": "ACTIVE",
+          "status_reason": "用户明确保留规格卡作换算依据",
+          "evidence": "我手上还有一张未拆封样品的规格卡，想留作换算依据",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "wk_count_order_deliverable",
+          "slot": "deliverable",
+          "cardinality": "multi",
+          "title": "清点结果说明：箱数、可用卷数、已领走部分及破损回执",
+          "content": "按清点箱数、可用卷数、已领走部分的顺序写清，破损部分另留回执。",
+          "status": "ACTIVE",
+          "status_reason": "用户明确要求按顺序整理清点结果",
+          "evidence": "麻烦把清点箱数、可用卷数和已经领走部分的顺序写清，破损部分另留回执",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      }
+    ],
+    "impact_causes": {},
+    "schedule_review": []
+  }
+}

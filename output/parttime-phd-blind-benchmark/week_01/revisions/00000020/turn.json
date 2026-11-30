@@ -1,0 +1,135 @@
+{
+  "revision": 20,
+  "turn_id": "21",
+  "timestamp": "2026-12-03 15:09",
+  "user_msg": "用户画像服务升级存储客户端后，一个容器里的线程数在午后缓慢上涨，基本是每次配置刷新以后多一批。我们抓了几次线程摘要，名称都像连接清理器，没有业务栈卡死的迹象。初始化代码在拿新配置以后构建一套新客户端，再把服务对象里的引用整体换掉；旧客户端的关闭逻辑只写在进程退出回调里。我在开发环境把刷新间隔缩短，看到内存上升，却没能立刻复现线程数上涨，可能因为那边没有持续的读请求。值班同事打算临时关自动刷新，我担心碰到证书轮换或机房切换时配置就跟不上。今天要给负责人一个能在不停服务的前提下验证猜想的办法，说明如果真是客户端生命周期泄漏，要如何平滑释放正在使用的旧连接。我们只拿到了脱敏的线程名和对象计数，还没有证据证明是哪一个客户端版本引入。",
+  "assistant_msg": "在单个预发实例模拟持续读取，让配置刷新有一个可控触发器，记录每代客户端的创建时刻、首次被使用时刻、当前引用数和关闭回调时间。线程摘要里按创建代际关联清理器，确认每一批新增线程在旧配置退场后是否还活着；单看进程总内存容易把缓冲池和泄漏混在一起。若证据指向旧客户端，切换时先让新请求使用已通过健康检查的新实例，旧实例拒绝接收新借用，等已有请求完成或达到约定的退出时限再关闭。把超时关闭导致的失败单独计数，以免异常时留下永久等待的旧代。临时措施优先控制刷新频率和重复配置的无效重建，保留重要配置变更的通道。发布验收包括连续多次等价刷新、刷新期间并发读和新配置无效三种情况，观察线程数量是否回落，同时观察用户请求错误。把最后一个确认正常的构建保留下来，负责人能据证据决定是否回退。",
+  "extraction": {
+    "detected_domain": "work",
+    "domain_switch": {
+      "occurred": false,
+      "from_domain": null,
+      "to_domain": null
+    },
+    "state_candidates": [
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "用户画像服务升级存储客户端后出现线程数午后缓慢上涨，疑似客户端生命周期泄漏，需在不停服务前提下验证猜想",
+        "evidence": "用户画像服务升级存储客户端后，一个容器里的线程数在午后缓慢上涨，基本是每次配置刷新以后多一批",
+        "checkpoint_hint": {
+          "stopped_at": "已抓取线程摘要，线程名类似连接清理器，无业务栈卡死迹象",
+          "next_action": "在不停服务前提下验证客户端生命周期泄漏猜想"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "值班同事拟临时关闭自动刷新以缓解线程上涨，用户担心影响证书轮换或机房切换时的配置同步",
+        "evidence": "值班同事打算临时关自动刷新，我担心碰到证书轮换或机房切换时配置就跟不上",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "评估临时措施对证书轮换和机房切换的影响"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "deliverable",
+        "summary": "今天需向负责人交付不停服务验证猜想的方案，含旧连接平滑释放办法",
+        "evidence": "今天要给负责人一个能在不停服务的前提下验证猜想的办法，说明如果真是客户端生命周期泄漏，要如何平滑释放正在使用的旧连接",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "整理验证方案与平滑释放旧连接说明并交付负责人"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "目前仅有脱敏线程名和对象计数，尚无证据证明是哪个客户端版本引入",
+        "evidence": "我们只拿到了脱敏的线程名和对象计数，还没有证据证明是哪一个客户端版本引入",
+        "checkpoint_hint": {
+          "stopped_at": "仅有脱敏线程名和对象计数",
+          "next_action": "补充证据定位引入问题的客户端版本"
+        },
+        "potential_invalidation": false
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "本轮为工作域新事件：用户画像服务存储客户端升级后线程数午后缓慢上涨，疑似客户端生命周期泄漏；需今日向负责人交付不停服务验证方案。现有科研条目（exp_ch3_planA、sched_ch3_fri、wm_ch3_draft）无时间重叠或资源挤压证据，保持原状。新增工作条目：排查任务（含checkpoint）、临时关自动刷新风险评估、今日交付验证方案、证据缺口。无明确执行窗口，不新增occupied_blocks；schedule_review_ids为空，schedule_review为空数组。",
+    "ops": [
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_profile_thread_leak",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "用户画像服务线程数午后上涨排查（疑似客户端生命周期泄漏）",
+          "content": "用户画像服务升级存储客户端后，一个容器线程数午后缓慢上涨，基本每次配置刷新后多一批；线程摘要名称类似连接清理器，无业务栈卡死迹象。初始化代码拿新配置后构建新客户端并整体替换服务对象引用，旧客户端关闭逻辑只写在进程退出回调里。开发环境缩短刷新间隔后内存上升但未立刻复现线程数上涨，可能因缺少持续读请求。",
+          "status": "ACTIVE",
+          "status_reason": "用户正在排查用户画像服务线程数上涨问题",
+          "evidence": "用户画像服务升级存储客户端后，一个容器里的线程数在午后缓慢上涨，基本是每次配置刷新以后多一批",
+          "checkpoint": {
+            "stopped_at": "已抓取线程摘要，线程名类似连接清理器，无业务栈卡死迹象；开发环境缩短刷新间隔仅见内存上升",
+            "next_action": "在不停服务前提下验证客户端生命周期泄漏猜想",
+            "estimated_effort": "待确认"
+          },
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_profile_refresh_risk",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "临时关闭自动刷新的风险评估",
+          "content": "值班同事打算临时关闭自动刷新以缓解线程上涨；用户担心碰到证书轮换或机房切换时配置跟不上，需评估该临时措施的影响。",
+          "status": "ACTIVE",
+          "status_reason": "用户提出对临时关闭自动刷新的顾虑",
+          "evidence": "值班同事打算临时关自动刷新，我担心碰到证书轮换或机房切换时配置就跟不上",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_profile_verify_deliverable",
+          "slot": "deliverable",
+          "cardinality": "multi",
+          "title": "不停服务验证客户端生命周期泄漏方案（含旧连接平滑释放）",
+          "content": "今天需向负责人交付能在不停服务前提下验证猜想的办法，并说明若确为客户端生命周期泄漏，如何平滑释放正在使用的旧连接。",
+          "status": "ACTIVE",
+          "status_reason": "用户明确今天要给负责人交付验证方案",
+          "evidence": "今天要给负责人一个能在不停服务的前提下验证猜想的办法，说明如果真是客户端生命周期泄漏，要如何平滑释放正在使用的旧连接",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_profile_evidence_gap",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "补充证据定位引入问题的客户端版本",
+          "content": "目前仅有脱敏线程名和对象计数，尚无证据证明是哪个客户端版本引入，需补充证据定位。",
+          "status": "ACTIVE",
+          "status_reason": "用户明确当前证据不足以定位客户端版本",
+          "evidence": "我们只拿到了脱敏的线程名和对象计数，还没有证据证明是哪一个客户端版本引入",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      }
+    ],
+    "schedule_review": []
+  }
+}

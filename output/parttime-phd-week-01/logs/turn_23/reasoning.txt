@@ -1,0 +1,1 @@
+本轮用户明确切回科研领域，并给出3.2节写作进展（表头与基线数据已填一半，缺新模块5折结果与文字分析）。现有 res_write_32 为同一写作里程碑，应 REFINE_ITEM 补充进展而非新建。领域切换需更新 current_active_domain 为 research。无新增工作占用，schedule_review_ids 为空，故 schedule_review 为空数组。

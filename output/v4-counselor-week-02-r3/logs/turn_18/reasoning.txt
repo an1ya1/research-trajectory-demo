@@ -1,0 +1,1 @@
+本轮为工作域新增：周五前交一页汇报材料（deliverable+schedule_commitment，截止2026-12-11）、按喜欢/不喜欢两栏编码整理焦点小组访谈记录（task）。无领域切换，无科研时间承诺受影响，schedule_review_ids 为空。

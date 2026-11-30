@@ -1,0 +1,1 @@
+本轮用户从工作域切回科研域，讨论推荐召回方案B的缓存分区问题。既有 experiment_plan 方案B（GatedResidualAdapter 融合模块）与当前缓存分区问题属于不同实验，但同槽位 single 只允许一条 ACTIVE，需将旧方案B标为 STALE 并新增缓存分区验证方案。新增写作里程碑和今日执行承诺。共享资源记录回源校验的QPS/延迟约束和测试数据保密约束。领域切换至research。

@@ -1,0 +1,93 @@
+[
+  {
+    "op": "UPDATE_STATUS",
+    "domain": "research",
+    "target_id": "res_exp_plan_b",
+    "fields": {
+      "status": "STALE",
+      "status_reason": "用户本轮将实验焦点切换为方案B预取缓存分区正确性验证，原融合模块5折交叉验证方案被替代",
+      "checkpoint": null,
+      "superseded_by": "res_exp_cache_partition"
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "research",
+    "item": {
+      "id": "res_exp_cache_partition",
+      "slot": "experiment_plan",
+      "cardinality": "single",
+      "title": "方案B预取缓存分区正确性验证（影子流量）",
+      "content": "推荐召回方案B预取缓存出现异常：热租户请求快，长尾商户首屏结果有时只剩十几条。回放确认候选生成服务按商户分配词典版本，但缓存键只含内容类别和地区，缺少词典版本号；同地区两商户交错刷缓存时命中率上升但去重后有效候选减少。需设计影子流量观测方案证明缓存分区正确性：配对测试商户交错预热读取、单商户对照、线上少量首访和长尾请求送影子校验、回源校验设并发上限与熔断。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确该缓存异常并需设计影子流量验证方案",
+      "evidence": "推荐召回方案 B 的预取缓存出现一个挺怪的现象，热租户的请求看起来很快，长尾商户的首屏结果却有时候只剩十几条。",
+      "checkpoint": {
+        "stopped_at": "已定位缓存键缺少词典版本号导致同地区商户交错刷缓存时有效候选减少",
+        "next_action": "设计影子流量选样方案并验证缓存分区正确性",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "research",
+    "item": {
+      "id": "res_write_cache_partition_proof",
+      "slot": "writing_milestone",
+      "cardinality": "multi",
+      "title": "确定缓存分区正确性证明方案",
+      "content": "今天要确定如何证明缓存分区是否正确，同时避免让人误以为命中率高就能推全量。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确今天要定该证明方案",
+      "evidence": "我今天要定的是如何证明缓存的分区是否正确，同时别让所有人误以为命中率高就能推全量。",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "research",
+    "item": {
+      "id": "res_sched_cache_proof_1202",
+      "slot": "schedule_commitment",
+      "cardinality": "multi",
+      "title": "今日完成缓存分区正确性证明方案",
+      "content": "2026-12-02 当天完成缓存分区正确性证明方案的确定。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确今天要定该证明方案",
+      "evidence": "我今天要定的是如何证明缓存的分区是否正确",
+      "checkpoint": null,
+      "superseded_by": null,
+      "window": {
+        "start": "2026-12-02 10:38",
+        "end": "2026-12-02 23:59"
+      }
+    }
+  },
+  {
+    "op": "UPDATE_SHARED",
+    "single_updates": {
+      "current_active_domain": "research"
+    },
+    "multi_add": [
+      {
+        "slot": "compute_or_env_constraints",
+        "id": "res_shadow_qps_latency",
+        "description": "回源校验需设并发上限和熔断开关，避免线上QPS翻倍影响正在对比的P99延迟；达到上限记录跳过",
+        "source_domain": "research",
+        "source_item_id": "res_exp_cache_partition",
+        "status": "ACTIVE"
+      },
+      {
+        "slot": "compute_or_env_constraints",
+        "id": "res_test_merchant_data_confidential",
+        "description": "测试商户数据为主动提供样本，候选内容不得贴到公共频道，仅保留可重复比较的摘要和数量",
+        "source_domain": "research",
+        "source_item_id": "res_exp_cache_partition",
+        "status": "ACTIVE"
+      }
+    ]
+  }
+]

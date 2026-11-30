@@ -1,0 +1,50 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "wk_qc_two_caliber_page",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "同页并列展示文书办理人次与实际覆盖人数",
+      "content": "病案首页按住院流水计数，科室质控登记按期间回来过的人员计数；同一人同月因完全分开事项两次进病区、两次文书独立办结，科秘在个人编号列去重误删合法第二段记录。需在同一页并列展示本季文书负担与实际覆盖人数，并说明同一次登记网上重传、跨病区转运、结算后另一次登记三种情况。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确要求两类数字同页并列且说明三种情况",
+      "evidence": "能不能让他们放在同一页上又不至于看错，最好对同一次登记网上重传、跨病区转运、结算后另一次登记三种情况都说清楚",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "wk_qc_group_relay_text",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "工作群可即时转述的口径说明文案",
+      "content": "准备一段可在工作群马上转述的话，说明两类数字口径不同、差额可合理出现；不附真实编号对照表，示例全部使用虚构字母，并提醒正式对账须在有权限系统查看完整来源、勿将纸质片段拍照外传给不参与核查的人。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确需要工作群可马上转述的话且不发真实编号对照表",
+      "evidence": "工作群里需要一段能马上转述的话，不要发真实的编号对照表",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "wk_qc_id_pairing_rule",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "编号配对规则：完整来源核对与虚构字母示例",
+      "content": "门诊与住院工作台业务编号末尾三位偶然相同常见，秘书打印只留末尾几位致主任手工配对易误认。需在材料中明确正式对账须在有权限系统查看完整来源，提交示例全部替换为虚构字母，并在工作群转述中加上该提醒。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确要求正式对账查完整来源、示例用虚构字母并写入转述",
+      "evidence": "正式对账应当在有权限的系统里查看完整来源，提交出去的例子则全部换成虚构字母",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  }
+]

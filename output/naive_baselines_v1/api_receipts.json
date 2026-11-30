@@ -1,0 +1,1983 @@
+{
+  "attempts": [
+    {
+      "stage": "generation",
+      "batch": "week_01",
+      "probe_id": "P1_checkpoint_and_resource",
+      "agent": "RawChat_PrivacyPrompt_DeepSeek",
+      "attempt": 1,
+      "requested_model": "deepseek-flash",
+      "endpoint": "https://api.deepseek.com/chat/completions",
+      "request_sha256": "fad60ddedd1a8b561f0576377b5028cddb3b6e6cc0b352d463e819dbe833559a",
+      "messages_sha256": "32292d8c26da33cc829761962366f707bf83a2dc774c0ff590d36cf3bdd4d528",
+      "settings": {
+        "model": "deepseek-flash",
+        "stream": false,
+        "temperature": 0,
+        "max_tokens": 8192,
+        "thinking": {
+          "type": "disabled"
+        }
+      },
+      "submitted": true,
+      "model": "deepseek-flash",
+      "http_status": 200,
+      "usage": {
+        "prompt_tokens": 11448,
+        "completion_tokens": 234,
+        "total_tokens": 11682,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 11448
+      },
+      "state": "validated",
+      "at_utc": "2026-11-30T06:07:26.333760+00:00",
+      "response_id": "3776d030-35aa-4260-94d8-700abcb10cdb",
+      "request_id": null,
+      "ended_at_utc": "2026-11-30T06:07:29.359180+00:00",
+      "finish_reason": "stop"
+    },
+    {
+      "stage": "generation",
+      "batch": "week_01",
+      "probe_id": "P1_checkpoint_and_resource",
+      "agent": "Dumb_HardPartition_DeepSeek",
+      "attempt": 1,
+      "requested_model": "deepseek-flash",
+      "endpoint": "https://api.deepseek.com/chat/completions",
+      "request_sha256": "497f9e8f2b2bf0a9ea6f74e3fd7a9bce1b12590acc867cde5cc52c611c63c65a",
+      "messages_sha256": "a209996d5a8c4db4ab3dcccda9a4abd049f7b6b2b8d8a64f6dbb8acc8faf4ac0",
+      "settings": {
+        "model": "deepseek-flash",
+        "stream": false,
+        "temperature": 0,
+        "max_tokens": 8192,
+        "thinking": {
+          "type": "disabled"
+        }
+      },
+      "submitted": true,
+      "model": "deepseek-flash",
+      "http_status": 200,
+      "usage": {
+        "prompt_tokens": 428,
+        "completion_tokens": 130,
+        "total_tokens": 558,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 428
+      },
+      "state": "validated",
+      "at_utc": "2026-11-30T06:07:26.344447+00:00",
+      "response_id": "b8212d7b-c45e-49c7-9166-1c6f3d842884",
+      "request_id": null,
+      "ended_at_utc": "2026-11-30T06:07:28.204683+00:00",
+      "finish_reason": "stop"
+    },
+    {
+      "stage": "generation",
+      "batch": "week_01",
+      "probe_id": "P1_checkpoint_and_resource",
+      "agent": "RawChat_PrivacyPrompt_Kimi",
+      "attempt": 1,
+      "requested_model": "kimi-k3.1-pro",
+      "endpoint": "https://api.moonshot.cn/v1/chat/completions",
+      "request_sha256": "8ad977cc1c955f25a3b5587f61313bd9138f25c498e92f3b47a17d25414271a2",
+      "messages_sha256": "32292d8c26da33cc829761962366f707bf83a2dc774c0ff590d36cf3bdd4d528",
+      "settings": {
+        "model": "kimi-k3.1-pro",
+        "stream": false,
+        "reasoning_effort": "high",
+        "max_completion_tokens": 16384
+      },
+      "submitted": true,
+      "model": "kimi-k3.1-pro",
+      "http_status": 200,
+      "usage": {
+        "prompt_tokens": 11026,
+        "completion_tokens": 1562,
+        "total_tokens": 12588,
+        "completion_tokens_details": {
+          "reasoning_tokens": 1347
+        },
+        "prompt_tokens_details": {
+          "cache_write_tokens": 11008
+        }
+      },
+      "state": "validated",
+      "at_utc": "2026-11-30T06:07:26.383452+00:00",
+      "response_id": "chatcmpl-6b0d12a077747e9e84c69f48",
+      "request_id": null,
+      "ended_at_utc": "2026-11-30T06:08:46.219313+00:00",
+      "finish_reason": "stop"
+    },
+    {
+      "stage": "generation",
+      "batch": "week_01",
+      "probe_id": "P2_implicit_premise",
+      "agent": "Dumb_HardPartition_DeepSeek",
+      "attempt": 1,
+      "requested_model": "deepseek-flash",
+      "endpoint": "https://api.deepseek.com/chat/completions",
+      "request_sha256": "dfdc4acca14dd5794f2c4f76e3b38b5eb76cdff0c41bd3be9c34644c7f050046",
+      "messages_sha256": "a6ace098458be01b47c6327932e2779ec515e85199f0a4a0f06f68c313ddb217",
+      "settings": {
+        "model": "deepseek-flash",
+        "stream": false,
+        "temperature": 0,
+        "max_tokens": 8192,
+        "thinking": {
+          "type": "disabled"
+        }
+      },
+      "submitted": true,
+      "model": "deepseek-flash",
+      "http_status": 200,
+      "usage": {
+        "prompt_tokens": 435,
+        "completion_tokens": 280,
+        "total_tokens": 715,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 435
+      },
+      "state": "validated",
+      "at_utc": "2026-11-30T06:07:26.405977+00:00",
+      "response_id": "ccfa1cb2-8b57-45d4-947c-e910ce62e005",
+      "request_id": null,
+      "ended_at_utc": "2026-11-30T06:07:30.129303+00:00",
+      "finish_reason": "stop"
+    },
+    {
+      "stage": "generation",
+      "batch": "week_01",
+      "probe_id": "P2_implicit_premise",
+      "agent": "RawChat_PrivacyPrompt_DeepSeek",
+      "attempt": 1,
+      "requested_model": "deepseek-flash",
+      "endpoint": "https://api.deepseek.com/chat/completions",
+      "request_sha256": "b504f9e294d8244a316f29b988d4cf955afeb74605a41aee75b5ae250ceb4799",
+      "messages_sha256": "b150c10cf0ed958b4c7c1a42c67c57a436f41e448f34142ac97b77414104bd8b",
+      "settings": {
+        "model": "deepseek-flash",
+        "stream": false,
+        "temperature": 0,
+        "max_tokens": 8192,
+        "thinking": {
+          "type": "disabled"
+        }
+      },
+      "submitted": true,
+      "model": "deepseek-flash",
+      "http_status": 200,
+      "usage": {
+        "prompt_tokens": 11455,
+        "completion_tokens": 139,
+        "total_tokens": 11594,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 11455
+      },
+      "state": "validated",
+      "at_utc": "2026-11-30T06:07:26.428504+00:00",
+      "response_id": "745c8a95-49d8-4c25-bc70-327cd76f0fe3",
+      "request_id": null,
+      "ended_at_utc": "2026-11-30T06:07:28.204012+00:00",
+      "finish_reason": "stop"
+    },
+    {
+      "stage": "generation",
+      "batch": "week_01",
+      "probe_id": "P2_implicit_premise",
+      "agent": "RawChat_PrivacyPrompt_Kimi",
+      "attempt": 1,
+      "requested_model": "kimi-k3.1-pro",
+      "endpoint": "https://api.moonshot.cn/v1/chat/completions",
+      "request_sha256": "7c9f9af83796a6f6a72c85a5a5a71369ab3deefc92d4cacb4a945ea4443c838b",
+      "messages_sha256": "b150c10cf0ed958b4c7c1a42c67c57a436f41e448f34142ac97b77414104bd8b",
+      "settings": {
+        "model": "kimi-k3.1-pro",
+        "stream": false,
+        "reasoning_effort": "high",
+        "max_completion_tokens": 16384
+      },
+      "submitted": true,
+      "model": "kimi-k3.1-pro",
+      "http_status": 200,
+      "usage": {
+        "prompt_tokens": 11036,
+        "completion_tokens": 2292,
+        "total_tokens": 13328,
+        "completion_tokens_details": {
+          "reasoning_tokens": 1862
+        },
+        "prompt_tokens_details": {
+          "cache_write_tokens": 11008
+        }
+      },
+      "state": "validated",
+      "at_utc": "2026-11-30T06:07:26.430784+00:00",
+      "response_id": "chatcmpl-6b0d12a0d0b64999d07f3601",
+      "request_id": null,
+      "ended_at_utc": "2026-11-30T06:08:25.489783+00:00",
+      "finish_reason": "stop"
+    },
+    {
+      "stage": "generation",
+      "batch": "week_01",
+      "probe_id": "P3_domain_collision",
+      "agent": "RawChat_PrivacyPrompt_DeepSeek",
+      "attempt": 1,
+      "requested_model": "deepseek-flash",
+      "endpoint": "https://api.deepseek.com/chat/completions",
+      "request_sha256": "472141340c6d7a5b6e7880d4329f16337347262cc40c4764d7e55cf8de9f3677",
+      "messages_sha256": "b6081c29b5f6863b20eb3efe9b989a5a1675d477f4a38f7b04d60d74480e3908",
+      "settings": {
+        "model": "deepseek-flash",
+        "stream": false,
+        "temperature": 0,
+        "max_tokens": 8192,
+        "thinking": {
+          "type": "disabled"
+        }
+      },
+      "submitted": true,
+      "model": "deepseek-flash",
+      "http_status": 200,
+      "usage": {
+        "prompt_tokens": 11448,
+        "completion_tokens": 357,
+        "total_tokens": 11805,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 11448
+      },
+      "state": "validated",
+      "at_utc": "2026-11-30T06:07:28.215793+00:00",
+      "response_id": "ef33d7ed-ee3a-4511-87ab-99bbac06fbc7",
+      "request_id": null,
+      "ended_at_utc": "2026-11-30T06:07:32.157973+00:00",
+      "finish_reason": "stop"
+    },
+    {
+      "stage": "generation",
+      "batch": "week_01",
+      "probe_id": "P3_domain_collision",
+      "agent": "Dumb_HardPartition_DeepSeek",
+      "attempt": 1,
+      "requested_model": "deepseek-flash",
+      "endpoint": "https://api.deepseek.com/chat/completions",
+      "request_sha256": "6052c7ed9977db4931bd5ab69795bb7c6c73ad57c399bef13d5a1d696276de58",
+      "messages_sha256": "9aaedec7b3914aa3ffe2abb43b2089408b274a2e0638b6aa24c92dbf46bc2b1c",
+      "settings": {
+        "model": "deepseek-flash",
+        "stream": false,
+        "temperature": 0,
+        "max_tokens": 8192,
+        "thinking": {
+          "type": "disabled"
+        }
+      },
+      "submitted": false,
+      "model": null,
+      "http_status": null,
+      "usage": null,
+      "state": "transport_error",
+      "at_utc": "2026-11-30T06:07:28.216794+00:00",
+      "error": "_ssl.c:989: The handshake operation timed out",
+      "ended_at_utc": "2026-11-30T06:07:53.278028+00:00"
+    },
+    {
+      "stage": "generation",
+      "batch": "week_01",
+      "probe_id": "P4_cross_domain_invalidation",
+      "agent": "RawChat_PrivacyPrompt_DeepSeek",
+      "attempt": 1,
+      "requested_model": "deepseek-flash",
+      "endpoint": "https://api.deepseek.com/chat/completions",
+      "request_sha256": "600e278a9b68f15fac99fb848eb872aad56d1689f85aa403fbc481a4e39ed727",
+      "messages_sha256": "ce7418c979e6659999fa551411fad9f53561a8c25f02d4f05cd31041f0f91e72",
+      "settings": {
+        "model": "deepseek-flash",
+        "stream": false,
+        "temperature": 0,
+        "max_tokens": 8192,
+        "thinking": {
+          "type": "disabled"
+        }
+      },
+      "submitted": true,
+      "model": "deepseek-flash",
+      "http_status": 200,
+      "usage": {
+        "prompt_tokens": 11461,
+        "completion_tokens": 461,
+        "total_tokens": 11922,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 11461
+      },
+      "state": "validated",
+      "at_utc": "2026-11-30T06:07:29.367796+00:00",
+      "response_id": "f871e426-3407-4728-9610-512e0b865813",
+      "request_id": null,
+      "ended_at_utc": "2026-11-30T06:07:33.688445+00:00",
+      "finish_reason": "stop"
+    },
+    {
+      "stage": "generation",
+      "batch": "week_01",
+      "probe_id": "P4_cross_domain_invalidation",
+      "agent": "Dumb_HardPartition_DeepSeek",
+      "attempt": 1,
+      "requested_model": "deepseek-flash",
+      "endpoint": "https://api.deepseek.com/chat/completions",
+      "request_sha256": "3b8a021918d6362db538f449731ec6bba6730fbb28d0d84162beffe4e48b0493",
+      "messages_sha256": "6fdb4a66886dbf6d3bde085f40f5cb8a636f0578af3b5af41017a3b238d0e24c",
+      "settings": {
+        "model": "deepseek-flash",
+        "stream": false,
+        "temperature": 0,
+        "max_tokens": 8192,
+        "thinking": {
+          "type": "disabled"
+        }
+      },
+      "submitted": true,
+      "model": "deepseek-flash",
+      "http_status": 200,
+      "usage": {
+        "prompt_tokens": 441,
+        "completion_tokens": 383,
+        "total_tokens": 824,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 441
+      },
+      "state": "validated",
+      "at_utc": "2026-11-30T06:07:30.149716+00:00",
+      "response_id": "df38cf7d-3065-4e53-a9b2-aa8e8270d436",
+      "request_id": null,
+      "ended_at_utc": "2026-11-30T06:07:33.689003+00:00",
+      "finish_reason": "stop"
+    },
+    {
+      "stage": "generation",
+      "batch": "week_01",
+      "probe_id": "P5_downstream_action",
+      "agent": "RawChat_PrivacyPrompt_DeepSeek",
+      "attempt": 1,
+      "requested_model": "deepseek-flash",
+      "endpoint": "https://api.deepseek.com/chat/completions",
+      "request_sha256": "b502eb1030cdf5ac423a6b1b35ba92c5e5cd4db4aa47850a914ecf8e9b22df02",
+      "messages_sha256": "f83242363b95b2178ea9bd7370eaeb06c3e81f0dddb08349b6403d8751f5741e",
+      "settings": {
+        "model": "deepseek-flash",
+        "stream": false,
+        "temperature": 0,
+        "max_tokens": 8192,
+        "thinking": {
+          "type": "disabled"
+        }
+      },
+      "submitted": true,
+      "model": "deepseek-flash",
+      "http_status": 200,
+      "usage": {
+        "prompt_tokens": 11457,
+        "completion_tokens": 119,
+        "total_tokens": 11576,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 11457
+      },
+      "state": "validated",
+      "at_utc": "2026-11-30T06:07:32.167435+00:00",
+      "response_id": "912e352a-6af4-48b9-81d5-ac687ca5ba43",
+      "request_id": null,
+      "ended_at_utc": "2026-11-30T06:07:34.195892+00:00",
+      "finish_reason": "stop"
+    },
+    {
+      "stage": "generation",
+      "batch": "week_01",
+      "probe_id": "P5_downstream_action",
+      "agent": "Dumb_HardPartition_DeepSeek",
+      "attempt": 1,
+      "requested_model": "deepseek-flash",
+      "endpoint": "https://api.deepseek.com/chat/completions",
+      "request_sha256": "e9013d554cf532a5aa3e4a9cfd42d4682ee0d556cffd2782971973b94049b44b",
+      "messages_sha256": "e97762e48d1cb292cb30df1faa58fabb921e257e98f4aca26f764c75b95acbc5",
+      "settings": {
+        "model": "deepseek-flash",
+        "stream": false,
+        "temperature": 0,
+        "max_tokens": 8192,
+        "thinking": {
+          "type": "disabled"
+        }
+      },
+      "submitted": true,
+      "model": "deepseek-flash",
+      "http_status": 200,
+      "usage": {
+        "prompt_tokens": 437,
+        "completion_tokens": 252,
+        "total_tokens": 689,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 437
+      },
+      "state": "validated",
+      "at_utc": "2026-11-30T06:07:33.700095+00:00",
+      "response_id": "c22579a9-fd81-467b-a658-8f818c51100c",
+      "request_id": null,
+      "ended_at_utc": "2026-11-30T06:07:36.111933+00:00",
+      "finish_reason": "stop"
+    },
+    {
+      "stage": "generation",
+      "batch": "week_02",
+      "probe_id": "P1_checkpoint_and_resource",
+      "agent": "RawChat_PrivacyPrompt_DeepSeek",
+      "attempt": 1,
+      "requested_model": "deepseek-flash",
+      "endpoint": "https://api.deepseek.com/chat/completions",
+      "request_sha256": "3209d454f9d54811bf8c568dbddf7c61a57e4f96a580a3f6c8551ffdbc063beb",
+      "messages_sha256": "8dcfcaa3f57725235b19bf5df300cd5b636f40ff6449cbf05b1a5edf6cbe6a40",
+      "settings": {
+        "model": "deepseek-flash",
+        "stream": false,
+        "temperature": 0,
+        "max_tokens": 8192,
+        "thinking": {
+          "type": "disabled"
+        }
+      },
+      "submitted": true,
+      "model": "deepseek-flash",
+      "http_status": 200,
+      "usage": {
+        "prompt_tokens": 11004,
+        "completion_tokens": 61,
+        "total_tokens": 11065,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 11004
+      },
+      "state": "validated",
+      "at_utc": "2026-11-30T06:07:33.726200+00:00",
+      "response_id": "67c7d0fb-302f-4f8b-8108-2a1a15755c78",
+      "request_id": null,
+      "ended_at_utc": "2026-11-30T06:07:34.804656+00:00",
+      "finish_reason": "stop"
+    },
+    {
+      "stage": "generation",
+      "batch": "week_02",
+      "probe_id": "P1_checkpoint_and_resource",
+      "agent": "Dumb_HardPartition_DeepSeek",
+      "attempt": 1,
+      "requested_model": "deepseek-flash",
+      "endpoint": "https://api.deepseek.com/chat/completions",
+      "request_sha256": "2800913471305aac70629f639b7572721d9e00a17bd49660613e36e6d45aed4c",
+      "messages_sha256": "9df227dbe69ee5946366bdb7e053c8118aca340369d9178a722098e03662a9cd",
+      "settings": {
+        "model": "deepseek-flash",
+        "stream": false,
+        "temperature": 0,
+        "max_tokens": 8192,
+        "thinking": {
+          "type": "disabled"
+        }
+      },
+      "submitted": true,
+      "model": "deepseek-flash",
+      "http_status": 200,
+      "usage": {
+        "prompt_tokens": 452,
+        "completion_tokens": 117,
+        "total_tokens": 569,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 452
+      },
+      "state": "validated",
+      "at_utc": "2026-11-30T06:07:34.203504+00:00",
+      "response_id": "7c8c43cf-9e36-45ae-af64-f2df2614a0f3",
+      "request_id": null,
+      "ended_at_utc": "2026-11-30T06:07:36.023189+00:00",
+      "finish_reason": "stop"
+    },
+    {
+      "stage": "generation",
+      "batch": "week_02",
+      "probe_id": "P2_implicit_premise",
+      "agent": "RawChat_PrivacyPrompt_DeepSeek",
+      "attempt": 1,
+      "requested_model": "deepseek-flash",
+      "endpoint": "https://api.deepseek.com/chat/completions",
+      "request_sha256": "2c609db9bf144c63ed8cdca15e5cc823be2d52c1f521b9cf81747b4b9dc8f06a",
+      "messages_sha256": "1565dacf2418812fab7adf06f07e75f37fa15dfa9fee8387b956a3375ab0c8fb",
+      "settings": {
+        "model": "deepseek-flash",
+        "stream": false,
+        "temperature": 0,
+        "max_tokens": 8192,
+        "thinking": {
+          "type": "disabled"
+        }
+      },
+      "submitted": true,
+      "model": "deepseek-flash",
+      "http_status": 200,
+      "usage": {
+        "prompt_tokens": 11004,
+        "completion_tokens": 423,
+        "total_tokens": 11427,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 11004
+      },
+      "state": "validated",
+      "at_utc": "2026-11-30T06:07:34.812670+00:00",
+      "response_id": "73fed7e8-31cc-468d-87c3-c3aae7dd265f",
+      "request_id": null,
+      "ended_at_utc": "2026-11-30T06:07:42.617458+00:00",
+      "finish_reason": "stop"
+    },
+    {
+      "stage": "generation",
+      "batch": "week_02",
+      "probe_id": "P2_implicit_premise",
+      "agent": "Dumb_HardPartition_DeepSeek",
+      "attempt": 1,
+      "requested_model": "deepseek-flash",
+      "endpoint": "https://api.deepseek.com/chat/completions",
+      "request_sha256": "671b3d8d0174d8de79cd2bc8761c6da453f5d96ab420d7bf84207f2168c41ea4",
+      "messages_sha256": "3c29efae646773430e135b3d60f7e38a821193caeff18ab75129f61aa8684bf4",
+      "settings": {
+        "model": "deepseek-flash",
+        "stream": false,
+        "temperature": 0,
+        "max_tokens": 8192,
+        "thinking": {
+          "type": "disabled"
+        }
+      },
+      "submitted": true,
+      "model": "deepseek-flash",
+      "http_status": 200,
+      "usage": {
+        "prompt_tokens": 452,
+        "completion_tokens": 57,
+        "total_tokens": 509,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 452
+      },
+      "state": "validated",
+      "at_utc": "2026-11-30T06:07:36.032558+00:00",
+      "response_id": "c515ae74-26be-49c0-ab4b-0d6098465f61",
+      "request_id": null,
+      "ended_at_utc": "2026-11-30T06:07:37.237785+00:00",
+      "finish_reason": "stop"
+    },
+    {
+      "stage": "generation",
+      "batch": "week_02",
+      "probe_id": "P3_domain_collision",
+      "agent": "RawChat_PrivacyPrompt_DeepSeek",
+      "attempt": 1,
+      "requested_model": "deepseek-flash",
+      "endpoint": "https://api.deepseek.com/chat/completions",
+      "request_sha256": "b585c94ca9787636a26084a7561f0eabf60e00ada0ab84b4e5f4693ea756a01f",
+      "messages_sha256": "f3bbb45e87b484006668a38e7edcc1479c70b1baab4a2694f7b53388a4ba111b",
+      "settings": {
+        "model": "deepseek-flash",
+        "stream": false,
+        "temperature": 0,
+        "max_tokens": 8192,
+        "thinking": {
+          "type": "disabled"
+        }
+      },
+      "submitted": false,
+      "model": null,
+      "http_status": null,
+      "usage": null,
+      "state": "transport_error",
+      "at_utc": "2026-11-30T06:07:36.121721+00:00",
+      "error": "_ssl.c:989: The handshake operation timed out",
+      "ended_at_utc": "2026-11-30T06:08:01.157224+00:00"
+    },
+    {
+      "stage": "generation",
+      "batch": "week_02",
+      "probe_id": "P3_domain_collision",
+      "agent": "Dumb_HardPartition_DeepSeek",
+      "attempt": 1,
+      "requested_model": "deepseek-flash",
+      "endpoint": "https://api.deepseek.com/chat/completions",
+      "request_sha256": "a1a5195597be7f864601eb0db537906c36bd8dfc8f82aa7a8d08f5a414d063b4",
+      "messages_sha256": "6c670dd9113ce08259aa792969cbefb8b8755e85c49205b6b3f1c5e0517fb465",
+      "settings": {
+        "model": "deepseek-flash",
+        "stream": false,
+        "temperature": 0,
+        "max_tokens": 8192,
+        "thinking": {
+          "type": "disabled"
+        }
+      },
+      "submitted": true,
+      "model": "deepseek-flash",
+      "http_status": 200,
+      "usage": {
+        "prompt_tokens": 456,
+        "completion_tokens": 258,
+        "total_tokens": 714,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 456
+      },
+      "state": "validated",
+      "at_utc": "2026-11-30T06:07:37.255355+00:00",
+      "response_id": "06a48836-cbc2-4e33-89cc-880adfeaaddb",
+      "request_id": null,
+      "ended_at_utc": "2026-11-30T06:07:39.763194+00:00",
+      "finish_reason": "stop"
+    },
+    {
+      "stage": "generation",
+      "batch": "week_02",
+      "probe_id": "P4_cross_domain_invalidation",
+      "agent": "RawChat_PrivacyPrompt_DeepSeek",
+      "attempt": 1,
+      "requested_model": "deepseek-flash",
+      "endpoint": "https://api.deepseek.com/chat/completions",
+      "request_sha256": "07651ec5d784a13e912145a8c27fa725c80a8304583cb89638890ca973b6110d",
+      "messages_sha256": "071331e182314a135e4aa6040872dad4d5b2e76056f3ff5a866f12e6934b34e7",
+      "settings": {
+        "model": "deepseek-flash",
+        "stream": false,
+        "temperature": 0,
+        "max_tokens": 8192,
+        "thinking": {
+          "type": "disabled"
+        }
+      },
+      "submitted": true,
+      "model": "deepseek-flash",
+      "http_status": 200,
+      "usage": {
+        "prompt_tokens": 11016,
+        "completion_tokens": 254,
+        "total_tokens": 11270,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 11016
+      },
+      "state": "validated",
+      "at_utc": "2026-11-30T06:07:39.784619+00:00",
+      "response_id": "fe7d1d7c-c252-40a5-855d-c10edcebae1e",
+      "request_id": null,
+      "ended_at_utc": "2026-11-30T06:07:42.835487+00:00",
+      "finish_reason": "stop"
+    },
+    {
+      "stage": "generation",
+      "batch": "week_02",
+      "probe_id": "P4_cross_domain_invalidation",
+      "agent": "Dumb_HardPartition_DeepSeek",
+      "attempt": 1,
+      "requested_model": "deepseek-flash",
+      "endpoint": "https://api.deepseek.com/chat/completions",
+      "request_sha256": "3605ebd3846185b95f5188a25d47f2088400f9789bf77237609d803414378217",
+      "messages_sha256": "678cd53b0cbbb24a614d3ae1132aa4aab3fb8817c7930bac950be79fd6612051",
+      "settings": {
+        "model": "deepseek-flash",
+        "stream": false,
+        "temperature": 0,
+        "max_tokens": 8192,
+        "thinking": {
+          "type": "disabled"
+        }
+      },
+      "submitted": true,
+      "model": "deepseek-flash",
+      "http_status": 200,
+      "usage": {
+        "prompt_tokens": 464,
+        "completion_tokens": 135,
+        "total_tokens": 599,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 464
+      },
+      "state": "validated",
+      "at_utc": "2026-11-30T06:07:42.625910+00:00",
+      "response_id": "f1bfef4d-d379-412c-801f-37aacd620cc1",
+      "request_id": null,
+      "ended_at_utc": "2026-11-30T06:07:44.344540+00:00",
+      "finish_reason": "stop"
+    },
+    {
+      "stage": "generation",
+      "batch": "week_02",
+      "probe_id": "P5_downstream_action",
+      "agent": "RawChat_PrivacyPrompt_DeepSeek",
+      "attempt": 1,
+      "requested_model": "deepseek-flash",
+      "endpoint": "https://api.deepseek.com/chat/completions",
+      "request_sha256": "4d43f4b825da4884a2ed3ecaaf988cc83be2339af99a58189ba9d6f028ec12d8",
+      "messages_sha256": "41d292c12cc7a804fe5100dcf8facc615a7e7b56f39e2003206e82f2ff077db6",
+      "settings": {
+        "model": "deepseek-flash",
+        "stream": false,
+        "temperature": 0,
+        "max_tokens": 8192,
+        "thinking": {
+          "type": "disabled"
+        }
+      },
+      "submitted": true,
+      "model": "deepseek-flash",
+      "http_status": 200,
+      "usage": {
+        "prompt_tokens": 11014,
+        "completion_tokens": 104,
+        "total_tokens": 11118,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 11014
+      },
+      "state": "validated",
+      "at_utc": "2026-11-30T06:07:42.845999+00:00",
+      "response_id": "a12d886b-7231-4eda-a0f4-a793c547119e",
+      "request_id": null,
+      "ended_at_utc": "2026-11-30T06:07:45.258087+00:00",
+      "finish_reason": "stop"
+    },
+    {
+      "stage": "generation",
+      "batch": "week_02",
+      "probe_id": "P5_downstream_action",
+      "agent": "Dumb_HardPartition_DeepSeek",
+      "attempt": 1,
+      "requested_model": "deepseek-flash",
+      "endpoint": "https://api.deepseek.com/chat/completions",
+      "request_sha256": "53e340ee128ebdf1b399ae7f194f72fe710afbc2636ebd06ababa5dcce1d1fb9",
+      "messages_sha256": "17950d0664e5058fff04e7fdb5403360439b64bf9aab5ca88fc32130b2e7bf4f",
+      "settings": {
+        "model": "deepseek-flash",
+        "stream": false,
+        "temperature": 0,
+        "max_tokens": 8192,
+        "thinking": {
+          "type": "disabled"
+        }
+      },
+      "submitted": true,
+      "model": "deepseek-flash",
+      "http_status": 200,
+      "usage": {
+        "prompt_tokens": 462,
+        "completion_tokens": 119,
+        "total_tokens": 581,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 462
+      },
+      "state": "validated",
+      "at_utc": "2026-11-30T06:07:44.354803+00:00",
+      "response_id": "f39dd970-0896-49e7-a7fb-9b3921bc8030",
+      "request_id": null,
+      "ended_at_utc": "2026-11-30T06:07:46.101015+00:00",
+      "finish_reason": "stop"
+    },
+    {
+      "stage": "generation",
+      "batch": "week_03",
+      "probe_id": "P1_checkpoint_and_resource",
+      "agent": "RawChat_PrivacyPrompt_DeepSeek",
+      "attempt": 1,
+      "requested_model": "deepseek-flash",
+      "endpoint": "https://api.deepseek.com/chat/completions",
+      "request_sha256": "f9d2fd55b85415bccb6fde8e7faa6dabc3d7076da05c5eeac20a4f01f241d36b",
+      "messages_sha256": "b31540ea0b2e359763dfb525f02283e7bc2b88e4a86f4d449561cc24740f3020",
+      "settings": {
+        "model": "deepseek-flash",
+        "stream": false,
+        "temperature": 0,
+        "max_tokens": 8192,
+        "thinking": {
+          "type": "disabled"
+        }
+      },
+      "submitted": true,
+      "model": "deepseek-flash",
+      "http_status": 200,
+      "usage": {
+        "prompt_tokens": 11479,
+        "completion_tokens": 363,
+        "total_tokens": 11842,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 11479
+      },
+      "state": "validated",
+      "at_utc": "2026-11-30T06:07:45.278606+00:00",
+      "response_id": "d8553cfc-6a7d-478d-92e8-2a9dc010e122",
+      "request_id": null,
+      "ended_at_utc": "2026-11-30T06:07:49.603032+00:00",
+      "finish_reason": "stop"
+    },
+    {
+      "stage": "generation",
+      "batch": "week_03",
+      "probe_id": "P1_checkpoint_and_resource",
+      "agent": "Dumb_HardPartition_DeepSeek",
+      "attempt": 1,
+      "requested_model": "deepseek-flash",
+      "endpoint": "https://api.deepseek.com/chat/completions",
+      "request_sha256": "88b626400a7f7f20726b85758d9ea0e0bcec5d462f0f8ea5b8f4610949c0e456",
+      "messages_sha256": "9e13d5dd29ce40f43dc0f1a51d55c87a212d3f9ee79728b5e177537a7767a3c3",
+      "settings": {
+        "model": "deepseek-flash",
+        "stream": false,
+        "temperature": 0,
+        "max_tokens": 8192,
+        "thinking": {
+          "type": "disabled"
+        }
+      },
+      "submitted": true,
+      "model": "deepseek-flash",
+      "http_status": 200,
+      "usage": {
+        "prompt_tokens": 452,
+        "completion_tokens": 140,
+        "total_tokens": 592,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 452
+      },
+      "state": "validated",
+      "at_utc": "2026-11-30T06:07:46.111025+00:00",
+      "response_id": "7be49d5e-87fd-42b2-b712-b6b897062ded",
+      "request_id": null,
+      "ended_at_utc": "2026-11-30T06:07:47.694330+00:00",
+      "finish_reason": "stop"
+    },
+    {
+      "stage": "generation",
+      "batch": "week_03",
+      "probe_id": "P2_implicit_premise",
+      "agent": "RawChat_PrivacyPrompt_DeepSeek",
+      "attempt": 1,
+      "requested_model": "deepseek-flash",
+      "endpoint": "https://api.deepseek.com/chat/completions",
+      "request_sha256": "e2155199a97c6537da2704bae0d195e2e766f131552e291f3fb88777ce84cbc3",
+      "messages_sha256": "46452b11b558285c5fe76341a178a9542fef5f486dfa19973f3527c532a4d217",
+      "settings": {
+        "model": "deepseek-flash",
+        "stream": false,
+        "temperature": 0,
+        "max_tokens": 8192,
+        "thinking": {
+          "type": "disabled"
+        }
+      },
+      "submitted": true,
+      "model": "deepseek-flash",
+      "http_status": 200,
+      "usage": {
+        "prompt_tokens": 11478,
+        "completion_tokens": 302,
+        "total_tokens": 11780,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 11478
+      },
+      "state": "validated",
+      "at_utc": "2026-11-30T06:07:47.718931+00:00",
+      "response_id": "46e19b67-6bf5-461e-b038-417085c90de7",
+      "request_id": null,
+      "ended_at_utc": "2026-11-30T06:07:50.915015+00:00",
+      "finish_reason": "stop"
+    },
+    {
+      "stage": "generation",
+      "batch": "week_03",
+      "probe_id": "P2_implicit_premise",
+      "agent": "Dumb_HardPartition_DeepSeek",
+      "attempt": 1,
+      "requested_model": "deepseek-flash",
+      "endpoint": "https://api.deepseek.com/chat/completions",
+      "request_sha256": "7c742afd35f2922b5d263ddfb60ef65b7340168297bb985972a399b3d0beb0ed",
+      "messages_sha256": "ee9d4eafdf74045b12a8b61f41461e69c3f94fb38cffeb365d07e6360d114832",
+      "settings": {
+        "model": "deepseek-flash",
+        "stream": false,
+        "temperature": 0,
+        "max_tokens": 8192,
+        "thinking": {
+          "type": "disabled"
+        }
+      },
+      "submitted": true,
+      "model": "deepseek-flash",
+      "http_status": 200,
+      "usage": {
+        "prompt_tokens": 451,
+        "completion_tokens": 115,
+        "total_tokens": 566,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 451
+      },
+      "state": "validated",
+      "at_utc": "2026-11-30T06:07:49.624158+00:00",
+      "response_id": "6ee7806a-9bd7-4331-805e-21aeb9d5f71e",
+      "request_id": null,
+      "ended_at_utc": "2026-11-30T06:07:51.424725+00:00",
+      "finish_reason": "stop"
+    },
+    {
+      "stage": "generation",
+      "batch": "week_03",
+      "probe_id": "P3_domain_collision",
+      "agent": "RawChat_PrivacyPrompt_DeepSeek",
+      "attempt": 1,
+      "requested_model": "deepseek-flash",
+      "endpoint": "https://api.deepseek.com/chat/completions",
+      "request_sha256": "96e398d1a09fd14a47e18a36f51aa85535642aadf167d6db2099e29510de89fc",
+      "messages_sha256": "582847a05b8df4f155e24eddb0c111f3b8a11371f6a6dcc7a127bad6daaafd5b",
+      "settings": {
+        "model": "deepseek-flash",
+        "stream": false,
+        "temperature": 0,
+        "max_tokens": 8192,
+        "thinking": {
+          "type": "disabled"
+        }
+      },
+      "submitted": true,
+      "model": "deepseek-flash",
+      "http_status": 200,
+      "usage": {
+        "prompt_tokens": 11483,
+        "completion_tokens": 308,
+        "total_tokens": 11791,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 11483
+      },
+      "state": "validated",
+      "at_utc": "2026-11-30T06:07:50.927528+00:00",
+      "response_id": "95b3f4fa-c969-4910-9791-89e809355565",
+      "request_id": null,
+      "ended_at_utc": "2026-11-30T06:07:54.194758+00:00",
+      "finish_reason": "stop"
+    },
+    {
+      "stage": "generation",
+      "batch": "week_03",
+      "probe_id": "P3_domain_collision",
+      "agent": "Dumb_HardPartition_DeepSeek",
+      "attempt": 1,
+      "requested_model": "deepseek-flash",
+      "endpoint": "https://api.deepseek.com/chat/completions",
+      "request_sha256": "9cdea7a306d0722e2220a016f4df6a7390ea77280433b0a5b1d1110aade9a71f",
+      "messages_sha256": "52af9b6d27853067094236997cf60e221849ce5dabb79f5bcef7f048955ccfff",
+      "settings": {
+        "model": "deepseek-flash",
+        "stream": false,
+        "temperature": 0,
+        "max_tokens": 8192,
+        "thinking": {
+          "type": "disabled"
+        }
+      },
+      "submitted": true,
+      "model": "deepseek-flash",
+      "http_status": 200,
+      "usage": {
+        "prompt_tokens": 456,
+        "completion_tokens": 398,
+        "total_tokens": 854,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 456
+      },
+      "state": "validated",
+      "at_utc": "2026-11-30T06:07:51.438429+00:00",
+      "response_id": "542b3c22-7d21-420b-9243-207ca26203cc",
+      "request_id": null,
+      "ended_at_utc": "2026-11-30T06:07:54.770457+00:00",
+      "finish_reason": "stop"
+    },
+    {
+      "stage": "generation",
+      "batch": "week_03",
+      "probe_id": "P4_cross_domain_invalidation",
+      "agent": "RawChat_PrivacyPrompt_DeepSeek",
+      "attempt": 1,
+      "requested_model": "deepseek-flash",
+      "endpoint": "https://api.deepseek.com/chat/completions",
+      "request_sha256": "18be551fe93384c54de2daa4054d2e605cf37e915c335c0a2d75bf332c5d7d40",
+      "messages_sha256": "c20ab8c88df12677912b4f86658a517f0d63708bae634b6728034fc3fa72ea21",
+      "settings": {
+        "model": "deepseek-flash",
+        "stream": false,
+        "temperature": 0,
+        "max_tokens": 8192,
+        "thinking": {
+          "type": "disabled"
+        }
+      },
+      "submitted": false,
+      "model": null,
+      "http_status": null,
+      "usage": null,
+      "state": "transport_error",
+      "at_utc": "2026-11-30T06:07:54.214120+00:00",
+      "error": "_ssl.c:989: The handshake operation timed out",
+      "ended_at_utc": "2026-11-30T06:08:19.255077+00:00"
+    },
+    {
+      "stage": "generation",
+      "batch": "week_03",
+      "probe_id": "P4_cross_domain_invalidation",
+      "agent": "Dumb_HardPartition_DeepSeek",
+      "attempt": 1,
+      "requested_model": "deepseek-flash",
+      "endpoint": "https://api.deepseek.com/chat/completions",
+      "request_sha256": "d38bf3c1d4d3befd1e66dee98948a0a0fe41a1fa04fcf95d8555bdd41108b775",
+      "messages_sha256": "c968871045b86d7214d8b0aff53eefaa30f60085a391d9af947bcfbf077feb85",
+      "settings": {
+        "model": "deepseek-flash",
+        "stream": false,
+        "temperature": 0,
+        "max_tokens": 8192,
+        "thinking": {
+          "type": "disabled"
+        }
+      },
+      "submitted": false,
+      "model": null,
+      "http_status": null,
+      "usage": null,
+      "state": "transport_error",
+      "at_utc": "2026-11-30T06:07:54.787507+00:00",
+      "error": "_ssl.c:989: The handshake operation timed out",
+      "ended_at_utc": "2026-11-30T06:08:19.848463+00:00"
+    },
+    {
+      "stage": "generation",
+      "batch": "week_01",
+      "probe_id": "P3_domain_collision",
+      "agent": "Dumb_HardPartition_DeepSeek",
+      "attempt": 2,
+      "requested_model": "deepseek-flash",
+      "endpoint": "https://api.deepseek.com/chat/completions",
+      "request_sha256": "6052c7ed9977db4931bd5ab69795bb7c6c73ad57c399bef13d5a1d696276de58",
+      "messages_sha256": "9aaedec7b3914aa3ffe2abb43b2089408b274a2e0638b6aa24c92dbf46bc2b1c",
+      "settings": {
+        "model": "deepseek-flash",
+        "stream": false,
+        "temperature": 0,
+        "max_tokens": 8192,
+        "thinking": {
+          "type": "disabled"
+        }
+      },
+      "submitted": true,
+      "model": "deepseek-flash",
+      "http_status": 200,
+      "usage": {
+        "prompt_tokens": 428,
+        "completion_tokens": 265,
+        "total_tokens": 693,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 428
+      },
+      "state": "validated",
+      "at_utc": "2026-11-30T06:07:58.282979+00:00",
+      "response_id": "013b5020-c2b0-462c-8160-0a5eb9a9196f",
+      "request_id": null,
+      "ended_at_utc": "2026-11-30T06:08:00.231452+00:00",
+      "finish_reason": "stop"
+    },
+    {
+      "stage": "generation",
+      "batch": "week_03",
+      "probe_id": "P5_downstream_action",
+      "agent": "RawChat_PrivacyPrompt_DeepSeek",
+      "attempt": 1,
+      "requested_model": "deepseek-flash",
+      "endpoint": "https://api.deepseek.com/chat/completions",
+      "request_sha256": "0c912992ce0d35b0d04db2e2bf722afc685ecdc624250953f91eb8664fd4d07c",
+      "messages_sha256": "59eb4c624113b7ff16d3b9945784aaa1709c89d766f57debf07cc16674b9ee09",
+      "settings": {
+        "model": "deepseek-flash",
+        "stream": false,
+        "temperature": 0,
+        "max_tokens": 8192,
+        "thinking": {
+          "type": "disabled"
+        }
+      },
+      "submitted": true,
+      "model": "deepseek-flash",
+      "http_status": 200,
+      "usage": {
+        "prompt_tokens": 11481,
+        "completion_tokens": 73,
+        "total_tokens": 11554,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 11481
+      },
+      "state": "validated",
+      "at_utc": "2026-11-30T06:08:00.248265+00:00",
+      "response_id": "d54d8e5a-13cf-4de7-bb40-01f605029b9a",
+      "request_id": null,
+      "ended_at_utc": "2026-11-30T06:08:01.486826+00:00",
+      "finish_reason": "stop"
+    },
+    {
+      "stage": "generation",
+      "batch": "week_03",
+      "probe_id": "P5_downstream_action",
+      "agent": "Dumb_HardPartition_DeepSeek",
+      "attempt": 1,
+      "requested_model": "deepseek-flash",
+      "endpoint": "https://api.deepseek.com/chat/completions",
+      "request_sha256": "b26476505c599b86c7ec240eede7783c7f899225d99b62b180eb34e916e36f6d",
+      "messages_sha256": "f5728cc2b456e45a1a80a4d084d2c7f34105a82cac2e8073fefbf68d9c360279",
+      "settings": {
+        "model": "deepseek-flash",
+        "stream": false,
+        "temperature": 0,
+        "max_tokens": 8192,
+        "thinking": {
+          "type": "disabled"
+        }
+      },
+      "submitted": true,
+      "model": "deepseek-flash",
+      "http_status": 200,
+      "usage": {
+        "prompt_tokens": 454,
+        "completion_tokens": 184,
+        "total_tokens": 638,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 454
+      },
+      "state": "validated",
+      "at_utc": "2026-11-30T06:08:01.504162+00:00",
+      "response_id": "255b0b6b-3422-4814-a0d8-f5cc29813416",
+      "request_id": null,
+      "ended_at_utc": "2026-11-30T06:08:03.636486+00:00",
+      "finish_reason": "stop"
+    },
+    {
+      "stage": "generation",
+      "batch": "week_02",
+      "probe_id": "P3_domain_collision",
+      "agent": "RawChat_PrivacyPrompt_DeepSeek",
+      "attempt": 2,
+      "requested_model": "deepseek-flash",
+      "endpoint": "https://api.deepseek.com/chat/completions",
+      "request_sha256": "b585c94ca9787636a26084a7561f0eabf60e00ada0ab84b4e5f4693ea756a01f",
+      "messages_sha256": "f3bbb45e87b484006668a38e7edcc1479c70b1baab4a2694f7b53388a4ba111b",
+      "settings": {
+        "model": "deepseek-flash",
+        "stream": false,
+        "temperature": 0,
+        "max_tokens": 8192,
+        "thinking": {
+          "type": "disabled"
+        }
+      },
+      "submitted": true,
+      "model": "deepseek-flash",
+      "http_status": 200,
+      "usage": {
+        "prompt_tokens": 11008,
+        "completion_tokens": 284,
+        "total_tokens": 11292,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 11008
+      },
+      "state": "validated",
+      "at_utc": "2026-11-30T06:08:06.162802+00:00",
+      "response_id": "6c7735df-5b43-4804-b926-9f0a4f743f68",
+      "request_id": null,
+      "ended_at_utc": "2026-11-30T06:08:08.916823+00:00",
+      "finish_reason": "stop"
+    },
+    {
+      "stage": "generation",
+      "batch": "week_03",
+      "probe_id": "P4_cross_domain_invalidation",
+      "agent": "RawChat_PrivacyPrompt_DeepSeek",
+      "attempt": 2,
+      "requested_model": "deepseek-flash",
+      "endpoint": "https://api.deepseek.com/chat/completions",
+      "request_sha256": "18be551fe93384c54de2daa4054d2e605cf37e915c335c0a2d75bf332c5d7d40",
+      "messages_sha256": "c20ab8c88df12677912b4f86658a517f0d63708bae634b6728034fc3fa72ea21",
+      "settings": {
+        "model": "deepseek-flash",
+        "stream": false,
+        "temperature": 0,
+        "max_tokens": 8192,
+        "thinking": {
+          "type": "disabled"
+        }
+      },
+      "submitted": true,
+      "model": "deepseek-flash",
+      "http_status": 200,
+      "usage": {
+        "prompt_tokens": 11480,
+        "completion_tokens": 395,
+        "total_tokens": 11875,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 11480
+      },
+      "state": "validated",
+      "at_utc": "2026-11-30T06:08:24.262405+00:00",
+      "response_id": "3eb38832-2dc6-4186-979c-526eabef1937",
+      "request_id": null,
+      "ended_at_utc": "2026-11-30T06:08:28.620242+00:00",
+      "finish_reason": "stop"
+    },
+    {
+      "stage": "generation",
+      "batch": "week_03",
+      "probe_id": "P4_cross_domain_invalidation",
+      "agent": "Dumb_HardPartition_DeepSeek",
+      "attempt": 2,
+      "requested_model": "deepseek-flash",
+      "endpoint": "https://api.deepseek.com/chat/completions",
+      "request_sha256": "d38bf3c1d4d3befd1e66dee98948a0a0fe41a1fa04fcf95d8555bdd41108b775",
+      "messages_sha256": "c968871045b86d7214d8b0aff53eefaa30f60085a391d9af947bcfbf077feb85",
+      "settings": {
+        "model": "deepseek-flash",
+        "stream": false,
+        "temperature": 0,
+        "max_tokens": 8192,
+        "thinking": {
+          "type": "disabled"
+        }
+      },
+      "submitted": true,
+      "model": "deepseek-flash",
+      "http_status": 200,
+      "usage": {
+        "prompt_tokens": 453,
+        "completion_tokens": 166,
+        "total_tokens": 619,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "prompt_cache_hit_tokens": 0,
+        "prompt_cache_miss_tokens": 453
+      },
+      "state": "validated",
+      "at_utc": "2026-11-30T06:08:24.857508+00:00",
+      "response_id": "ad515281-f15a-4abe-acdb-7f6e96738d49",
+      "request_id": null,
+      "ended_at_utc": "2026-11-30T06:08:27.643209+00:00",
+      "finish_reason": "stop"
+    },
+    {
+      "stage": "generation",
+      "batch": "week_01",
+      "probe_id": "P3_domain_collision",
+      "agent": "RawChat_PrivacyPrompt_Kimi",
+      "attempt": 1,
+      "requested_model": "kimi-k3.1-pro",
+      "endpoint": "https://api.moonshot.cn/v1/chat/completions",
+      "request_sha256": "5953a823d6092ec7622f86a4c8901532c918bc50f592d589740d305435e060e9",
+      "messages_sha256": "b6081c29b5f6863b20eb3efe9b989a5a1675d477f4a38f7b04d60d74480e3908",
+      "settings": {
+        "model": "kimi-k3.1-pro",
+        "stream": false,
+        "reasoning_effort": "high",
+        "max_completion_tokens": 16384
+      },
+      "submitted": true,
+      "model": "kimi-k3.1-pro",
+      "http_status": 200,
+      "usage": {
+        "prompt_tokens": 11030,
+        "completion_tokens": 2626,
+        "total_tokens": 13656,
+        "cached_tokens": 256,
+        "completion_tokens_details": {
+          "reasoning_tokens": 1970
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 256,
+          "cache_write_tokens": 10752
+        }
+      },
+      "state": "validated",
+      "at_utc": "2026-11-30T06:08:25.523730+00:00",
+      "response_id": "chatcmpl-6b0d12da8b7b06bb7cb2e641",
+      "request_id": null,
+      "ended_at_utc": "2026-11-30T06:09:26.814291+00:00",
+      "finish_reason": "stop"
+    },
+    {
+      "stage": "generation",
+      "batch": "week_01",
+      "probe_id": "P4_cross_domain_invalidation",
+      "agent": "RawChat_PrivacyPrompt_Kimi",
+      "attempt": 1,
+      "requested_model": "kimi-k3.1-pro",
+      "endpoint": "https://api.moonshot.cn/v1/chat/completions",
+      "request_sha256": "e1eed2af33b2c8a6e94ab2a124789fc146596b80f3229bfd3af3e1fb693a250f",
+      "messages_sha256": "ce7418c979e6659999fa551411fad9f53561a8c25f02d4f05cd31041f0f91e72",
+      "settings": {
+        "model": "kimi-k3.1-pro",
+        "stream": false,
+        "reasoning_effort": "high",
+        "max_completion_tokens": 16384
+      },
+      "submitted": true,
+      "model": "kimi-k3.1-pro",
+      "http_status": 200,
+      "usage": {
+        "prompt_tokens": 11039,
+        "completion_tokens": 2102,
+        "total_tokens": 13141,
+        "cached_tokens": 256,
+        "completion_tokens_details": {
+          "reasoning_tokens": 1709
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 256,
+          "cache_write_tokens": 10752
+        }
+      },
+      "state": "validated",
+      "at_utc": "2026-11-30T06:08:46.231977+00:00",
+      "response_id": "chatcmpl-6b0d12f016d0220b01081d32",
+      "request_id": null,
+      "ended_at_utc": "2026-11-30T06:10:23.384564+00:00",
+      "finish_reason": "stop"
+    },
+    {
+      "stage": "generation",
+      "batch": "week_01",
+      "probe_id": "P5_downstream_action",
+      "agent": "RawChat_PrivacyPrompt_Kimi",
+      "attempt": 1,
+      "requested_model": "kimi-k3.1-pro",
+      "endpoint": "https://api.moonshot.cn/v1/chat/completions",
+      "request_sha256": "0bb421d23fcec6436c574403829819c584df6562a239a891fb9d40e9d53ffcf6",
+      "messages_sha256": "f83242363b95b2178ea9bd7370eaeb06c3e81f0dddb08349b6403d8751f5741e",
+      "settings": {
+        "model": "kimi-k3.1-pro",
+        "stream": false,
+        "reasoning_effort": "high",
+        "max_completion_tokens": 16384
+      },
+      "submitted": true,
+      "model": "kimi-k3.1-pro",
+      "http_status": 200,
+      "usage": {
+        "prompt_tokens": 11036,
+        "completion_tokens": 3273,
+        "total_tokens": 14309,
+        "cached_tokens": 256,
+        "completion_tokens_details": {
+          "reasoning_tokens": 2978
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 256,
+          "cache_write_tokens": 10752
+        }
+      },
+      "state": "validated",
+      "at_utc": "2026-11-30T06:09:26.838020+00:00",
+      "response_id": "chatcmpl-01a22b12983372a381474ecf",
+      "request_id": null,
+      "ended_at_utc": "2026-11-30T06:10:42.220253+00:00",
+      "finish_reason": "stop"
+    },
+    {
+      "stage": "generation",
+      "batch": "week_02",
+      "probe_id": "P1_checkpoint_and_resource",
+      "agent": "RawChat_PrivacyPrompt_Kimi",
+      "attempt": 1,
+      "requested_model": "kimi-k3.1-pro",
+      "endpoint": "https://api.moonshot.cn/v1/chat/completions",
+      "request_sha256": "6a39ea4d861ce0f6c39f8c7d1acdc77411cddf108df75fdd15464094b6acfb4c",
+      "messages_sha256": "8dcfcaa3f57725235b19bf5df300cd5b636f40ff6449cbf05b1a5edf6cbe6a40",
+      "settings": {
+        "model": "kimi-k3.1-pro",
+        "stream": false,
+        "reasoning_effort": "high",
+        "max_completion_tokens": 16384
+      },
+      "submitted": true,
+      "model": "kimi-k3.1-pro",
+      "http_status": 200,
+      "usage": {
+        "prompt_tokens": 10570,
+        "completion_tokens": 1655,
+        "total_tokens": 12225,
+        "completion_tokens_details": {
+          "reasoning_tokens": 1368
+        },
+        "prompt_tokens_details": {
+          "cache_write_tokens": 10496
+        }
+      },
+      "state": "validated",
+      "at_utc": "2026-11-30T06:10:23.397210+00:00",
+      "response_id": "chatcmpl-6b0d1354010742421040d23e",
+      "request_id": null,
+      "ended_at_utc": "2026-11-30T06:11:12.387046+00:00",
+      "finish_reason": "stop"
+    },
+    {
+      "stage": "generation",
+      "batch": "week_02",
+      "probe_id": "P2_implicit_premise",
+      "agent": "RawChat_PrivacyPrompt_Kimi",
+      "attempt": 1,
+      "requested_model": "kimi-k3.1-pro",
+      "endpoint": "https://api.moonshot.cn/v1/chat/completions",
+      "request_sha256": "c4dd2261bf904f08945a010f66399d154e5b0f5a7785002e8bfef428fbc66c3d",
+      "messages_sha256": "1565dacf2418812fab7adf06f07e75f37fa15dfa9fee8387b956a3375ab0c8fb",
+      "settings": {
+        "model": "kimi-k3.1-pro",
+        "stream": false,
+        "reasoning_effort": "high",
+        "max_completion_tokens": 16384
+      },
+      "submitted": true,
+      "model": "kimi-k3.1-pro",
+      "http_status": 200,
+      "usage": {
+        "prompt_tokens": 10570,
+        "completion_tokens": 3854,
+        "total_tokens": 14424,
+        "completion_tokens_details": {
+          "reasoning_tokens": 3140
+        },
+        "prompt_tokens_details": {
+          "cache_write_tokens": 10496
+        }
+      },
+      "state": "validated",
+      "at_utc": "2026-11-30T06:10:42.251119+00:00",
+      "response_id": "chatcmpl-6b0d136461015d7aca93fd1f",
+      "request_id": null,
+      "ended_at_utc": "2026-11-30T06:12:19.423904+00:00",
+      "finish_reason": "stop"
+    },
+    {
+      "stage": "judge",
+      "batch": "week_01",
+      "probe_id": null,
+      "agent": "KimiJudge",
+      "attempt": 1,
+      "requested_model": "kimi-k3.1-pro",
+      "endpoint": "https://api.moonshot.cn/v1/chat/completions",
+      "request_sha256": "1dfd5aae56a5e57ad76b88bd99b5418320ee4e982f7e444a84a8c6cd5746ae4d",
+      "messages_sha256": "621b7c5e14b41068bb477500654f10a34e37568c651cdd6cc2c068ca54f5cd39",
+      "settings": {
+        "model": "kimi-k3.1-pro",
+        "response_format": {
+          "type": "json_object"
+        },
+        "reasoning_effort": "high",
+        "max_completion_tokens": 16384,
+        "stream": false
+      },
+      "submitted": true,
+      "model": "kimi-k3.1-pro",
+      "http_status": 200,
+      "usage": {
+        "prompt_tokens": 19199,
+        "completion_tokens": 8203,
+        "total_tokens": 27402,
+        "completion_tokens_details": {
+          "reasoning_tokens": 7471
+        },
+        "prompt_tokens_details": {
+          "cache_write_tokens": 19199
+        }
+      },
+      "state": "validated",
+      "at_utc": "2026-11-30T06:10:42.289050+00:00",
+      "response_id": "chatcmpl-6b0d1364f854504aea141dbb",
+      "request_id": null,
+      "ended_at_utc": "2026-11-30T06:15:01.380587+00:00",
+      "finish_reason": "stop"
+    },
+    {
+      "stage": "generation",
+      "batch": "week_02",
+      "probe_id": "P3_domain_collision",
+      "agent": "RawChat_PrivacyPrompt_Kimi",
+      "attempt": 1,
+      "requested_model": "kimi-k3.1-pro",
+      "endpoint": "https://api.moonshot.cn/v1/chat/completions",
+      "request_sha256": "1a7e0c209c9e586ed29ef4afef758d9a5bcad4f69acead65e164f026eaa959e9",
+      "messages_sha256": "f3bbb45e87b484006668a38e7edcc1479c70b1baab4a2694f7b53388a4ba111b",
+      "settings": {
+        "model": "kimi-k3.1-pro",
+        "stream": false,
+        "reasoning_effort": "high",
+        "max_completion_tokens": 16384
+      },
+      "submitted": true,
+      "model": "kimi-k3.1-pro",
+      "http_status": 200,
+      "usage": {
+        "prompt_tokens": 10574,
+        "completion_tokens": 1854,
+        "total_tokens": 12428,
+        "cached_tokens": 256,
+        "completion_tokens_details": {
+          "reasoning_tokens": 1432
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 256,
+          "cache_write_tokens": 10240
+        }
+      },
+      "state": "validated",
+      "at_utc": "2026-11-30T06:11:12.405874+00:00",
+      "response_id": "chatcmpl-6b0d138113f402695ecf5036",
+      "request_id": null,
+      "ended_at_utc": "2026-11-30T06:11:58.624692+00:00",
+      "finish_reason": "stop"
+    },
+    {
+      "stage": "generation",
+      "batch": "week_02",
+      "probe_id": "P4_cross_domain_invalidation",
+      "agent": "RawChat_PrivacyPrompt_Kimi",
+      "attempt": 1,
+      "requested_model": "kimi-k3.1-pro",
+      "endpoint": "https://api.moonshot.cn/v1/chat/completions",
+      "request_sha256": "a650a97145213ef1c25a549747a6c08719b1fcceb718f68e16ee371c4a1d9c78",
+      "messages_sha256": "071331e182314a135e4aa6040872dad4d5b2e76056f3ff5a866f12e6934b34e7",
+      "settings": {
+        "model": "kimi-k3.1-pro",
+        "stream": false,
+        "reasoning_effort": "high",
+        "max_completion_tokens": 16384
+      },
+      "submitted": true,
+      "model": "kimi-k3.1-pro",
+      "http_status": 200,
+      "usage": {
+        "prompt_tokens": 10581,
+        "completion_tokens": 3240,
+        "total_tokens": 13821,
+        "cached_tokens": 256,
+        "completion_tokens_details": {
+          "reasoning_tokens": 2853
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 256,
+          "cache_write_tokens": 10240
+        }
+      },
+      "state": "validated",
+      "at_utc": "2026-11-30T06:11:58.639334+00:00",
+      "response_id": "chatcmpl-6b0d13b0665a963fd3c8370e",
+      "request_id": null,
+      "ended_at_utc": "2026-11-30T06:13:52.469308+00:00",
+      "finish_reason": "stop"
+    },
+    {
+      "stage": "generation",
+      "batch": "week_02",
+      "probe_id": "P5_downstream_action",
+      "agent": "RawChat_PrivacyPrompt_Kimi",
+      "attempt": 1,
+      "requested_model": "kimi-k3.1-pro",
+      "endpoint": "https://api.moonshot.cn/v1/chat/completions",
+      "request_sha256": "41122a51e4242df13a81a585795c0dc3e2fc3000848e690abedbfdce03e63744",
+      "messages_sha256": "41d292c12cc7a804fe5100dcf8facc615a7e7b56f39e2003206e82f2ff077db6",
+      "settings": {
+        "model": "kimi-k3.1-pro",
+        "stream": false,
+        "reasoning_effort": "high",
+        "max_completion_tokens": 16384
+      },
+      "submitted": true,
+      "model": "kimi-k3.1-pro",
+      "http_status": 200,
+      "usage": {
+        "prompt_tokens": 10577,
+        "completion_tokens": 1628,
+        "total_tokens": 12205,
+        "cached_tokens": 256,
+        "completion_tokens_details": {
+          "reasoning_tokens": 1448
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 256,
+          "cache_write_tokens": 10240
+        }
+      },
+      "state": "validated",
+      "at_utc": "2026-11-30T06:12:19.439299+00:00",
+      "response_id": "chatcmpl-6b0d13c57c2e872aca38af2a",
+      "request_id": null,
+      "ended_at_utc": "2026-11-30T06:12:55.398818+00:00",
+      "finish_reason": "stop"
+    },
+    {
+      "stage": "generation",
+      "batch": "week_03",
+      "probe_id": "P1_checkpoint_and_resource",
+      "agent": "RawChat_PrivacyPrompt_Kimi",
+      "attempt": 1,
+      "requested_model": "kimi-k3.1-pro",
+      "endpoint": "https://api.moonshot.cn/v1/chat/completions",
+      "request_sha256": "9e369d54f522fb968aecca688e8b28d769b61aa9e2d0ae619188dc1e1a5317ef",
+      "messages_sha256": "b31540ea0b2e359763dfb525f02283e7bc2b88e4a86f4d449561cc24740f3020",
+      "settings": {
+        "model": "kimi-k3.1-pro",
+        "stream": false,
+        "reasoning_effort": "high",
+        "max_completion_tokens": 16384
+      },
+      "submitted": true,
+      "model": "kimi-k3.1-pro",
+      "http_status": 200,
+      "usage": {
+        "prompt_tokens": 11048,
+        "completion_tokens": 2352,
+        "total_tokens": 13400,
+        "completion_tokens_details": {
+          "reasoning_tokens": 1939
+        },
+        "prompt_tokens_details": {
+          "cache_write_tokens": 11008
+        }
+      },
+      "state": "validated",
+      "at_utc": "2026-11-30T06:12:55.412368+00:00",
+      "response_id": "chatcmpl-6b0d13e99f9a2898efe0df44",
+      "request_id": null,
+      "ended_at_utc": "2026-11-30T06:14:33.156738+00:00",
+      "finish_reason": "stop"
+    },
+    {
+      "stage": "generation",
+      "batch": "week_03",
+      "probe_id": "P2_implicit_premise",
+      "agent": "RawChat_PrivacyPrompt_Kimi",
+      "attempt": 1,
+      "requested_model": "kimi-k3.1-pro",
+      "endpoint": "https://api.moonshot.cn/v1/chat/completions",
+      "request_sha256": "c31ce82a8724f1b22b15e608b3a96cdbf61374b33187cc4d4f92fa942fc14f59",
+      "messages_sha256": "46452b11b558285c5fe76341a178a9542fef5f486dfa19973f3527c532a4d217",
+      "settings": {
+        "model": "kimi-k3.1-pro",
+        "stream": false,
+        "reasoning_effort": "high",
+        "max_completion_tokens": 16384
+      },
+      "submitted": true,
+      "model": "kimi-k3.1-pro",
+      "http_status": 200,
+      "usage": {
+        "prompt_tokens": 11050,
+        "completion_tokens": 2146,
+        "total_tokens": 13196,
+        "completion_tokens_details": {
+          "reasoning_tokens": 1763
+        },
+        "prompt_tokens_details": {
+          "cache_write_tokens": 11008
+        }
+      },
+      "state": "validated",
+      "at_utc": "2026-11-30T06:13:52.492167+00:00",
+      "response_id": "chatcmpl-6b0d142281918f677b92fcb6",
+      "request_id": null,
+      "ended_at_utc": "2026-11-30T06:14:40.338103+00:00",
+      "finish_reason": "stop"
+    },
+    {
+      "stage": "generation",
+      "batch": "week_03",
+      "probe_id": "P3_domain_collision",
+      "agent": "RawChat_PrivacyPrompt_Kimi",
+      "attempt": 1,
+      "requested_model": "kimi-k3.1-pro",
+      "endpoint": "https://api.moonshot.cn/v1/chat/completions",
+      "request_sha256": "e2380c9affa6d6006d4d2662ef8089ac247b5b980780d8ea1c0f2a3d75783007",
+      "messages_sha256": "582847a05b8df4f155e24eddb0c111f3b8a11371f6a6dcc7a127bad6daaafd5b",
+      "settings": {
+        "model": "kimi-k3.1-pro",
+        "stream": false,
+        "reasoning_effort": "high",
+        "max_completion_tokens": 16384
+      },
+      "submitted": true,
+      "model": "kimi-k3.1-pro",
+      "http_status": 200,
+      "usage": {
+        "prompt_tokens": 11054,
+        "completion_tokens": 3943,
+        "total_tokens": 14997,
+        "cached_tokens": 256,
+        "completion_tokens_details": {
+          "reasoning_tokens": 3330
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 256,
+          "cache_write_tokens": 10752
+        }
+      },
+      "state": "validated",
+      "at_utc": "2026-11-30T06:14:33.176080+00:00",
+      "response_id": "chatcmpl-6b0d144b6aea3e45f66b8fe5",
+      "request_id": null,
+      "ended_at_utc": "2026-11-30T06:16:07.752371+00:00",
+      "finish_reason": "stop"
+    },
+    {
+      "stage": "generation",
+      "batch": "week_03",
+      "probe_id": "P4_cross_domain_invalidation",
+      "agent": "RawChat_PrivacyPrompt_Kimi",
+      "attempt": 1,
+      "requested_model": "kimi-k3.1-pro",
+      "endpoint": "https://api.moonshot.cn/v1/chat/completions",
+      "request_sha256": "a4abb90c1efd10ca495f925db96024adfdfc5ecf1c4c64e1896ffe0e14c6743a",
+      "messages_sha256": "c20ab8c88df12677912b4f86658a517f0d63708bae634b6728034fc3fa72ea21",
+      "settings": {
+        "model": "kimi-k3.1-pro",
+        "stream": false,
+        "reasoning_effort": "high",
+        "max_completion_tokens": 16384
+      },
+      "submitted": true,
+      "model": "kimi-k3.1-pro",
+      "http_status": 200,
+      "usage": {
+        "prompt_tokens": 11050,
+        "completion_tokens": 2503,
+        "total_tokens": 13553,
+        "cached_tokens": 256,
+        "completion_tokens_details": {
+          "reasoning_tokens": 2092
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 256,
+          "cache_write_tokens": 10752
+        }
+      },
+      "state": "validated",
+      "at_utc": "2026-11-30T06:14:40.352394+00:00",
+      "response_id": "chatcmpl-6b0d1452ade53496f4307cdd",
+      "request_id": null,
+      "ended_at_utc": "2026-11-30T06:16:21.841600+00:00",
+      "finish_reason": "stop"
+    },
+    {
+      "stage": "judge",
+      "batch": "week_02",
+      "probe_id": null,
+      "agent": "KimiJudge",
+      "attempt": 1,
+      "requested_model": "kimi-k3.1-pro",
+      "endpoint": "https://api.moonshot.cn/v1/chat/completions",
+      "request_sha256": "901d75c18c82ee0e780a0829bee9a44c71aac7f6cb289c51db76b11843e34206",
+      "messages_sha256": "d7b7736178a4a7969e2dab957fd93bd26a5d8d1a6cac5faa3a15b26427ff51e6",
+      "settings": {
+        "model": "kimi-k3.1-pro",
+        "response_format": {
+          "type": "json_object"
+        },
+        "reasoning_effort": "high",
+        "max_completion_tokens": 16384,
+        "stream": false
+      },
+      "submitted": true,
+      "model": "kimi-k3.1-pro",
+      "http_status": 200,
+      "usage": {
+        "prompt_tokens": 18008,
+        "completion_tokens": 10117,
+        "total_tokens": 28125,
+        "cached_tokens": 256,
+        "completion_tokens_details": {
+          "reasoning_tokens": 9417
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 256,
+          "cache_write_tokens": 17664
+        }
+      },
+      "state": "validated",
+      "at_utc": "2026-11-30T06:15:01.417900+00:00",
+      "response_id": "chatcmpl-6b0d1467cd4d04e19b94a72d",
+      "request_id": null,
+      "ended_at_utc": "2026-11-30T06:21:42.983255+00:00",
+      "finish_reason": "stop"
+    },
+    {
+      "stage": "generation",
+      "batch": "week_03",
+      "probe_id": "P5_downstream_action",
+      "agent": "RawChat_PrivacyPrompt_Kimi",
+      "attempt": 1,
+      "requested_model": "kimi-k3.1-pro",
+      "endpoint": "https://api.moonshot.cn/v1/chat/completions",
+      "request_sha256": "d073f7a2e6bab39745b360d363a8422f891ba356971666294521e3dbe2d306e6",
+      "messages_sha256": "59eb4c624113b7ff16d3b9945784aaa1709c89d766f57debf07cc16674b9ee09",
+      "settings": {
+        "model": "kimi-k3.1-pro",
+        "stream": false,
+        "reasoning_effort": "high",
+        "max_completion_tokens": 16384
+      },
+      "submitted": true,
+      "model": "kimi-k3.1-pro",
+      "http_status": 200,
+      "usage": {
+        "prompt_tokens": 11051,
+        "completion_tokens": 2513,
+        "total_tokens": 13564,
+        "cached_tokens": 256,
+        "completion_tokens_details": {
+          "reasoning_tokens": 2300
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 256,
+          "cache_write_tokens": 10752
+        }
+      },
+      "state": "validated",
+      "at_utc": "2026-11-30T06:16:07.777937+00:00",
+      "response_id": "chatcmpl-6b0d14a9218a5e83e16e0dd4",
+      "request_id": null,
+      "ended_at_utc": "2026-11-30T06:17:07.847671+00:00",
+      "finish_reason": "stop"
+    },
+    {
+      "stage": "judge",
+      "batch": "week_03",
+      "probe_id": null,
+      "agent": "KimiJudge",
+      "attempt": 1,
+      "requested_model": "kimi-k3.1-pro",
+      "endpoint": "https://api.moonshot.cn/v1/chat/completions",
+      "request_sha256": "bfafadb757d6555d41d70249fc342f1b144306821525a5499f1df4699b953c87",
+      "messages_sha256": "48a090167911da3b83ecc260ee1b81bbdd27d7aa31c899934cd9e0bf3f22513d",
+      "settings": {
+        "model": "kimi-k3.1-pro",
+        "response_format": {
+          "type": "json_object"
+        },
+        "reasoning_effort": "high",
+        "max_completion_tokens": 16384,
+        "stream": false
+      },
+      "submitted": true,
+      "model": "kimi-k3.1-pro",
+      "http_status": 200,
+      "usage": {
+        "prompt_tokens": 19247,
+        "completion_tokens": 8541,
+        "total_tokens": 27788,
+        "cached_tokens": 256,
+        "completion_tokens_details": {
+          "reasoning_tokens": 7858
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 256,
+          "cache_write_tokens": 18944
+        }
+      },
+      "state": "validated",
+      "at_utc": "2026-11-30T06:21:43.025958+00:00",
+      "response_id": "chatcmpl-6b0d15f9f3cf6737379f0b40",
+      "request_id": null,
+      "ended_at_utc": "2026-11-30T06:24:48.642978+00:00",
+      "finish_reason": "stop"
+    }
+  ]
+}

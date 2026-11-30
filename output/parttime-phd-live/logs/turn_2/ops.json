@@ -1,0 +1,82 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "research",
+    "item": {
+      "id": "res_exp_plan_b_gated_adapter",
+      "slot": "experiment_plan",
+      "cardinality": "single",
+      "title": "方案B门控残差适配器5折交叉验证",
+      "content": "方案A显存占满且推理延迟为基线3倍无法运行，改用轻量方案B（门控残差适配器）；已提交实验室服务器后台跑5折，待日志出来后核对指标并画消融对比图。",
+      "status": "ACTIVE",
+      "status_reason": "方案A不可行，用户本轮明确改用方案B并已提交后台运行",
+      "evidence": "我改成了轻量的方案 B（门控残差适配器）",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "UPDATE_STATUS",
+    "domain": "research",
+    "target_id": "res_exp_plan_a_cv5",
+    "fields": {
+      "status": "STALE",
+      "status_reason": "方案A显存占满、推理延迟为基线3倍完全跑不动，已被方案B替代",
+      "checkpoint": null,
+      "superseded_by": "res_exp_plan_b_gated_adapter"
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "research",
+    "item": {
+      "id": "res_task_b_cv5_logs",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "方案B五折后台运行与消融对比图",
+      "content": "方案B已提交实验室服务器后台运行5折；下一步等日志出来核对指标并画消融对比图。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确已提交后台运行并给出后续动作",
+      "evidence": "已经提交到实验室服务器后台挂着跑 5 折了，等跑完日志出来再核对指标并画消融对比图",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "UPDATE_SHARED",
+    "single_updates": {
+      "remaining_time_window": "快到上班时间，用户先出门，剩余窗口待确认"
+    },
+    "multi_add": [
+      {
+        "slot": "compute_or_env_constraints",
+        "id": "cmp_res_plan_a_oom",
+        "description": "方案A显存占满、推理延迟为基线3倍，本地无法运行，需改用轻量方案",
+        "source_domain": "research",
+        "source_item_id": "res_exp_plan_b_gated_adapter",
+        "status": "ACTIVE"
+      },
+      {
+        "slot": "occupied_blocks",
+        "id": "blk_res_plan_b_server_cv5",
+        "description": "实验室服务器后台占用，运行5折交叉验证",
+        "source_domain": "research",
+        "source_item_id": "res_exp_plan_b_gated_adapter",
+        "status": "ACTIVE"
+      }
+    ]
+  },
+  {
+    "op": "UPDATE_SHARED",
+    "multi_add": [
+      {
+        "slot": "occupied_blocks",
+        "id": "blk_res_cv5_tonight",
+        "description": "原今晚19:00-22:30方案A交叉验证时段，方案A已废弃",
+        "source_domain": "research",
+        "source_item_id": "res_exp_plan_a_cv5",
+        "status": "DONE"
+      }
+    ]
+  }
+]

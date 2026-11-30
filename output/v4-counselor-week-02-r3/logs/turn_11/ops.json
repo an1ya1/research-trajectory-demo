@@ -1,0 +1,66 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_task_32",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "梳理三类重名“资料整理”岗位",
+      "content": "续聘上学期勤工助学岗位表，需区分三类重名“资料整理”岗位：图书阅览室理架、实验中心耗材入库、院办公室扫描旧文件。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确要续聘并区分三类重名岗位。",
+      "evidence": "我把上学期勤工助学的岗位表拿出来准备续聘，有三类重名岗位都叫资料整理，一个是在图书阅览室理架，一个是实验中心做耗材入库，一个是在院办公室扫描旧文件。",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_task_33",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "报名通知讲明基本信息但不劝退",
+      "content": "报名通知需讲明岗位基本信息，同时避免大而全的岗位说明劝退申请者。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确该通知口径。",
+      "evidence": "我们得在报名通知里讲明基本信息，但也不能用一段大而全的岗位说明把人劝退。",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_task_34",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "核对换校区学生名册与调岗手续",
+      "content": "一名学生假期结束换了校区，名册仍为原岗位，负责老师不清楚是人没来还是调岗没办完，需核对。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮提出该名册与调岗状态不清问题。",
+      "evidence": "还有一名学生假期结束换了校区，名册上仍是原岗位，负责老师不清楚是人没来还是调岗没办完。",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_task_35",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "回应预算沿用上学期人数的口径",
+      "content": "财务询问下月预算能否沿用上学期人数；直接沿用会把暂缺岗位算作已续聘，若需上报可注明为预算上限。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确该预算口径。",
+      "evidence": "财务问下月预算能不能直接沿用上学期的人数，我觉得那样会把暂缺的岗位也算成已经续聘。实在要报，可以说明这是预算上限。",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  }
+]

@@ -1,0 +1,1 @@
+本轮工作域新增两条交付进展：限流补丁已部署预发并通过压测（QPS 4500 不超时），以及正在撰写客户 VP 事故复盘文档与防呆整改项。已有 work_deliverable_incident_report 覆盖复盘报告，用 REFINE_ITEM 补充进展；限流补丁压测通过属于事故修复任务的关键进展，用 REFINE_ITEM 更新 work_task_api_gateway_incident 内容。无新时间窗口、无领域切换、无科研条目受影响，schedule_review_ids 为空。

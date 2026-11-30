@@ -1,0 +1,42 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "wk_medical_record_review",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "向病案室提交出院文书复核说明",
+      "content": "病案室退回出院文书，扫描附件归档顺序与医嘱目录序号不一致；截图显示同一张纸被扫两次（一份页脚有签收时间、一份加手写页码），系暂存盘导出与交班重扫所致。需提交复核说明：保住已签版本、标明待收原件页，说明重复件为同一原纸复扫、另有两份附件未收到，并解释封面签收与单页图像合格是两个节点、原批接收时间与共享盘末次修改时间相反的情况。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确需向病案室交复核说明",
+      "evidence": "怎样向病案室交一份复核说明，既保住已经签过的版本，又让他们明确知道哪些页还在等原件？",
+      "checkpoint": {
+        "stopped_at": "已确认重复件为同一原纸复扫，另有两份附件未收到",
+        "next_action": "整理复核说明并附页序、版本状态和责任岗位小表",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "wk_handover_rescan_lookup",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "交接说明补充机台重扫记录回查与页数核实岗位",
+      "content": "需在交接说明中纳入如何回查机台当天重扫记录、由哪个岗位核实最终页数，并让新人明白封面签收与单页图像合格是两个节点。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确要求纳入交接说明",
+      "evidence": "能否把如何回查机台当天的重扫记录、由哪个岗位核实最终页数纳入交接说明。",
+      "checkpoint": {
+        "stopped_at": "尚未开始补充交接说明",
+        "next_action": "补充机台重扫记录回查方式及页数核实岗位",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null
+    }
+  }
+]

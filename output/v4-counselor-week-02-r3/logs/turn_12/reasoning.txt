@@ -1,0 +1,1 @@
+本轮为工作域，新增三项工作条目：协商草案、统一发布更新消息的人、下午与双方老师协商的时间承诺。下午协商窗口未与科研周四晚写作窗口重叠，schedule_review_ids 为空，无需 IMPACTED。新增 occupied_blocks 记录下午协商占用，引用 work_schedule_commitment_03。

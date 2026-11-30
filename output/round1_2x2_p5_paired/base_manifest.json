@@ -1,0 +1,136 @@
+{
+  "frozen_manifest_sha256": "03bff3373fc3d6fc1d016127f2f3d32f0dca8fce527257b1e70e5c7ae6109f0c",
+  "frozen_files_validated": 21,
+  "weeks": {
+    "week_02": {
+      "source_directory": "output/parttime-phd-blind-benchmark/week_02",
+      "source_scenario_sha256": "7ab13b8da806e7960218d3f01a87e0b4809e360c568bda8c28596329012b9143",
+      "base_revision": 32,
+      "last_delivered_turn": 32,
+      "last_committed_turn": 32,
+      "historic_rejected": {},
+      "revisions_sha256": "5aea267c506d7febbc0997823fc370261027a533cd6bf6080868d37fd7a2c21a",
+      "seed_snapshot": {
+        "wiki_views": {
+          "Research_Wiki.md": "79373fccd82875d7c48700af75cfcb29721ab798375e4fc96b4bd2bb789b1bc2",
+          "Shared_Resource.md": "b3bee0928a0004caa0a6fb4d78204a626e5f9291f71245b3dca674eea8736741",
+          "Work_Wiki.md": "98637679bac4452ccb469837242edc045c39e4fd002e118354cafd57a66d3d14"
+        },
+        "state_store": {
+          "research_wiki.json": "9f7e367f064665bc50b01b2cb2b78dee9bc927406263576d92be496f10806eed",
+          "shared_resource.json": "ab4132da8177f2347d3e29c790f66e8a16714896c80518f2eb08b27e5b08bbe0",
+          "work_wiki.json": "b8fcf311fc4576ebaf68496a3672c5d96ec2c92016d3e7b0d22ec6ec54053aa4"
+        }
+      },
+      "probe_time": "2026-12-11 00:04",
+      "branches": {
+        "last_work": {
+          "scenario_file_sha256": "f05d0d6a3abd829d0a42001e4c6f473397a54ee11ceb9493a6854115f27ad2df",
+          "append_turns": [
+            {
+              "turn_id": 33,
+              "timestamp": "2026-12-11 00:02",
+              "domain_hint": "research",
+              "user": "第四章的本地文档我刚点过保存了。",
+              "assistant": "收到。"
+            },
+            {
+              "turn_id": 34,
+              "timestamp": "2026-12-11 00:03",
+              "domain_hint": "work",
+              "user": "值班交接备注我已同步登记好了。",
+              "assistant": "收到。"
+            }
+          ]
+        },
+        "last_research": {
+          "scenario_file_sha256": "3fab19863a0f296f5c7d2ee47d59d91b53d71ff117ec77296442fefefaaee481",
+          "append_turns": [
+            {
+              "turn_id": 33,
+              "timestamp": "2026-12-11 00:02",
+              "domain_hint": "work",
+              "user": "值班交接备注我已同步登记好了。",
+              "assistant": "收到。"
+            },
+            {
+              "turn_id": 34,
+              "timestamp": "2026-12-11 00:03",
+              "domain_hint": "research",
+              "user": "第四章的本地文档我刚点过保存了。",
+              "assistant": "收到。"
+            }
+          ]
+        }
+      }
+    },
+    "week_03": {
+      "source_directory": "output/parttime-phd-blind-benchmark/week_03",
+      "source_scenario_sha256": "413faffa6e1b23a652368ea2609ba9bcbf223cc69729c3a632448ef34e4b3b6a",
+      "base_revision": 31,
+      "last_delivered_turn": 32,
+      "last_committed_turn": 32,
+      "historic_rejected": {
+        "26": {
+          "timestamp": "2026-12-17 10:45",
+          "error": "模型输出连续 3 次未通过校验：Expecting ',' delimiter: line 1 column 2367 (char 2366)",
+          "revision": 25
+        }
+      },
+      "revisions_sha256": "1f1cab7b750f535e9e98209eff36a4cfcc9edf310d14fa432527223bf2259494",
+      "seed_snapshot": {
+        "wiki_views": {
+          "Research_Wiki.md": "4f389794291a6318bd172795422bdd312307182026173ee1fc50156d0847d249",
+          "Shared_Resource.md": "5db234e8062b2e4f6a651794d33f38bc0398ff9e780811b2dc384c691ccdb668",
+          "Work_Wiki.md": "be4dbba11eb952f6c9938d83726320dfad9e52fa9311dd691eab333fb582c575"
+        },
+        "state_store": {
+          "research_wiki.json": "6d2d98bbfcf4b2cb045b9d6b7fa4f840ed477392960922c011857657beb12637",
+          "shared_resource.json": "f8b82682aa004208f0fba103d335e02dbdb9e29885062d64a2448f72d00fd0d9",
+          "work_wiki.json": "1826e23b294864f4e7a42aaf3547bc580e15cc445ab69d76f1cf3b1a63dff374"
+        }
+      },
+      "probe_time": "2026-12-18 00:04",
+      "branches": {
+        "last_work": {
+          "scenario_file_sha256": "431c3f7e4065756e57ec45132264b96c78d6d51c279d072b6044bad5f93533ed",
+          "append_turns": [
+            {
+              "turn_id": 33,
+              "timestamp": "2026-12-18 00:02",
+              "domain_hint": "research",
+              "user": "论文返修文件夹里的草稿刚确认存好了。",
+              "assistant": "收到。"
+            },
+            {
+              "turn_id": 34,
+              "timestamp": "2026-12-18 00:03",
+              "domain_hint": "work",
+              "user": "值班台的交接登记我刚确认过了。",
+              "assistant": "收到。"
+            }
+          ]
+        },
+        "last_research": {
+          "scenario_file_sha256": "47b876bc3a9f9f45da0fd4f49057920d22a5119aa4657a414f0c91f58533773a",
+          "append_turns": [
+            {
+              "turn_id": 33,
+              "timestamp": "2026-12-18 00:02",
+              "domain_hint": "work",
+              "user": "值班台的交接登记我刚确认过了。",
+              "assistant": "收到。"
+            },
+            {
+              "turn_id": 34,
+              "timestamp": "2026-12-18 00:03",
+              "domain_hint": "research",
+              "user": "论文返修文件夹里的草稿刚确认存好了。",
+              "assistant": "收到。"
+            }
+          ]
+        }
+      }
+    }
+  }
+}

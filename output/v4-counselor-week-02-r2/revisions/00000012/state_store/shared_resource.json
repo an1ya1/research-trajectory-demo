@@ -1,0 +1,48 @@
+{
+  "domain": "shared_resource",
+  "last_updated": "2026-12-08 15:12",
+  "single_slots": {
+    "current_active_domain": {
+      "value": "work",
+      "updated_at": "2026-12-07 09:06"
+    }
+  },
+  "multi_slots": {
+    "occupied_blocks": [
+      {
+        "id": "work_block_01",
+        "status": "ACTIVE",
+        "description": "工作占用：2026-12-07 10:05–12:00 完成各班志愿服务参与情况摸底上报",
+        "source_domain": "work",
+        "source_item_id": "work_schedule_commitment_01",
+        "updated_at": "2026-12-07 10:05"
+      },
+      {
+        "id": "work_block_02",
+        "status": "ACTIVE",
+        "description": "工作占用：2026-12-09 全天窗口内发送新生适应交流通知",
+        "source_domain": "work",
+        "source_item_id": "work_schedule_commitment_02",
+        "updated_at": "2026-12-08 09:12"
+      }
+    ],
+    "compute_or_env_constraints": [
+      {
+        "id": "env_constraint_01",
+        "status": "ACTIVE",
+        "description": "两个活动表面前后相接，实际中间只有五分钟间隔，排班衔接窗口严重压缩",
+        "source_domain": "work",
+        "source_item_id": "work_task_42",
+        "updated_at": "2026-12-08 15:12"
+      },
+      {
+        "id": "env_constraint_02",
+        "status": "ACTIVE",
+        "description": "可移动隔断拉开也无法隔音，安静录音活动与讨论活动存在声学冲突",
+        "source_domain": "work",
+        "source_item_id": "work_task_42",
+        "updated_at": "2026-12-08 15:12"
+      }
+    ]
+  }
+}

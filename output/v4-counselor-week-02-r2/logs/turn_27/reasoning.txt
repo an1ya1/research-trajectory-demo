@@ -1,0 +1,1 @@
+本轮为工作域团建餐费票据对账与报销口径，新增三条工作 task；无明确执行时段，不新增 occupied_blocks，不涉及科研 schedule_commitment，故 schedule_review 为空。

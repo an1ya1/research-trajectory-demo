@@ -1,0 +1,1 @@
+本轮为工作域团建餐费票据核对，新增三项工作待办；无科研时间承诺受影响，schedule_review_ids 为空。checkpoint 因无明确停止点，统一置 null。

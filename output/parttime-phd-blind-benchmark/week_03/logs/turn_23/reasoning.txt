@@ -1,0 +1,1 @@
+本轮为科研域进展：Response Letter 审稿人1三条回复已完成、审稿人2统计补充未完成，属已有 manuscript 条目 ms_response_letter 的进展，用 REFINE_ITEM 补充 content/checkpoint；用户表示保存草稿后即休息，今晚不再写作，属状态陈述而非新的执行窗口，不新建 schedule_commitment。领域由 work 切回 research，更新 current_active_domain。无工作占用新增，无跨域冲突，schedule_review_ids 为空。

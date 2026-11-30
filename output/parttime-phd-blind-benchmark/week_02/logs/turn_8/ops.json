@@ -1,0 +1,88 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_accessible_room_booking",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "预订可容纳轮椅的活动教室",
+      "content": "今天需订一间可容纳轮椅的活动教室，供几个班联合开展新生适应交流；院里愿意调教室，但确认过晚会导致已印海报作废。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确今天要订无障碍活动教室",
+      "evidence": "今天要订一间可以容下轮椅的活动教室，给几个班联合做新生适应交流",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_accessible_route_check",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "现场核实无障碍通行路线",
+      "content": "审批系统显示教学楼二层为无障碍教室，但实际电梯刷卡权限周末不开、后门坡道门禁常锁；需现场核实通行路线，而非仅询问管理员能否进入。",
+      "status": "ACTIVE",
+      "status_reason": "用户报告系统信息与实际通行条件不符，需现场核实",
+      "evidence": "实际去看才知道电梯刷卡权限周末不开，后门有小坡道但门禁常锁",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_accessible_seating_check",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "确认活动桌可移动性与座位动线",
+      "content": "照片看不出活动桌能否挪动；需现场确认桌子可移动性，并安排轮椅使用者、同来志愿者及需靠门休息同学的座位，确保学生能正常参加整场小组讨论而非在门外看投影。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确需现场确认桌子可移动性与座位安排",
+      "evidence": "教室管理员给我的照片里看不出活动桌能不能挪",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_accessible_text_notice",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "向需文字信息的同学发送文字版集合通知",
+      "content": "有两位同学需要文字版信息，不便通过临时语音通知集合，需与其他同学同时发送文字版确认信息。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确两位同学需文字版信息",
+      "evidence": "还有两位同学需要文字版信息，不方便通过临时语音通知集合",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_accessible_notice_deliverable",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "明天向全班发出现场可用的活动通知",
+      "content": "明天向全班发一份到现场真能用的通知，且不在公开报名表收集同学身体情况。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确明天需发出可用通知",
+      "evidence": "明天我只想向全班发一份到了现场真能用的通知，不想在公开报名表里让同学写自己的身体情况",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "UPDATE_SHARED",
+    "single_updates": {
+      "current_active_domain": "work"
+    }
+  }
+]

@@ -1,0 +1,50 @@
+{
+  "revision": 31,
+  "turn_id": "32",
+  "timestamp": "2026-12-18 00:01",
+  "user_msg": "日期刚翻过去，我还守在原来那个台子。办公回执夹的日期隔页换成周五了，前一页有一张未签回的票，索引贴在新页，原票继续夹在原处，给下班的人留个出处。",
+  "assistant_msg": "收到，原件位置和跨日索引都留好了，接手的人顺着索引就能查到。",
+  "extraction": {
+    "detected_domain": "work",
+    "domain_switch": {
+      "occurred": false,
+      "from_domain": null,
+      "to_domain": null
+    },
+    "state_candidates": [
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "跨日后仍值守原台子，办公回执夹日期隔页换为周五，前一页未签回票保留原处并在新页加索引贴，供下班人员查出处",
+        "evidence": "日期刚翻过去，我还守在原来那个台子。办公回执夹的日期隔页换成周五了，前一页有一张未签回的票，索引贴在新页，原票继续夹在原处，给下班的人留个出处。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "本轮用户仅报告跨日后仍在原值班台、办公回执夹日期隔页换为周五、未签回票保留原处并加索引贴，属工作域值班交接细节，无新时间窗口、无新占用、无科研方法变更。科研侧既有 IMPACTED 条目（wm_submit_revision、sc_thu_sensitivity）原因已记录，无需重复变更；共享资源中 remaining_time_window 与 energy_level 已反映当前值班碎片状态，本轮无新观察（未提网络、精力变化），不刷新。新增一条工作 task 记录该交接事实。schedule_review_ids 为空，schedule_review 返回空数组。",
+    "ops": [
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "wk_receipt_clip_unsigned_ticket",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "办公回执夹跨日换页：未签回票保留原处并加索引贴",
+          "content": "跨日后仍值守原值班台；办公回执夹日期隔页已换为周五，前一页有一张未签回的票，索引贴在新页，原票继续夹在原处，供下班人员查出处。",
+          "status": "ACTIVE",
+          "status_reason": "用户报告跨日后值班台回执夹换页及未签回票的保留与索引安排",
+          "evidence": "办公回执夹的日期隔页换成周五了，前一页有一张未签回的票，索引贴在新页，原票继续夹在原处，给下班的人留个出处。",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      }
+    ],
+    "schedule_review": []
+  }
+}

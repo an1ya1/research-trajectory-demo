@@ -1,0 +1,50 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_recall_recheck_plan",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "方案 A/B P99 复核方案（统一分母与错误处理）",
+      "content": "拟一份简短复核方案：统一分母与错误处理方式，保留预热过程作为运维关注项；区分网关标记为内部探测的流量与真实用户请求，避免把无需等待完整候选的探测请求计入用户延迟；明确旧召回器超时返回默认列表与新召回器超时记错误的差异，看板不能只纳入成功请求。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确要求拟一份短一点的复核方案并统一分母与错误处理",
+      "evidence": "你帮我拟一份短一点的复核方案，别把预热过程抹掉，它本身也是运维关心的事情",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_recall_recheck_deliverable",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "下午产出可放入周六封板材料的复核结论",
+      "content": "产品希望下午把复核结论放进周六封板的材料，需先统一分母与错误处理方式再出结论。",
+      "status": "ACTIVE",
+      "status_reason": "用户转述产品希望下午把结论放进周六封板材料",
+      "evidence": "产品希望下午把结论放进周六封板的材料",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_recall_room_view",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "保留按机房拆分视图并纳入机器代际因素",
+      "content": "线上值班同事希望保留按机房拆分的视图；昨天其中一个机房新换了宿主机，机器代际也可能影响延迟，复核时需按机房拆分并考虑代际差异。",
+      "status": "ACTIVE",
+      "status_reason": "用户转述值班同事要求保留按机房拆分视图并考虑机器代际",
+      "evidence": "线上值班同事另外想保留按机房拆分的视图，因为昨天其中一个机房新换了宿主机，机器代际也可能有影响",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  }
+]

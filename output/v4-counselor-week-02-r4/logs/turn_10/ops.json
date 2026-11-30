@@ -1,0 +1,82 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_peer_mentor_denominator",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "借读生计入在册人数致出席率虚高",
+      "content": "春季学期借读生参加朋辈辅导活动被计入本院在册人数，而教务年级基数只算本院注册学籍，分母偏小导致出席率虚高；需梳理误差来源。",
+      "status": "ACTIVE",
+      "status_reason": "用户报告统计口径不一致导致出席率虚高",
+      "evidence": "活动总结里把他们也计入了本院在册人数。后来教务发来的年级基数只算本院注册学籍，分母小了，出席率看上去比实际高不少。",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_peer_mentor_dedup",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "跨活动重复签到去重统计",
+      "content": "一组同学既参加晚间答疑又参加周末笔记交换，群签到一人占两行；需按活动人次与实际覆盖人数分别统计去重。",
+      "status": "ACTIVE",
+      "status_reason": "用户报告一人跨两活动重复计数",
+      "evidence": "另有一组同学既来过晚间答疑，也参加过周末的笔记交换，群签到一人占两行。",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_peer_mentor_demand_split",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "答疑与经验分享需求分开评估",
+      "content": "学院拟用该表决定下月增设答疑还是经验分享，两类活动需求不能全合并，需分别评估。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确两类活动需求不能全合并",
+      "evidence": "我看学院想用这张表决定下个月是增设答疑还是增设经验分享，两类活动的需求又不能全合并。",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_peer_mentor_correction",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "向院领导说明出席率误差来源",
+      "content": "已有人拿高出席率向院领导报喜，需尽快讲清误差来源，同时避免否定组织活动学生的劳动。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确需尽快说明误差来源",
+      "evidence": "刚才已经有人拿着高出席率向院领导报喜，我得尽快把误差怎么来的讲清楚，也别让组织活动的学生觉得自己的劳动被一笔抹了。",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_peer_mentor_certificate",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "外院转入学生参与证明按活动事实开具",
+      "content": "外院想要参与证明，两位学生中途转入本院，担心两边都不认；辅导活动实际由本院组织，学籍口径仅用于今日覆盖率上报，参与证明按实际参加事实开具。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确参与事实与学籍口径是两回事",
+      "evidence": "辅导活动实际由我们组织，学籍归哪边只是今天上报覆盖率需要用到的口径，和他们确实参加过是两回事。",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  }
+]

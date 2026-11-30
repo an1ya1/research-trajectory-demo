@@ -1,0 +1,27 @@
+{
+  "domain": "shared_resource",
+  "last_updated": "2026-12-08 15:12",
+  "single_slots": {
+    "current_active_domain": {
+      "value": "work",
+      "updated_at": "2026-12-08 15:12"
+    },
+    "remaining_time_window": {
+      "value": "2026-12-08 下午窗口被双方老师协商占用（约 13:00–18:00），科研写作与实验无可用连续时段，待协商结束后再评估",
+      "updated_at": "2026-12-08 15:12"
+    }
+  },
+  "multi_slots": {
+    "occupied_blocks": [
+      {
+        "id": "occ_room_negotiation_1208",
+        "status": "ACTIVE",
+        "description": "2026-12-08 下午 13:00–18:00 组织书院与学院双方老师协商自习室共用冲突，占用工作时段",
+        "source_domain": "work",
+        "source_item_id": "work_room_afternoon_negotiation",
+        "updated_at": "2026-12-08 15:12"
+      }
+    ],
+    "compute_or_env_constraints": []
+  }
+}

@@ -1,0 +1,19 @@
+[
+  {
+    "op": "UPDATE_SHARED",
+    "single_updates": {
+      "current_active_domain": "research",
+      "energy_level": "脑子嗡嗡响，精力较差"
+    },
+    "multi_add": [
+      {
+        "slot": "compute_or_env_constraints",
+        "id": "res_hotel_wifi_unstable_1204",
+        "description": "酒店房间 Wi-Fi 断断续续，网络不稳定，影响远程查看与在线操作",
+        "source_domain": "research",
+        "source_item_id": "res_exp_review_plan_short",
+        "status": "ACTIVE"
+      }
+    ]
+  }
+]

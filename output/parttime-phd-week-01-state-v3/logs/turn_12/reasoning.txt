@@ -1,0 +1,1 @@
+用户明确将训练脚本默认融合模块由方案 A（CrossModalAttn）替换为方案 B（GatedResidualAdapter），属同一实验实现的方法更换，故新增方案 B 实验条目、将 exp_ch3_planA 标 STALE 并指向新条目；5 折已挂 2 号卡后台运行，作为方案 B 的进展写入同一实验条目 checkpoint，不另建 task；周末回来导日志核指标画消融图作为新的执行承诺新增 schedule_commitment；共享资源新增 2 号卡算力占用记录；领域由 work 切回 research，更新 current_active_domain；无工作占用挤压科研窗口，schedule_review 为空；active_project 总览同步移除方案 A 名称并写明待重排。

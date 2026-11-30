@@ -1,0 +1,1 @@
+本轮为工作域新增三项任务：筹备学风调研学生焦点小组访谈、补充邀约遗漏群体（勤工助学晚班者与跨校区通勤者）、周五学院汇报材料需说明样本覆盖边界。均为工作域 task/deliverable 槽位（multi），无新时间窗口，不涉及科研 schedule_commitment，故 schedule_review 为空数组。领域未切换，共享资源无需变更。checkpoint 无明确停止点，置 null。

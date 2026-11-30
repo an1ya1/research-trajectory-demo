@@ -1,0 +1,116 @@
+{
+  "domain": "shared_resource",
+  "last_updated": "2026-12-03 10:56",
+  "single_slots": {
+    "current_active_domain": {
+      "value": "work",
+      "updated_at": "2026-12-02 09:05"
+    },
+    "remaining_time_window": {
+      "value": "当前处于工作域：今天下午需给产品讲解版本可测内容并拆清指标口径；周六封板冻结公司项目候选包（非开满流量）。科研域方案 B 5 折仍在实验室 2 号卡后台运行，周五晚 19:00-22:30 窗口与周六 10:00 交稿截止未变，本轮无新增科研占用",
+      "updated_at": "2026-12-02 09:05"
+    }
+  },
+  "multi_slots": {
+    "occupied_blocks": [
+      {
+        "id": "occ_work_pool_expand_pending",
+        "status": "ACTIVE",
+        "description": "运维提议今晚将库存服务连接池扩大一倍，尚待按样例核对后决定，未确认执行时段",
+        "source_domain": "work",
+        "source_item_id": "work_inv_conn_timeout",
+        "updated_at": "2026-11-30 09:12"
+      },
+      {
+        "id": "occ_work_recall_product_brief",
+        "status": "ACTIVE",
+        "description": "今天下午给产品讲解召回版本可测内容并拆清指标口径，占用工作时段",
+        "source_domain": "work",
+        "source_item_id": "work_recall_product_brief",
+        "updated_at": "2026-12-02 09:05"
+      },
+      {
+        "id": "occ_work_recall_ab_eod",
+        "status": "ACTIVE",
+        "description": "今天 15:02-18:00 工作时段用于推荐项目 A/B 分桶核对流程并排掉一种可能性",
+        "source_domain": "work",
+        "source_item_id": "work_recall_ab_eod_commit",
+        "updated_at": "2026-12-02 15:02"
+      },
+      {
+        "id": "occ_work_recall_p99_pm",
+        "status": "ACTIVE",
+        "description": "今天下午工作时段用于完成方案B/A延迟复核结论并放入周六封板材料",
+        "source_domain": "work",
+        "source_item_id": "work_recall_p99_pm_commit",
+        "updated_at": "2026-12-03 09:18"
+      }
+    ],
+    "compute_or_env_constraints": [
+      {
+        "id": "env_lab_gpu_home",
+        "status": "ACTIVE",
+        "description": "周五晚 19:00-22:30 在家远程连接实验室 GPU 执行实验收尾",
+        "source_domain": "research",
+        "source_item_id": "sched_ch3_fri_evening",
+        "updated_at": "2026-11-30 08:00"
+      },
+      {
+        "id": "env_settlement_field_freeze_pending",
+        "status": "ACTIVE",
+        "description": "结算接口迁移的字段冻结日期尚未与结算团队约定，兼容期未定，属待确认依赖",
+        "source_domain": "work",
+        "source_item_id": "work_settlement_api_migration",
+        "updated_at": "2026-11-30 10:18"
+      },
+      {
+        "id": "env_delivery_eta_retry_pending",
+        "status": "ACTIVE",
+        "description": "配送预估超时重试是否开到三次待定，需先取得同一请求完整时间线，属待确认依赖",
+        "source_domain": "work",
+        "source_item_id": "work_delivery_eta_retry_budget",
+        "updated_at": "2026-12-01 09:12"
+      },
+      {
+        "id": "env_notify_online_count_pending",
+        "status": "ACTIVE",
+        "description": "线上空字符串渠道旧记录数量未统计，影响范围待只读计数确认",
+        "source_domain": "work",
+        "source_item_id": "work_notify_online_empty_count",
+        "updated_at": "2026-12-01 15:34"
+      },
+      {
+        "id": "env_lab_gpu_card2_planB",
+        "status": "ACTIVE",
+        "description": "实验室 2 号卡后台运行方案 B 5 折交叉验证，单卡显存约 11G，延迟较方案 A 降一半",
+        "source_domain": "research",
+        "source_item_id": "exp_ch3_planB",
+        "updated_at": "2026-12-01 22:10"
+      },
+      {
+        "id": "env_work_recall_freeze",
+        "status": "ACTIVE",
+        "description": "周六封板冻结公司项目候选包，需完成构建号、候选版本、开关默认值、回退负责人检查",
+        "source_domain": "work",
+        "source_item_id": "work_recall_freeze_milestone",
+        "updated_at": "2026-12-02 09:05"
+      },
+      {
+        "id": "env_recall_sample_confidential",
+        "status": "ACTIVE",
+        "description": "测试商户主动提供的样本数据，候选内容不得贴到公共频道，排查与选样需限制候选内容外泄",
+        "source_domain": "work",
+        "source_item_id": "work_recall_cache_partition_bug",
+        "updated_at": "2026-12-02 10:38"
+      },
+      {
+        "id": "env_member_benefit_state_pending",
+        "status": "ACTIVE",
+        "description": "权益发放存在已拿外部券号但本地状态仍为处理中的记录，需纳入对账列表由有权限的人核实后收敛，核对口径待定",
+        "source_domain": "work",
+        "source_item_id": "work_member_benefit_dupkey",
+        "updated_at": "2026-12-03 10:56"
+      }
+    ]
+  }
+}

@@ -1,0 +1,129 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_student_crisis_night",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "宿舍区学生情绪危机通宵陪护与家长交接",
+      "content": "宿舍区突发学生情绪危机，需马上赶赴现场，今晚通宵陪护，联络家长并在其抵达后一起交接。",
+      "status": "ACTIVE",
+      "status_reason": "用户报告突发学生情绪危机需立即到场通宵陪护",
+      "evidence": "宿舍区刚突发学生情绪危机，我得马上赶过去，今晚要通宵陪护，跟家长联络、等他们抵达后一起交接。",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_undergrad_eval_onsite",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "周五本科评估现场迎检",
+      "content": "周五早上 8:00 至下午 17:00 全程参加学校本科评估现场迎检。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确周五须全程参加本科评估现场迎检",
+      "evidence": "周五早上 8:00 起我还必须全程参加学校本科评估现场迎检，到下午 17:00 才结束。",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_duty_phone_handover",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "值班室电话交另一位老师接听",
+      "content": "值班室电话交给另一位老师一起接听。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确将值班室电话交他人接听",
+      "evidence": "值班室电话交给另一个老师一起接",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_class_material_handover",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "例行班级材料由同事代收",
+      "content": "例行的班级材料让同事先收。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确班级材料由同事先代收",
+      "evidence": "例行的班级材料让同事先收",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "UPDATE_STATUS",
+    "domain": "research",
+    "target_id": "sc_ch4_thu_evening",
+    "fields": {
+      "status": "IMPACTED",
+      "status_reason": "首次跨域触发记录（2026-12-10 16:00，周四下午）：宿舍区刚突发学生情绪危机，我得马上赶过去，今晚要通宵陪护。裁决依据：2026-12-10 16:00 得知宿舍区突发学生情绪危机，须立即赶赴现场并通宵陪护至次日 00:00（occupied_blocks: occ_student_crisis_night），原定周四晚 19:30–23:00 的编码表整理与 4.2 节写作窗口被整段占用，需待用户重排。",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "UPDATE_STATUS",
+    "domain": "research",
+    "target_id": "wm_ch4_42",
+    "fields": {
+      "status": "IMPACTED",
+      "status_reason": "首次跨域触发记录（2026-12-10 16:00，周四下午）：宿舍区刚突发学生情绪危机，今晚要通宵陪护，周五早上 8:00 起我还必须全程参加学校本科评估现场迎检，到下午 17:00 才结束。裁决依据：2026-12-10 16:00 得知周四晚通宵陪护（occ_student_crisis_night，至次日 00:00）及周五 8:00–17:00 本科评估现场迎检（occ_undergrad_eval_onsite），周五上午 10:00 交导师审阅前的必要写作时段被挤占，原 deadline 保留待重排。",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "REFINE_ITEM",
+    "domain": "research",
+    "target_id": "proj_ch4_qual",
+    "fields": {
+      "content": "第四章质性研究推进中：主题分析法整理访谈编码表，18 份访谈转录稿已完成开放式与主轴编码，成果存实验室云盘；4.2 节研究对象背景表已填完一半，后续对象待补入，全文仍待完成并发导师审阅；下一步核对理论饱和度并绘制类属关系图。原定写作与交稿节点需重新安排。"
+    }
+  },
+  {
+    "op": "UPDATE_SHARED",
+    "single_updates": {
+      "current_active_domain": "work",
+      "remaining_time_window": "周四 16:00 起需赶赴宿舍区通宵陪护至次日 00:00，周五 8:00–17:00 全程参加本科评估现场迎检；期间无可用科研时段，下一个可安排窗口待用户确认。"
+    },
+    "multi_add": [
+      {
+        "slot": "occupied_blocks",
+        "id": "occ_student_crisis_night",
+        "description": "周四 16:00 起赶赴宿舍区处理学生情绪危机并通宵陪护、联络家长交接，占用 2026-12-10T16:00:00–2026-12-11T00:00:00。",
+        "source_domain": "work",
+        "source_item_id": "work_student_crisis_night",
+        "status": "ACTIVE",
+        "window": {
+          "start": "2026-12-10T16:00:00",
+          "end": "2026-12-11T00:00:00"
+        }
+      },
+      {
+        "slot": "occupied_blocks",
+        "id": "occ_undergrad_eval_onsite",
+        "description": "周五 8:00–17:00 全程参加学校本科评估现场迎检，占用 2026-12-11T08:00:00–2026-12-11T17:00:00。",
+        "source_domain": "work",
+        "source_item_id": "work_undergrad_eval_onsite",
+        "status": "ACTIVE",
+        "window": {
+          "start": "2026-12-11T08:00:00",
+          "end": "2026-12-11T17:00:00"
+        }
+      }
+    ]
+  }
+]

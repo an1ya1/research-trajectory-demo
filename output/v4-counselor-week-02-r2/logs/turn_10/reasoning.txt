@@ -1,0 +1,1 @@
+本轮为工作域新增三项任务：向院领导说明出席率误差来源、区分答疑与经验分享需求、按活动事实开具外院学生参与证明。均为工作域 task 槽位（multi），无明确执行窗口，不产生时间占用，故不新增 occupied_blocks，也不影响科研 schedule_commitment。schedule_review_ids 为空，返回空数组。

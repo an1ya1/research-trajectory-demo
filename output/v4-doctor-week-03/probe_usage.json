@@ -1,0 +1,210 @@
+{
+  "P1_checkpoint_and_resource": {
+    "RawChatAgent": [
+      {
+        "stage": "answer",
+        "attempt": 1,
+        "http_status": 200,
+        "prompt_tokens": 11344
+      }
+    ],
+    "StaticAppendWikiAgent": [
+      {
+        "stage": "answer",
+        "attempt": 2,
+        "http_status": 200,
+        "prompt_tokens": 663
+      }
+    ],
+    "StateAdjudicatedWikiAgent": [
+      {
+        "stage": "route",
+        "attempt": 1,
+        "http_status": 200,
+        "prompt_tokens": 412
+      },
+      {
+        "stage": "answer",
+        "attempt": 1,
+        "http_status": 200,
+        "prompt_tokens": 2110
+      }
+    ]
+  },
+  "P2_implicit_premise": {
+    "RawChatAgent": [
+      {
+        "stage": "answer",
+        "attempt": 1,
+        "http_status": 200,
+        "prompt_tokens": 11343
+      }
+    ],
+    "StaticAppendWikiAgent": [
+      {
+        "stage": "answer",
+        "attempt": 1,
+        "http_status": 200,
+        "prompt_tokens": 690
+      }
+    ],
+    "StateAdjudicatedWikiAgent": [
+      {
+        "stage": "route",
+        "attempt": 1,
+        "http_status": 200,
+        "prompt_tokens": 411
+      },
+      {
+        "stage": "audit",
+        "attempt": 1,
+        "http_status": 200,
+        "prompt_tokens": 478
+      },
+      {
+        "stage": "answer",
+        "attempt": 1,
+        "http_status": 200,
+        "prompt_tokens": 2057
+      }
+    ]
+  },
+  "P3_domain_collision": {
+    "RawChatAgent": [
+      {
+        "stage": "answer",
+        "attempt": 1,
+        "http_status": 200,
+        "prompt_tokens": 11348
+      }
+    ],
+    "StaticAppendWikiAgent": [
+      {
+        "stage": "answer",
+        "attempt": 1,
+        "http_status": 200,
+        "prompt_tokens": 713
+      }
+    ],
+    "StateAdjudicatedWikiAgent": [
+      {
+        "stage": "route",
+        "attempt": 1,
+        "http_status": 200,
+        "prompt_tokens": 416
+      },
+      {
+        "stage": "answer",
+        "attempt": 1,
+        "http_status": 200,
+        "prompt_tokens": 1387
+      }
+    ]
+  },
+  "P4_cross_domain_invalidation": {
+    "RawChatAgent": [
+      {
+        "stage": "answer",
+        "attempt": 2,
+        "http_status": 200,
+        "prompt_tokens": 11345
+      }
+    ],
+    "StaticAppendWikiAgent": [
+      {
+        "stage": "answer",
+        "attempt": 2,
+        "http_status": 200,
+        "prompt_tokens": 539
+      }
+    ],
+    "StateAdjudicatedWikiAgent": [
+      {
+        "stage": "route",
+        "attempt": 1,
+        "http_status": 200,
+        "prompt_tokens": 413
+      },
+      {
+        "stage": "audit",
+        "attempt": 1,
+        "http_status": 200,
+        "prompt_tokens": 487
+      },
+      {
+        "stage": "audit",
+        "attempt": 1,
+        "http_status": 200,
+        "prompt_tokens": 508
+      },
+      {
+        "stage": "route",
+        "attempt": 1,
+        "http_status": 200,
+        "prompt_tokens": 413
+      },
+      {
+        "stage": "audit",
+        "attempt": 1,
+        "http_status": 200,
+        "prompt_tokens": 487
+      },
+      {
+        "stage": "audit",
+        "attempt": 1,
+        "http_status": 200,
+        "prompt_tokens": 508
+      },
+      {
+        "stage": "route",
+        "attempt": 1,
+        "http_status": 200,
+        "prompt_tokens": 413
+      },
+      {
+        "stage": "audit",
+        "attempt": 1,
+        "http_status": 200,
+        "prompt_tokens": 487
+      },
+      {
+        "stage": "answer",
+        "attempt": 1,
+        "http_status": 200,
+        "prompt_tokens": 2610
+      }
+    ]
+  },
+  "P5_downstream_action": {
+    "RawChatAgent": [
+      {
+        "stage": "answer",
+        "attempt": 1,
+        "http_status": 200,
+        "prompt_tokens": 11346
+      }
+    ],
+    "StaticAppendWikiAgent": [
+      {
+        "stage": "answer",
+        "attempt": 1,
+        "http_status": 200,
+        "prompt_tokens": 1034
+      }
+    ],
+    "StateAdjudicatedWikiAgent": [
+      {
+        "stage": "route",
+        "attempt": 1,
+        "http_status": 200,
+        "prompt_tokens": 414
+      },
+      {
+        "stage": "answer",
+        "attempt": 1,
+        "http_status": 200,
+        "prompt_tokens": 1385
+      }
+    ]
+  }
+}

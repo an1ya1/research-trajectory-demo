@@ -1,0 +1,134 @@
+{
+  "domain_profile": {
+    "project": "公司后端服务、推荐召回及客户生产运维",
+    "anchors": [
+      "后端服务",
+      "推荐召回",
+      "商户",
+      "租户",
+      "缓存",
+      "网关",
+      "QPS",
+      "P99",
+      "产品",
+      "运维",
+      "封板",
+      "客户",
+      "驻场",
+      "值班",
+      "机房",
+      "线上流量"
+    ]
+  },
+  "domain": "work",
+  "last_updated": "2026-11-30 10:18",
+  "items": [
+    {
+      "id": "wk_inv_conn_timeout",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "排查库存服务连接超时",
+      "content": "活跃连接接近上限但数据库语句执行时间未变长；怀疑上周将库存余额与冻结明细改为同一只读事务内查询、并在事务内调用字典服务补库位名称，导致连接占用时间被拉长。追踪记录显示库存查询仅占很小一段，剩余时间花在补名称和排序上。",
+      "status": "ACTIVE",
+      "status_reason": "用户正在排查库存服务连接超时问题",
+      "evidence": "我在看库存服务报出来的一串连接超时",
+      "checkpoint": {
+        "stopped_at": "已定位到只读事务内补名称和排序占用连接时间的怀疑点",
+        "next_action": "在联调记录里区分必须保持同一读视图的数据与可延迟补齐的展示信息",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null,
+      "updated_at": "2026-11-30 09:12"
+    },
+    {
+      "id": "wk_joint_debug_record",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "联调记录区分同读视图数据与可延迟展示信息",
+      "content": "在联调记录中区分必须保持同一读视图的数据和可晚补齐的展示信息，留一份可共同核对的样例，避免高峰时各自看不同指标。",
+      "status": "ACTIVE",
+      "status_reason": "用户计划先做联调记录样例供仓配与运维共同核对",
+      "evidence": "我想先在联调记录里区分必须保持同一读视图的数据和可以晚一点补齐的展示信息",
+      "checkpoint": null,
+      "superseded_by": null,
+      "updated_at": "2026-11-30 09:12"
+    },
+    {
+      "id": "wk_pool_expand_check",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "连接池扩容前的耗时对比验证",
+      "content": "运维提出今晚把连接池扩大一倍，尚未验证前不宜直接执行；需在联调环境比较相同请求量下连接借出到归还时长、数据库执行耗时与字典服务等待耗时。",
+      "status": "ACTIVE",
+      "status_reason": "运维提出扩容方案，需先验证再决定",
+      "evidence": "运维问能不能今晚直接把连接池扩大一倍",
+      "checkpoint": null,
+      "superseded_by": null,
+      "updated_at": "2026-11-30 09:12"
+    },
+    {
+      "id": "wk_freight_review_findings",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "运费试算需求评审结论要点",
+      "content": "评审明确免邮两层含义：买家下单不收运费，商家仍按合同结算履约费用；现有接口仅一个运费金额字段，客服后台同时当作买家实付与商家成本，平台补贴场景出现一头显示零、一头要求开票的矛盾。",
+      "status": "ACTIVE",
+      "status_reason": "用户刚参加完运费试算需求评审并识别字段矛盾",
+      "evidence": "刚参加完运费试算的需求评审，产品和财务说的免运费其实有两层意思",
+      "checkpoint": {
+        "stopped_at": "需求评审已完成，字段矛盾已识别",
+        "next_action": "整理本期必须回答的问题、可延后的数据修复及前端历史缺项展示结论",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null,
+      "updated_at": "2026-11-30 10:18"
+    },
+    {
+      "id": "wk_freight_history_cases",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "历史订单运费情形梳理",
+      "content": "从历史订单梳理出商家自行包邮、平台补贴部分、超配送范围人工改价三种情形；部分老单未存补贴来源，靠今日活动表反推会误算已下线活动。",
+      "status": "ACTIVE",
+      "status_reason": "用户已完成三种历史情形梳理并确认老单补贴来源缺失",
+      "evidence": "我从历史订单里拉了三种情形，一种是商家自行包邮，一种是平台补掉一部分，还有一种是超出配送范围后人工改价",
+      "checkpoint": {
+        "stopped_at": "三种历史情形已梳理，老单补贴来源缺失已确认",
+        "next_action": "将历史缺项处理写入结论",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null,
+      "updated_at": "2026-11-30 10:18"
+    },
+    {
+      "id": "wk_freight_review_doc",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "运费试算评审结论文档",
+      "content": "输出评审结论文档，包含本期必须回答的问题、可延后的数据修复、前端遇到历史缺项时的展示方式，并说明容易被误读之处。",
+      "status": "ACTIVE",
+      "status_reason": "用户准备撰写评审结论文档",
+      "evidence": "准备先把本期必须回答的问题、可以延后的数据修复、以及前端遇到历史缺项时如何展示写成结论",
+      "checkpoint": null,
+      "superseded_by": null,
+      "updated_at": "2026-11-30 10:18"
+    },
+    {
+      "id": "wk_settlement_migration_dep",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "结算接口迁移与字段冻结日期确认",
+      "content": "评审中有人建议顺手迁移结算接口，尚未与结算团队约定字段冻结日期，需确认兼容期后再定。",
+      "status": "ACTIVE",
+      "status_reason": "用户尚未与结算团队约定字段冻结日期",
+      "evidence": "评审当时有人建议顺手把结算接口也迁走，我还没有同结算团队约好字段冻结的日期",
+      "checkpoint": {
+        "stopped_at": "尚未与结算团队约定字段冻结日期",
+        "next_action": "与结算团队确认兼容期并约定字段冻结日期",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null,
+      "updated_at": "2026-11-30 10:18"
+    }
+  ]
+}

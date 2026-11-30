@@ -1,0 +1,60 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_fg_report_onepager",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "周五交学院空间调整讨论一页汇报材料",
+      "content": "周五先交一页汇报材料，供学院下周空间调整讨论使用；需让领导听懂问题发生在哪个环节，不把意见条数当支持票。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确周五需先交一页汇报材料",
+      "evidence": "学院要下周谈空间调整，周五先交一页汇报材料，我想让领导能听懂问题发生在哪个环节，不要简单把条数当支持票",
+      "checkpoint": null,
+      "superseded_by": null,
+      "deadline": "2026-12-11T23:59:59"
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_fg_coding_split_rule",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "确定一句话拆分规则并处理条数影响",
+      "content": "第一场焦点小组已完成，学生干事摘录访谈记录，按“喜欢”“不喜欢”两栏编码整理；需确定一句话是否拆分，并处理拆分对各类意见条数的影响。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确需决定一句话拆不拆及其对条数的影响",
+      "evidence": "一句话拆还是不拆，会影响最后各类意见的条数",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_fg_moderator_prompts",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "区分主持人引导问题与真实反馈",
+      "content": "会上留了几条主持人的引导问题，整理人误以为只要录音里出现过就算一条反馈；需在编码中区分引导问题与受访者真实反馈。",
+      "status": "ACTIVE",
+      "status_reason": "用户报告引导问题被误计为反馈",
+      "evidence": "会上还留了几条主持人的引导问题，整理人以为只要录音里出现过就算一条反馈",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "REFINE_ITEM",
+    "domain": "work",
+    "target_id": "work_fg_coding",
+    "fields": {
+      "content": "第一场焦点小组已完成，学生干事摘录访谈记录，按“喜欢”“不喜欢”两栏编码整理；编码需保留同一学生既提出问题又认可另一处安排的复杂感受，避免剪掉前半句造成只提反对意见的误读。",
+      "evidence": "我希望整理编码的时候保留他提出问题又认可另一处安排的这种复杂感受"
+    }
+  }
+]

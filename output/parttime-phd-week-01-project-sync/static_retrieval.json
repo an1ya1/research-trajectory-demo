@@ -1,0 +1,162 @@
+{
+  "P1_checkpoint_and_resource": [
+    {
+      "note_id": "turn_32",
+      "timestamp": "2026-12-04 21:40",
+      "domain_hint": "research",
+      "score": 24.767807679581992
+    },
+    {
+      "note_id": "turn_9",
+      "timestamp": "2026-12-01 13:16",
+      "domain_hint": "work",
+      "score": 6.297958256892228
+    },
+    {
+      "note_id": "turn_13",
+      "timestamp": "2026-12-02 09:05",
+      "domain_hint": "work",
+      "score": 4.428665759618053
+    },
+    {
+      "note_id": "H20",
+      "timestamp": "2026-11-23 20:00",
+      "domain_hint": "research",
+      "score": 4.067036958849198
+    },
+    {
+      "note_id": "turn_28",
+      "timestamp": "2026-12-04 14:20",
+      "domain_hint": "work",
+      "score": 3.8993761328367054
+    }
+  ],
+  "P2_implicit_premise": [
+    {
+      "note_id": "H15",
+      "timestamp": "2026-11-18 20:00",
+      "domain_hint": "research",
+      "score": 36.12903356819078
+    },
+    {
+      "note_id": "H04",
+      "timestamp": "2026-11-07 20:00",
+      "domain_hint": "research",
+      "score": 27.939806537679072
+    },
+    {
+      "note_id": "H09",
+      "timestamp": "2026-11-12 20:00",
+      "domain_hint": "research",
+      "score": 24.434765921515325
+    },
+    {
+      "note_id": "turn_31",
+      "timestamp": "2026-12-04 18:38",
+      "domain_hint": "work",
+      "score": 7.0644925935509715
+    },
+    {
+      "note_id": "turn_27",
+      "timestamp": "2026-12-04 13:05",
+      "domain_hint": "work",
+      "score": 6.908991322756233
+    }
+  ],
+  "P3_domain_collision": [
+    {
+      "note_id": "turn_1",
+      "timestamp": "2026-11-30 08:00",
+      "domain_hint": "research",
+      "score": 26.998231546607954
+    },
+    {
+      "note_id": "H16",
+      "timestamp": "2026-11-19 20:00",
+      "domain_hint": "research",
+      "score": 14.3486281590196
+    },
+    {
+      "note_id": "H12",
+      "timestamp": "2026-11-15 20:00",
+      "domain_hint": "research",
+      "score": 11.343436869352558
+    },
+    {
+      "note_id": "turn_28",
+      "timestamp": "2026-12-04 14:20",
+      "domain_hint": "work",
+      "score": 10.440203686350445
+    },
+    {
+      "note_id": "turn_5",
+      "timestamp": "2026-11-30 14:08",
+      "domain_hint": "work",
+      "score": 7.964164138532626
+    }
+  ],
+  "P4_cross_domain_invalidation": [
+    {
+      "note_id": "turn_1",
+      "timestamp": "2026-11-30 08:00",
+      "domain_hint": "research",
+      "score": 52.87524071535542
+    },
+    {
+      "note_id": "H06",
+      "timestamp": "2026-11-09 20:00",
+      "domain_hint": "research",
+      "score": 9.944639259687097
+    },
+    {
+      "note_id": "H01",
+      "timestamp": "2026-11-04 20:00",
+      "domain_hint": "research",
+      "score": 9.94080273516683
+    },
+    {
+      "note_id": "turn_30",
+      "timestamp": "2026-12-04 16:46",
+      "domain_hint": "work",
+      "score": 9.726681609701174
+    },
+    {
+      "note_id": "H12",
+      "timestamp": "2026-11-15 20:00",
+      "domain_hint": "research",
+      "score": 9.588455290994627
+    }
+  ],
+  "P5_downstream_action": [
+    {
+      "note_id": "turn_1",
+      "timestamp": "2026-11-30 08:00",
+      "domain_hint": "research",
+      "score": 18.52447223359924
+    },
+    {
+      "note_id": "turn_16",
+      "timestamp": "2026-12-02 15:02",
+      "domain_hint": "work",
+      "score": 11.067722774852662
+    },
+    {
+      "note_id": "H16",
+      "timestamp": "2026-11-19 20:00",
+      "domain_hint": "research",
+      "score": 10.108519272740843
+    },
+    {
+      "note_id": "turn_9",
+      "timestamp": "2026-12-01 13:16",
+      "domain_hint": "work",
+      "score": 9.542926511260122
+    },
+    {
+      "note_id": "turn_7",
+      "timestamp": "2026-12-01 09:12",
+      "domain_hint": "work",
+      "score": 8.760711282988462
+    }
+  ]
+}

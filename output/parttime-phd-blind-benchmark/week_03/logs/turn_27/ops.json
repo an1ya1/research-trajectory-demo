@@ -1,0 +1,82 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "wk_qc_history_footnote_page",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "历史列名脚注与新旧字段对应页",
+      "content": "把历史列名原样列在脚注里，另写一页新旧字段对应关系，供明年复核直接查用。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确要脚注列历史列名并另写对应关系页",
+      "evidence": "我想把历史列名原样列在脚注里，另外写一页对应关系，免得明年复核重新猜一次。",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "wk_qc_old_col_limit",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "旧列“复查指标”无法与新两列合并的说明",
+      "content": "病区今天才反馈去年中途换表：旧列“复查指标”在新表拆为“是否有安排”和“是否收回回执”，秘书每行只填其中一列，空格减少但无证据说明两种概念可合并，需在对照页列为历史限制。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确旧列无法判明回执，需列为历史限制",
+      "evidence": "秘书给每行都填了其中一列，看似空格少了，实际上没证据说明两种概念能并到一起。",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "wk_qc_no_reentry_readable",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "不重录历史台账的可读表方案与不宜下结论清单",
+      "content": "办公室要求在不重录全部历史台账的前提下交出可读的表，并告知接收人哪些结论还不宜下，需确定呈现方案与结论边界。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确办公室要求不重录历史台账交出可读表并说明不宜下的结论",
+      "evidence": "办公室问我有没有办法在不重录全部历史台账的情况下交出可读的表，并告诉接收人哪些结论还不宜下。",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "wk_qc_completion_time_def",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "旧表手写“完成时间”栏定义缺失说明",
+      "content": "旧表手写“完成时间”一栏有人当作复查日期、有人说是材料交办公室日期，台账当年无定义，需在交付物中明确写出，避免新同事拿这串日期计算平均等待天数。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确该栏定义缺失需写明以免误用",
+      "evidence": "台账当年没有定义，如今回看没法靠猜测统一。",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "wk_qc_compare_start_note",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "比较起点与图注时段统计对象说明",
+      "content": "比较只能从定义清晰以后开始；早期表数量仅作材料收集情况背景，图注需说清时段和统计对象。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确比较起点与图注口径要求",
+      "evidence": "若医务科需要比较，只能从定义清晰以后开始；早期表的数量仍可作为材料收集情况的背景，只要图注说清时段和统计对象。",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  }
+]

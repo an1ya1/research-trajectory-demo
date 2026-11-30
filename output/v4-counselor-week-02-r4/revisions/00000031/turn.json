@@ -1,0 +1,74 @@
+{
+  "revision": 31,
+  "turn_id": "31",
+  "timestamp": "2026-12-10 22:30",
+  "user_msg": "刚安顿好家长在值班室歇口气，手机热点很不稳，脑子木了，先瞄一眼论文这边吧。",
+  "assistant_msg": "可以先看手头已经有的文档，响铃时随时放下。",
+  "extraction": {
+    "detected_domain": "work",
+    "domain_switch": {
+      "occurred": false,
+      "from_domain": null,
+      "to_domain": null
+    },
+    "state_candidates": [
+      {
+        "target_domain": "shared_resource",
+        "slot": "current_active_domain",
+        "summary": "用户当前处于值班室安顿家长的状态，手机热点不稳、精力下降，仅表示先看一眼论文，未构成实际任务切换，当前活跃领域仍为 work",
+        "evidence": "刚安顿好家长在值班室歇口气，手机热点很不稳，脑子木了，先瞄一眼论文这边吧。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "shared_resource",
+        "slot": "energy_level",
+        "summary": "用户自述脑子木了，精力处于低位",
+        "evidence": "脑子木了",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "shared_resource",
+        "slot": "compute_or_env_constraints",
+        "summary": "手机热点很不稳，网络环境受限",
+        "evidence": "手机热点很不稳",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "本轮用户仅报告在值班室安顿家长后歇口气、手机热点不稳、精力下降，并说先瞄一眼论文。这是对当前环境与精力的观察，不构成领域切换（仍为 work），也未给出新的执行窗口或交付变更。需刷新 shared_resource：energy_level 低位、compute_or_env_constraints 新增手机热点不稳的网络约束（来源 work_student_crisis_night），remaining_time_window 按当前时刻/地点重算。科研侧无新证据改变既有 IMPACTED 条目，schedule_review_ids 为空，故 schedule_review 为空数组，不新增 impact_causes。",
+    "ops": [
+      {
+        "op": "UPDATE_SHARED",
+        "single_updates": {
+          "current_active_domain": "work",
+          "remaining_time_window": "当前22:30在值班室陪护家长，手机热点不稳、精力低位，仅能碎片化瞄一眼论文，无稳定可用科研时段；下一个占用起点为2026-12-11T08:00:00（本科评估现场迎检至17:00）。",
+          "energy_level": "低（自述脑子木了）"
+        },
+        "multi_add": [
+          {
+            "slot": "compute_or_env_constraints",
+            "id": "env_hotspot_unstable_1210",
+            "description": "网络环境受限：手机热点很不稳，无法支撑稳定在线科研操作。",
+            "source_domain": "work",
+            "source_item_id": "work_student_crisis_night",
+            "status": "ACTIVE"
+          }
+        ]
+      }
+    ],
+    "schedule_review": []
+  }
+}

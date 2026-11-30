@@ -1,0 +1,66 @@
+{
+  "revision": 2,
+  "turn_id": "day1-research-replace",
+  "timestamp": "2026-11-28T10:30:00+08:00",
+  "user_msg": "方案 A 第一折显存溢出，收敛也很慢。我改用方案 B（轻量门控融合），已经在后台跑训练。回来先查训练指标，结果齐了再画对比图，大概 30 分钟。",
+  "assistant_msg": "",
+  "extraction": {
+    "event_id": "day1-research-replace",
+    "detected_domain": "research",
+    "domain_switch": {
+      "occurred": false,
+      "from_domain": null,
+      "to_domain": null
+    }
+  },
+  "decision": {
+    "reasoning": "隐藏事件账本 day1-research-replace 的已核验状态补丁。",
+    "ops": [
+      {
+        "op": "UPDATE_STATUS",
+        "domain": "research",
+        "target_id": "res_001",
+        "fields": {
+          "status": "STALE",
+          "status_reason": "第一折显存溢出且收敛慢，已改用方案 B。",
+          "superseded_by": "res_002",
+          "evidence": "方案 A 第一折显存溢出，收敛也很慢"
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "research",
+        "item": {
+          "id": "res_002",
+          "slot": "experiment_plan",
+          "cardinality": "multi",
+          "title": "方案 B（轻量门控融合）",
+          "content": "方案 B（轻量门控融合）",
+          "status": "ACTIVE",
+          "status_reason": "人物确认当前记录。",
+          "checkpoint": {
+            "stopped_at": "方案 B 已在后台启动训练，尚未查看指标。",
+            "next_action": "先查训练指标，结果齐了再画对比图。",
+            "estimated_effort": "约 30 分钟"
+          },
+          "superseded_by": null,
+          "evidence": "我改用方案 B（轻量门控融合）"
+        }
+      },
+      {
+        "op": "UPDATE_SHARED",
+        "single_updates": {},
+        "multi_add": [
+          {
+            "slot": "compute_or_env_constraints",
+            "id": "persona_env_001",
+            "source_domain": "research",
+            "source_item_id": "res_002",
+            "description": "方案 B 训练已在后台启动",
+            "status": "ACTIVE"
+          }
+        ]
+      }
+    ]
+  }
+}

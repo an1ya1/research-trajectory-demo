@@ -1,0 +1,1 @@
+首次出现明确科研领域，需设置 current_active_domain=research。抽取到方案 A 实验计划、3.2 节写作里程碑、今晚 19:00-22:30 执行承诺及对应时间窗口。无工作占用，无既有承诺需复核，schedule_review 为空。

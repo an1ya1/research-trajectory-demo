@@ -1,0 +1,33 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "research",
+    "item": {
+      "id": "ms_ch4_local_doc",
+      "slot": "manuscript",
+      "cardinality": "single",
+      "title": "第四章本地文档",
+      "content": "第四章本地文档已保存（2026-12-11 凌晨确认）。",
+      "status": "ACTIVE",
+      "status_reason": "用户报告第四章本地文档刚点过保存",
+      "evidence": "第四章的本地文档我刚点过保存了。",
+      "checkpoint": null,
+      "superseded_by": null,
+      "project_id": "proj_ch4_qual"
+    }
+  },
+  {
+    "op": "REFINE_ITEM",
+    "domain": "research",
+    "target_id": "proj_ch4_qual",
+    "fields": {
+      "content": "第四章质性研究推进中：主题分析法整理访谈编码表，18 份访谈转录稿已完成开放式与主轴编码，成果存实验室云盘；4.2 节研究对象背景表已填完一半，后续对象待补入；第四章本地文档已保存。下一步核对理论饱和度并绘制类属关系图，4.2 节全文交导师审阅的节点需重新安排。"
+    }
+  },
+  {
+    "op": "UPDATE_SHARED",
+    "single_updates": {
+      "current_active_domain": "research"
+    }
+  }
+]

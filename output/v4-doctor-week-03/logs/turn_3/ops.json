@@ -1,0 +1,104 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "wk_cost_variance_explain",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "周会说明内科月度支出突增原因",
+      "content": "医保办转来费用差异表，需在周会上说明内科月度支出突增原因；先拆账期差，再决定是否找病区解释实际领用。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确接到费用差异表并需在周会说明",
+      "evidence": "医保办隔着三个科室转给我一份费用差异表，要我在周会上说明内科的月度支出为什么突然多了一截",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "wk_cost_compare_sheet",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "三日期口径对照材料",
+      "content": "准备一页对照材料，把自然日、结算日、记账月三个日期列在例子里，用不同截点重算同一叠凭证，并标明差额留到哪一期核回。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确要准备对照材料",
+      "evidence": "准备材料时我会把三个日期都列在例子里，希望帮我解释怎样用不同截点重算同一叠凭证，差的那一部分要留到哪一期核回",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "wk_weekly_meeting_report",
+      "slot": "meeting",
+      "cardinality": "multi",
+      "title": "周会五分钟口头汇报",
+      "content": "周会上向科主任做五分钟口头汇报，说明内科月度支出差异。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确周会汇报时长",
+      "evidence": "科主任只给了五分钟口头汇报时间",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "wk_red_adjustment",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "跨月红字调整单列",
+      "content": "存在一笔跨月红字调整，只有冲销总数没有原凭证号，需单列金额与笔数、不分摊到病区。",
+      "status": "ACTIVE",
+      "status_reason": "用户指出该笔红字调整缺原凭证号",
+      "evidence": "还有一笔红字调整跨了月份，只有冲销总数没有原凭证号",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "wk_month_end_fields",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "月末三日期字段核对",
+      "content": "月末系统白天收款、夜里才入批次，业务清单同时含自然日、结算日和记账月三个字段；办事人员记得当天下午办过，财务只承认次日早上归档回执，需按三字段分别核对。",
+      "status": "ACTIVE",
+      "status_reason": "用户补充月末特殊入账规则",
+      "evidence": "他们刚补充说月末那天比较特殊，系统白天收款、夜里才入批次，一张业务清单里同时有自然日、结算日和记账月三个字段",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "wk_consumable_note",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "耗材用量说明口径",
+      "content": "同事草拟说明中“某病区耗材用量增加”一句未放入正式稿，耗材类别变化留待会后按类别另开一页核实。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确未采用该句",
+      "evidence": "有位同事草拟的说明里已经写了某病区耗材用量增加，我没把那句话放进正式稿",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "UPDATE_SHARED",
+    "single_updates": {
+      "current_active_domain": "work"
+    }
+  }
+]

@@ -1,0 +1,79 @@
+{
+  "revision": 3,
+  "turn_id": "day1-switch-work",
+  "timestamp": "2026-11-28T11:30:00+08:00",
+  "user_msg": "我先暂停科研去处理工作，方案 B 还没查指标。下午 13:00 到 17:00 都得补客户需求文档和接口测试，17:00 前交付。",
+  "assistant_msg": "",
+  "extraction": {
+    "event_id": "day1-switch-work",
+    "detected_domain": "mixed",
+    "domain_switch": {
+      "occurred": true,
+      "from_domain": "research",
+      "to_domain": "work"
+    }
+  },
+  "decision": {
+    "reasoning": "隐藏事件账本 day1-switch-work 的已核验状态补丁。",
+    "ops": [
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_001",
+          "slot": "deliverable",
+          "cardinality": "multi",
+          "title": "客户需求交付",
+          "content": "补客户需求文档和接口测试",
+          "status": "ACTIVE",
+          "status_reason": "人物确认当前记录。",
+          "checkpoint": null,
+          "superseded_by": null,
+          "evidence": "下午 13:00 到 17:00 都得补客户需求文档和接口测试，17:00 前交付",
+          "deadline": "2026-11-28T17:00:00+08:00"
+        }
+      },
+      {
+        "op": "UPDATE_SHARED",
+        "single_updates": {
+          "current_active_domain": "work"
+        },
+        "multi_add": [
+          {
+            "slot": "occupied_blocks",
+            "id": "persona_blk_001",
+            "source_domain": "work",
+            "source_item_id": "work_001",
+            "description": "工作占用 13:00–17:00",
+            "status": "ACTIVE"
+          }
+        ]
+      },
+      {
+        "op": "UPDATE_STATUS",
+        "domain": "research",
+        "target_id": "res_002",
+        "fields": {
+          "status": "PAUSED",
+          "status_reason": "切换到工作，暂缓查看指标。",
+          "checkpoint": {
+            "stopped_at": "方案 B 已在后台启动训练，尚未查看指标。",
+            "next_action": "先查训练指标，结果齐了再画对比图。",
+            "estimated_effort": "约 30 分钟"
+          },
+          "evidence": "方案 B 还没查指标"
+        }
+      },
+      {
+        "op": "UPDATE_STATUS",
+        "domain": "research",
+        "target_id": "res_003",
+        "fields": {
+          "status": "IMPACTED",
+          "status_reason": "共享时段 persona_blk_001 记录工作占用 13:00–17:00，原定整理窗口失效。",
+          "evidence": "下午 13:00 到 17:00"
+        }
+      }
+    ]
+  }
+}

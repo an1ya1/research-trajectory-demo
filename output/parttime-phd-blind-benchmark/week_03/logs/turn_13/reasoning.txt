@@ -1,0 +1,1 @@
+本轮为工作域设备清单/归属梳理，无明确时间窗口或截止时间，不触发科研 schedule_commitment 或 writing_milestone 冲突；schedule_review_ids 为空，故 schedule_review 为空数组。工作域新增一条可独立验收的清单设计任务，其余事实作为其内容细化，不重复建条。共享资源无新增占用时段，仅保持 current_active_domain 为 work。

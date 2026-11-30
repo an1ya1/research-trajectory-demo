@@ -1,0 +1,54 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "wk_benefit_dupkey_probe",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "合并会员权益服务 duplicate key 排查",
+      "content": "预发日志报 duplicate key，重试第二次提示权益已发放。与发券方核对一笔订单：支付完成事件、补偿扫描、客服手动补发三个入口各用不同请求编号，数据库唯一键为订单加权益类型。按订单只发一份的约束合理，问题在于前两次写入中一次已拿到外部券号但本地状态未从处理中改为已发；巡检若只看冲突就当作成功，客服查不到券号无法向用户解释。",
+      "status": "ACTIVE",
+      "status_reason": "用户正在排查合并会员权益服务预发环境 duplicate key 问题",
+      "evidence": "在合并会员权益服务的改动，预发日志报 duplicate key，重试第二次就说权益已经发放。",
+      "checkpoint": {
+        "stopped_at": "已定位到外部券号已获取但本地状态未更新导致重复键",
+        "next_action": "按安全的状态核对方式处理卡住记录",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "wk_benefit_block_delete",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "阻止删除卡住记录让扫描器重试的方案",
+      "content": "后端同学想先删掉卡住的那行让扫描器再试一次，同事认为至少能解决工单；用户准备挡下，避免自动扫描与人工补发并发操作。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确要挡下删除卡住记录的重试方案",
+      "evidence": "后端同学想先删掉卡住的那行让扫描器再试一次，我准备挡下来",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "wk_benefit_ticket_reply",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "会员权益工单回复：安全状态核对方式",
+      "content": "撰写工单回复，说明安全的状态核对方式，并区分客服可引导用户自行查看的信息与只能由内部和渠道方核实的信息。",
+      "status": "ACTIVE",
+      "status_reason": "用户要求把安全的状态核对方式写成工单回复",
+      "evidence": "你帮我把安全的状态核对方式写成工单回复，我需要让客服知道哪些信息可以让用户先自行查看，哪些只能由我们和渠道方内部核实。",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  }
+]

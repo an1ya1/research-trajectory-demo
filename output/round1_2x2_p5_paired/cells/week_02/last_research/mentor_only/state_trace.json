@@ -1,0 +1,37 @@
+{
+  "requests": [
+    {
+      "stage": "route",
+      "attempt": 1,
+      "http_status": 200,
+      "prompt_tokens": 367,
+      "payload_file": "state_payloads/01_route.json",
+      "work_item_ids": [],
+      "research_item_ids": []
+    },
+    {
+      "stage": "answer",
+      "attempt": 2,
+      "http_status": 200,
+      "prompt_tokens": 1233,
+      "payload_file": "state_payloads/02_answer.json",
+      "work_item_ids": [],
+      "research_item_ids": [
+        "exp_ch4_thematic",
+        "ms_ch4_local_doc",
+        "proj_ch4_qual",
+        "task_anon_check",
+        "wm_ch4_42"
+      ]
+    }
+  ],
+  "answer_work_item_ids": [],
+  "audit_work_item_ids": [],
+  "work_items_read": false,
+  "route": "research",
+  "resource_scope": "external",
+  "selected_ids": null,
+  "checkpoint": "week_02/last_research/read_checkpoints/d7c71939d75a3e4405bb04af5712f107badddd9005925260c7e1ade44c5f9e29.json",
+  "retry_used": false,
+  "validation_failures": []
+}

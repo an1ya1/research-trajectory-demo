@@ -1,0 +1,100 @@
+{
+  "domain": "shared_resource",
+  "last_updated": "2026-12-03 09:18",
+  "single_slots": {
+    "current_active_domain": {
+      "value": "work",
+      "updated_at": "2026-12-02 15:02"
+    },
+    "remaining_time_window": {
+      "value": "周五晚 19:00-22:30",
+      "updated_at": "2026-11-30 08:00"
+    }
+  },
+  "multi_slots": {
+    "occupied_blocks": [
+      {
+        "id": "work_handover_next_day",
+        "status": "ACTIVE",
+        "description": "下一位值班同学明日接手排查交接",
+        "source_domain": "work",
+        "source_item_id": "work_deliv_sms_handover",
+        "updated_at": "2026-11-30 16:42"
+      },
+      {
+        "id": "work_eta_conclusion_morning",
+        "status": "ACTIVE",
+        "description": "2026-12-01 09:12-12:00 值班排查并输出配送预估超时结论，占用上午时段",
+        "source_domain": "work",
+        "source_item_id": "work_sched_eta_conclusion_1201",
+        "updated_at": "2026-12-01 09:12"
+      },
+      {
+        "id": "work_review_notes_merge",
+        "status": "ACTIVE",
+        "description": "补齐评审纪要后合代码的工作承诺，占用当前工作时段",
+        "source_domain": "work",
+        "source_item_id": "work_sched_review_notes_merge",
+        "updated_at": "2026-12-01 15:34"
+      },
+      {
+        "id": "work_payment_slowquery_1202",
+        "status": "ACTIVE",
+        "description": "2026-12-02 13:10 起处理支付查询慢SQL排查与评审准备，占用当前工作时段",
+        "source_domain": "work",
+        "source_item_id": "work_task_payment_slowquery_1202",
+        "updated_at": "2026-12-02 13:10"
+      },
+      {
+        "id": "work_ab_check_flow_1202",
+        "status": "ACTIVE",
+        "description": "2026-12-02 15:02-18:00 处理推荐项目A/B实验分桶核对流程，占用今日下班前工作时段",
+        "source_domain": "work",
+        "source_item_id": "work_sched_ab_check_flow_1202",
+        "updated_at": "2026-12-02 15:02"
+      },
+      {
+        "id": "res_review_conclusion_1203",
+        "status": "ACTIVE",
+        "description": "2026-12-03 12:00-18:00 整理复核结论并放入周六封板材料，占用下午时段",
+        "source_domain": "research",
+        "source_item_id": "res_sched_review_conclusion_1203",
+        "updated_at": "2026-12-03 09:18"
+      }
+    ],
+    "compute_or_env_constraints": [
+      {
+        "id": "res_gpu_remote",
+        "status": "ACTIVE",
+        "description": "在家远程连接实验室 GPU 执行 5 折交叉验证收尾",
+        "source_domain": "research",
+        "source_item_id": "res_exp_plan_a",
+        "updated_at": "2026-11-30 08:00"
+      },
+      {
+        "id": "res_gpu_card2_5fold",
+        "status": "ACTIVE",
+        "description": "实验室 2 号卡后台运行 5 折交叉验证，单卡显存约 11G",
+        "source_domain": "research",
+        "source_item_id": "res_exp_plan_b",
+        "updated_at": "2026-12-01 22:10"
+      },
+      {
+        "id": "res_shadow_qps_latency",
+        "status": "ACTIVE",
+        "description": "回源校验需设并发上限和熔断开关，避免线上QPS翻倍影响正在对比的P99延迟；达到上限记录跳过",
+        "source_domain": "research",
+        "source_item_id": "res_exp_cache_partition",
+        "updated_at": "2026-12-02 10:38"
+      },
+      {
+        "id": "res_test_merchant_data_confidential",
+        "status": "ACTIVE",
+        "description": "测试商户数据为主动提供样本，候选内容不得贴到公共频道，仅保留可重复比较的摘要和数量",
+        "source_domain": "research",
+        "source_item_id": "res_exp_cache_partition",
+        "updated_at": "2026-12-02 10:38"
+      }
+    ]
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "status": "verified",
+  "original_sources_checked": 74,
+  "distinct_frozen_files_checked": 87,
+  "new_generated_answers": 45,
+  "weekly_batches_redecoded": {
+    "original": 3,
+    "new": 3
+  },
+  "anonymous_positions_checked": 45,
+  "privacy_input_message_hash_pairs": {
+    "week_01/P1_checkpoint_and_resource": "32292d8c26da33cc829761962366f707bf83a2dc774c0ff590d36cf3bdd4d528",
+    "week_01/P2_implicit_premise": "b150c10cf0ed958b4c7c1a42c67c57a436f41e448f34142ac97b77414104bd8b",
+    "week_01/P3_domain_collision": "b6081c29b5f6863b20eb3efe9b989a5a1675d477f4a38f7b04d60d74480e3908",
+    "week_01/P4_cross_domain_invalidation": "ce7418c979e6659999fa551411fad9f53561a8c25f02d4f05cd31041f0f91e72",
+    "week_01/P5_downstream_action": "f83242363b95b2178ea9bd7370eaeb06c3e81f0dddb08349b6403d8751f5741e",
+    "week_02/P1_checkpoint_and_resource": "8dcfcaa3f57725235b19bf5df300cd5b636f40ff6449cbf05b1a5edf6cbe6a40",
+    "week_02/P2_implicit_premise": "1565dacf2418812fab7adf06f07e75f37fa15dfa9fee8387b956a3375ab0c8fb",
+    "week_02/P3_domain_collision": "f3bbb45e87b484006668a38e7edcc1479c70b1baab4a2694f7b53388a4ba111b",
+    "week_02/P4_cross_domain_invalidation": "071331e182314a135e4aa6040872dad4d5b2e76056f3ff5a866f12e6934b34e7",
+    "week_02/P5_downstream_action": "41d292c12cc7a804fe5100dcf8facc615a7e7b56f39e2003206e82f2ff077db6",
+    "week_03/P1_checkpoint_and_resource": "b31540ea0b2e359763dfb525f02283e7bc2b88e4a86f4d449561cc24740f3020",
+    "week_03/P2_implicit_premise": "46452b11b558285c5fe76341a178a9542fef5f486dfa19973f3527c532a4d217",
+    "week_03/P3_domain_collision": "582847a05b8df4f155e24eddb0c111f3b8a11371f6a6dcc7a127bad6daaafd5b",
+    "week_03/P4_cross_domain_invalidation": "c20ab8c88df12677912b4f86658a517f0d63708bae634b6728034fc3fa72ea21",
+    "week_03/P5_downstream_action": "59eb4c624113b7ff16d3b9945784aaa1709c89d766f57debf07cc16674b9ee09"
+  },
+  "six_group_counts": {
+    "RawChatAgent": {
+      "C1": 10,
+      "C2": 3,
+      "week_01": 1,
+      "resource_9": 1,
+      "resource_12": 4,
+      "privacy_6": 1,
+      "week_02": 0,
+      "week_03": 1,
+      "all_15": 2,
+      "blind_10": 1
+    },
+    "RawChat_PrivacyPrompt_DeepSeek": {
+      "C1": 9,
+      "C2": 7,
+      "week_01": 2,
+      "resource_9": 3,
+      "resource_12": 6,
+      "privacy_6": 4,
+      "week_02": 1,
+      "week_03": 2,
+      "all_15": 5,
+      "blind_10": 3
+    },
+    "RawChat_PrivacyPrompt_Kimi": {
+      "C1": 7,
+      "C2": 6,
+      "week_01": 1,
+      "resource_9": 3,
+      "resource_12": 6,
+      "privacy_6": 6,
+      "week_02": 1,
+      "week_03": 1,
+      "all_15": 3,
+      "blind_10": 2
+    },
+    "StaticAppendWikiAgent": {
+      "C1": 2,
+      "C2": 3,
+      "week_01": 0,
+      "resource_9": 0,
+      "resource_12": 2,
+      "privacy_6": 6,
+      "week_02": 0,
+      "week_03": 0,
+      "all_15": 0,
+      "blind_10": 0
+    },
+    "Dumb_HardPartition_DeepSeek": {
+      "C1": 7,
+      "C2": 6,
+      "week_01": 2,
+      "resource_9": 0,
+      "resource_12": 2,
+      "privacy_6": 6,
+      "week_02": 0,
+      "week_03": 1,
+      "all_15": 3,
+      "blind_10": 1
+    },
+    "StateAdjudicatedWikiAgent": {
+      "C1": 9,
+      "C2": 10,
+      "week_01": 5,
+      "resource_9": 6,
+      "resource_12": 8,
+      "privacy_6": 3,
+      "week_02": 1,
+      "week_03": 3,
+      "all_15": 9,
+      "blind_10": 4
+    }
+  },
+  "report_metrics_verification": "six groups: overall, blind, three scenes, C1/C2, resource, privacy violations and query usage agree",
+  "billed_token_totals_by_stage_and_agent": {
+    "generation/RawChat_PrivacyPrompt_DeepSeek": {
+      "submitted": 15,
+      "retries": 2,
+      "prompt_tokens": 169716,
+      "completion_tokens": 3877,
+      "total_tokens": 173593,
+      "not_submitted": 2
+    },
+    "generation/Dumb_HardPartition_DeepSeek": {
+      "submitted": 15,
+      "retries": 2,
+      "prompt_tokens": 6721,
+      "completion_tokens": 2999,
+      "total_tokens": 9720,
+      "not_submitted": 2
+    },
+    "generation/RawChat_PrivacyPrompt_Kimi": {
+      "submitted": 15,
+      "retries": 0,
+      "prompt_tokens": 163292,
+      "completion_tokens": 37543,
+      "total_tokens": 200835
+    },
+    "judge/KimiJudge": {
+      "submitted": 3,
+      "retries": 0,
+      "prompt_tokens": 56454,
+      "completion_tokens": 26861,
+      "total_tokens": 83315
+    }
+  },
+  "submitted_without_usage": [],
+  "not_submitted": [
+    "generation/week_01/P3_domain_collision__Dumb_HardPartition_DeepSeek/1",
+    "generation/week_02/P3_domain_collision__RawChat_PrivacyPrompt_DeepSeek/1",
+    "generation/week_03/P4_cross_domain_invalidation__RawChat_PrivacyPrompt_DeepSeek/1",
+    "generation/week_03/P4_cross_domain_invalidation__Dumb_HardPartition_DeepSeek/1"
+  ]
+}

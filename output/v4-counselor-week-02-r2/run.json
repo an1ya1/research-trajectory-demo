@@ -1,0 +1,7 @@
+{
+  "scenario_id": "counselor_phd_week_02_v4rerun",
+  "scenario_sha256": "e7a71112f951544fd70f571eb8e89eae1b3f220c3cf177075f47fb246acc360b",
+  "agent_model": "deepseek-flash",
+  "judge_requested": "deepseek-chat",
+  "state_agent_version": 4
+}

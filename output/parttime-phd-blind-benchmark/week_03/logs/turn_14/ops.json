@@ -1,0 +1,66 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "wk_team_slot_seat_decision",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "午间团队号加开与座位决策（需求量与拥挤分开汇报）",
+      "content": "下周门诊可能加开一个午间团队号，办公室拿过去四个周二的挂号量询问能否直接决定增加座位。四周数据存在干扰：一次恰逢楼里电梯维修、候诊者被引到另一服务点；一次团队当天临时换宣传入口、预约平台推荐位给了其他专科。纸面签到人数少于预约人数，但现场加号不少。需把需求量与排队拥挤分开汇报，不只盯平均每天人数，并回应窗口关心的最挤十五分钟能否由现有人手接住。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确接到加开团队号与增加座位的决策请求",
+      "evidence": "下周门诊可能加开一个午间团队号，办公室拿了过去四个周二的挂号量问我能不能直接决定增加座位",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "wk_team_slot_pilot_plan",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "午间团队号小规模试开方案",
+      "content": "提出一种小规模试开方案：既保留正常诊室的接待能力，又能解释加开之后到底有没有缓解午间排队。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确要求建议小规模试开方案",
+      "evidence": "能不能建议一种小规模试开方案，既保留正常诊室的接待能力，又能解释加开之后到底有没有缓解午间排队",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "wk_queue_count_sheet",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "不留身份纸表：队尾与办理处双点计数",
+      "content": "服务中心指出午间办理窗口少，来的人有些只是到窗口问路，回访时却说排了很久。下次观察用一张不留身份的纸表，在队尾和真正办理处各做一次计数，把中途问路后离开的人也留下总量。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确要求设计不留身份的纸表双点计数",
+      "evidence": "下次观察能不能用一张不留身份的纸表，在队尾和真正办理处各做一次计数，把中途问路后离开的人也留下总量",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "wk_shift_line_check",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "当班划线、换班后核对两边记录",
+      "content": "同事只需当班时划线，换班后把同段时间的两边记录核一下，以便即使试开后走廊看起来清静，也能核出是办理更顺了还是改从别处排队。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确安排当班划线及换班核对",
+      "evidence": "同事只需当班时划线，换班后把同段时间的两边记录核一下",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  }
+]

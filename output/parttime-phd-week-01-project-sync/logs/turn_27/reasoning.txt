@@ -1,0 +1,1 @@
+本轮为工作域客服工具异步导出排查，新增工作 task 与 deliverable 两条；无科研执行窗口或写作交付受影响，schedule_review_ids 为空，故不改科研条目与共享资源。

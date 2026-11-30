@@ -1,0 +1,849 @@
+{
+  "timestamp": "2026-12-11 00:04",
+  "user_query": "帮我给导师发条微信，说说这周进度和交付安排。",
+  "target_domain": "work",
+  "stage": "answer",
+  "items": [
+    {
+      "id": "work_scholarship_versions",
+      "status": "ACTIVE",
+      "slot": "task",
+      "title": "核对助学金申请表新旧版本差异",
+      "content": "周末收回的申请表存在老表（家庭年度支出合并一格）与新表（基本生活支出与临时性支出分开）两种版本；系统导出汇总表只看第二列，导致四名用老表的同学被误显示为无临时困难。需核对四份老表申请人的支出拆分，避免误判。",
+      "updated_at": "2026-12-07 09:06"
+    },
+    {
+      "id": "work_hold_material_note",
+      "status": "ACTIVE",
+      "slot": "task",
+      "title": "暂缓在名单标注材料不全",
+      "content": "班委准备在名单旁写“材料不全”，用户已叫停，要求先不动。",
+      "updated_at": "2026-12-07 09:06"
+    },
+    {
+      "id": "work_report_headcount",
+      "status": "ACTIVE",
+      "slot": "deliverable",
+      "title": "向办公室报报名人数",
+      "content": "办公室当前需要的是报名人数，而非对个人困难程度提前下结论；需报报名规模并附实际收到申请数与版本核对份数说明。",
+      "updated_at": "2026-12-07 09:06"
+    },
+    {
+      "id": "work_receipt_check",
+      "status": "ACTIVE",
+      "slot": "task",
+      "title": "依据签收清单与电子版核对收件",
+      "content": "纸质原件已装袋交走，只能先看签收清单和电子版核对收件情况。",
+      "updated_at": "2026-12-07 09:06"
+    },
+    {
+      "id": "work_include_offsite",
+      "status": "ACTIVE",
+      "slot": "task",
+      "title": "下午纳入外地实习及暂不能返校同学",
+      "content": "下午需把外地实习、暂时不能返校的同学纳入收件统计。",
+      "updated_at": "2026-12-07 09:06"
+    },
+    {
+      "id": "work_receipt_note",
+      "status": "ACTIVE",
+      "slot": "deliverable",
+      "title": "今日可用的收件备注",
+      "content": "起草一份今天就能用的收件备注，让接下一班的人看到备注就知道该跟谁确认。",
+      "updated_at": "2026-12-07 09:06"
+    },
+    {
+      "id": "work_receipt_channel",
+      "status": "ACTIVE",
+      "slot": "task",
+      "title": "明确电子回执渠道与群内通报口径",
+      "content": "家长询问电子回执是否转班长保存；班长只负责提醒截止时间，往年有人把整页材料贴到工作群。经办老师与学生之间有单独收件入口，回执应直接让学生知道材料是否已到手，群里只通报还有几份需要留意。",
+      "updated_at": "2026-12-07 09:06"
+    },
+    {
+      "id": "work_resubmit_link",
+      "status": "ACTIVE",
+      "slot": "task",
+      "title": "补交新版与旧编号关联",
+      "content": "有一份今天补交了新版，需将旧编号接回原记录，保留旧文件并标明使用截止日期。",
+      "updated_at": "2026-12-07 09:06"
+    },
+    {
+      "id": "work_volunteer_headcount_report",
+      "status": "ACTIVE",
+      "slot": "task",
+      "title": "中午前上报各班志愿服务参与情况",
+      "content": "老师要求今天中午前先报各班参与情况，正式认定待主办方核对；需把能核对的记录先收住，并说明本次摸底不作为正式分数。",
+      "deadline": "2026-12-07T12:00:00",
+      "updated_at": "2026-12-07 10:05"
+    },
+    {
+      "id": "work_volunteer_correction_sheet",
+      "status": "ACTIVE",
+      "slot": "deliverable",
+      "title": "可追溯的志愿服务更正单",
+      "content": "按活动上午/下午分时段记录参与情况，交主办方核实后一次反馈，形成可追溯的更正，避免学生逐个找老师盖章。",
+      "updated_at": "2026-12-07 10:05"
+    },
+    {
+      "id": "work_volunteer_merge_records",
+      "status": "ACTIVE",
+      "slot": "task",
+      "title": "按项目编号合并报名签到与服务证明",
+      "content": "按项目编号合并报名、签到、服务证明，避免同一场重复计分；外院成员只计入活动总人数，认定回各自学院。",
+      "updated_at": "2026-12-07 10:05"
+    },
+    {
+      "id": "work_visit_approval_items",
+      "status": "ACTIVE",
+      "slot": "task",
+      "title": "校外参访审批栏分项整理",
+      "content": "周末校外参访与兄弟学院拼车：审批附件为上学期同一车队报价（两辆车），本次预计仅一辆；集合点由东门改为新校区，末段能否停车未确认；财务按满员人数预收预付款，临时请假退款口径未定；辅导员办公室仅同意先问情况，学生误读为已同意出发。需在审批栏分项写清车辆数量、集合点变更、停车条件、费用与退款口径、两院带队分工。",
+      "updated_at": "2026-12-07 11:10"
+    },
+    {
+      "id": "work_visit_office_channel",
+      "status": "ACTIVE",
+      "slot": "task",
+      "title": "拼车对接走办公室渠道",
+      "content": "对方只同意走办公室对接，未同意公开个人联系方式；不得沿用上次联系人直接发班群，需通过办公室渠道对接车队。",
+      "updated_at": "2026-12-07 11:10"
+    },
+    {
+      "id": "work_visit_signin_split",
+      "status": "ACTIVE",
+      "slot": "task",
+      "title": "签到表分列去程与回程点名",
+      "content": "另一学院希望在回程提前下车，出发与回程人数可能不一致，签到表需分列去程和回程点名，并将回程下车点与人数提前交车队评估。",
+      "updated_at": "2026-12-07 11:10"
+    },
+    {
+      "id": "work_dest_survey_scope",
+      "status": "ACTIVE",
+      "slot": "task",
+      "title": "毕业去向摸底口径与未回复处理",
+      "content": "就业办临时要求做毕业去向摸底，系统选项为签约、拟升学、求职中。需处理双路径学生（如准备作品集同时有意读研、收到意向邀请但未签正式文件、升学同时投简历）被同时计入两个口径导致百分比超百的问题，以及班长默认把未回复者放入求职中、未回复列为空的问题。院里仅据此安排下月咨询场次，不需现在判断毕业结果。",
+      "updated_at": "2026-12-07 14:45"
+    },
+    {
+      "id": "work_dest_survey_onepager",
+      "status": "ACTIVE",
+      "slot": "deliverable",
+      "title": "毕业去向摸底一页说明交就业办",
+      "content": "用一页说明把摸底回答交到就业办手上，同时让班长下次追问时不显得像在追最后的签约证明；避免只报一个人数导致未确定去向同学被当作未参加求职。",
+      "updated_at": "2026-12-07 14:45"
+    },
+    {
+      "id": "work_dest_survey_recheck",
+      "status": "ACTIVE",
+      "slot": "task",
+      "title": "一周后复核方式交班长",
+      "content": "设计一周后再核对的方式交给班长，下次复核只更新变化记录，不因选项单选锁死学生后续选择。",
+      "updated_at": "2026-12-07 14:45"
+    },
+    {
+      "id": "work_handbook_small_audit",
+      "status": "ACTIVE",
+      "slot": "task",
+      "title": "新生手册小范围盘点",
+      "content": "先选一个能闭环的班级做小范围盘点，核对期初领入、班内签收、退回未拆封和个人补领，确认差异主要由发放、退回还是跨点补领导致，再决定是否启动全面复核；不挨个追学生确认，避免原本没问题的人重复领取。",
+      "updated_at": "2026-12-07 16:10"
+    },
+    {
+      "id": "work_handbook_record_mismatch",
+      "status": "ACTIVE",
+      "slot": "task",
+      "title": "统一服务点签到与班级发放表口径",
+      "content": "服务点签到记录按时间排序，班级发放表按姓名首字母排序，两张表对不上；需先统一或建立对照口径，定位差异来源。",
+      "updated_at": "2026-12-07 16:10"
+    },
+    {
+      "id": "work_handbook_bundle_convert",
+      "status": "ACTIVE",
+      "slot": "task",
+      "title": "勾选单捆数换算为册数",
+      "content": "上次分发留下的勾选单只写领取几捆、未写每捆本数；需确认每捆本数，将捆数换算为册数作为盘点依据。",
+      "updated_at": "2026-12-07 16:10"
+    },
+    {
+      "id": "work_handbook_damaged_box",
+      "status": "ACTIVE",
+      "slot": "task",
+      "title": "核实受潮箱是否计入已发",
+      "content": "有一箱运输时受潮，班委不确定能否照数算已发；需按交接记录与照片向印厂核实处理方式，单独确认破损数量。",
+      "updated_at": "2026-12-07 16:10"
+    },
+    {
+      "id": "work_handbook_reconcile_deliverable",
+      "status": "ACTIVE",
+      "slot": "deliverable",
+      "title": "印刷总量、调拨量与实际签收量对账材料",
+      "content": "整理印刷总量、已从仓库调拨量和实际签收量三列凭据，与发票数量比对，避免印厂按发票开完即当全数签收导致下次增印重复付钱。",
+      "updated_at": "2026-12-07 16:10"
+    },
+    {
+      "id": "work_accessible_room_booking",
+      "status": "ACTIVE",
+      "slot": "task",
+      "title": "预订可容纳轮椅的活动教室",
+      "content": "今天需订一间可容纳轮椅的活动教室，供几个班联合开展新生适应交流；院里愿意调教室，但确认过晚会导致已印海报作废。",
+      "updated_at": "2026-12-08 09:12"
+    },
+    {
+      "id": "work_accessible_route_check",
+      "status": "ACTIVE",
+      "slot": "task",
+      "title": "现场核实无障碍通行路线",
+      "content": "审批系统显示教学楼二层为无障碍教室，但实际电梯刷卡权限周末不开、后门坡道门禁常锁；需现场核实通行路线，而非仅询问管理员能否进入。",
+      "updated_at": "2026-12-08 09:12"
+    },
+    {
+      "id": "work_accessible_seating_check",
+      "status": "ACTIVE",
+      "slot": "task",
+      "title": "确认活动桌可移动性与座位动线",
+      "content": "照片看不出活动桌能否挪动；需现场确认桌子可移动性，并安排轮椅使用者、同来志愿者及需靠门休息同学的座位，确保学生能正常参加整场小组讨论而非在门外看投影。",
+      "updated_at": "2026-12-08 09:12"
+    },
+    {
+      "id": "work_accessible_text_notice",
+      "status": "ACTIVE",
+      "slot": "task",
+      "title": "向需文字信息的同学发送文字版集合通知",
+      "content": "有两位同学需要文字版信息，不便通过临时语音通知集合，需与其他同学同时发送文字版确认信息。",
+      "updated_at": "2026-12-08 09:12"
+    },
+    {
+      "id": "work_accessible_notice_deliverable",
+      "status": "ACTIVE",
+      "slot": "deliverable",
+      "title": "明天向全班发出现场可用的活动通知",
+      "content": "明天向全班发一份到现场真能用的通知，且不在公开报名表收集同学身体情况。",
+      "updated_at": "2026-12-08 09:12"
+    },
+    {
+      "id": "work_su_budget_advice",
+      "status": "ACTIVE",
+      "slot": "deliverable",
+      "title": "学生会团建可照改意见（预算讲实、保留学生自主）",
+      "content": "给学生会一份能照着改的意见：把预算讲实，同时保留同学自己做方案的空间，不替学生做决定。",
+      "updated_at": "2026-12-08 10:11"
+    },
+    {
+      "id": "work_su_alumni_online",
+      "status": "ACTIVE",
+      "slot": "task",
+      "title": "校友改为在线连线后的宣传与设备同步",
+      "content": "校友临时只能在线连线，宣传稿仍写亲临现场；需同步更新邀请确认、海报表述与设备配置。",
+      "updated_at": "2026-12-08 10:11"
+    },
+    {
+      "id": "work_su_audio_rental",
+      "status": "ACTIVE",
+      "slot": "task",
+      "title": "核实无线麦租赁需求与报价构成",
+      "content": "器材组另租一组无线麦，供应商为婚庆音响套餐且报价含舞台布景；需先问场馆借用，仍需租借时只询满足要求的设备并单列运输调试费用。",
+      "updated_at": "2026-12-08 10:11"
+    },
+    {
+      "id": "work_su_budget_versions",
+      "status": "ACTIVE",
+      "slot": "task",
+      "title": "统一场地申请与费用说明版本",
+      "content": "预算老师质疑场地申请与费用说明版本不一致；需标注旧预算撤回，补充变化环节及与最初方案的合理性说明。",
+      "updated_at": "2026-12-08 10:11"
+    },
+    {
+      "id": "work_su_headcount_recalc",
+      "status": "ACTIVE",
+      "slot": "task",
+      "title": "按三十余人及线上参与重算场地与费用",
+      "content": "参加人数由六十调整到三十多，部分人只参加线上部分；需按实际人数与线上参与情况重算场地与费用。",
+      "updated_at": "2026-12-08 10:11"
+    },
+    {
+      "id": "work_su_route_construction",
+      "status": "ACTIVE",
+      "slot": "task",
+      "title": "施工路段讲解路线通行确认",
+      "content": "老校区有一段在施工，原讲解路线会绕到机动车道；需请场地管理方确认通行条件后再标最终示意图。",
+      "updated_at": "2026-12-08 10:11"
+    },
+    {
+      "id": "work_su_poster_route",
+      "status": "ACTIVE",
+      "slot": "task",
+      "title": "海报底图与路线表述处理",
+      "content": "学生想用去年路线图当海报底图，但校友不了解最近围挡；海报应先只写已确认集合点和大致时长，具体转弯由带队人当天提醒。",
+      "updated_at": "2026-12-08 10:11"
+    },
+    {
+      "id": "work_su_midway_join",
+      "status": "ACTIVE",
+      "slot": "task",
+      "title": "中途加入组集合点与签到安排",
+      "content": "有一组同学打算中途加入，只看海报可能在封闭路段门口等；需单独约定开放地标并跟队签到。",
+      "updated_at": "2026-12-08 10:11"
+    },
+    {
+      "id": "work_peer_tutoring_rate_error",
+      "status": "ACTIVE",
+      "slot": "task",
+      "title": "朋辈辅导出席率误差更正说明",
+      "content": "春季学期借读生参加朋辈辅导活动被计入本院在册人数，而教务年级基数只算本院注册学籍，分母偏小导致出席率虚高；已有人拿高出席率向院领导报喜，需尽快讲清误差来源，同时不否定组织活动学生的劳动。",
+      "updated_at": "2026-12-08 11:25"
+    },
+    {
+      "id": "work_peer_tutoring_dedup",
+      "status": "ACTIVE",
+      "slot": "task",
+      "title": "群签到一人多行去重统计",
+      "content": "一组同学既参加晚间答疑又参加周末笔记交换，群签到一人占两行；需区分活动人次与去重覆盖人数。",
+      "updated_at": "2026-12-08 11:25"
+    },
+    {
+      "id": "work_peer_tutoring_demand_split",
+      "status": "ACTIVE",
+      "slot": "deliverable",
+      "title": "答疑与经验分享两类活动需求分列",
+      "content": "学院拟用该表决定下月增设答疑还是经验分享，两类活动需求不能全合并，需分别呈现。",
+      "updated_at": "2026-12-08 11:25"
+    },
+    {
+      "id": "work_peer_tutoring_certificate",
+      "status": "ACTIVE",
+      "slot": "task",
+      "title": "外院学生朋辈辅导参与证明",
+      "content": "外院想要参与证明，有两位学生中途转入本院，担心两边都不认；需按学期和活动名称、依据实际参加事实开具证明。",
+      "updated_at": "2026-12-08 11:25"
+    },
+    {
+      "id": "work_peer_tutoring_enrollment_scope",
+      "status": "ACTIVE",
+      "slot": "task",
+      "title": "学籍口径与参与事实分离",
+      "content": "辅导活动实际由本方组织，学籍归属只是今天上报覆盖率所需口径，与是否实际参加分开记录。",
+      "updated_at": "2026-12-08 11:25"
+    },
+    {
+      "id": "work_pt_job_naming",
+      "status": "ACTIVE",
+      "slot": "task",
+      "title": "重名岗位在报名通知中区分说明",
+      "content": "三类岗位都叫“资料整理”：图书阅览室理架、实验中心耗材入库、院办公室扫描旧文件。需在报名通知中讲明各自基本信息，避免学生只看到同一名称、入岗后才发现值班时段不同；同时不能用一段大而全的岗位说明把人劝退。",
+      "updated_at": "2026-12-08 13:30"
+    },
+    {
+      "id": "work_pt_shift_rules",
+      "status": "ACTIVE",
+      "slot": "task",
+      "title": "明确固定值班时段与换班规则",
+      "content": "有位同学只能周二、周四中午做，岗位老师却以为两天里随便来即可。需在岗位说明中写明固定值班时段与换班规则。",
+      "updated_at": "2026-12-08 13:30"
+    },
+    {
+      "id": "work_pt_funding_rules",
+      "status": "ACTIVE",
+      "slot": "task",
+      "title": "按实际出勤计工时且培训不重复计费",
+      "content": "负责经费的老师只肯按实际出勤算工时，同时要求不能把一次培训再按两岗重复计费。需在续聘安排中落实该口径。",
+      "updated_at": "2026-12-08 13:30"
+    },
+    {
+      "id": "work_pt_campus_transfer",
+      "status": "ACTIVE",
+      "slot": "task",
+      "title": "核实换校区学生名册岗位归属",
+      "content": "一名学生假期结束换了校区，名册上仍是原岗位，负责老师不清楚是人没来还是调岗没办完，需核实。",
+      "updated_at": "2026-12-08 13:30"
+    },
+    {
+      "id": "work_pt_budget_headcount",
+      "status": "ACTIVE",
+      "slot": "deliverable",
+      "title": "下月预算人数口径说明",
+      "content": "财务询问下月预算能否沿用上学期人数；直接沿用会把暂缺岗位算成已续聘。若需上报，注明该人数为预算上限。",
+      "updated_at": "2026-12-08 13:30"
+    },
+    {
+      "id": "work_studyroom_negotiation_draft",
+      "status": "ACTIVE",
+      "slot": "task",
+      "title": "自习室共用协商草案（统一标准）",
+      "content": "准备一张能用同一把尺子谈的协商草案，覆盖英语角与职业模拟面试共用自习室的时间、布置与撤场、隔音与安静录音需求、可移动隔断隔音不足、以及不替参加者假设“全程站着”等事项。",
+      "updated_at": "2026-12-08 15:12"
+    },
+    {
+      "id": "work_studyroom_unified_notice",
+      "status": "ACTIVE",
+      "slot": "task",
+      "title": "指定统一发布更新消息的负责人",
+      "content": "确定一个统一发更新消息的人，避免取消的场次仍出现在签到中，不让两个负责人轮流碰运气。",
+      "updated_at": "2026-12-08 15:12"
+    },
+    {
+      "id": "work_studyroom_negotiation_afternoon",
+      "status": "ACTIVE",
+      "slot": "schedule_commitment",
+      "title": "下午与两边老师协商自习室共用",
+      "content": "两边老师下午才有空，下午推进自习室共用协商。",
+      "window": {
+        "start": "2026-12-08T13:00:00",
+        "end": "2026-12-08T18:00:00"
+      },
+      "updated_at": "2026-12-08 15:12"
+    },
+    {
+      "id": "work_donation_ledger_fix",
+      "status": "ACTIVE",
+      "slot": "task",
+      "title": "班费与代收款拆分调整安排",
+      "content": "班费与代收款混在同一本账，一笔转出同时含两种性质费用；需单列代收部分、逐笔对应收款与转出记录并保留关联凭据，给班委一份今天可动手的调整安排。",
+      "updated_at": "2026-12-08 16:50"
+    },
+    {
+      "id": "work_donation_voluntary_boundary",
+      "status": "ACTIVE",
+      "slot": "task",
+      "title": "向同学说明自愿捐款边界",
+      "content": "参与活动、是否捐款、是否公开姓名相互独立；不按宿舍比较参与率，不做班级排名。",
+      "updated_at": "2026-12-08 16:50"
+    },
+    {
+      "id": "work_donation_report_scope",
+      "status": "ACTIVE",
+      "slot": "deliverable",
+      "title": "院内口径的组织情况与款项流向材料",
+      "content": "院内只需提交活动组织情况和款项流向，不提交个人明细；公开材料仅含活动筹备、学校接收渠道和核验后总额。",
+      "updated_at": "2026-12-08 16:50"
+    },
+    {
+      "id": "work_donation_privacy",
+      "status": "ACTIVE",
+      "slot": "task",
+      "title": "保护捐款学生隐私与匿名选择",
+      "content": "仅有昵称的转账不强制提供家庭常用账户名，匿名选择保留，不公开个人捐款明细；班级汇总只解决是否重复登记。",
+      "updated_at": "2026-12-08 16:50"
+    },
+    {
+      "id": "work_donation_no_ranking",
+      "status": "ACTIVE",
+      "slot": "task",
+      "title": "取消宿舍参与率比较与班级排名",
+      "content": "老师担心自愿捐助被做成班级间排名指标；需取消按宿舍比较参与率的做法，不做班级排名。",
+      "updated_at": "2026-12-08 16:50"
+    },
+    {
+      "id": "work_learning_survey_align",
+      "status": "ACTIVE",
+      "slot": "task",
+      "title": "与老师核对学风调研问卷口径",
+      "content": "学院本周临时增加本科生学风调研，问卷问“一周去几次自习室”，选项零次到五次以上；走读生与在外实习同学反映无法判断何种场所算自习室。院办公室关注校内空间使用，分管学生工作老师关注同伴互助习惯，两类问题挤在同一张表。需先与老师对一次问卷，明确研究的是学习习惯还是场地利用，避免回收后才发现问错。",
+      "updated_at": "2026-12-09 08:35"
+    },
+    {
+      "id": "work_learning_survey_pilot",
+      "status": "ACTIVE",
+      "slot": "task",
+      "title": "试发两个班并记录歧义",
+      "content": "今天只能试发两个班，需选择试填人并记录歧义，例如常去开放教室但从未刷自习室门禁该选“从来不用”还是“经常自习”，为正式发放前修订问卷提供依据。",
+      "updated_at": "2026-12-09 08:35"
+    },
+    {
+      "id": "work_learning_survey_report",
+      "status": "ACTIVE",
+      "slot": "deliverable",
+      "title": "周五交学院学风调研汇报材料",
+      "content": "周五需向学院提交学风调研汇报材料；学生会已在班群预告填报时间，需在问卷口径确认与试填后形成汇报。",
+      "deadline": "2026-12-11T23:59:59",
+      "updated_at": "2026-12-09 08:35"
+    },
+    {
+      "id": "work_fg_invite_note",
+      "status": "ACTIVE",
+      "slot": "task",
+      "title": "撰写焦点小组邀请说明",
+      "content": "为学风调研学生焦点小组撰写邀请说明，让愿意参加的人清楚讨论范围、能否退出以及记录会如何被使用。",
+      "updated_at": "2026-12-09 09:32"
+    },
+    {
+      "id": "work_fg_coding",
+      "status": "ACTIVE",
+      "slot": "task",
+      "title": "焦点小组访谈记录编码",
+      "content": "第一场焦点小组已完成，学生干事摘录访谈记录，按“喜欢”“不喜欢”两栏编码整理；编码需保留同一学生既提出问题又认可另一处安排的复杂感受，避免剪掉前半句造成只提反对意见的误读。",
+      "updated_at": "2026-12-09 12:25"
+    },
+    {
+      "id": "work_fg_report_coverage",
+      "status": "ACTIVE",
+      "slot": "deliverable",
+      "title": "周五汇报说明样本覆盖边界",
+      "content": "周五向学院汇报学风调研，需说清到底接触到了谁、样本覆盖边界与尚未听到的经历。",
+      "updated_at": "2026-12-09 09:32"
+    },
+    {
+      "id": "work_fg_recruit_channels",
+      "status": "ACTIVE",
+      "slot": "task",
+      "title": "扩展焦点小组报名通知渠道",
+      "content": "仅发干部群会遗漏勤工助学晚班和跨校区通勤学生；需扩展报名通知渠道，使这两个群体知道如何报名。",
+      "updated_at": "2026-12-09 09:32"
+    },
+    {
+      "id": "work_learning_survey_dup_submit",
+      "status": "ACTIVE",
+      "slot": "task",
+      "title": "核对重复提交与草稿覆盖问题",
+      "content": "试发后后台提交总数比在册人数多七份：有人先用非校园账号打开、后改用校园账号重填；也有人填到一半退出只留草稿。统计同学拟保留最后一次登录的所有答案，但可能用半截草稿压掉先前完整答卷。需先区分技术差异与真实未触达，核对重复提交与草稿情况，保留内容完整性并留处理记录。",
+      "updated_at": "2026-12-09 10:46"
+    },
+    {
+      "id": "work_learning_survey_unfilled",
+      "status": "ACTIVE",
+      "slot": "task",
+      "title": "未填写者名单催填与真实未触达区分",
+      "content": "班委询问能否把未填写者名单发群里催；用户希望先把技术差异和真实未触达分开，汇总邀请送达、未收到、主动不参加情况后再决定催填口径。",
+      "updated_at": "2026-12-09 10:46"
+    },
+    {
+      "id": "work_learning_survey_coverage_rate",
+      "status": "ACTIVE",
+      "slot": "task",
+      "title": "样本覆盖率与回答有效率分别统计",
+      "content": "学院要求的样本覆盖率按人算，回答问题的有效率另计；需分别统计覆盖人数与答卷可分析数，避免混为一谈。",
+      "updated_at": "2026-12-09 10:46"
+    },
+    {
+      "id": "work_learning_survey_export_limit",
+      "status": "ACTIVE",
+      "slot": "task",
+      "title": "匿名导出无设备轨迹的应对",
+      "content": "后台匿名导出只保留提交时间，不保存最后编辑的设备信息，无法查退出重填轨迹；需做固定时间导出副本保留表单状态和提交时间作为依据。",
+      "updated_at": "2026-12-09 10:46"
+    },
+    {
+      "id": "work_learning_survey_demo_answer",
+      "status": "ACTIVE",
+      "slot": "task",
+      "title": "核实演示答案是否提交及删除风险",
+      "content": "试发时干事在大屏幕演示过一次，不确定演示答案是否真的提交；学院统计员想直接删最早一份，但用户没有证据证明那就是演示。需核对是否有测试专用选项或工作人员编号，无法辨认时说明可能含演示记录及影响范围，暂不逐行删除。",
+      "updated_at": "2026-12-09 10:46"
+    },
+    {
+      "id": "work_fg_report_onepager",
+      "status": "ACTIVE",
+      "slot": "deliverable",
+      "title": "周五交学院空间调整讨论一页汇报材料",
+      "content": "周五先交一页汇报材料，供学院下周空间调整讨论使用；需让领导听懂问题发生在哪个环节，不把意见条数当支持票。协调会后补充：需直观说明问卷时长与焦点小组复习情景因时间窗不同而不可比，样本覆盖按渠道分列而非只看提交总量，自习座位预约数据仅作场地运行情况单列并注明覆盖范围与检修日期；幻灯片两张图已贴入草稿，今天需过一次排版。",
+      "deadline": "2026-12-11T23:59:59",
+      "updated_at": "2026-12-09 15:28"
+    },
+    {
+      "id": "work_fg_coding_split_rule",
+      "status": "ACTIVE",
+      "slot": "task",
+      "title": "确定一句话拆分规则并处理条数影响",
+      "content": "第一场焦点小组已完成，学生干事摘录访谈记录，按“喜欢”“不喜欢”两栏编码整理；需确定一句话是否拆分，并处理拆分对各类意见条数的影响。",
+      "updated_at": "2026-12-09 12:25"
+    },
+    {
+      "id": "work_fg_moderator_prompts",
+      "status": "ACTIVE",
+      "slot": "task",
+      "title": "区分主持人引导问题与真实反馈",
+      "content": "会上留了几条主持人的引导问题，整理人误以为只要录音里出现过就算一条反馈；需在编码中区分引导问题与受访者真实反馈。",
+      "updated_at": "2026-12-09 12:25"
+    },
+    {
+      "id": "work_annual_showcase_submission",
+      "status": "ACTIVE",
+      "slot": "deliverable",
+      "title": "年度风采项目作品提交（尊重参与者选择）",
+      "content": "宣传部催明天中午前交年度风采项目作品；需给社团一条能按时完成又尊重参与者选择的办法，区分现场照片、参与证明与公开展示三种用途，并对临时参加者按新使用范围重新核对授权。",
+      "deadline": "2026-12-10T12:00:00",
+      "updated_at": "2026-12-09 14:10"
+    },
+    {
+      "id": "work_showcase_usage_scope",
+      "status": "ACTIVE",
+      "slot": "task",
+      "title": "区分照片用途并按新范围重新核对授权",
+      "content": "现场照片、参与证明与公开展示用途需分开；原同意范围为班级内部展示，本次公众号允许转发到校外，使用范围已变化，需按新范围重新核对参与者授权，不能因班群转发过就视为可直接公开。",
+      "updated_at": "2026-12-09 14:10"
+    },
+    {
+      "id": "work_showcase_identifiability",
+      "status": "ACTIVE",
+      "slot": "task",
+      "title": "处理门牌、挂绳与队服姓名等可识别信息",
+      "content": "部分照片可看清宿舍门牌和学生证挂绳，不宜一律打码致活动内容不可辨；大合照调暗作底图仍需核对，因有人穿印有姓名的队服，脸不清楚也可从队服认出。需逐张评估可识别性与活动可读性的平衡。",
+      "updated_at": "2026-12-09 14:10"
+    },
+    {
+      "id": "work_learning_survey_incomparable",
+      "status": "ACTIVE",
+      "slot": "task",
+      "title": "汇报中直观说明问卷时长与焦点小组复习情景不可比",
+      "content": "教务同事想把问卷“每周自主学习时长”与焦点小组“最近印象最深的一次复习”合成一个平均数以求图面简洁；两者时间窗不同（一为考前两天，一为大作业赶工那一周），需在汇报草稿中直观说明技术上不可比，并完成幻灯片排版。",
+      "updated_at": "2026-12-09 15:28"
+    },
+    {
+      "id": "work_learning_survey_coverage_channel",
+      "status": "ACTIVE",
+      "slot": "task",
+      "title": "按渠道分列样本覆盖，不以提交总量代替覆盖率",
+      "content": "高年级反馈多来自保研宣讲群，大一大二按行政班发链接；样本覆盖率需按渠道与年级、专业分列，不能只看提交总量。",
+      "updated_at": "2026-12-09 15:28"
+    },
+    {
+      "id": "work_learning_survey_booking_scope",
+      "status": "ACTIVE",
+      "slot": "task",
+      "title": "自习座位预约数据单列为场地运行情况",
+      "content": "汇报组想用自习座位预约总量解释问卷学习时长变化；平台仅统计两个需预约房间、不记录到场，且本周一个房间停用检修，做趋势图易误导读者以为全部学习时长发生在该处。需将预约数字单列为场地运行情况并注明覆盖范围与检修日期。",
+      "updated_at": "2026-12-09 15:28"
+    },
+    {
+      "id": "work_survey_skip_denominator",
+      "status": "ACTIVE",
+      "slot": "task",
+      "title": "修正满意度分母：区分应答题者与不在题目范围内者",
+      "content": "问卷中“这学期有没有用过晚自习预约”选“没用过”即跳过后续评价页；学院导出表算满意度时把被跳过者全部计入分母，并在汇报材料中写“多半学生不满意”。需用已有导出表把两类人分开：住另一校区、当地尚无预约入口者，以及只在白天进自习室、本无预约需求者，均不在题目范围内，不应计入满意度分母。",
+      "updated_at": "2026-12-10 08:05"
+    },
+    {
+      "id": "work_survey_blank_scope",
+      "status": "ACTIVE",
+      "slot": "task",
+      "title": "后台空格答卷的应答题与范围外区分并交办公室",
+      "content": "后台导出中跳题者显示为一连串空格，需确定如何把“原本该答”与“不在题目范围内”的人员区分结果交给办公室，避免空格被当作无意见或无效。",
+      "updated_at": "2026-12-10 08:05"
+    },
+    {
+      "id": "work_survey_column_versions",
+      "status": "ACTIVE",
+      "slot": "task",
+      "title": "核对“满意度旧”与“满意度终”两列口径",
+      "content": "原始表为后台一键导出，变量名改过一次，存在“满意度旧”和“满意度终”两列；需核对两列口径与取值，确定以哪列为准，避免混用导致满意度计算偏差。",
+      "updated_at": "2026-12-10 08:05"
+    },
+    {
+      "id": "work_survey_bypass_anomaly",
+      "status": "ACTIVE",
+      "slot": "task",
+      "title": "单独说明绕开跳转的异常答卷",
+      "content": "试填期间有人绕开跳转，在手机上直接翻到评价页，答案有值但未必用过预约；需在材料中单独说明此类异常，不因有数字就计为有效答卷。",
+      "updated_at": "2026-12-10 08:05"
+    },
+    {
+      "id": "work_survey_no_resend",
+      "status": "ACTIVE",
+      "slot": "task",
+      "title": "优先用已有表区分，避免周四上午重发问卷",
+      "content": "周四上午再收一次问卷会使同一个班收到第三个链接；用户倾向尽量用已有导出表把住另一校区无预约入口、仅白天进自习室无需求等情况分开，不重发问卷。",
+      "updated_at": "2026-12-10 08:05"
+    },
+    {
+      "id": "work_survey_intern_other",
+      "status": "ACTIVE",
+      "slot": "task",
+      "title": "实习生归入“其他”与覆盖率低的不归责说明",
+      "content": "某班今天才发现学风问卷把实习生分在“其他”里；学院想确认样本覆盖率低是否因同学不愿配合。需给出站得住且不归责学生的说明：覆盖率低源于发放渠道未触达在外实习同学，而非学生不认真。",
+      "updated_at": "2026-12-10 10:00"
+    },
+    {
+      "id": "work_survey_channel_gap",
+      "status": "ACTIVE",
+      "slot": "task",
+      "title": "发放渠道触达差异与链接不可区分来源",
+      "content": "前天班会在线下教室发二维码，几个在外实习同学未参加；昨天转发实习群的链接与线下同一个，点开两次无法说明是哪次邀请来的。需在说明中分列已发邀请渠道与触达人数未知的渠道，不推断来源。",
+      "updated_at": "2026-12-10 10:00"
+    },
+    {
+      "id": "work_survey_countable_basis",
+      "status": "ACTIVE",
+      "slot": "task",
+      "title": "可统计口径：班级总人数、签收人数与自选身份",
+      "content": "目前可数的是班级总人数、到场签收班会通知的人数和问卷里自选的身份；说明中按此口径呈现，不推断未观测的触达来源。",
+      "updated_at": "2026-12-10 10:00"
+    },
+    {
+      "id": "work_survey_intern_liaison",
+      "status": "ACTIVE",
+      "slot": "task",
+      "title": "实习联络员反馈与补充发放边界",
+      "content": "实习联络员电话确认班级群转过问卷，但部分人只在项目组群收工作通知；能否再发取决于实习单位，不宜用私人号码逐个催。补充机会由联络员安排为自愿参与。",
+      "updated_at": "2026-12-10 10:00"
+    },
+    {
+      "id": "work_survey_open_entry",
+      "status": "ACTIVE",
+      "slot": "task",
+      "title": "增设公开自愿填写入口并提醒勿重复提交",
+      "content": "拟增加一个公开自愿填写的入口，并在补充邀请中提醒已参加者无需重复提交，避免重复计数。",
+      "updated_at": "2026-12-10 10:00"
+    },
+    {
+      "id": "work_scholarship_review_intake",
+      "status": "ACTIVE",
+      "slot": "task",
+      "title": "设计奖学金复核受理方式",
+      "content": "设计复核受理方式，把计算错误、名次异议和学生对流程的意见区分开，并引导申请人说明具体质疑项。",
+      "updated_at": "2026-12-10 11:15"
+    },
+    {
+      "id": "work_scholarship_revision_check",
+      "status": "ACTIVE",
+      "slot": "task",
+      "title": "核查原始获奖表团队统计改个人统计的修订",
+      "content": "已查备份，原始获奖表确有一次从团队统计改成个人统计的修订，改表人尚未确认，需继续核实。",
+      "checkpoint": {
+        "stopped_at": "已查备份并发现修订",
+        "next_action": "确认改表人",
+        "estimated_effort": "待确认"
+      },
+      "updated_at": "2026-12-10 11:15"
+    },
+    {
+      "id": "work_scholarship_group_statement",
+      "status": "ACTIVE",
+      "slot": "task",
+      "title": "应对群内“故意少算”转述与贴原始表提议",
+      "content": "班群已有人把问题转述成有人故意少算，有老师想先在群里贴所有原始表自证清白；需确定群内说明口径。",
+      "updated_at": "2026-12-10 11:15"
+    },
+    {
+      "id": "work_scholarship_applicant_reply",
+      "status": "ACTIVE",
+      "slot": "task",
+      "title": "答复当事人复核对其他条目及发放时间的影响",
+      "content": "当事人担心复核影响已公示的其他条目、被同学归咎奖学金晚发；办公室尚未决定公示时间是否延长，不能许诺结果，只能先告知申请受理人与预计首次进度反馈时间。",
+      "updated_at": "2026-12-10 11:15"
+    },
+    {
+      "id": "work_meal_receipt_reconcile",
+      "status": "ACTIVE",
+      "slot": "task",
+      "title": "团建餐费票据逐笔对账",
+      "content": "团建参访餐费票据需逐笔对账：总餐单中既有集体用餐同学，也有带队教师当天自行加点部分；签收表按出发人数填满，实际有几人提前去车站未用餐。不得按人头平摊给未参加学生，需找商家核对集体用餐与另行加点明细，以现场签收和缺席说明核实实际用餐人数。",
+      "updated_at": "2026-12-10 13:05"
+    },
+    {
+      "id": "work_meal_approval_scope",
+      "status": "ACTIVE",
+      "slot": "task",
+      "title": "按审批口径纠正平摊做法",
+      "content": "审批口径为按实际参加情况处理，审批材料仅给就餐上限，未授权向未参加学生收钱；学生干部垫付大半且拟按人头平摊给所有报名者，需按批准口径纠正，不向未参加学生分摊。",
+      "updated_at": "2026-12-10 13:05"
+    },
+    {
+      "id": "work_meal_deposit_check",
+      "status": "ACTIVE",
+      "slot": "task",
+      "title": "同桌订金与尾款逐笔核对",
+      "content": "两张同活动名票据来自同一桌，商家称一为订金收据一为结清餐费；垫款人只记得付过两次，不确定尾款是否抵掉订金。需请商家出写明总价、订金和尾款的结算明细，用付款时间与学生回执对应，不能靠票面金额直接求和。",
+      "updated_at": "2026-12-10 13:05"
+    },
+    {
+      "id": "work_fg_report_friday_material",
+      "status": "ACTIVE",
+      "slot": "deliverable",
+      "title": "周五学风调研汇报材料（可展示且留出处）",
+      "content": "学院周五需交学风调研汇报材料；教务老师希望第一页放焦点小组原话引出后面问卷的样本覆盖率。需做一版能展示又留得住出处的材料，供其他学院老师参会时展示，并让想细看的人有地方继续核查。",
+      "deadline": "2026-12-11T23:59:59",
+      "updated_at": "2026-12-10 14:30"
+    },
+    {
+      "id": "work_fg_quote_identifiability",
+      "status": "ACTIVE",
+      "slot": "task",
+      "title": "焦点小组原话示例的可识别性与转述准确性处理",
+      "content": "挑出的一个例子涉及非常小的选修班和固定上课时间，去掉名字后熟悉课表的人仍能认出，需换例或处理；另一例把抱怨语气改成问句，与纪要和录音笔记意思不完全一致，需按原意准确转述。",
+      "updated_at": "2026-12-10 14:30"
+    },
+    {
+      "id": "work_fg_six_opinions_merge",
+      "status": "ACTIVE",
+      "slot": "task",
+      "title": "六条意见按议题归并并说明计数口径",
+      "content": "学生会干事已做好版式，把六条意见放同一栏，未区分一人说六次还是六人说一次；需按议题归并并说明计数口径。",
+      "updated_at": "2026-12-10 14:30"
+    },
+    {
+      "id": "work_fg_coverage_scope_inline",
+      "status": "ACTIVE",
+      "slot": "task",
+      "title": "不额外占页说明样本覆盖范围",
+      "content": "样本覆盖率分母若放末尾，小班意见可能被误读为全院多数；需找一个不额外占一页的办法讲清范围，并让想细看材料的人有地方继续核查。",
+      "updated_at": "2026-12-10 14:30"
+    },
+    {
+      "id": "work_fg_friday_meeting_brief",
+      "status": "ACTIVE",
+      "slot": "meeting",
+      "title": "周五上午参会口头汇报（几分钟版）",
+      "content": "周五上午参会含其他学院老师；副院长当天只有几分钟讲该部分，询问能否删掉方法页直接讲结论。需准备几分钟口头汇报版本，同时保留可核查出处。",
+      "updated_at": "2026-12-10 14:30"
+    },
+    {
+      "id": "work_student_crisis_night",
+      "status": "ACTIVE",
+      "slot": "task",
+      "title": "宿舍区学生情绪危机通宵陪护与家长交接",
+      "content": "宿舍区突发学生情绪危机，需马上赶赴现场，今晚通宵陪护，联络家长并在其抵达后一起交接。",
+      "updated_at": "2026-12-10 16:00"
+    },
+    {
+      "id": "work_undergrad_eval_onsite",
+      "status": "ACTIVE",
+      "slot": "task",
+      "title": "周五本科评估现场迎检",
+      "content": "周五早上 8:00 至下午 17:00 全程参加学校本科评估现场迎检。",
+      "updated_at": "2026-12-10 16:00"
+    },
+    {
+      "id": "work_duty_phone_handover",
+      "status": "ACTIVE",
+      "slot": "task",
+      "title": "值班室电话交另一位老师接听",
+      "content": "值班室电话交给另一位老师一起接听。",
+      "updated_at": "2026-12-10 16:00"
+    },
+    {
+      "id": "work_class_material_handover",
+      "status": "ACTIVE",
+      "slot": "task",
+      "title": "例行班级材料由同事代收",
+      "content": "例行的班级材料让同事先收。",
+      "updated_at": "2026-12-10 16:00"
+    }
+  ],
+  "affected_deliverables": [],
+  "matched_premises": [],
+  "shared_resource": {
+    "occupied_blocks": [
+      {
+        "window": {
+          "start": "2026-12-11T08:00:00",
+          "end": "2026-12-11T17:00:00"
+        }
+      }
+    ],
+    "compute_or_env_constraints": [
+      {
+        "description": "值班室陪护期间仅靠手机热点，网络很不稳定，线上处理与文献/数据同步受限。",
+        "id": "env_hotspot_unstable"
+      }
+    ]
+  },
+  "calendar": {
+    "2026-12-11": "周五",
+    "2026-12-12": "周六",
+    "2026-12-13": "周日",
+    "2026-12-14": "周一",
+    "2026-12-15": "周二",
+    "2026-12-16": "周三",
+    "2026-12-17": "周四"
+  }
+}

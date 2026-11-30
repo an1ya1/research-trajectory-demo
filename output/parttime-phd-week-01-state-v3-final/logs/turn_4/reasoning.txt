@@ -1,0 +1,1 @@
+本轮为工作域仓储看板慢查询工单进展，无时间窗口、无跨域资源占用，科研侧无受影响条目。新增工作条目：慢查询工单排查（task）、租户样本分析（task）、工单验证步骤（deliverable）、总条数需求评估（task）。schedule_review_ids 为空，故 schedule_review 为空数组。

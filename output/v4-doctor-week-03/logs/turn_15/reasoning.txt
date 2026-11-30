@@ -1,0 +1,1 @@
+用户明确把主分析模型从多元 Logistic 回归换成 PSM + Cox（同一 SCI 论文大修主分析），属隐式方法替换：新增 PSM+Cox 实验方案，旧 exp_logistic_main 标 STALE 并 superseded_by 指向新条目；新增周末核对 HR 置信区间并画森林图的执行窗口（无具体时刻，不填 window）；工作站跑 Bootstrap 记为算力资源约束；领域切回 research，更新 current_active_domain；父项目 proj_sci_revision 的 content 需移除已废弃的 Logistic 方法名，保留仍有效的写作里程碑与周四晚窗口（未受影响，不暗示延期）。

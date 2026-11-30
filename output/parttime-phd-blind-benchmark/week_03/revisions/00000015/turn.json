@@ -1,0 +1,101 @@
+{
+  "revision": 15,
+  "turn_id": "15",
+  "timestamp": "2026-12-15 22:15",
+  "user_msg": "刚在 R 脚本里把主分析模型换成了倾向性评分匹配（PSM）+ Cox 比例风险模型，基线均衡性 SMD 全部压到 0.1 以下。脚本正挂在课题组工作站跑 Bootstrap 验证，等周末核对 HR 置信区间并画森林图。",
+  "assistant_msg": "收到，保存这次脚本的运行版本，等验证结果出来后就可以对回相应的图和表。",
+  "extraction": {
+    "detected_domain": "research",
+    "domain_switch": {
+      "occurred": true,
+      "from_domain": "work",
+      "to_domain": "research"
+    },
+    "state_candidates": [
+      {
+        "target_domain": "research",
+        "slot": "experiment_plan",
+        "summary": "主分析模型改为倾向性评分匹配（PSM）+ Cox 比例风险模型，基线均衡性 SMD 全部压到 0.1 以下",
+        "evidence": "刚在 R 脚本里把主分析模型换成了倾向性评分匹配（PSM）+ Cox 比例风险模型，基线均衡性 SMD 全部压到 0.1 以下",
+        "checkpoint_hint": {
+          "stopped_at": "PSM+Cox 主分析模型已替换，SMD 已压到 0.1 以下",
+          "next_action": "等 Bootstrap 验证结果出来后核对 HR 置信区间并画森林图"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "research",
+        "slot": "schedule_commitment",
+        "summary": "周末核对 HR 置信区间并画森林图",
+        "evidence": "等周末核对 HR 置信区间并画森林图",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "周末核对 HR 置信区间并画森林图"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "shared_resource",
+        "slot": "compute_constraint",
+        "summary": "R 脚本正挂在课题组工作站跑 Bootstrap 验证",
+        "evidence": "脚本正挂在课题组工作站跑 Bootstrap 验证",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "等待 Bootstrap 验证结果"
+        },
+        "potential_invalidation": false
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "校验指出缺少同一科研课题或实验实现的替换证据，故不将原 exp_logistic_main 标 STALE，保留其 ACTIVE 状态。本轮用户仅报告在 R 脚本中把主分析模型换成 PSM+Cox、SMD 压到 0.1 以下、脚本在工作站跑 Bootstrap、周末核对 HR 置信区间并画森林图。这些是同一 SCI 大修项目下的新实验进展，作为独立实验方案条目新增，并细化项目总览；Bootstrap 占用工作站算力记入共享资源。领域由 work 切回 research，更新 current_active_domain。无新增工作占用，无时间冲突，schedule_review 为空。",
+    "ops": [
+      {
+        "op": "ADD_ITEM",
+        "domain": "research",
+        "item": {
+          "id": "exp_psm_cox_main",
+          "slot": "experiment_plan",
+          "cardinality": "multi",
+          "title": "主分析：倾向性评分匹配（PSM）+ Cox 比例风险模型",
+          "content": "R 脚本中主分析模型已替换为倾向性评分匹配（PSM）+ Cox 比例风险模型，基线均衡性 SMD 全部压到 0.1 以下；脚本挂在课题组工作站跑 Bootstrap 验证。",
+          "status": "ACTIVE",
+          "status_reason": "用户明确在 R 脚本中采用 PSM+Cox 并已完成基线均衡",
+          "evidence": "刚在 R 脚本里把主分析模型换成了倾向性评分匹配（PSM）+ Cox 比例风险模型，基线均衡性 SMD 全部压到 0.1 以下",
+          "checkpoint": {
+            "stopped_at": "PSM+Cox 主分析模型已替换，SMD 已压到 0.1 以下，Bootstrap 验证在工作站运行中",
+            "next_action": "等 Bootstrap 验证结果出来后核对 HR 置信区间并画森林图",
+            "estimated_effort": "待确认"
+          },
+          "superseded_by": null,
+          "project_id": "proj_sci_revision"
+        }
+      },
+      {
+        "op": "REFINE_ITEM",
+        "domain": "research",
+        "target_id": "proj_sci_revision",
+        "fields": {
+          "content": "SCI 论文大修进行中：主分析已采用倾向性评分匹配（PSM）+ Cox 比例风险模型，基线均衡性 SMD 已压到 0.1 以下，Bootstrap 验证在工作站运行；待结果出来后核对 HR 置信区间并画森林图，随后完成敏感性分析与 Response Letter 并提交整套返修稿。"
+        }
+      },
+      {
+        "op": "UPDATE_SHARED",
+        "single_updates": {
+          "current_active_domain": "research"
+        },
+        "multi_add": [
+          {
+            "slot": "compute_or_env_constraints",
+            "id": "cmp_bootstrap_workstation",
+            "description": "R 脚本挂在课题组工作站运行 Bootstrap 验证，占用该工作站算力",
+            "source_domain": "research",
+            "source_item_id": "exp_psm_cox_main",
+            "status": "ACTIVE"
+          }
+        ]
+      }
+    ],
+    "schedule_review": []
+  }
+}

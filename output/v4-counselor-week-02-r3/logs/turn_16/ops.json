@@ -1,0 +1,66 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_task_42",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "撰写焦点小组邀请说明",
+      "content": "先写清邀请说明：说明访谈内容、能否退出、记录用途，让愿意参加的人清楚知情。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确优先撰写邀请说明。",
+      "evidence": "我现在更想先把邀请说明写明白，让愿意来的人清楚说什么、能不能退出以及记录会怎么被用",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_task_43",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "访谈整理编码",
+      "content": "访谈整理还需做编码。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮指出访谈整理需编码。",
+      "evidence": "访谈整理还要做编码",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_task_44",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "补足样本代表性缺口",
+      "content": "现有样本偏向干部推荐成绩前五、任课老师挑选、班长推荐且能参加晚间活动者，勤工助学晚班与跨校区通勤者被排除；仅发通知到干部群会遗漏这些群体，需扩大通知渠道。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮指出样本代表性缺口及通知渠道问题。",
+      "evidence": "如果我们只把通知发到干部群，这两个群体以后即使愿意也不知道怎么报名",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_deliverable_06",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "汇报说明实际接触的学生群体",
+      "content": "汇报中需说明实际接触到了哪些学生群体。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确汇报需说明接触群体。",
+      "evidence": "我希望汇报时说得清楚到底接触到了谁",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  }
+]

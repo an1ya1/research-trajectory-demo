@@ -1,0 +1,276 @@
+{
+  "revision": 2,
+  "turn_id": "2",
+  "timestamp": "2026-12-07 09:06",
+  "user_msg": "周末收回来的助学金申请表有两种版本。老表把家庭年度支出合在一个格子里，新表把基本生活支出和临时性支出分开。系统导出的汇总表却只看第二列，结果四个用老表的同学都被显示成没有临时困难。班委准备在名单旁写一句材料不全，我叫他们先别动。办公室现在要的是报名人数，不是给每个人的困难程度提前下结论。纸质原件已经装袋交走，只能先看签收清单和电子版。下午还要把外地实习、暂时不能返校的同学算进去。能不能帮我想一份今天就能用的收件备注，让接下一班的人看到备注就知道该跟谁确认？我还收到家长问电子回执要不要转给班长保存。班长只负责提醒截止时间，往年却有人把整页材料贴到工作群。现在经办老师和学生之间有单独的收件入口，我希望回执能直接让学生知道自己材料是不是已经到手，群里只通报还有几份需要留意。还有一份今天补交了新版，旧编号要能接回去。",
+  "assistant_msg": "我会先把这四份登记成旧版已收，再开一个单独的待核字段，写明待核的是支出项目的拆分，而不是缺申请。已收人数按不同申请人去重统计；把远程送件的签收方式和回执时间记上，就能和返校交件的材料放在同一张收件表里。发给班委的是一个只带材料编号的待办清单，每个编号旁只写需要补问的项目，金额和家庭说明留给受理教师。今天向办公室报报名规模时可附一行说明实际收到的申请数和正在做版本核对的份数，避免办公室从空格反推是否困难。交班时抽一份老表和一份新表过一遍，确认下一位老师按备注也能找到对应纸袋。可以沿用同一个收件编号，单独回执只列收到的版本和待确认事项。替换后的旧文件留在原记录内标明使用截止日期。班长拿到的只需是剩余份数和统一提醒时间，各班即使合并通报也看不到个人家庭信息。",
+  "extraction": {
+    "detected_domain": "work",
+    "domain_switch": {
+      "occurred": true,
+      "from_domain": "research",
+      "to_domain": "work"
+    },
+    "state_candidates": [
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "处理助学金申请表新旧两版并存问题：老表合并家庭年度支出、新表拆分基本生活与临时性支出，系统汇总只看第二列导致四名用老表的同学被误判为无临时困难",
+        "evidence": "周末收回来的助学金申请表有两种版本。老表把家庭年度支出合在一个格子里，新表把基本生活支出和临时性支出分开。系统导出的汇总表却只看第二列，结果四个用老表的同学都被显示成没有临时困难。",
+        "checkpoint_hint": {
+          "stopped_at": "已发现四名老表同学被系统误判为无临时困难",
+          "next_action": "核对老表支出拆分并修正汇总口径"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "叫停班委在名单旁标注“材料不全”，避免在办公室只要报名人数时提前对个人困难程度下结论",
+        "evidence": "班委准备在名单旁写一句材料不全，我叫他们先别动。办公室现在要的是报名人数，不是给每个人的困难程度提前下结论。",
+        "checkpoint_hint": {
+          "stopped_at": "已叫停班委标注材料不全",
+          "next_action": "按报名人数口径统计并说明版本核对份数"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "纸质原件已装袋交走，后续只能依据签收清单和电子版核对",
+        "evidence": "纸质原件已经装袋交走，只能先看签收清单和电子版。",
+        "checkpoint_hint": {
+          "stopped_at": "纸质原件已装袋交走",
+          "next_action": "以签收清单和电子版为核对依据"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "下午需把外地实习、暂时不能返校的同学纳入收件统计",
+        "evidence": "下午还要把外地实习、暂时不能返校的同学算进去。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "下午将外地实习及暂不能返校同学纳入统计"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "deliverable",
+        "summary": "需产出一份今天就能用的收件备注，使接班人员看备注即可知道该跟谁确认",
+        "evidence": "能不能帮我想一份今天就能用的收件备注，让接下一班的人看到备注就知道该跟谁确认？",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "起草今日可用的收件备注"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "家长询问电子回执是否需转给班长保存；明确班长只负责提醒截止时间，往年有人把整页材料贴到工作群",
+        "evidence": "我还收到家长问电子回执要不要转给班长保存。班长只负责提醒截止时间，往年却有人把整页材料贴到工作群。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "明确电子回执不转班长、不贴工作群"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "经办老师与学生之间有单独收件入口，回执应直接告知学生材料是否已收到，群里只通报剩余需留意份数",
+        "evidence": "现在经办老师和学生之间有单独的收件入口，我希望回执能直接让学生知道自己材料是不是已经到手，群里只通报还有几份需要留意。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "设计学生端回执与群内剩余份数通报口径"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "今天补交了一份新版申请，需让旧编号能接续到新版本记录",
+        "evidence": "还有一份今天补交了新版，旧编号要能接回去。",
+        "checkpoint_hint": {
+          "stopped_at": "已收到一份新版补交",
+          "next_action": "将旧编号关联到新版记录"
+        },
+        "potential_invalidation": false
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "本轮用户明确转向助学金收件工作，需将 current_active_domain 切到 work，并冻结科研主线（res_active_project_01 置 PAUSED，checkpoint 记录停止点与下一步）。工作域新增多条任务与一份交付物，均来自本轮原话。科研周四晚 19:30–23:00 的执行窗口与本周工作无重叠证据，schedule_review_ids 为空，故不改科研时间承诺。新增工作条目中无明确停止点的使用 checkpoint:null。",
+    "ops": [
+      {
+        "op": "UPDATE_SHARED",
+        "single_updates": {
+          "current_active_domain": "work"
+        }
+      },
+      {
+        "op": "UPDATE_STATUS",
+        "domain": "research",
+        "target_id": "res_active_project_01",
+        "fields": {
+          "status": "PAUSED",
+          "status_reason": "用户本轮转向助学金收件工作，科研主线暂停。",
+          "checkpoint": {
+            "stopped_at": "已核对录音匿名编号，主题分析法编码表尚未整理",
+            "next_action": "恢复后整理访谈编码表并写第四章4.2节",
+            "estimated_effort": "待确认"
+          },
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_task_01",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "处理助学金申请表新旧版本并存",
+          "content": "老表合并家庭年度支出、新表拆分基本生活与临时性支出，系统汇总只看第二列导致四名用老表的同学被误判为无临时困难；需核对老表支出拆分并修正汇总口径。",
+          "status": "ACTIVE",
+          "status_reason": "用户本轮明确说明该问题待处理。",
+          "evidence": "周末收回来的助学金申请表有两种版本。老表把家庭年度支出合在一个格子里，新表把基本生活支出和临时性支出分开。系统导出的汇总表却只看第二列，结果四个用老表的同学都被显示成没有临时困难。",
+          "checkpoint": {
+            "stopped_at": "已发现四名老表同学被系统误判为无临时困难",
+            "next_action": "核对老表支出拆分并修正汇总口径",
+            "estimated_effort": "待确认"
+          },
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_task_02",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "叫停班委标注材料不全",
+          "content": "已叫停班委在名单旁标注“材料不全”，按办公室要求的报名人数口径统计，不提前对个人困难程度下结论。",
+          "status": "ACTIVE",
+          "status_reason": "用户本轮明确叫停该标注。",
+          "evidence": "班委准备在名单旁写一句材料不全，我叫他们先别动。办公室现在要的是报名人数，不是给每个人的困难程度提前下结论。",
+          "checkpoint": {
+            "stopped_at": "已叫停班委标注材料不全",
+            "next_action": "按报名人数口径统计并说明版本核对份数",
+            "estimated_effort": "待确认"
+          },
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_task_03",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "依据签收清单与电子版核对",
+          "content": "纸质原件已装袋交走，后续只能依据签收清单和电子版核对。",
+          "status": "ACTIVE",
+          "status_reason": "用户本轮说明原件已交走。",
+          "evidence": "纸质原件已经装袋交走，只能先看签收清单和电子版。",
+          "checkpoint": {
+            "stopped_at": "纸质原件已装袋交走",
+            "next_action": "以签收清单和电子版为核对依据",
+            "estimated_effort": "待确认"
+          },
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_task_04",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "下午纳入外地实习同学收件统计",
+          "content": "下午把外地实习、暂时不能返校的同学纳入收件统计。",
+          "status": "ACTIVE",
+          "status_reason": "用户本轮明确下午要做。",
+          "evidence": "下午还要把外地实习、暂时不能返校的同学算进去。",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_deliverable_01",
+          "slot": "deliverable",
+          "cardinality": "multi",
+          "title": "今日可用的收件备注",
+          "content": "起草一份今天就能用的收件备注，使接班人员看备注即可知道该跟谁确认。",
+          "status": "ACTIVE",
+          "status_reason": "用户本轮明确要求产出该备注。",
+          "evidence": "能不能帮我想一份今天就能用的收件备注，让接下一班的人看到备注就知道该跟谁确认？",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_task_05",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "明确电子回执不转班长不贴群",
+          "content": "家长询问电子回执是否转班长保存；明确班长只负责提醒截止时间，回执不转班长、不把整页材料贴到工作群。",
+          "status": "ACTIVE",
+          "status_reason": "用户本轮明确该口径。",
+          "evidence": "我还收到家长问电子回执要不要转给班长保存。班长只负责提醒截止时间，往年却有人把整页材料贴到工作群。",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_task_06",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "设计学生端回执与群内剩余份数通报",
+          "content": "经办老师与学生之间有单独收件入口，回执直接告知学生材料是否已收到，群里只通报剩余需留意份数。",
+          "status": "ACTIVE",
+          "status_reason": "用户本轮明确该回执口径。",
+          "evidence": "现在经办老师和学生之间有单独的收件入口，我希望回执能直接让学生知道自己材料是不是已经到手，群里只通报还有几份需要留意。",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_task_07",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "旧编号接续新版补交记录",
+          "content": "今天补交了一份新版申请，需让旧编号能接续到新版本记录。",
+          "status": "ACTIVE",
+          "status_reason": "用户本轮说明该补交需关联。",
+          "evidence": "还有一份今天补交了新版，旧编号要能接回去。",
+          "checkpoint": {
+            "stopped_at": "已收到一份新版补交",
+            "next_action": "将旧编号关联到新版记录",
+            "estimated_effort": "待确认"
+          },
+          "superseded_by": null
+        }
+      }
+    ],
+    "schedule_review": []
+  }
+}

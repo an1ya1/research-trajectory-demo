@@ -1,0 +1,1 @@
+本轮用户仅报告第四章本地文档已保存，属科研写作进展，无新时间窗口、无跨域资源变化。extraction 候选为 manuscript 槽位，但现有科研条目中无 manuscript 条目，且该事实与已有 writing_milestone（wm_ch4_42）及 active_project 的写作进展直接相关，宜以 REFINE_ITEM 补充到既有条目而非新建重复条目。领域由 work 切回 research，更新 current_active_domain。无新占用、无新冲突，schedule_review_ids 为空，故 schedule_review 为空数组。

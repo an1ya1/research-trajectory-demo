@@ -1,0 +1,67 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "research",
+    "item": {
+      "id": "res_exp_plan_b_gated_residual",
+      "slot": "experiment_plan",
+      "cardinality": "single",
+      "title": "方案 B 门控残差适配器 5 折交叉验证",
+      "content": "方案 A 显存占满且推理延迟为基线 3 倍，无法运行，已放弃；改为轻量方案 B（门控残差适配器），已提交实验室服务器后台运行 5 折。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确改用方案 B 替代无法运行的方案 A",
+      "evidence": "我改成了轻量的方案 B（门控残差适配器）",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "UPDATE_STATUS",
+    "domain": "research",
+    "target_id": "res_exp_plan_a_cv5",
+    "fields": {
+      "status": "STALE",
+      "status_reason": "方案 A 显存占满、推理延迟为基线 3 倍，完全跑不动，已被方案 B 替代",
+      "checkpoint": null,
+      "superseded_by": "res_exp_plan_b_gated_residual"
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "research",
+    "item": {
+      "id": "res_task_b_cv5_server",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "方案 B 服务器后台 5 折运行",
+      "content": "方案 B 已提交实验室服务器后台运行 5 折，等待日志输出。",
+      "status": "ACTIVE",
+      "status_reason": "用户已提交后台任务",
+      "evidence": "已经提交到实验室服务器后台挂着跑 5 折了",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "REFINE_ITEM",
+    "domain": "research",
+    "target_id": "res_writing_3_2",
+    "fields": {
+      "content": "完成第三章 3.2 节的实验对比表格和分析段落；等方案 B 五折日志出来后核对指标并画消融对比图。",
+      "evidence": "等跑完日志出来再核对指标并画消融对比图"
+    }
+  },
+  {
+    "op": "UPDATE_SHARED",
+    "multi_add": [
+      {
+        "slot": "compute_or_env_constraints",
+        "id": "res_compute_plan_a_oom",
+        "description": "方案 A 显存占满、推理延迟为基线 3 倍，本地无法运行，已改用轻量方案 B 并转服务器后台",
+        "source_domain": "research",
+        "source_item_id": "res_exp_plan_a_cv5",
+        "status": "ACTIVE"
+      }
+    ]
+  }
+]

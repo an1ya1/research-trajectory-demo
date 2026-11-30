@@ -1,0 +1,1 @@
+用户报告临时替班：周四18:00至周五08:00急诊大夜班，周五08:30-11:30留示教室补质控病历。工作域新增两条task及两条occupied_blocks。科研侧：返修稿提交截止周五12:00，周五08:30-11:30被工作占用紧邻截止，且周四晚窗口此前已IMPACTED，故wm_revision_submit标IMPACTED；sc_weekend_hr_forest为周末窗口，与本次占用不重叠，保持ACTIVE；sc_rest_1216为周三晚已过休息安排，无新冲突证据，保持原状。active_project需REFINE_ITEM反映提交节点待重排。

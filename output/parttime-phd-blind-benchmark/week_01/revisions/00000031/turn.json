@@ -1,0 +1,104 @@
+{
+  "revision": 31,
+  "turn_id": "32",
+  "timestamp": "2026-12-04 21:40",
+  "user_msg": "折腾了一路刚办完酒店入住，房间 Wi-Fi 断断续续的，脑子嗡嗡响，睡前先看看论文这边吧。",
+  "assistant_msg": "收到，先看看你想从哪件事接上。",
+  "extraction": {
+    "detected_domain": "research",
+    "domain_switch": {
+      "occurred": true,
+      "from_domain": "work",
+      "to_domain": "research"
+    },
+    "state_candidates": [
+      {
+        "target_domain": "shared_resource",
+        "slot": "current_active_domain",
+        "summary": "用户睡前转向论文这边，当前活跃领域为科研",
+        "evidence": "睡前先看看论文这边吧",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "shared_resource",
+        "slot": "remaining_time_window",
+        "summary": "刚办完酒店入住，睡前可看论文，可用窗口从当前时刻到睡前",
+        "evidence": "折腾了一路刚办完酒店入住，房间 Wi-Fi 断断续续的，脑子嗡嗡响，睡前先看看论文这边吧",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "shared_resource",
+        "slot": "compute_or_env_constraints",
+        "summary": "酒店房间 Wi-Fi 断断续续，网络条件不稳定",
+        "evidence": "房间 Wi-Fi 断断续续的",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "shared_resource",
+        "slot": "energy_level",
+        "summary": "一路折腾后脑子嗡嗡响，精力状态较差",
+        "evidence": "脑子嗡嗡响",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "用户已抵达苏州酒店，明确转向科研（睡前看论文），需更新 current_active_domain 为 research，并按当前原话刷新 remaining_time_window（当前时刻/地点、Wi-Fi 不稳、精力差、睡前碎片窗口），新增网络环境约束记录。科研侧 sched_ch3_fri 与 wm_ch3_draft 已因出差占用为 IMPACTED；本轮新增网络约束需在 wm_ch3_draft 的 status_reason 中累积保留原差旅占用原因并补充本轮环境依据，状态保持 IMPACTED。父卡 proj_ch3_ablation 已反映待重排，无需再改。schedule_review_ids 为空，返回空数组。",
+    "ops": [
+      {
+        "op": "UPDATE_SHARED",
+        "single_updates": {
+          "current_active_domain": "research",
+          "remaining_time_window": "周五21:40已在苏州酒店办完入住，房间 Wi-Fi 断断续续，精力较差（脑子嗡嗡响），睡前仅有碎片时间可看论文；周六8:30需赴客户现场盯压测，预计周六下午返程，期间无法执行 GPU 实验收尾与写作",
+          "energy_level": "较差：一路折腾后脑子嗡嗡响，仅适合睡前碎片浏览"
+        },
+        "multi_add": [
+          {
+            "slot": "compute_or_env_constraints",
+            "id": "env_suzhou_hotel_wifi",
+            "description": "苏州酒店房间 Wi-Fi 断断续续，远程连接实验室 GPU 与在线写作条件不稳定",
+            "source_domain": "research",
+            "source_item_id": "sched_ch3_fri",
+            "status": "ACTIVE"
+          }
+        ]
+      },
+      {
+        "op": "UPDATE_STATUS",
+        "domain": "research",
+        "target_id": "wm_ch3_draft",
+        "fields": {
+          "status": "IMPACTED",
+          "status_reason": "首次跨域触发记录（2026-12-04 15:10，周五下午）：刚接到总监电话，派我坐今晚 18:30 的高铁去苏州驻场排障，今晚到酒店后我只能远程看一眼告警，明天周六一早 8:30 必须去客户现场盯压测，得守到现场这一轮结束，预计周六下午才能坐高铁回来。裁决依据：2026-12-04 15:10 得知被派往苏州驻场：今晚18:30高铁（blk_suzhou_train）挤占周五晚写作窗口，周六8:30到客户现场盯压测至下午返程（blk_suzhou_onsite_sat），周六上午10:00前发初稿的交付节点无法保障。后续观察（2026-12-04 21:40）：已抵达苏州酒店办完入住，房间 Wi-Fi 断断续续（env_suzhou_hotel_wifi），精力较差，睡前仅剩碎片时间，无法完成初稿写作；原 deadline 保留，待用户重排。",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "REFINE_ITEM",
+        "domain": "research",
+        "target_id": "proj_ch3_ablation",
+        "fields": {
+          "content": "推进论文第三章消融实验，采用方案 A（CrossModalAttn 全量跨模态注意力）跑 5 折交叉验证；3.2 节实验对比表头与基线数据已填一半，尚缺新模块 5 折结果与文字分析。实验收尾与 3.2 节写作时段及第三章初稿发送节点需重新安排。"
+        }
+      }
+    ],
+    "schedule_review": []
+  }
+}

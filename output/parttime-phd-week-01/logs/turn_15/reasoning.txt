@@ -1,0 +1,1 @@
+本轮用户从科研切换到工作领域，处理支付查询慢SQL问题。新增工作条目：慢SQL排查任务、预发数据差异与索引问题、评审交付物、副本延迟统计等待。更新共享资源：current_active_domain 改为 work，新增 occupied_blocks 记录当前工作占用。科研侧无时间承诺受影响，schedule_review_ids 为空。

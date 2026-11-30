@@ -1,0 +1,1 @@
+本轮用户报告值班交接备注已同步登记完成，属工作域事务性收尾，无独立可验收交付，且已有 work_duty_phone_handover 等交接条目覆盖，不新建重复条目。领域已由 research 切至 work，需更新 current_active_domain 为 work；科研侧无新证据改变既有 IMPACTED 判断，不新增或变更科研条目。共享资源中陪护与迎检占用仍在窗口内，无新的时段、精力或网络观察，仅更新领域字段。schedule_review_ids 为空，返回空数组。

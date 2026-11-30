@@ -1,0 +1,59 @@
+{
+  "revision": 8,
+  "turn_id": "day2-research-progress",
+  "timestamp": "2026-11-29T17:30:00+08:00",
+  "user_msg": "我查了方案 B 的训练指标，结果已经齐了。接下来画对比图并核对图注，预计 20 分钟。",
+  "assistant_msg": "",
+  "extraction": {
+    "event_id": "day2-research-progress",
+    "detected_domain": "research",
+    "domain_switch": {
+      "occurred": false,
+      "from_domain": null,
+      "to_domain": null
+    }
+  },
+  "decision": {
+    "reasoning": "隐藏事件账本 day2-research-progress 的已核验状态补丁。",
+    "ops": [
+      {
+        "op": "UPDATE_STATUS",
+        "domain": "research",
+        "target_id": "res_002",
+        "fields": {
+          "status": "ACTIVE",
+          "status_reason": "指标已查看，继续当前实验。",
+          "checkpoint": {
+            "stopped_at": "方案 B 指标已查看，结果齐全。",
+            "next_action": "画对比图并核对图注。",
+            "estimated_effort": "约 20 分钟"
+          },
+          "evidence": "接下来画对比图并核对图注，预计 20 分钟"
+        }
+      },
+      {
+        "op": "REFINE_ITEM",
+        "domain": "research",
+        "target_id": "res_002",
+        "fields": {
+          "content": "方案 B（轻量门控融合）训练指标已查看，结果齐全。",
+          "evidence": "我查了方案 B 的训练指标，结果已经齐了"
+        }
+      },
+      {
+        "op": "UPDATE_SHARED",
+        "single_updates": {},
+        "multi_add": [
+          {
+            "slot": "compute_or_env_constraints",
+            "id": "persona_env_001",
+            "source_domain": "research",
+            "source_item_id": "res_002",
+            "description": "方案 B 训练已在后台启动",
+            "status": "DONE"
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,441 @@
+===== SLIDE 1
+  <custom-shape cls=None x=1.128cm y=3.000cm w=31.114cm h=0.800cm style=gr56>
+     | [P38] 组会文献主讲
+  <custom-shape cls=None x=1.128cm y=4.000cm w=31.114cm h=1.400cm style=gr56>
+     | [P38] Modeling Authentic Research Trajectories:
+  <custom-shape cls=None x=1.128cm y=5.400cm w=31.114cm h=1.400cm style=gr56>
+     | [P38] A Graph View of Research Ideation
+  <custom-shape cls=None x=1.128cm y=7.300cm w=31.114cm h=0.900cm style=gr56>
+     | [P38] Ruochen Li, Zhiyu Chen（德克萨斯大学达拉斯分校）
+  <custom-shape cls=None x=1.128cm y=8.300cm w=31.114cm h=0.900cm style=gr56>
+     | [P38] arXiv:2610.27337v1 · 2026-10-19 · 预印本，尚未见期刊/会议录用信息
+  <custom-shape cls=None x=1.128cm y=10.000cm w=31.114cm h=4.400cm style=gr59>
+  <custom-shape cls=None x=1.700cm y=10.450cm w=30.000cm h=0.800cm style=gr56>
+     | [P38] 为什么讲这篇：我的科研 Wiki 借的正是它的表示；它替整个领域指出缺口，我的课题填其中一格
+  <custom-shape cls=None x=1.700cm y=11.450cm w=30.000cm h=0.800cm style=gr56>
+     | [P38] 论文三件事：① 用图表示 8 条真实想法轨迹　② 对照 35 个现有科研代理的表示　③ 提出设计/评估/训练主张
+  <custom-shape cls=None x=1.700cm y=12.450cm w=30.000cm h=0.800cm style=gr56>
+     | [P38] 阅读依据：arXiv 全文 53 页（正文 28 页＋附录）；图 1、图 2、表 9 取自原文
+  <custom-shape cls=None x=1.700cm y=13.450cm w=30.000cm h=0.800cm style=gr56>
+     | [P38] 接回我的课题：第 16–18 页
+  <custom-shape cls=None x=1.128cm y=18.050cm w=31.114cm h=0.600cm style=gr56>
+     | [P38] 讲解约 30 分钟；页码见右上角
+===== SLIDE 2
+  <custom-shape cls=None x=1.128cm y=0.493cm w=28.000cm h=1.269cm style=gr56>
+     | [P38] 问题：论文里的想法，不是项目开始时的想法
+  <custom-shape cls=None x=1.128cm y=1.778cm w=28.000cm h=0.863cm style=gr56>
+     | [P38] 真实科研轨迹很少被记录
+  <custom-shape cls=None x=30.500cm y=0.620cm w=2.200cm h=0.600cm style=gr56>
+     | [P42] 2 / 18
+  <custom-shape cls=None x=1.129cm y=3.300cm w=15.300cm h=6.900cm style=gr57>
+  <custom-shape cls=None x=1.700cm y=3.700cm w=14.100cm h=0.800cm style=gr56>
+     | [P38] 真实过程长什么样
+  <custom-shape cls=None x=1.700cm y=4.700cm w=14.100cm h=5.200cm style=gr56>
+     | [P40] 做实验 → 从结果得洞察 → 发现新挑战 → 查文献 → 修改想法，闭环迭代。每一步都由证据（一个结果或一篇论文）和作者能说清的推理驱动。这条路径连同每步的证据与推理，作者称为 authentic research trajectory（真实科研轨迹）。
+  <custom-shape cls=None x=17.400cm y=3.300cm w=15.300cm h=6.900cm style=gr57>
+  <custom-shape cls=None x=18.000cm y=3.700cm w=14.100cm h=0.800cm style=gr56>
+     | [P38] 但记录里只剩最终文本
+  <custom-shape cls=None x=18.000cm y=4.700cm w=14.100cm h=5.200cm style=gr56>
+     | [P40] 论文为呈现结果而写：中间推理、实现决策、失败尝试都被省略（Medawar, 1963）。事后重建有三难：顺序很少写明；理由只有作者知道；人对自己过去推理的回忆有限（Nisbett & Wilson, 1977）。现有数据集只重建第一步：背景＋灵感＋假设，没有后面的实验与修订。
+  <custom-shape cls=None x=1.129cm y=10.700cm w=31.573cm h=3.600cm style=gr58>
+  <custom-shape cls=None x=1.700cm y=11.100cm w=30.400cm h=0.800cm style=gr56>
+     | [P38] 现有科研代理：对象是想法文本
+  <custom-shape cls=None x=1.700cm y=12.100cm w=30.400cm h=1.900cm style=gr56>
+     | [P40] 一次生成、对着评审/文献/实验结果迭代修订、在候选想法或实验上搜索——每轮把整段想法文本换成新文本。连接两个版本的证据与推理留在用后即弃的 prompt 里；洞察、挑战、为回应挑战而查的文献，很少作为独立对象保存。
+  <custom-shape cls=None x=1.128cm y=18.050cm w=31.114cm h=0.600cm style=gr56>
+     | [P38] 据预印本 arXiv:2610.27337v1（2026-10-19，53 页）；数字与引文以原文为准；§1–2
+===== SLIDE 3
+  <custom-shape cls=None x=1.128cm y=0.493cm w=28.000cm h=1.269cm style=gr56>
+     | [P38] RPG：把想法的演化记成一张带类型的图
+  <custom-shape cls=None x=1.128cm y=1.778cm w=28.000cm h=0.863cm style=gr56>
+     | [P38] 图 1 上 · 八类状态 · 时间索引 · 转移上的推理
+  <custom-shape cls=None x=30.500cm y=0.620cm w=2.200cm h=0.600cm style=gr56>
+     | [P42] 3 / 18
+  <frame cls=None x=3.434cm y=2.950cm w=27.000cm h=10.260cm style=gr56>
+  <custom-shape cls=None x=1.129cm y=13.600cm w=31.573cm h=4.200cm style=gr59>
+  <custom-shape cls=None x=1.700cm y=13.950cm w=30.400cm h=0.800cm style=gr56>
+     | [P38] 怎么读这张图
+  <custom-shape cls=None x=1.700cm y=14.900cm w=30.400cm h=2.300cm style=gr56>
+     | [P39] 节点＝八类研究状态；边＝认知转移，带全局时间索引（图中数字）与这一步的推理过程。证据从两处进入：世界的结果 R、文献 L；旧状态可被重读（10 号转移重读开头的论文）。图不规定状态顺序、不要求每轮走完全部类型：free-form；八类缺一不可：minimal。
+  <custom-shape cls=None x=1.128cm y=18.050cm w=31.114cm h=0.600cm style=gr56>
+     | [P38] 据预印本 arXiv:2610.27337v1（2026-10-19，53 页）；数字与引文以原文为准；图为原文 Fig.1 上半
+===== SLIDE 4
+  <custom-shape cls=None x=1.128cm y=0.493cm w=28.000cm h=1.269cm style=gr56>
+     | [P38] 八类状态、两条标注：表示的最小单元
+  <custom-shape cls=None x=1.128cm y=1.778cm w=28.000cm h=0.863cm style=gr56>
+     | [P38] 表 1 · §3.2 · 状态记'是什么'，不记'谁写的'
+  <custom-shape cls=None x=30.500cm y=0.620cm w=2.200cm h=0.600cm style=gr56>
+     | [P42] 4 / 18
+  <custom-shape cls=None x=1.129cm y=3.300cm w=10.200cm h=6.500cm style=gr57>
+  <custom-shape cls=None x=1.700cm y=3.700cm w=9.000cm h=0.800cm style=gr56>
+     | [P38] 认知（研究者产出）
+  <custom-shape cls=None x=1.700cm y=4.700cm w=9.000cm h=4.600cm style=gr56>
+     | [P40] RQ 研究问题：驱动项目的核心科学问题I 想法更新：某阶段提出/修订的想法IN 洞察：从当前图导出的关键观察C 挑战：研究中出现的开放问题、瓶颈
+  <custom-shape cls=None x=11.994cm y=3.300cm w=10.200cm h=6.500cm style=gr57>
+  <custom-shape cls=None x=12.400cm y=3.700cm w=9.000cm h=0.800cm style=gr56>
+     | [P38] 文献入口
+  <custom-shape cls=None x=12.400cm y=4.700cm w=9.000cm h=4.600cm style=gr56>
+     | [P40] LS 文献检索：保存检索 query 本身L 文献：一篇论文或外部资源（如模型/数据仓库），可带摘要检索是动作，文献是对象，分开记。
+  <custom-shape cls=None x=22.860cm y=3.300cm w=9.842cm h=6.500cm style=gr57>
+  <custom-shape cls=None x=23.283cm y=3.700cm w=8.995cm h=0.800cm style=gr56>
+     | [P38] 世界入口
+  <custom-shape cls=None x=23.283cm y=4.700cm w=8.995cm h=4.600cm style=gr56>
+     | [P40] CE 代码与实验计划：检验当前想法的实现与设计R 实验结果：跑实验的输出，或可核查的推导推导也算结果：它能反驳预期。
+  <custom-shape cls=None x=1.129cm y=10.100cm w=31.573cm h=4.000cm style=gr58>
+  <custom-shape cls=None x=1.700cm y=10.500cm w=30.400cm h=0.800cm style=gr56>
+     | [P38] 转移＝多源 → 一目标，带两条标注
+  <custom-shape cls=None x=1.700cm y=11.500cm w=30.400cm h=2.300cm style=gr56>
+     | [P39] 源状态就是目标的证据：洞察以结果为源，想法更新以洞察＋论文为源——证据从图上读，不用另述。标注一：时间索引（全局顺序，可回放成时间线）；标注二：推理过程（这一步的认知步骤，专属于这一次改变）。操作集很小：得洞察、提挑战、检索、局部更新想法、实现与实验、重读旧状态。
+  <custom-shape cls=None x=1.128cm y=18.050cm w=31.114cm h=0.600cm style=gr56>
+     | [P38] 据预印本 arXiv:2610.27337v1（2026-10-19，53 页）；数字与引文以原文为准；§3.1–3.2，表 1
+===== SLIDE 5
+  <custom-shape cls=None x=1.128cm y=0.493cm w=28.000cm h=1.269cm style=gr56>
+     | [P38] 五条性质：缺一条，轨迹就残一块
+  <custom-shape cls=None x=1.128cm y=1.778cm w=28.000cm h=0.863cm style=gr56>
+     | [P38] §3.4 · 后面 35 个代理就按这五条打分
+  <custom-shape cls=None x=30.500cm y=0.620cm w=2.200cm h=0.600cm style=gr56>
+     | [P42] 5 / 18
+  <custom-shape cls=None x=1.129cm y=3.300cm w=10.200cm h=5.200cm style=gr57>
+  <custom-shape cls=None x=1.700cm y=3.700cm w=9.000cm h=0.800cm style=gr56>
+     | [P38] P1 带类型的状态
+  <custom-shape cls=None x=1.700cm y=4.700cm w=9.000cm h=3.400cm style=gr56>
+     | [P40] 问题、洞察、挑战、论文、计划、结果角色不同，必须是独立对象。没有类型：挑战只是段落里一句话，不能驱动检索；洞察无法对着它的来源核查。
+  <custom-shape cls=None x=11.994cm y=3.300cm w=10.200cm h=5.200cm style=gr57>
+  <custom-shape cls=None x=12.400cm y=3.700cm w=9.000cm h=0.800cm style=gr56>
+     | [P38] P2 顺序要被后步读到
+  <custom-shape cls=None x=12.400cm y=4.700cm w=9.000cm h=3.400cm style=gr56>
+     | [P40] 每步研究者知道的，是到那时已进入图的内容。存了但没人读的历史不算有这条性质：顺序没有参与下一步的发生。
+  <custom-shape cls=None x=22.860cm y=3.300cm w=9.842cm h=5.200cm style=gr57>
+  <custom-shape cls=None x=23.283cm y=3.700cm w=8.995cm h=0.800cm style=gr56>
+     | [P38] P3 推理绑定改变
+  <custom-shape cls=None x=23.283cm y=4.700cm w=8.995cm h=3.400cm style=gr56>
+     | [P40] 理由只有作者能给，且专属于一次改变，标在产生改变的转移上。否则记录只显示'想法变了'不显示'为什么'——那和已发表的论文没区别。
+  <custom-shape cls=None x=1.129cm y=9.100cm w=15.300cm h=4.600cm style=gr58>
+  <custom-shape cls=None x=1.700cm y=9.500cm w=14.100cm h=0.800cm style=gr56>
+     | [P38] P4 证据进入图并改变想法
+  <custom-shape cls=None x=1.700cm y=10.500cm w=14.100cm h=2.800cm style=gr56>
+     | [P40] 初始想法之后，每次改变都要能追溯到结果或文献状态。自我批评不是证据；只改代码不改想法的结果也不算——想法没有对可能反驳它的东西作出响应。
+  <custom-shape cls=None x=17.400cm y=9.100cm w=15.300cm h=4.600cm style=gr57>
+  <custom-shape cls=None x=18.000cm y=9.500cm w=14.100cm h=0.800cm style=gr56>
+     | [P38] P5 人可以在任何阶段介入
+  <custom-shape cls=None x=18.000cm y=10.500cm w=14.100cm h=2.800cm style=gr56>
+     | [P40] 图不区分状态的生产者：编码代理写计划与结果，检索器写文献，构思代理写认知转移，人可以写任何一类。'有没有人在环'变成'人接管哪些转移'。
+  <custom-shape cls=None x=1.128cm y=18.050cm w=31.114cm h=0.600cm style=gr56>
+     | [P38] 据预印本 arXiv:2610.27337v1（2026-10-19，53 页）；数字与引文以原文为准；§3.4
+===== SLIDE 6
+  <custom-shape cls=None x=1.128cm y=0.493cm w=28.000cm h=1.269cm style=gr56>
+     | [P38] 案例 1 全读：少样本表格到文本生成
+  <custom-shape cls=None x=1.128cm y=1.778cm w=28.000cm h=0.863cm style=gr56>
+     | [P38] 图 2 · 一轮 · 两个实验证据＋两个文献证据
+  <custom-shape cls=None x=30.500cm y=0.620cm w=2.200cm h=0.600cm style=gr56>
+     | [P42] 6 / 18
+  <frame cls=None x=4.434cm y=2.950cm w=25.000cm h=13.172cm style=gr56>
+  <custom-shape cls=None x=1.128cm y=16.300cm w=31.114cm h=0.700cm style=gr56>
+     | [P38] 初始想法 pointer-generator；50–500 例：复制尚可、连接文本不合语法（结果 #0）。
+  <custom-shape cls=None x=1.128cm y=17.050cm w=31.114cm h=0.700cm style=gr56>
+     | [P38] 洞察 #0：两技能可分离 → 挑战 → 检索 GPT-2 → 重读得洞察 #2（开关）；最终 200 例 36.1 BLEU。
+  <custom-shape cls=None x=1.128cm y=18.050cm w=31.114cm h=0.600cm style=gr56>
+     | [P38] 据预印本 arXiv:2610.27337v1（2026-10-19，53 页）；数字与引文以原文为准；图为原文 Fig.2（Chen et al., ACL 2020，作者标注/确认）
+===== SLIDE 7
+  <custom-shape cls=None x=1.128cm y=0.493cm w=28.000cm h=1.269cm style=gr56>
+     | [P38] 案例 1 的关键：决定性的改变是局部替换
+  <custom-shape cls=None x=1.128cm y=1.778cm w=28.000cm h=0.863cm style=gr56>
+     | [P38] 11 号转移的推理 · 整段重写会丢什么
+  <custom-shape cls=None x=30.500cm y=0.620cm w=2.200cm h=0.600cm style=gr56>
+     | [P42] 7 / 18
+  <custom-shape cls=None x=1.129cm y=3.300cm w=31.573cm h=3.800cm style=gr60>
+  <custom-shape cls=None x=1.700cm y=3.650cm w=30.400cm h=0.800cm style=gr56>
+     | [P38] 11 号转移上的推理（原文图 2 框内，作者标注/确认）
+  <custom-shape cls=None x=1.700cm y=4.600cm w=30.400cm h=2.200cm style=gr56>
+     | [P39] pointer-generator 本身就含一个语言模型和一个复制分布，由可学习的开关连接；少样本下失败的只有语言建模半边，所以用预训练模型替换那半边，保留开关与复制监督。
+  <custom-shape cls=None x=1.129cm y=7.600cm w=15.300cm h=6.800cm style=gr58>
+  <custom-shape cls=None x=1.700cm y=8.000cm w=14.100cm h=0.800cm style=gr56>
+     | [P38] 整段重写循环能到哪、不能到哪
+  <custom-shape cls=None x=1.700cm y=9.000cm w=14.100cm h=4.600cm style=gr56>
+     | [P40] 拿到'200 例 BLEU 21'这个分数再重写，也许能到'用 GPT-2'。但到不了实际编辑：换开关的哪半边、保留哪半边；也到不了'为什么保留显式复制监督'的理由。'复制学会了、语言建模没学会'的诊断留在被丢弃的 prompt 里，下一版无法对着它核查。
+  <custom-shape cls=None x=17.400cm y=7.600cm w=15.300cm h=6.800cm style=gr57>
+  <custom-shape cls=None x=18.000cm y=8.000cm w=14.100cm h=0.800cm style=gr56>
+     | [P38] 作者提炼的认知模式
+  <custom-shape cls=None x=18.000cm y=9.000cm w=14.100cm h=4.600cm style=gr56>
+     | [P40] 决定步不是'pointer-generator 加 GPT-2'，而是把新组件映射到旧结构的一个槽位上。八案例共性：决定性改变局限于一个状态，由特定结果或论文引起，理由写在转移上。想法更新常是替换、改范围、换对象、换评审——不是'写一段更满的想法'。
+  <custom-shape cls=None x=1.128cm y=18.050cm w=31.114cm h=0.600cm style=gr56>
+     | [P38] 据预印本 arXiv:2610.27337v1（2026-10-19，53 页）；数字与引文以原文为准；§4.1、§4.6
+===== SLIDE 8
+  <custom-shape cls=None x=1.128cm y=0.493cm w=28.000cm h=1.269cm style=gr56>
+     | [P38] 案例 2–4：证据可以是人、文献、外部资源
+  <custom-shape cls=None x=1.128cm y=1.778cm w=28.000cm h=0.863cm style=gr56>
+     | [P38] 应用 · 构思方法 · 科研系统
+  <custom-shape cls=None x=30.500cm y=0.620cm w=2.200cm h=0.600cm style=gr56>
+     | [P42] 8 / 18
+  <custom-shape cls=None x=1.129cm y=3.300cm w=10.200cm h=10.200cm style=gr57>
+  <custom-shape cls=None x=1.700cm y=3.700cm w=9.000cm h=0.800cm style=gr56>
+     | [P38] 案例 2 模拟病人
+  <custom-shape cls=None x=1.700cm y=4.700cm w=9.000cm h=7.800cm style=gr56>
+     | [P40] 初始：prompt GPT-4 扮演病人。12 位专家/受训者访谈：扮演不真实 → 洞察：真实感需要结构化认知 → 检索临床心理学得 Beck 认知概念化图。两位临床心理学家写 106 份认知图；无金标准评估发现 LLM 评审给 GPT-4 基线更高保真分，与专家相反。第四轮对象从病人移到治疗师：CBT-Bench；Llama-3.1-405B 知识题 95.0%，认知扭曲分类 F1 仅 43.3。
+  <custom-shape cls=None x=11.994cm y=3.300cm w=10.200cm h=10.200cm style=gr57>
+  <custom-shape cls=None x=12.400cm y=3.700cm w=9.000cm h=0.800cm style=gr56>
+     | [P38] 案例 3 LDC
+  <custom-shape cls=None x=12.400cm y=4.700cm w=9.000cm h=7.800cm style=gr56>
+     | [P40] 初始：在'论文→想法'对上微调模型。第一轮更新：加新颖/可行/有效三个奖励模型（反馈设计取自 ResearchAgent）。下一步证据来自文献而非自己的结果：把控制从整篇想法细化到逐句。三轮；展示'证据入口可以是文献'的完整循环。
+  <custom-shape cls=None x=22.860cm y=3.300cm w=9.842cm h=10.200cm style=gr57>
+  <custom-shape cls=None x=23.283cm y=3.700cm w=8.995cm h=0.800cm style=gr56>
+     | [P38] 案例 4 MLR-Copilot
+  <custom-shape cls=None x=23.283cm y=4.700cm w=8.995cm h=7.800cm style=gr56>
+     | [P40] 初始：prompt 构思代理＋跑原文代码的实验代理。观察到代理越迭代越偏离目标 → 加检索与人工反馈通道（ReAct＋ResearchAgent 设计）。v1 五任务：新颖性 3.9 vs 3.1，实验平均 +39.7%；单 prompt 基线全失败。v3 换训练过的构思代理（即案例 3 方法）；留一个开放挑战。
+  <custom-shape cls=None x=1.128cm y=18.050cm w=31.114cm h=0.600cm style=gr56>
+     | [P38] 据预印本 arXiv:2610.27337v1（2026-10-19，53 页）；数字与引文以原文为准；§4.2–4.4；案例 2/4 跨同组两篇论文或两个版本
+===== SLIDE 9
+  <custom-shape cls=None x=1.128cm y=0.493cm w=28.000cm h=1.269cm style=gr56>
+     | [P38] 案例 5–8：跨论文轨迹与废弃分支
+  <custom-shape cls=None x=1.128cm y=1.778cm w=28.000cm h=0.863cm style=gr56>
+     | [P38] 附录 A · 轨迹可以跨论文、跨版本
+  <custom-shape cls=None x=30.500cm y=0.620cm w=2.200cm h=0.600cm style=gr56>
+     | [P42] 9 / 18
+  <custom-shape cls=None x=1.129cm y=3.300cm w=15.300cm h=5.800cm style=gr57>
+  <custom-shape cls=None x=1.700cm y=3.700cm w=14.100cm h=0.800cm style=gr56>
+     | [P38] 案例 5  on-policy 蒸馏（一）
+  <custom-shape cls=None x=1.700cm y=4.700cm w=14.100cm h=4.000cm style=gr56>
+     | [P40] 初始：用教师样本微调学生 → 逐 token 反向 KL 的 on-policy 蒸馏。两次消融把主张改范围：'数据喂饱但算法饥饿'，输入是状态生成器。同组第一篇论文作为第二篇的文献状态进入图。
+  <custom-shape cls=None x=17.400cm y=3.300cm w=15.300cm h=5.800cm style=gr57>
+  <custom-shape cls=None x=18.000cm y=3.700cm w=14.100cm h=0.800cm style=gr56>
+     | [P38] 案例 6  on-policy 蒸馏（二）
+  <custom-shape cls=None x=18.000cm y=4.700cm w=14.100cm h=4.000cm style=gr56>
+     | [P40] Thinking Machines 博客叙述：SFT 平台期 → Qwen3 报告（OPD 1,800 GPU-h vs RL 17,920）→ DAgger/GKD。3.5 轮、7 个实验证据；后来用于 mid-training 后的恢复。
+  <custom-shape cls=None x=1.129cm y=9.300cm w=15.300cm h=5.700cm style=gr57>
+  <custom-shape cls=None x=1.700cm y=9.700cm w=14.100cm h=0.800cm style=gr56>
+     | [P38] 案例 7  评审本身被修订
+  <custom-shape cls=None x=1.700cm y=10.700cm w=14.100cm h=4.000cm style=gr56>
+     | [P40] Si et al.：先做 LLM vs 专家想法的大型盲评；随后执行同一批想法的子集。LLM 想法在两阶段都评的四项指标上输得更多；执行者只改实验细节（每项目 2.9–3.1 处）。改变的对象只有评审——评审也是想法的一部分。
+  <custom-shape cls=None x=17.400cm y=9.300cm w=15.300cm h=5.700cm style=gr58>
+  <custom-shape cls=None x=18.000cm y=9.700cm w=14.100cm h=0.800cm style=gr56>
+     | [P38] 案例 8  DeepSeek-R1
+  <custom-shape cls=None x=18.000cm y=10.700cm w=14.100cm h=4.000cm style=gr56>
+     | [P40] 初始：数学上 SFT 后 GRPO → 纯 RL 的 R1-Zero → 冷启动＋多阶段 RL → 小模型蒸馏。报告明确记录两条废弃分支：过程奖励模型、蒙特卡洛树搜索，各带理由。废弃分支＝兄弟转移，只存当前想法的表示装不下。
+  <custom-shape cls=None x=1.128cm y=18.050cm w=31.114cm h=0.600cm style=gr56>
+     | [P38] 据预印本 arXiv:2610.27337v1（2026-10-19，53 页）；数字与引文以原文为准；§4.5–4.6、附录 A；案例 5–8 由作者发表文字追溯
+===== SLIDE 10
+  <custom-shape cls=None x=1.128cm y=0.493cm w=28.000cm h=1.269cm style=gr56>
+     | [P38] 对照的尺子：五种现有表示都是不完整的 RPG
+  <custom-shape cls=None x=1.128cm y=1.778cm w=28.000cm h=0.863cm style=gr56>
+     | [P38] 图 1 下 · §5 的分组预告
+  <custom-shape cls=None x=30.500cm y=0.620cm w=2.200cm h=0.600cm style=gr56>
+     | [P42] 10 / 18
+  <frame cls=None x=3.434cm y=3.100cm w=27.000cm h=6.813cm style=gr56>
+  <custom-shape cls=None x=1.129cm y=10.400cm w=31.573cm h=4.400cm style=gr59>
+  <custom-shape cls=None x=1.700cm y=10.750cm w=30.400cm h=0.800cm style=gr56>
+     | [P38] 图下五种结构，各保留轨迹的一部分
+  <custom-shape cls=None x=1.700cm y=11.700cm w=30.400cm h=2.700cm style=gr56>
+     | [P39] ① 一次生成：只有最终想法。② 对自我批评修订：评审文本无类型、挂在整段上。③ 固定想法＋实验树：结果改代码不改想法。④ 结果经分数到新想法：证据被压成一个数。⑤ 带类型的想法图：有状态有理由，但初始想法之后没有证据进入。灰色节点＝无类型文本或分数：洞察、挑战、检索在这些结构里大多不存在。
+  <custom-shape cls=None x=1.129cm y=15.300cm w=31.573cm h=1.600cm style=gr56>
+     | [P39] 下一页起：35 个代理、六个问题、五条性质打分——结论是每一个都是不完整的 RPG。
+  <custom-shape cls=None x=1.128cm y=18.050cm w=31.114cm h=0.600cm style=gr56>
+     | [P38] 据预印本 arXiv:2610.27337v1（2026-10-19，53 页）；数字与引文以原文为准；图为原文 Fig.1 下半
+===== SLIDE 11
+  <custom-shape cls=None x=1.128cm y=0.493cm w=28.000cm h=1.269cm style=gr56>
+     | [P38] 对比方法：六个问题问每个表示
+  <custom-shape cls=None x=1.128cm y=1.778cm w=28.000cm h=0.863cm style=gr56>
+     | [P38] §5.1 · 答案来自论文＋公开代码（截至 2026-10）
+  <custom-shape cls=None x=30.500cm y=0.620cm w=2.200cm h=0.600cm style=gr56>
+     | [P42] 11 / 18
+  <custom-shape cls=None x=1.129cm y=3.300cm w=19.000cm h=8.200cm style=gr57>
+  <custom-shape cls=None x=1.700cm y=3.700cm w=18.000cm h=0.800cm style=gr56>
+     | [P38] 六个问题
+  <custom-shape cls=None x=1.700cm y=4.700cm w=18.000cm h=6.400cm style=gr56>
+     | [P40] 1 八类状态哪些是数据结构里的独立对象，哪些被折进想法文本或 prompt？2 初始想法之后进入的是什么证据：无／分数／评审文本／检索段落／结果标签或摘要／带类型状态？3 更新改的是整段想法还是命名组件？4 早期状态与产生它们的证据，是下一步的输入还是只被存储？5 改变的理由绑在改变上、脱离为评审、还是留在用后即弃的思维链里？6 人可以从哪里进入？
+  <custom-shape cls=None x=20.800cm y=3.300cm w=11.900cm h=8.200cm style=gr58>
+  <custom-shape cls=None x=21.300cm y=3.700cm w=10.900cm h=0.800cm style=gr56>
+     | [P38] 打分与覆盖
+  <custom-shape cls=None x=21.300cm y=4.700cm w=10.900cm h=6.400cm style=gr56>
+     | [P40] ✓ 完整：独立对象且后步会读⊙ 部分：折进文本/prompt/分数，或存而不读× 缺失；? 未公开（Kosmos 闭源）表 3 逐元素列 20 个代理；五组表共 35 个；另 10 个未细查不打分。问题 2＋3 的答案决定归组。
+  <custom-shape cls=None x=1.129cm y=12.000cm w=31.573cm h=2.200cm style=gr56>
+     | [P39] 没有任何代理十项元素（八状态＋两标注）全满。推理绑定改变只在两行出现：R&D-Agent（但理由关于代码改动）、Evolving Idea Graphs（但没有证据进入）。
+  <custom-shape cls=None x=1.128cm y=18.050cm w=31.114cm h=0.600cm style=gr56>
+     | [P38] 据预印本 arXiv:2610.27337v1（2026-10-19，53 页）；数字与引文以原文为准；§5.1，表 3
+===== SLIDE 12
+  <custom-shape cls=None x=1.128cm y=0.493cm w=28.000cm h=1.269cm style=gr56>
+     | [P38] 五组结果：各建了轨迹的一块，缺的不是同一块
+  <custom-shape cls=None x=1.128cm y=1.778cm w=28.000cm h=0.863cm style=gr56>
+     | [P38] 表 4–8 · 35 个代理
+  <custom-shape cls=None x=30.500cm y=0.620cm w=2.200cm h=0.600cm style=gr56>
+     | [P42] 12 / 18
+  <custom-shape cls=None x=1.129cm y=3.300cm w=10.200cm h=7.300cm style=gr57>
+  <custom-shape cls=None x=1.700cm y=3.700cm w=9.000cm h=0.800cm style=gr56>
+     | [P38] A 单文本／自我批评
+  <custom-shape cls=None x=1.700cm y=4.700cm w=9.000cm h=5.600cm style=gr56>
+     | [P40] Si et al.、LDC、Llull、CycleResearcher、ResearchAgent、ResearchTown、GoAI。ResearchAgent：15 个评审代理×5 标准，三轮饱和；评审文本无类型。ResearchTown：rebuttal 类型定义了但代码里禁用。
+  <custom-shape cls=None x=11.994cm y=3.300cm w=10.200cm h=7.300cm style=gr57>
+  <custom-shape cls=None x=12.400cm y=3.700cm w=9.000cm h=0.800cm style=gr56>
+     | [P38] B 文本＋为它检索文献
+  <custom-shape cls=None x=12.400cm y=4.700cm w=9.000cm h=5.600cm style=gr56>
+     | [P40] SciMON、Nova、MOOSE-Star、Chain of Ideas、InternAgent、VirSci 等。query 来自整段想法而非已识别缺口；更新是整段重写。Nova 把整棵想法树写盘、只读最后一步。
+  <custom-shape cls=None x=22.860cm y=3.300cm w=9.842cm h=7.300cm style=gr57>
+  <custom-shape cls=None x=23.283cm y=3.700cm w=8.995cm h=0.800cm style=gr56>
+     | [P38] C 固定想法＋实验树
+  <custom-shape cls=None x=23.283cm y=4.700cm w=8.995cm h=5.600cm style=gr56>
+     | [P40] AIDE、AI Scientist v2 的实验阶段等。结果改代码、改计划、改固定问题内的假设——不改想法。P4 只算部分：证据没有让想法演化。
+  <custom-shape cls=None x=1.129cm y=11.000cm w=15.300cm h=5.800cm style=gr57>
+  <custom-shape cls=None x=1.700cm y=11.400cm w=14.100cm h=0.800cm style=gr56>
+     | [P38] D 结果驱动修订想法
+  <custom-shape cls=None x=1.700cm y=12.400cm w=14.100cm h=4.000cm style=gr56>
+     | [P40] Dolphin、DeepScientist、Kosmos、ASI-Arch、AlphaResearch、freephdlabor、Zochi 等。传回的是标签/摘要/文件引用；Dolphin 数值结果从不进 prompt。ASI-Arch 与 R&D-Agent 最接近'理由绑转移'。
+  <custom-shape cls=None x=17.400cm y=11.000cm w=15.300cm h=5.800cm style=gr58>
+  <custom-shape cls=None x=18.000cm y=11.400cm w=14.100cm h=0.800cm style=gr56>
+     | [P38] E 有类型、无证据进入
+  <custom-shape cls=None x=18.000cm y=12.400cm w=14.100cm h=4.000cm style=gr56>
+     | [P40] Evolving Idea Graphs：九类节点、每次编辑带理由与时间戳。但文献预先给定、不跑实验：图从内部编辑，改变不由证据驱动。它是'类型'上最接近 RPG 的一个。
+  <custom-shape cls=None x=1.128cm y=18.050cm w=31.114cm h=0.600cm style=gr56>
+     | [P38] 据预印本 arXiv:2610.27337v1（2026-10-19，53 页）；数字与引文以原文为准；§5.2–5.6，表 4–8
+===== SLIDE 13
+  <custom-shape cls=None x=1.128cm y=0.493cm w=28.000cm h=1.269cm style=gr56>
+     | [P38] 汇总：轨迹被写下来，却没有被读
+  <custom-shape cls=None x=1.128cm y=1.778cm w=28.000cm h=0.863cm style=gr56>
+     | [P38] §5.7 · 两个最接近者各缺一块
+  <custom-shape cls=None x=30.500cm y=0.620cm w=2.200cm h=0.600cm style=gr56>
+     | [P42] 13 / 18
+  <custom-shape cls=None x=1.129cm y=3.300cm w=31.573cm h=4.600cm style=gr58>
+  <custom-shape cls=None x=1.700cm y=3.700cm w=30.400cm h=0.800cm style=gr56>
+     | [P38] 代码里反复出现的模式：stored and not read
+  <custom-shape cls=None x=1.700cm y=4.700cm w=30.400cm h=2.800cm style=gr56>
+     | [P39] Nova 写整棵想法树只读最后一步；AI Scientist v2 在每个阶段边界切断实验树血缘、从不修订假设；ResearchTown 声明了'拒稿→新提案'转移却从未调用；ResearchAgent 的历史列表只用来挑最佳版本。围绕循环流动的是分数、标签、评审文本或摘要；除 ASI-Arch 外，循环用它整段重生成想法。
+  <custom-shape cls=None x=1.129cm y=8.500cm w=15.300cm h=5.000cm style=gr57>
+  <custom-shape cls=None x=1.700cm y=8.900cm w=14.100cm h=0.800cm style=gr56>
+     | [P38] 最接近推理：R&D-Agent
+  <custom-shape cls=None x=1.700cm y=9.900cm w=14.100cm h=3.200cm style=gr56>
+     | [P40] trace 是 (experiment, feedback) 节点列表，v2 组织成 DAG 并选父节点；假设对象带 reason。但节点是固定数据科学任务上的实验，理由解释'为什么试这个代码改动'——图在候选解上，不在想法版本上。
+  <custom-shape cls=None x=17.400cm y=8.500cm w=15.300cm h=5.000cm style=gr57>
+  <custom-shape cls=None x=18.000cm y=8.900cm w=14.100cm h=0.800cm style=gr56>
+     | [P38] 最接近类型：Evolving Idea Graphs
+  <custom-shape cls=None x=18.000cm y=9.900cm w=14.100cm h=3.200cm style=gr56>
+     | [P40] 有状态、有每次编辑的理由与时间戳。但初始想法之后没有结果或文献进入：它的编辑不能引用任何实验或论文。两个最接近者，缺的不是同一块。
+  <custom-shape cls=None x=1.129cm y=14.100cm w=31.573cm h=2.400cm style=gr56>
+     | [P39] RPG 里没有一样东西是这些代理合起来没有的；新的是部件形成单一演进记录：每次改变都能回答改了什么、因哪条证据、变成什么、为什么。
+  <custom-shape cls=None x=1.128cm y=18.050cm w=31.114cm h=0.600cm style=gr56>
+     | [P38] 据预印本 arXiv:2610.27337v1（2026-10-19，53 页）；数字与引文以原文为准；§5.7
+===== SLIDE 14
+  <custom-shape cls=None x=1.128cm y=0.493cm w=28.000cm h=1.269cm style=gr56>
+     | [P38] 评估主张：不给想法打绝对分，比轨迹
+  <custom-shape cls=None x=1.128cm y=1.778cm w=28.000cm h=0.863cm style=gr56>
+     | [P38] §6 · 从绝对质量到可改进性
+  <custom-shape cls=None x=30.500cm y=0.620cm w=2.200cm h=0.600cm style=gr56>
+     | [P42] 14 / 18
+  <custom-shape cls=None x=1.129cm y=3.300cm w=15.300cm h=6.600cm style=gr57>
+  <custom-shape cls=None x=1.700cm y=3.700cm w=14.100cm h=0.800cm style=gr56>
+     | [P38] 现有信号都不在'该判断的时刻'
+  <custom-shape cls=None x=1.700cm y=4.700cm w=14.100cm h=4.800cm style=gr56>
+     | [P40] 奖项/引用/录用：评的是论文（想法＋执行＋写作＋时机），且迟到数月数年。专家盲评想法：排序一致率仅 56.1%（完整投稿评审为 66.0% / 71.9%）。用这些信号训奖励模型会继承偏差；同组既训裁判又训系统则循环。
+  <custom-shape cls=None x=17.400cm y=3.300cm w=15.300cm h=6.600cm style=gr58>
+  <custom-shape cls=None x=18.000cm y=3.700cm w=14.100cm h=0.800cm style=gr56>
+     | [P38] 换问题：还能改进多少、代价多大
+  <custom-shape cls=None x=18.000cm y=4.700cm w=14.100cm h=4.800cm style=gr56>
+     | [P40] 同文本的两个想法：一个带结果与解释它的洞察，一个不带——站在图的不同位置，只读文本的裁判分不清。可测的是：两个过程从同一起点，谁把想法推得更远。不跑循环能否测、能否预测后续结局：开放问题。
+  <custom-shape cls=None x=1.129cm y=10.300cm w=31.573cm h=4.200cm style=gr59>
+  <custom-shape cls=None x=1.700cm y=10.700cm w=30.400cm h=0.800cm style=gr56>
+     | [P38] 相对评估的三个层次（同种子、同模型、同预算、盲配对）
+  <custom-shape cls=None x=1.700cm y=11.700cm w=30.400cm h=2.400cm style=gr56>
+     | [P39] 单转移：新状态是否被已有图支持（洞察是否出自它引用的结果）——人几分钟可查。转移序列：是否以不多于作者的步数到达作者真实到达的更新——需要记录在案的参照轨迹。整轨迹：是否呈现人类轨迹的认知模式——需要尚不存在的模式分类学。
+  <custom-shape cls=None x=1.128cm y=18.050cm w=31.114cm h=0.600cm style=gr56>
+     | [P38] 据预印本 arXiv:2610.27337v1（2026-10-19，53 页）；数字与引文以原文为准；§6.1–6.2
+===== SLIDE 15
+  <custom-shape cls=None x=1.128cm y=0.493cm w=28.000cm h=1.269cm style=gr56>
+     | [P38] Judge problem：只读文本的裁判会奖励未核查的大话
+  <custom-shape cls=None x=1.128cm y=1.778cm w=28.000cm h=0.863cm style=gr56>
+     | [P38] §6.3–6.4 · 试点＋26 对盲评（表 9）
+  <custom-shape cls=None x=30.500cm y=0.620cm w=2.200cm h=0.600cm style=gr56>
+     | [P42] 15 / 18
+  <frame cls=None x=1.129cm y=3.200cm w=19.000cm h=3.958cm style=gr56>
+  <custom-shape cls=None x=20.800cm y=3.200cm w=11.900cm h=8.400cm style=gr58>
+  <custom-shape cls=None x=21.300cm y=3.600cm w=10.900cm h=0.800cm style=gr56>
+     | [P38] 表 9 怎么读
+  <custom-shape cls=None x=21.300cm y=4.600cm w=10.900cm h=6.200cm style=gr56>
+     | [P40] 26 对：作者真实下一版 vs 同种子无工具一次重写；目标均晚于生成器训练截止。新颖 19:3、兴奋 21:4 偏向作者版；可行 8:16、有效 10:13 偏向重写（26 对下不显著）。总体 13:10：10 对里未执行的重写压过作者执行过的版本。给裁判检索：新颖变 13:9；分歧 4 对全移向重写（p=0.125）。
+  <custom-shape cls=None x=1.129cm y=11.500cm w=19.000cm h=5.800cm style=gr57>
+  <custom-shape cls=None x=1.700cm y=11.900cm w=18.000cm h=0.800cm style=gr56>
+     | [P38] 三个实例与机制
+  <custom-shape cls=None x=1.700cm y=12.900cm w=18.000cm h=4.000cm style=gr56>
+     | [P39] ① 案例 2：LLM 评审与专家排序相反。② 试点：裁判把 RPG 版自己的引用读成'缺乏原创'，把新颖奖给无工具、从未核查的评审循环。③ 盲评：重写的主张太泛，检索匹配不上反而'未被反驳'；作者版身处拥挤文献，检索找到并发工作。→ 匹配不上的主张记 unsupported（无支持），不得记 unrefuted。
+  <custom-shape cls=None x=20.800cm y=11.500cm w=11.900cm h=5.800cm style=gr57>
+  <custom-shape cls=None x=21.300cm y=11.900cm w=10.900cm h=0.800cm style=gr56>
+     | [P38] 裁判三要求＋试点教训
+  <custom-shape cls=None x=21.300cm y=12.900cm w=10.900cm h=4.000cm style=gr56>
+     | [P39] 裁判与被评系统同等检索权；匹配不上记 unsupported；人工子集校准。试点 3 种子：RPG 循环 0:3 输给评审/文献循环——同调用数下它只产 ~5k token（对方 13–14k）→ 预算改按生成 token 计。
+  <custom-shape cls=None x=1.128cm y=18.050cm w=31.114cm h=0.600cm style=gr56>
+     | [P38] 据预印本 arXiv:2610.27337v1（2026-10-19，53 页）；数字与引文以原文为准；表 9 为原文裁切；§6.3–6.4
+===== SLIDE 16
+  <custom-shape cls=None x=1.128cm y=0.493cm w=28.000cm h=1.269cm style=gr56>
+     | [P38] 五条可操作建议：存、评、训、数据、人机
+  <custom-shape cls=None x=1.128cm y=1.778cm w=28.000cm h=0.863cm style=gr56>
+     | [P38] §7 · 表 10 · 建议之间互相依赖
+  <custom-shape cls=None x=30.500cm y=0.620cm w=2.200cm h=0.600cm style=gr56>
+     | [P42] 16 / 18
+  <custom-shape cls=None x=1.129cm y=3.300cm w=10.200cm h=8.000cm style=gr57>
+  <custom-shape cls=None x=1.700cm y=3.700cm w=9.000cm h=0.800cm style=gr56>
+     | [P38] ① 存轨迹，不存当前文本
+  <custom-shape cls=None x=1.700cm y=4.700cm w=9.000cm h=6.200cm style=gr56>
+     | [P40] 更新＝局部编辑：点名改的组件、引用证成节点、其余逐字保留。驱动循环的东西类型化：评审/结果/论文成为节点。下一步读历史（性质 2）。失败想法连同失败理由保存，后续步骤不再重提。
+  <custom-shape cls=None x=11.994cm y=3.300cm w=10.200cm h=8.000cm style=gr57>
+  <custom-shape cls=None x=12.400cm y=3.700cm w=9.000cm h=0.800cm style=gr56>
+     | [P38] ② 相对评估＋接地裁判
+  <custom-shape cls=None x=12.400cm y=4.700cm w=9.000cm h=6.200cm style=gr56>
+     | [P40] 同种子同预算盲配对；裁判同等检索权、匹配不上记 unsupported、人工子集校准。预算按生成 token 对齐，分离表示与算力效应。作者真实下一步作参照，与盲评并列报告、不合并。
+  <custom-shape cls=None x=22.860cm y=3.300cm w=9.842cm h=8.400cm style=gr57>
+  <custom-shape cls=None x=23.283cm y=3.700cm w=8.995cm h=0.800cm style=gr56>
+     | [P38] ③ 训下一步预测
+  <custom-shape cls=None x=23.283cm y=4.700cm w=8.995cm h=6.200cm style=gr56>
+     | [P40] 给部分 RPG，预测下一转移＋目标状态＋推理。一条走错的轨迹仍监督其正确步；单转移人几分钟可审计；不需要整想法奖励模型。MOOSE-Star 已对两种转移这样训；DeepInnovator 名叫 next idea 实则整想法。
+  <custom-shape cls=None x=1.129cm y=11.700cm w=15.300cm h=5.400cm style=gr57>
+  <custom-shape cls=None x=1.700cm y=12.100cm w=14.100cm h=0.800cm style=gr56>
+     | [P38] ④ 标注更新路径（数据议程）
+  <custom-shape cls=None x=1.700cm y=13.100cm w=14.100cm h=4.000cm style=gr56>
+     | [P40] 请一作在自己项目进行中标注状态、顺序、每边理由；对着代码/日志/草稿核验。更便宜来源：透明论文追溯＋作者确认、结果-分析对、社区级轨迹（related work＝入文献，limitations＝出挑战）。
+  <custom-shape cls=None x=17.400cm y=11.700cm w=15.300cm h=5.800cm style=gr58>
+  <custom-shape cls=None x=18.000cm y=12.100cm w=14.100cm h=0.800cm style=gr56>
+     | [P38] ⑤ 代理与人共写一张图
+  <custom-shape cls=None x=18.000cm y=13.100cm w=14.100cm h=4.000cm style=gr56>
+     | [P40] 成员写问题与初始想法；代理写认知转移；检索器写文献；实验运行器写计划与结果。人可否决/编辑任何转移、加挑战改方向；备选方案作兄弟更新，剪枝留理由。项目做成论文时，这张图就是作者标注轨迹，零额外成本。
+  <custom-shape cls=None x=1.128cm y=18.050cm w=31.114cm h=0.600cm style=gr56>
+     | [P38] 据预印本 arXiv:2610.27337v1（2026-10-19，53 页）；数字与引文以原文为准；§7，表 10
+===== SLIDE 17
+  <custom-shape cls=None x=1.128cm y=0.493cm w=28.000cm h=1.269cm style=gr56>
+     | [P38] 局限与我的课题：它证明该记什么，我补怎么记得起
+  <custom-shape cls=None x=1.128cm y=1.778cm w=28.000cm h=0.863cm style=gr56>
+     | [P38] §8 · 边界声明 · 接回个人科研 Wiki
+  <custom-shape cls=None x=30.500cm y=0.620cm w=2.200cm h=0.600cm style=gr56>
+     | [P42] 17 / 18
+  <custom-shape cls=None x=1.129cm y=3.300cm w=15.300cm h=8.400cm style=gr57>
+  <custom-shape cls=None x=1.700cm y=3.700cm w=14.100cm h=0.800cm style=gr56>
+     | [P38] 作者自陈的边界
+  <custom-shape cls=None x=1.700cm y=4.700cm w=14.100cm h=6.200cm style=gr56>
+     | [P40] 范围：案例与系统来自 ML/NLP；实验科学结果贵而稀疏，轨迹形状会不同。证据：八案例无一是'进行中记录'；5–8 的理由是作者愿意写出的；推断步骤未标明。附录 B 对照只设计＋试点、未运行：本文没有'RPG 循环更能改进想法'的证据。盲评单裁判、26 对；RPG 循环输入是线性化图，输入 token 成本更高且未校正。
+  <custom-shape cls=None x=17.400cm y=3.300cm w=15.300cm h=8.400cm style=gr57>
+  <custom-shape cls=None x=18.000cm y=3.700cm w=14.100cm h=0.800cm style=gr56>
+     | [P38] 什么结果会算反证
+  <custom-shape cls=None x=18.000cm y=4.700cm w=14.100cm h=6.200cm style=gr56>
+     | [P40] ① 进行中记录的轨迹若显示决定性改变分散在多状态、理由绑不到证据 → 性质 3/4 与状态类型失败。② 只读文本或带检索的裁判若与专家一致 → 裁判三要求不必要。③ 等输出预算下 RPG 循环既不更被偏好、也不更接近作者真实下一步 → 设计主张失败（描述性主张仍成立）。
+  <custom-shape cls=None x=1.129cm y=12.100cm w=31.573cm h=4.200cm style=gr58>
+  <custom-shape cls=None x=1.700cm y=12.500cm w=30.400cm h=0.800cm style=gr56>
+     | [P38] 我的课题填哪一格
+  <custom-shape cls=None x=1.700cm y=13.500cm w=30.400cm h=2.400cm style=gr56>
+     | [P39] 借：八类状态＋时间索引＋绑定推理的表示；失败连同理由保存；judge problem 教训进我的判读协议。补：RPG 把进行中记录留给作者手工标注（成本高）；我做 LLM 自动记账＋三类来源隔离（性质 5 不区分生产者，自动记账必须有来源安全层）＋下游错误对照证据（附录 B 未跑的那格）。
+  <custom-shape cls=None x=1.128cm y=18.050cm w=31.114cm h=0.600cm style=gr56>
+     | [P38] 据预印本 arXiv:2610.27337v1（2026-10-19，53 页）；数字与引文以原文为准；课题内容据本人研究大纲与论文定位笔记（2026-11）
+===== SLIDE 18
+  <custom-shape cls=None x=1.128cm y=0.493cm w=28.000cm h=1.269cm style=gr56>
+     | [P38] 小结与讨论
+  <custom-shape cls=None x=1.128cm y=1.778cm w=28.000cm h=0.863cm style=gr56>
+     | [P38] 带走的主张 · 留给组会的问题
+  <custom-shape cls=None x=30.500cm y=0.620cm w=2.200cm h=0.600cm style=gr56>
+     | [P42] 18 / 18
+  <custom-shape cls=None x=1.129cm y=3.300cm w=31.573cm h=6.200cm style=gr57>
+  <custom-shape cls=None x=1.700cm y=3.700cm w=30.400cm h=0.800cm style=gr56>
+     | [P38] 这篇论文的四句主张
+  <custom-shape cls=None x=1.700cm y=4.700cm w=30.400cm h=4.200cm style=gr56>
+     | [P40] 一、想法的单位是轨迹不是文本：状态＋顺序＋绑定推理，八类状态缺一不可。二、35 个现有表示各是不完整的 RPG；反复模式是'轨迹被写下却不被读'。三、评估比轨迹、裁判要接地：只读文本的裁判奖励未核查的大话、惩罚引用。四、训练预测下一步、数据靠作者进行中标注；人机共写一张图。
+  <custom-shape cls=None x=1.129cm y=10.000cm w=31.573cm h=4.600cm style=gr59>
+  <custom-shape cls=None x=1.700cm y=10.400cm w=30.400cm h=0.800cm style=gr56>
+     | [P38] 留给组会讨论
+  <custom-shape cls=None x=1.700cm y=11.400cm w=30.400cm h=2.800cm style=gr56>
+     | [P40] ① 我的 Wiki 自动记账时，来源标签（文献结论／自己想法／模型建议）该在哪一层强制：写入时、读取时还是判读时？② 没有真人金标准时，'有依据的下一步'判据要不要请学科同学核验？核验材料还是核验判据？③ 情绪自述字段若只改措辞不改行动，算不算有效应？按本文'行动与表达分开报'的思路怎么报？
+  <custom-shape cls=None x=1.129cm y=15.100cm w=31.573cm h=2.600cm style=gr56>
+     | [P39] 主讲文献 Li & Chen. Modeling Authentic Research Trajectories: A Graph View of Research Ideation. arXiv:2610.27337v1, 2026.文中对照 Si et al. 2025（盲评）、MOOSE-Star（Yang & Bing 2026）、Evolving Idea Graphs（Dong et al. 2026）、R&D-Agent（Yang et al. 2025）等，详见原文表 3–8。
+  <custom-shape cls=None x=1.128cm y=18.050cm w=31.114cm h=0.600cm style=gr56>
+     | [P38] 据预印本 arXiv:2610.27337v1（2026-10-19，53 页）；数字与引文以原文为准

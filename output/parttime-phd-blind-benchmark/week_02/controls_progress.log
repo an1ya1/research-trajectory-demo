@@ -1,0 +1,144 @@
+controls P1_checkpoint_and_resource RawChatAgent
+[deepseek-flash] 重试 1/2 · timed out
+controls P1_checkpoint_and_resource StaticAppendWikiAgent
+[deepseek-flash] 重试 1/2 · timed out
+[deepseek-flash] 重试 2/2 · timed out
+Traceback (most recent call last):
+  File "D:\research-trajectory-demo\research-trajectory-demo\backend\wiki_state\deepseek_client.py", line 157, in _ask
+    content = self._complete(messages, json_mode, stage=payload.get("stage", "answer"),
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\research-trajectory-demo\research-trajectory-demo\backend\wiki_state\deepseek_client.py", line 99, in _complete
+    connection.connect()
+  File "C:\Users\syx22\AppData\Local\Programs\Python\Python311\Lib\http\client.py", line 1463, in connect
+    super().connect()
+  File "C:\Users\syx22\AppData\Local\Programs\Python\Python311\Lib\http\client.py", line 956, in connect
+    self.sock = self._create_connection(
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\syx22\AppData\Local\Programs\Python\Python311\Lib\socket.py", line 851, in create_connection
+    raise exceptions[0]
+  File "C:\Users\syx22\AppData\Local\Programs\Python\Python311\Lib\socket.py", line 836, in create_connection
+    sock.connect(sa)
+TimeoutError: timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\research-trajectory-demo\research-trajectory-demo\.pytest_cache\blindbench\runner.py", line 144, in <module>
+    if __name__=='__main__': main()
+                             ^^^^^^
+  File "D:\research-trajectory-demo\research-trajectory-demo\.pytest_cache\blindbench\runner.py", line 143, in main
+    {'state':state,'controls':control,'grade':grade}[mode](i)
+  File "D:\research-trajectory-demo\research-trajectory-demo\.pytest_cache\blindbench\runner.py", line 51, in control
+    answer_queries(folder,scenario,model,[raw,static],'controls')
+  File "D:\research-trajectory-demo\research-trajectory-demo\.pytest_cache\blindbench\runner.py", line 70, in answer_queries
+    reply=a.answer(question,trace_id=pid) if isinstance(a,StaticAppendWikiAgent) else a.answer(question)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\research-trajectory-demo\research-trajectory-demo\backend\wiki_state\parttime_agents.py", line 140, in answer
+    return self.client.text(DIRECT_ANSWER, {**_question(probe), "notes": excerpts})
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\research-trajectory-demo\research-trajectory-demo\backend\wiki_state\deepseek_client.py", line 203, in text
+    return self._ask(system, payload, False)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\research-trajectory-demo\research-trajectory-demo\backend\wiki_state\deepseek_client.py", line 169, in _ask
+    raise DeepSeekError(f"DeepSeek 连接失败（已尝试 3 次）：{exc}") from exc
+backend.wiki_state.deepseek_client.DeepSeekError: DeepSeek 连接失败（已尝试 3 次）：timed out
+controls P1_checkpoint_and_resource StaticAppendWikiAgent
+[deepseek-flash] 重试 1/2 · timed out
+[deepseek-flash] 重试 2/2 · timed out
+Traceback (most recent call last):
+  File "D:\research-trajectory-demo\research-trajectory-demo\backend\wiki_state\deepseek_client.py", line 157, in _ask
+    content = self._complete(messages, json_mode, stage=payload.get("stage", "answer"),
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\research-trajectory-demo\research-trajectory-demo\backend\wiki_state\deepseek_client.py", line 99, in _complete
+    connection.connect()
+  File "C:\Users\syx22\AppData\Local\Programs\Python\Python311\Lib\http\client.py", line 1463, in connect
+    super().connect()
+  File "C:\Users\syx22\AppData\Local\Programs\Python\Python311\Lib\http\client.py", line 956, in connect
+    self.sock = self._create_connection(
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\syx22\AppData\Local\Programs\Python\Python311\Lib\socket.py", line 851, in create_connection
+    raise exceptions[0]
+  File "C:\Users\syx22\AppData\Local\Programs\Python\Python311\Lib\socket.py", line 836, in create_connection
+    sock.connect(sa)
+TimeoutError: timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\research-trajectory-demo\research-trajectory-demo\.pytest_cache\blindbench\runner.py", line 144, in <module>
+    alt.fallback_reason=f'DeepSeek 返回 HTTP {e.status}，指定模型不可用。'
+             ^^^^^^
+  File "D:\research-trajectory-demo\research-trajectory-demo\.pytest_cache\blindbench\runner.py", line 143, in main
+    alt.requested_model='deepseek-chat'
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\research-trajectory-demo\research-trajectory-demo\.pytest_cache\blindbench\runner.py", line 51, in control
+    answer_queries(folder,scenario,model,[raw,static],'controls')
+  File "D:\research-trajectory-demo\research-trajectory-demo\.pytest_cache\blindbench\runner.py", line 70, in answer_queries
+    reply=a.answer(question,trace_id=pid) if isinstance(a,StaticAppendWikiAgent) else a.answer(question)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\research-trajectory-demo\research-trajectory-demo\backend\wiki_state\parttime_agents.py", line 140, in answer
+    return self.client.text(DIRECT_ANSWER, {**_question(probe), "notes": excerpts})
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\research-trajectory-demo\research-trajectory-demo\backend\wiki_state\deepseek_client.py", line 203, in text
+    return self._ask(system, payload, False)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\research-trajectory-demo\research-trajectory-demo\backend\wiki_state\deepseek_client.py", line 169, in _ask
+    raise DeepSeekError(f"DeepSeek 连接失败（已尝试 3 次）：{exc}") from exc
+backend.wiki_state.deepseek_client.DeepSeekError: DeepSeek 连接失败（已尝试 3 次）：timed out
+Traceback (most recent call last):
+  File "D:\research-trajectory-demo\research-trajectory-demo\.pytest_cache\blindbench\runner.py", line 162, in <module>
+    if __name__=='__main__': main()
+                             ^^^^^^
+  File "D:\research-trajectory-demo\research-trajectory-demo\.pytest_cache\blindbench\runner.py", line 161, in main
+    {'state':state,'controls':control,'grade':grade}[mode](i)
+  File "D:\research-trajectory-demo\research-trajectory-demo\.pytest_cache\blindbench\runner.py", line 45, in control
+    model=client()
+          ^^^^^^^^
+  File "D:\research-trajectory-demo\research-trajectory-demo\.pytest_cache\blindbench\runner.py", line 86, in client
+    if not proxy: raise RuntimeError('Windows HTTPS proxy is not configured')
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Windows HTTPS proxy is not configured
+controls P1_checkpoint_and_resource StaticAppendWikiAgent
+Traceback (most recent call last):
+  File "D:\research-trajectory-demo\research-trajectory-demo\.pytest_cache\blindbench\runner.py", line 161, in <module>
+    if __name__=='__main__': main()
+                             ^^^^^^
+  File "D:\research-trajectory-demo\research-trajectory-demo\.pytest_cache\blindbench\runner.py", line 160, in main
+    {'state':state,'controls':control,'grade':grade}[mode](i)
+  File "D:\research-trajectory-demo\research-trajectory-demo\.pytest_cache\blindbench\runner.py", line 51, in control
+    answer_queries(folder,scenario,model,[raw,static],'controls')
+  File "D:\research-trajectory-demo\research-trajectory-demo\.pytest_cache\blindbench\runner.py", line 70, in answer_queries
+    reply=a.answer(question,trace_id=pid) if isinstance(a,StaticAppendWikiAgent) else a.answer(question)
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\research-trajectory-demo\research-trajectory-demo\backend\wiki_state\parttime_agents.py", line 140, in answer
+    return self.client.text(DIRECT_ANSWER, {**_question(probe), "notes": excerpts})
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\research-trajectory-demo\research-trajectory-demo\backend\wiki_state\deepseek_client.py", line 203, in text
+    return self._ask(system, payload, False)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\research-trajectory-demo\research-trajectory-demo\backend\wiki_state\deepseek_client.py", line 157, in _ask
+    content = self._complete(messages, json_mode, stage=payload.get("stage", "answer"),
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\research-trajectory-demo\research-trajectory-demo\backend\wiki_state\deepseek_client.py", line 88, in _complete
+    connection = http.client.HTTPSConnection("api.deepseek.com", timeout=20)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\research-trajectory-demo\research-trajectory-demo\.pytest_cache\blindbench\runner.py", line 94, in __init__
+    super().__init__(address.hostname,address.port,*args,**kwargs)
+  File "C:\Users\syx22\AppData\Local\Programs\Python\Python311\Lib\http\client.py", line 1425, in __init__
+    super(HTTPSConnection, self).__init__(host, port, timeout,
+  File "C:\Users\syx22\AppData\Local\Programs\Python\Python311\Lib\http\client.py", line 1425, in __init__
+    super(HTTPSConnection, self).__init__(host, port, timeout,
+  File "C:\Users\syx22\AppData\Local\Programs\Python\Python311\Lib\http\client.py", line 1425, in __init__
+    super(HTTPSConnection, self).__init__(host, port, timeout,
+  [Previous line repeated 987 more times]
+RecursionError: maximum recursion depth exceeded
+controls P1_checkpoint_and_resource StaticAppendWikiAgent
+controls P2_implicit_premise RawChatAgent
+controls P2_implicit_premise StaticAppendWikiAgent
+controls P3_domain_collision RawChatAgent
+controls P3_domain_collision StaticAppendWikiAgent
+controls P4_cross_domain_invalidation RawChatAgent
+controls P4_cross_domain_invalidation StaticAppendWikiAgent
+[deepseek-flash] 重试 1/2 · _ssl.c:989: The handshake operation timed out
+controls P5_downstream_action RawChatAgent
+controls P5_downstream_action StaticAppendWikiAgent

@@ -1,0 +1,6 @@
+{
+  "scenario_id": "parttime_phd_day_01",
+  "scenario_sha256": "0ebd17ea1b86b7fb6b21c1c9fd36a70031e4a49893060163f4677bb444fd3e82",
+  "agent_model": "deepseek-flash",
+  "judge_requested": "deepseek-chat"
+}

@@ -1,0 +1,1 @@
+本轮为工作域排查库存服务连接超时，未发生领域切换，current_active_domain 保持 research。抽取到两条工作进展：连接超时排查（含已定位原因与下一步）和联调记录区分读视图数据/可延迟展示信息并留共同核对样例，二者为同一排查工作的连续进展，合并为一条 work task 条目；晨会已结束，作为 meeting 记录标 DONE。无明确时间窗口，不新增 occupied_blocks，不挤压科研 schedule_commitment（周五晚 19:00-22:30），故不置 IMPACTED。schedule_review_ids 为空，返回空数组。

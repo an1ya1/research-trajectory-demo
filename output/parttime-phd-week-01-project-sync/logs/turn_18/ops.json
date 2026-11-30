@@ -1,0 +1,74 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "wk_recall_recheck_plan",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "方案 B 与方案 A P99 复核方案（统一分母与错误口径）",
+      "content": "拟一份短复核方案：统一分母口径，区分预热期被标为内部探测的流量与真实用户请求，保留预热过程作为运维关注项；统一旧召回器超时返回默认列表与新召回器超时记错误的处理方式，避免看板只纳入成功请求造成偏差；保留按机房拆分视图，并考虑昨日某机房新换宿主机带来的机器代际影响。",
+      "status": "ACTIVE",
+      "status_reason": "用户要求拟短复核方案，统一分母与错误处理口径并保留预热过程",
+      "evidence": "你帮我拟一份短一点的复核方案，别把预热过程抹掉，它本身也是运维关心的事情。",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "wk_recall_recheck_conclusion",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "召回复核结论（下午供周六封板材料引用）",
+      "content": "下午前产出可引用的复核结论，说明方案 B 与方案 A 的 P99 差异在统一分母与错误处理口径后的结果，供周六封板材料使用。",
+      "status": "ACTIVE",
+      "status_reason": "产品希望下午把结论放进周六封板的材料",
+      "evidence": "产品希望下午把结论放进周六封板的材料",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "wk_recall_room_generation_view",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "按机房与机器代际拆分视图",
+      "content": "线上值班同事要求保留按机房拆分的视图，并关注昨日某机房新换宿主机带来的机器代际影响。",
+      "status": "ACTIVE",
+      "status_reason": "值班同事要求保留按机房拆分视图并关注机器代际影响",
+      "evidence": "线上值班同事另外想保留按机房拆分的视图，因为昨天其中一个机房新换了宿主机，机器代际也可能有影响。",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "REFINE_ITEM",
+    "domain": "work",
+    "target_id": "wk_recall_cache_partition",
+    "fields": {
+      "content": "方案 B 预取缓存出现热租户请求快、长尾商户首屏结果有时只剩十几条；已定位缓存键只含内容类别和地区、缺少词典版本号的可疑点。另发现昨晚长时间预热后方案 B 的 P99 低于方案 A，但部分预热流量被标为内部探测、曝光链路未记录，且新旧召回器超时语义不同、看板只纳入成功请求，需先统一分母与错误口径再下结论。"
+    }
+  },
+  {
+    "op": "UPDATE_SHARED",
+    "single_updates": {
+      "current_active_domain": "work"
+    },
+    "multi_add": [
+      {
+        "slot": "occupied_blocks",
+        "id": "res_recall_recheck_pm",
+        "description": "今日下午产出召回复核结论供周六封板材料引用，需先统一分母与错误处理口径",
+        "source_domain": "work",
+        "source_item_id": "wk_recall_recheck_conclusion",
+        "status": "ACTIVE"
+      }
+    ]
+  }
+]

@@ -1,0 +1,87 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "wk_suzhou_access_prep",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "苏州现场门禁与访客申请准备",
+      "content": "订票和差旅审批已完成；客户现场进门需核对姓名和证件，已请行政单独与前台对接，群里只留访客申请编号。",
+      "status": "ACTIVE",
+      "status_reason": "用户已完成订票与差旅审批并安排现场门禁对接",
+      "evidence": "订票和差旅审批已经弄好，客户现场进门需要核对姓名和证件，我请行政单独和前台对接，群里只留了访客申请的编号。",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "wk_suzhou_pretest_env",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "压测预发机器与隔离网络准备",
+      "content": "压测所需两台预发机器刚腾出，场地同事说明早会准备好隔离网络。",
+      "status": "ACTIVE",
+      "status_reason": "预发机器已腾出，隔离网络待明早场地同事准备",
+      "evidence": "这次压测要用的两台预发机器到现在才腾出来，场地同事说明早会准备好隔离网络。",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "wk_suzhou_manual_paper",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "操作手册客户当场确认点（纸质版）",
+      "content": "已圈出操作手册中需客户当场确认的几处，交测试负责人带纸质版到现场。",
+      "status": "ACTIVE",
+      "status_reason": "用户已圈出确认点并交测试负责人带纸质版",
+      "evidence": "我把操作手册里需要客户当场确认的几处圈出来，交给测试负责人带纸质版。",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "wk_suzhou_alert_group_handover",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "走前交接：告警确认归属群明确",
+      "content": "客户临时讨论群与值班群不是同一拨人，需明确告警确认应出自哪个群，避免双方误以为对方已通知。",
+      "status": "ACTIVE",
+      "status_reason": "用户走前需处理告警确认归属群的交接问题",
+      "evidence": "走之前还要处理一个交接问题，客户临时拉的讨论群跟我们的值班群不是一拨人，告警确认应该出自哪个群？我不想双方都以为对方已经通知了。",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "UPDATE_SHARED",
+    "multi_add": [
+      {
+        "slot": "compute_or_env_constraints",
+        "id": "res_suzhou_pretest_env",
+        "description": "苏州压测需两台预发机器（刚腾出）与隔离网络（场地同事明早准备），影响明早现场压测启动",
+        "source_domain": "work",
+        "source_item_id": "wk_suzhou_pretest_env",
+        "status": "ACTIVE"
+      },
+      {
+        "slot": "occupied_blocks",
+        "id": "res_suzhou_handover_prep",
+        "description": "2026-12-04 16:46 起出发前处理告警确认归属群交接及现场门禁/手册准备，占用至 18:30 出发前",
+        "source_domain": "work",
+        "source_item_id": "wk_suzhou_alert_group_handover",
+        "status": "ACTIVE"
+      }
+    ]
+  }
+]

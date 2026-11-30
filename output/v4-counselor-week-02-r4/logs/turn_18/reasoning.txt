@@ -1,0 +1,1 @@
+本轮为工作域学风调研：新增周五交学院一页汇报材料（deliverable，deadline 周五）、按喜欢/不喜欢两栏编码整理访谈记录（task）、编码保留复杂感受（task）。现有 work_focus_group_coding 已覆盖访谈编码，用 REFINE_ITEM 补充两栏编码与拆分口径，不另建重复条目。科研域无新证据触及实验方案或执行窗口，schedule_review_ids 为空，不产生跨域失效。

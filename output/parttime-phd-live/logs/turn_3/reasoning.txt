@@ -1,0 +1,1 @@
+用户到公司开完晨会，明确从科研切到工作，需更新 current_active_domain 为 work。工作域新增两条上午硬任务（Redis 缓存击穿告警排查、午饭前完成鉴权模块 PR Review），均为 multi 槽 task；PR Review 有明确午饭前截止，附 deadline。晨会已结束，作为 meeting 记录 DONE 无必要新增，仅记录已发生事实不构成待办，故不新增 meeting。科研后台任务 res_task_b_cv5_logs 与服务器占用 blk_res_plan_b_server_cv5 不受工作时段冲突影响，保持 ACTIVE；无证据表明工作占用挤压科研承诺，故不置 IMPACTED。

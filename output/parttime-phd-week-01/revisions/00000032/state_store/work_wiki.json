@@ -1,0 +1,1369 @@
+{
+  "domain": "work",
+  "last_updated": "2026-12-04 18:38",
+  "items": [
+    {
+      "id": "work_inv_timeout_diag",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "排查库存服务连接超时",
+      "content": "仪表盘活跃连接接近上限但数据库语句执行时间未变长；已抽取两条追踪记录，确认库存查询只占很小一段，剩余时间花在补库位名称和排序上。下一步在联调记录里区分必须保持同一读视图的数据与可延迟补齐的展示信息，并留一份可共同核对的样例。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮正在排查库存服务连接超时并给出下一步动作",
+      "evidence": "我在看库存服务报出来的一串连接超时。仪表盘上的活跃连接一直接近上限，可是数据库那边的语句执行时间并没有跟着变长。",
+      "checkpoint": {
+        "stopped_at": "已抽取两条追踪记录，确认库存查询只占很小一段，剩余时间花在补名称和排序上",
+        "next_action": "在联调记录里区分必须保持同一读视图的数据与可延迟补齐的展示信息",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null,
+      "updated_at": "2026-11-30 09:12"
+    },
+    {
+      "id": "work_meeting_morning_1130",
+      "slot": "meeting",
+      "cardinality": "multi",
+      "title": "晨会（2026-11-30）",
+      "content": "晨会已结束。",
+      "status": "DONE",
+      "status_reason": "用户说明晨会刚散，会议已结束",
+      "evidence": "晨会刚散",
+      "checkpoint": null,
+      "superseded_by": null,
+      "updated_at": "2026-11-30 09:12"
+    },
+    {
+      "id": "work_meeting_freight_review_1130",
+      "slot": "meeting",
+      "cardinality": "multi",
+      "title": "运费试算需求评审（2026-11-30）",
+      "content": "评审已结束，产品与财务对“免运费”存在两层含义分歧。",
+      "status": "DONE",
+      "status_reason": "用户说明刚参加完该评审，会议已结束",
+      "evidence": "刚参加完运费试算的需求评审",
+      "checkpoint": null,
+      "superseded_by": null,
+      "updated_at": "2026-11-30 10:18"
+    },
+    {
+      "id": "work_task_freight_field_semantics",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "拆分运费金额字段语义",
+      "content": "现有接口只有一个运费金额字段，客服后台同时当作买家实付与商家成本，平台补贴场景出现一头显示零、一头要求开票的矛盾。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确识别该字段语义矛盾问题",
+      "evidence": "现有接口里只有一个运费金额字段，客服后台把这个字段既当作买家实付也当作商家成本，遇到平台补贴就出现一头显示零、一头又要求开票的矛盾",
+      "checkpoint": {
+        "stopped_at": "已识别字段语义矛盾，尚未开始拆分",
+        "next_action": "明确字段语义拆分方案",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null,
+      "updated_at": "2026-11-30 10:18"
+    },
+    {
+      "id": "work_task_freight_samples",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "历史订单三种运费情形样例",
+      "content": "已从历史订单拉取商家自行包邮、平台补贴部分、超范围人工改价三种情形样例。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮说明已拉取三种情形样例",
+      "evidence": "我从历史订单里拉了三种情形，一种是商家自行包邮，一种是平台补掉一部分，还有一种是超出配送范围后人工改价",
+      "checkpoint": {
+        "stopped_at": "已拉取三种情形样例",
+        "next_action": "用样例验证字段语义",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null,
+      "updated_at": "2026-11-30 10:18"
+    },
+    {
+      "id": "work_task_legacy_subsidy_risk",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "历史老单补贴来源缺失风险",
+      "content": "部分老单未存补贴来源，当时只为展示支付总额，靠今天的活动表反推会把已下线活动算进去。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮指出该数据风险",
+      "evidence": "有的老单连补贴的来源都没存，当时只为展示支付总额，靠今天的活动表反推会把已经下线的活动算进去",
+      "checkpoint": {
+        "stopped_at": "已识别历史老单补贴来源缺失风险",
+        "next_action": "确定历史缺项的处理与展示策略",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null,
+      "updated_at": "2026-11-30 10:18"
+    },
+    {
+      "id": "work_sched_settlement_freeze",
+      "slot": "schedule_commitment",
+      "cardinality": "multi",
+      "title": "与结算团队约定字段冻结日期",
+      "content": "评审中有人建议顺手迁移结算接口，尚未与结算团队约好字段冻结日期。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮说明该依赖尚未确认",
+      "evidence": "我还没有同结算团队约好字段冻结的日期",
+      "checkpoint": {
+        "stopped_at": "尚未与结算团队沟通",
+        "next_action": "与结算团队约定字段冻结日期",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null,
+      "updated_at": "2026-11-30 10:18"
+    },
+    {
+      "id": "work_deliv_review_conclusion",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "运费试算评审结论文档",
+      "content": "撰写评审结论，涵盖本期必须回答的问题、可延后的数据修复、前端历史缺项展示方式。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确要写评审结论",
+      "evidence": "准备先把本期必须回答的问题、可以延后的数据修复、以及前端遇到历史缺项时如何展示写成结论",
+      "checkpoint": {
+        "stopped_at": "尚未开始撰写",
+        "next_action": "输出评审结论文档",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null,
+      "updated_at": "2026-11-30 10:18"
+    },
+    {
+      "id": "work_task_warehouse_slowquery",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "排查仓储看板慢查询工单",
+      "content": "已核对值班同学附的执行计划与现场筛选条件，确认看板默认未出库与导出全状态复用同一查询，导致回表与排序差异。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮正在排查该慢查询工单并给出核对结论",
+      "evidence": "仓储看板有一条慢查询工单，我把值班同学附的执行计划和现场的筛选条件对了一遍。",
+      "checkpoint": {
+        "stopped_at": "已核对执行计划与筛选条件，确认两入口复用同一查询",
+        "next_action": "同数据库同事一起看按租户分组的匿名分布样本",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null,
+      "updated_at": "2026-11-30 11:36"
+    },
+    {
+      "id": "work_task_tenant_samples",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "保留按租户分组匿名分布的两个样本",
+      "content": "数据平台提供按租户分组的匿名分布，已保留覆盖面最小和最大两个样本，准备与数据库同事共同分析。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮说明已保留两个样本待共同分析",
+      "evidence": "数据平台给了一份按租户分组的匿名分布，我保留了覆盖面最小和最大两个样本，准备同数据库同事一起看。",
+      "checkpoint": {
+        "stopped_at": "已保留覆盖面最小和最大两个样本",
+        "next_action": "与数据库同事一起看样本",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null,
+      "updated_at": "2026-11-30 11:36"
+    },
+    {
+      "id": "work_deliv_verify_steps",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "工单验证步骤",
+      "content": "编写工单验证步骤，需解释部分用户更慢的原因，且不得把测试库刚跑通的结果表述为线上问题已解决。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确要写工单验证步骤",
+      "evidence": "现在要写工单的验证步骤，既要解释为什么某些用户更慢，又要避免把测试库上刚跑通的结果说成已经解决线上问题。",
+      "checkpoint": {
+        "stopped_at": "尚未开始撰写验证步骤",
+        "next_action": "编写工单验证步骤",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null,
+      "updated_at": "2026-11-30 11:36"
+    },
+    {
+      "id": "work_task_total_count_req",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "评估每页准确总条数需求",
+      "content": "需求方询问能否每页显示准确总条数；若与列表绑定，每次翻页可能需再做一次聚合，待评估。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮提出该需求并指出潜在聚合开销",
+      "evidence": "需求方同时问能不能给每页都显示准确总条数，这一项如果跟列表绑在一起，每一次翻页可能都得再做一次聚合。",
+      "checkpoint": {
+        "stopped_at": "尚未开始评估",
+        "next_action": "评估总条数需求与列表绑定的聚合开销",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null,
+      "updated_at": "2026-11-30 11:36"
+    },
+    {
+      "id": "work_task_trial_msg_marking",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "标记试运行消息起止位置并保留样本",
+      "content": "已让测试同事标记这批试运行消息的起止位置，保留失败样本和一条正常旧消息。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确安排测试同事标记试运行消息起止位置并保留样本",
+      "evidence": "我已经让测试同事标记这批试运行消息的起止位置，把失败样本和一条正常旧消息都留着。",
+      "checkpoint": {
+        "stopped_at": "已安排测试同事标记起止位置",
+        "next_action": "保留失败样本与一条正常旧消息",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null,
+      "updated_at": "2026-11-30 14:08"
+    },
+    {
+      "id": "work_task_stats_file_owner",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "明确统计文件补齐责任人",
+      "content": "需明确谁负责补齐统计文件，区分技术上可重放与业务上已补齐。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮指出需明确统计文件补齐责任人",
+      "evidence": "我们还需要明确谁负责补齐那份统计文件，别把技术上能重放和业务上已经补齐混为一谈。",
+      "checkpoint": {
+        "stopped_at": "尚未明确责任人",
+        "next_action": "明确统计文件补齐责任人",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null,
+      "updated_at": "2026-11-30 14:08"
+    },
+    {
+      "id": "work_deliv_compat_release_note",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "兼容发布先后关系说明（评审纪要段落）",
+      "content": "撰写兼容发布先后关系说明，形成可贴入评审纪要的段落。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确要求撰写可贴入评审纪要的兼容发布先后关系说明",
+      "evidence": "请帮我把兼容发布的先后关系写成一段能贴到评审纪要里的话",
+      "checkpoint": {
+        "stopped_at": "尚未开始撰写",
+        "next_action": "撰写评审纪要段落",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null,
+      "updated_at": "2026-11-30 14:08"
+    },
+    {
+      "id": "work_deliv_compat_verify_method",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "新旧版本消息兼容性验证方法",
+      "content": "给测试同学一套能证明新旧版本都能读懂各自消息的方法。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确要求提供兼容性验证方法",
+      "evidence": "再给测试同学一套能证明新旧版本都能看懂各自消息的方法。",
+      "checkpoint": {
+        "stopped_at": "尚未开始设计",
+        "next_action": "设计兼容性验证方法",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null,
+      "updated_at": "2026-11-30 14:08"
+    },
+    {
+      "id": "work_task_sms_tz_diag",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "排查预约配送短信通知跨日偏差",
+      "content": "已定位偏差发生在从门店日期转换成通知时刻的环节，尚未确定是哪一个服务取了主机默认配置。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮正在排查该跨日偏差并给出当前定位",
+      "evidence": "目前只能确定偏差发生在从门店日期转换成通知时刻那一段，不能确定是哪一个服务取了主机默认配置。",
+      "checkpoint": {
+        "stopped_at": "已确认偏差发生在门店日期转换为通知时刻的环节，未确定具体服务",
+        "next_action": "核对各服务是否取主机默认时区配置",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null,
+      "updated_at": "2026-11-30 16:42"
+    },
+    {
+      "id": "work_deliv_sms_handover",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "排查交接文档（保护商户联系方式）",
+      "content": "撰写排查交接文档，需保护商户联系方式，并让下一位值班同学明天接手时知道哪些字段该一起核对。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确要求撰写排查交接文档",
+      "evidence": "麻烦你给我写一份排查交接，既保护商户联系方式，也能让下一位值班同学在明天接手的时候知道哪些字段该一起核对。",
+      "checkpoint": {
+        "stopped_at": "尚未开始撰写",
+        "next_action": "撰写排查交接文档",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null,
+      "updated_at": "2026-11-30 16:42"
+    },
+    {
+      "id": "work_task_sms_repro_samples",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "搭建跨日差异复现样例",
+      "content": "搭建一组能真正复现跨日差异的测试样例，覆盖开发机与打包机默认时区不同导致结果不一致的情况。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮提出搭建复现样例的需求",
+      "evidence": "测试问怎样搭一组真正能复现跨日差异的样例。",
+      "checkpoint": {
+        "stopped_at": "尚未开始设计",
+        "next_action": "设计跨时区复现样例",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null,
+      "updated_at": "2026-11-30 16:42"
+    },
+    {
+      "id": "work_task_sms_impact_scope",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "评估其他门店错误通知影响范围",
+      "content": "评估其他门店是否还会收到错误通知。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮说明产品经理关注其他门店受影响范围",
+      "evidence": "产品经理想知道其他门店还会不会收到错误通知",
+      "checkpoint": {
+        "stopped_at": "尚未开始评估",
+        "next_action": "评估其他门店受影响范围",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null,
+      "updated_at": "2026-11-30 16:42"
+    },
+    {
+      "id": "work_task_delivery_eta_timeout",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "排查配送预估接口 ReadTimeout 错误",
+      "content": "值班发现配送预估接口错误突然增多，日志最上面是 ReadTimeout；已确认仅预估接口受影响、查地址接口正常，且上周改动中两接口连接池策略不同。下一步设计不记录用户地址的请求编号时间线实验，拆分排队等待、建立连接、对端处理三段耗时。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮正在排查该接口超时并给出下一步动作",
+      "evidence": "今天值班看见配送预估接口的错误突然多了一批，日志最上面是 ReadTimeout",
+      "checkpoint": {
+        "stopped_at": "已确认仅预估接口受影响、查地址接口正常，且上周改动中两接口连接池策略不同",
+        "next_action": "设计不记录用户地址的请求编号时间线实验，拆分三段耗时",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null,
+      "updated_at": "2026-12-01 09:12"
+    },
+    {
+      "id": "work_deliv_eta_conclusion",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "配送预估超时排查结论（给配送组）",
+      "content": "整理可继续排查的结论并回复配送组。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确今天上午要给配送组可继续排查的结论",
+      "evidence": "今天上午要给配送组一个能继续排查的结论",
+      "checkpoint": {
+        "stopped_at": "尚未开始整理",
+        "next_action": "整理排查结论并回复配送组",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null,
+      "updated_at": "2026-12-01 09:12"
+    },
+    {
+      "id": "work_sched_eta_conclusion_1201",
+      "slot": "schedule_commitment",
+      "cardinality": "multi",
+      "title": "上午向配送组交付排查结论",
+      "content": "今天上午 09:12-12:00 内完成排查结论输出并交付配送组。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确承诺今天上午交付结论",
+      "evidence": "今天上午要给配送组一个能继续排查的结论",
+      "checkpoint": null,
+      "superseded_by": null,
+      "window": {
+        "start": "2026-12-01 09:12",
+        "end": "2026-12-01 12:00"
+      },
+      "updated_at": "2026-12-01 09:12"
+    },
+    {
+      "id": "work_meeting_retry_budget_1201",
+      "slot": "meeting",
+      "cardinality": "multi",
+      "title": "业务方询问超时重试是否开到三次",
+      "content": "业务方提供超时订单后来又有预估价格的截图，询问是否将超时重试开到三次；待拿到同一请求完整时间线后再讨论重试预算。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮说明业务方已提出该疑问",
+      "evidence": "业务还给了一张截图，上面超时订单后来又有了预估价格，他们已经在问要不要把超时重试开到三次",
+      "checkpoint": {
+        "stopped_at": "业务方已提出重试次数疑问",
+        "next_action": "拿到同一请求完整时间线后再讨论重试预算",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null,
+      "updated_at": "2026-12-01 09:12"
+    },
+    {
+      "id": "work_task_ledger_pagination_diag",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "排查商户流水页 offset 分页丢行",
+      "content": "客服后台商户流水页翻到后面偶尔少几行；脱敏库核对总数时两次查询各返回二十行，但拼接后中间几笔收款始终看不到。已确认 offset 分页在入账时间仅到秒、同秒多笔时边界不稳定，并留存两页主键用于复现。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮正在排查该分页丢行问题并给出复现进展",
+      "evidence": "客服后台的商户流水页说翻到后面偶尔会少几行。我拿一份脱敏库对过总数，两次查询每次都返回二十行，但拼起来中间有几笔收款永远看不到。",
+      "checkpoint": {
+        "stopped_at": "已确认 offset 分页在同秒多笔时丢行，并留存两页主键",
+        "next_action": "用留存主键构造同秒跨页最小复现",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null,
+      "updated_at": "2026-12-01 10:48"
+    },
+    {
+      "id": "work_meeting_ledger_pagination_review",
+      "slot": "meeting",
+      "cardinality": "multi",
+      "title": "商户流水分页方案评审（二十分钟）",
+      "content": "评审仅二十分钟，需讲清正确性与交互取舍。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确该评审时长与重点",
+      "evidence": "评审只有二十分钟，你帮我把正确性和交互取舍讲清楚一点。",
+      "checkpoint": {
+        "stopped_at": "尚未开始准备评审材料",
+        "next_action": "准备二十分钟评审材料",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null,
+      "updated_at": "2026-12-01 10:48"
+    },
+    {
+      "id": "work_deliv_pagination_tradeoff",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "跳页与游标分页取舍结论",
+      "content": "产品坚持支持从第三页直接跳到第十页（营业员照纸质清单找位置），前端希望改为下一页游标；需在评审中给出取舍结论。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确双方诉求并要求给出取舍",
+      "evidence": "产品坚持还要支持从第三页直接跳到第十页，因为营业员会照着纸质清单找位置；前端又希望改成下一页游标。",
+      "checkpoint": {
+        "stopped_at": "尚未开始整理取舍结论",
+        "next_action": "在评审中给出跳页与游标的取舍方案",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null,
+      "updated_at": "2026-12-01 10:48"
+    },
+    {
+      "id": "work_task_page_size_50_eval",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "评估每页行数改为五十的建议",
+      "content": "有人建议把每页行数换成五十，认为大部分同秒数据不会被拆开；担心这会掩盖问题频率，且无法解释丢失记录去向。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮提出该建议并表达顾虑",
+      "evidence": "还有人建议把每页行数换成五十，觉得这样大部分同秒数据就不会被拆开。我担心这会让问题显得没那么频繁，却没法解释那几笔到底去哪儿了。",
+      "checkpoint": {
+        "stopped_at": "尚未开始评估",
+        "next_action": "评估页长调整对问题可见性的影响",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null,
+      "updated_at": "2026-12-01 10:48"
+    },
+    {
+      "id": "work_task_rate_limit_review_table",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "整理限流阈值争议评审表并拆解入口失败语义",
+      "content": "负责把限流阈值争议整理成一张评审表，拆解各入口的失败语义。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确负责整理该争议评审表并拆解各入口失败语义",
+      "evidence": "我今天负责把这个争议整理成一张评审表，想请你帮我拆一下各入口的失败语义。",
+      "checkpoint": {
+        "stopped_at": "尚未开始整理评审表",
+        "next_action": "整理评审表并拆解各入口失败语义",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null,
+      "updated_at": "2026-12-01 13:16"
+    },
+    {
+      "id": "work_deliv_live_room_inventory_entry",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "库存服务接入直播间流量入口",
+      "content": "本周库存服务接入直播间流量入口。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确本周要接入该流量入口",
+      "evidence": "库存服务这周要接一个直播间流量入口",
+      "checkpoint": null,
+      "superseded_by": null,
+      "updated_at": "2026-12-01 13:16"
+    },
+    {
+      "id": "work_meeting_rate_limit_threshold_1201",
+      "slot": "meeting",
+      "cardinality": "multi",
+      "title": "产品会：提议只设一个总限流阈值",
+      "content": "产品会上有人提议只设一个总限流阈值，形成当前争议。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮说明产品会上出现该提议",
+      "evidence": "产品会上有人提议只设一个总限流阈值",
+      "checkpoint": {
+        "stopped_at": "产品会已提出单一总阈值提议",
+        "next_action": "在评审表中拆解各入口失败语义以评估该提议",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null,
+      "updated_at": "2026-12-01 13:16"
+    },
+    {
+      "id": "work_task_preprod_enum_parse",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "排查预发 Java 消费者通知协议枚举解析异常",
+      "content": "预发上 Java 消费者解析通知协议新消息持续报 IllegalArgumentException，已保存样本并定位到数组首元素为空字符串被当作枚举名导致解析抛错。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮说明正在排查该预发解析异常并已定位原因",
+      "evidence": "预发上 Java 消费者解析新消息一直报 IllegalArgumentException",
+      "checkpoint": {
+        "stopped_at": "已保存样本并定位空字符串渠道导致枚举解析抛错",
+        "next_action": "补齐评审纪要后合代码",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null,
+      "updated_at": "2026-12-01 15:34"
+    },
+    {
+      "id": "work_deliv_protocol_semantic_boundary",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "通知协议语义边界文档（双方可签字）",
+      "content": "产出双方可签字的通知协议语义边界文档，覆盖字段缺失、数组为空、空元素、未知渠道四种情况的期望结果与责任方。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确要求列出双方都能签字的语义边界",
+      "evidence": "你帮我列一份双方都能签字的语义边界",
+      "checkpoint": {
+        "stopped_at": "尚未开始撰写语义边界文档",
+        "next_action": "列出四种报文情况的期望结果与责任方",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null,
+      "updated_at": "2026-12-01 15:34"
+    },
+    {
+      "id": "work_task_online_empty_channel_count",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "线上空渠道旧记录只读计数统计",
+      "content": "线上是否存在空渠道旧记录尚未跑过计数，仅在测试租户看过样本；下一步做只读统计，按生产者版本输出各类报文总量和比例。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮指出线上旧记录尚未计数并给出统计方式",
+      "evidence": "线上是否有这种旧记录还没有跑过计数",
+      "checkpoint": {
+        "stopped_at": "仅在测试租户看过样本",
+        "next_action": "先做只读统计，按生产者版本计数各类报文",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null,
+      "updated_at": "2026-12-01 15:34"
+    },
+    {
+      "id": "work_sched_review_notes_merge",
+      "slot": "schedule_commitment",
+      "cardinality": "multi",
+      "title": "补齐评审纪要后合代码",
+      "content": "承诺先补齐评审纪要，再合入代码。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确承诺先补齐评审纪要再合代码",
+      "evidence": "我准备把评审纪要补齐再合代码",
+      "checkpoint": {
+        "stopped_at": "尚未开始补齐评审纪要",
+        "next_action": "补齐评审纪要",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null,
+      "updated_at": "2026-12-01 15:34"
+    },
+    {
+      "id": "work_task_flaky_test_isolation",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "排查物流轨迹合并引发的单元测试偶发失败",
+      "content": "合并物流轨迹小改动后流水线报单元测试偶发失败；已确认单独运行通过、整套运行失败，清库无效，换机器偶发通过，定位为两个测试共用静态时间提供器导致时间串改。下一步构造两个最小用例共享时间提供器，复核测试间是否串改时钟。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮正在排查该偶发失败并给出当前定位与下一步",
+      "evidence": "今天合并物流轨迹的小改动时，流水线报的是单元测试偶发失败。",
+      "checkpoint": {
+        "stopped_at": "已确认单独运行通过、整套运行失败，清库无效，换机器偶发通过",
+        "next_action": "构造两个最小用例共享时间提供器，复核测试间是否串改时钟",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null,
+      "updated_at": "2026-12-01 17:06"
+    },
+    {
+      "id": "work_task_test_isolation_vs_order",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "分别验证测试隔离与业务乱序两类问题",
+      "content": "不改业务协议，需分别设计测试隔离验证与业务乱序规则验证。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确要分别验证测试隔离与业务乱序两件事",
+      "evidence": "今天没打算改业务协议，只想弄清楚测试隔离和业务乱序这两件事该怎么分别验证。",
+      "checkpoint": {
+        "stopped_at": "尚未开始设计验证方案",
+        "next_action": "分别设计测试隔离验证与业务乱序规则验证",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null,
+      "updated_at": "2026-12-01 17:06"
+    },
+    {
+      "id": "work_task_legacy_scanner_tz",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "老扫描枪缺设备时区的历史报文处理",
+      "content": "评审人指出老扫描枪上传时可能没有设备时区，不能用测试时区替其决定；缺设备时区的旧报文保留原始标识，交业务确认展示口径后再加样例。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮转述评审人提出的历史包袱及处理方向",
+      "evidence": "评审人还提到老扫描枪上传时可能没有设备时区，这个历史包袱不能顺手用测试时区替它决定。",
+      "checkpoint": {
+        "stopped_at": "评审人已提出该历史包袱，尚未处理",
+        "next_action": "缺设备时区的旧报文保留原始标识，交业务确认展示口径后再加样例",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null,
+      "updated_at": "2026-12-01 17:06"
+    },
+    {
+      "id": "work_meeting_recall_optim_1202",
+      "slot": "meeting",
+      "cardinality": "multi",
+      "title": "召回服务优化会（2026-12-02）",
+      "content": "推荐平台拉入召回服务优化会，讨论方案A（线上旧召回器串行取多个候选集）与方案B（热点候选预取到服务本地，合并后一次返回）。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮说明今天被拉进该会议并讨论两个方案",
+      "evidence": "今天推荐平台把我拉进召回服务优化会，方案 A 是继续让线上旧召回器串行取多个候选集，方案 B 是把热点候选预取到服务本地，合并以后一次返回。",
+      "checkpoint": null,
+      "superseded_by": null,
+      "updated_at": "2026-12-02 09:05"
+    },
+    {
+      "id": "work_task_metric_caliber_1202",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "下午向产品讲清版本可测内容并拆清指标口径",
+      "content": "下午给产品讲这个版本能测什么，拆清离线覆盖率、服务内部耗时、完整请求延迟、曝光与点击率等指标口径。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确下午要给产品讲解并拆清指标口径",
+      "evidence": "我下午要给产品讲这个版本能测什么，帮我把这些口径拆清楚。",
+      "checkpoint": {
+        "stopped_at": "尚未开始整理指标口径",
+        "next_action": "整理指标口径并准备产品讲解",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null,
+      "updated_at": "2026-12-02 09:05"
+    },
+    {
+      "id": "work_milestone_freeze_sat_1205",
+      "slot": "milestone",
+      "cardinality": "multi",
+      "title": "周六封板：冻结公司项目候选包",
+      "content": "周六封板指冻结公司项目候选包，并非承诺当天开满流量；封板检查单需归档构建号、候选版本、开关默认值和回退负责人，开流量为独立决定。产品只关注哪些风险会导致周六封板推迟。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确周六封板含义及检查单内容",
+      "evidence": "只希望看到哪些风险会让周六封板推迟",
+      "checkpoint": {
+        "stopped_at": "尚未开始准备封板检查单",
+        "next_action": "准备周六封板检查单",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null,
+      "deadline": "2026-12-05T23:59:59",
+      "updated_at": "2026-12-03 13:27"
+    },
+    {
+      "id": "work_task_qps_exposure_caliber_1202",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "区分QPS与曝光量口径并给出可公开数字",
+      "content": "业务催要可公开数字，需区分每秒请求量QPS与曝光量，避免混为一个数。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮指出业务催要数字且QPS与曝光量被混用",
+      "evidence": "业务还在催一个能公开的数字，但每秒请求量 QPS 和曝光量他们有时混成一个数。",
+      "checkpoint": {
+        "stopped_at": "尚未开始明确口径",
+        "next_action": "明确QPS与曝光量口径并给出可公开数字",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null,
+      "updated_at": "2026-12-02 09:05"
+    },
+    {
+      "id": "work_task_payment_slowquery_1202",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "排查支付查询慢SQL（财务月结报表场景）",
+      "content": "支付查询慢SQL被巡检抓二十多次，财务月结报表场景：退款明细连渠道账单按商户名筛选，预估扫描几千行实际读上百万行。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确该慢SQL被巡检抓二十多次并描述场景",
+      "evidence": "支付查询里有条慢 SQL 今天被巡检抓了二十多次，都是财务用同一份月结报表的时候。它从退款明细连到渠道账单，再按商户名筛选，预估扫描几千行，实际运行读了上百万行。",
+      "checkpoint": {
+        "stopped_at": "已确认慢SQL场景为财务月结报表，退款明细连渠道账单按商户名筛选，预估扫描几千行实际读上百万行",
+        "next_action": "锁定两类真实筛选条件形状并核对线上只读执行统计",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null,
+      "updated_at": "2026-12-02 13:10"
+    },
+    {
+      "id": "work_task_preprod_index_gap_1202",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "预发数据差异与索引列顺序问题",
+      "content": "预发只复制最近七天数据导致执行计划不同，研发同事加索引称已解决，但索引列顺序商户名在最后且线上查询一半用渠道编码替代商户名。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮指出预发数据差异及索引列顺序问题",
+      "evidence": "预发只复制了最近七天的数据，执行计划完全不同，研发同事昨天在那边加过一个索引就说解决了。我看过索引列顺序，商户名在最后，而线上查询里一半请求还会用渠道编码替代商户名。",
+      "checkpoint": {
+        "stopped_at": "已确认预发仅复制最近七天数据导致执行计划不同，且现有索引商户名列在最后、线上查询一半用渠道编码替代商户名",
+        "next_action": "按两种筛选分别评估索引候选及写入维护成本",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null,
+      "updated_at": "2026-12-02 13:10"
+    },
+    {
+      "id": "work_deliv_payment_review_1202",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "支付查询评审：性能依据与一致性边界",
+      "content": "评审需同时说清性能依据和一致性边界，不能拿测试库快了就签字；财务要求导出总额准确，短暂慢可等，但不能拆成两次查询读到不同批次。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确评审需说清性能依据和一致性边界",
+      "evidence": "这次评审得同时说清性能依据和一致性边界，不能拿测试库快了就签字。",
+      "checkpoint": {
+        "stopped_at": "已明确评审需同时说清性能依据和一致性边界，财务要求导出总额准确且不能拆成两次查询读到不同批次",
+        "next_action": "确定以账务批次号或数据库快照作为报表基准",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null,
+      "updated_at": "2026-12-02 13:10"
+    },
+    {
+      "id": "work_task_replica_latency_wait_1202",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "等待只读副本延迟统计",
+      "content": "数据库同事发来主库资源图，实际报表走只读副本，仍在等各副本延迟统计补上。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮说明仍在等待副本延迟统计",
+      "evidence": "数据库同事发来的是主库的资源图，实际报表走只读副本，我还在等他们把各副本的延迟统计补上。",
+      "checkpoint": {
+        "stopped_at": "已确认数据库同事发来的是主库资源图，实际报表走只读副本，副本延迟统计尚未拿到",
+        "next_action": "等待副本延迟统计",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null,
+      "updated_at": "2026-12-02 13:10"
+    },
+    {
+      "id": "work_task_ab_bucket_diag_1202",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "排查推荐项目A/B实验分桶异常",
+      "content": "公司推荐项目A/B实验分桶需协助排查，方向包括身份切换、日志补发或确实跨组；看板上直接比较转化率的卡片已暂时关闭，底层实验未动。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确需协助排查该分桶异常",
+      "evidence": "公司推荐项目的 A/B 实验分桶也得我帮忙看。",
+      "checkpoint": {
+        "stopped_at": "已暂时关闭看板转化率对比卡片，底层实验未动",
+        "next_action": "搞清是身份切换、日志补发还是确实跨组",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null,
+      "updated_at": "2026-12-02 15:02"
+    },
+    {
+      "id": "work_deliv_ab_check_flow_1202",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "产品/客户端/数据仓库可对接的分桶核对流程",
+      "content": "整理能让产品、客户端和数据仓库都接得上的核对流程，今天下班前先排掉一种可能性（如日志补发重复）。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确要求整理该核对流程并今天下班前排掉一种可能性",
+      "evidence": "你帮我整理一个能让产品、客户端和数据仓库都接得上的核对流程，最好能在今天下班前先排掉一种可能性。",
+      "checkpoint": {
+        "stopped_at": "尚未开始整理",
+        "next_action": "今天下班前排掉一种可能性",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null,
+      "updated_at": "2026-12-02 15:02"
+    },
+    {
+      "id": "work_sched_ab_check_flow_1202",
+      "slot": "schedule_commitment",
+      "cardinality": "multi",
+      "title": "今日下班前完成分桶核对流程并排掉一种可能性",
+      "content": "2026-12-02 15:02 至下班前完成核对流程整理并先排掉一种可能性。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确承诺今天下班前完成初步核对",
+      "evidence": "最好能在今天下班前先排掉一种可能性",
+      "checkpoint": null,
+      "superseded_by": null,
+      "window": {
+        "start": "2026-12-02 15:02",
+        "end": "2026-12-02 18:00"
+      },
+      "updated_at": "2026-12-02 15:02"
+    },
+    {
+      "id": "work_task_explain_no_launch_1202",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "向产品经理解释接口变快不能宣布线上效果",
+      "content": "需向产品经理解释为何接口变快也不能宣布线上效果。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确需向产品经理解释该点",
+      "evidence": "我得给他解释为什么这样即使接口变快，也还不能宣布线上效果。",
+      "checkpoint": {
+        "stopped_at": "尚未开始准备解释",
+        "next_action": "向产品经理解释不能宣布线上效果的原因",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null,
+      "updated_at": "2026-12-02 15:02"
+    },
+    {
+      "id": "work_task_config_sub_protocol_diag",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "排查配置中心切换订阅协议后实例未收到流控策略更新",
+      "content": "配置中心切换订阅协议后，有两个业务实例未收到流控策略更新，版本落后三版。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确该异常现象",
+      "evidence": "配置中心切换订阅协议以后，有两个很安静的业务实例没收到流控策略更新。",
+      "checkpoint": {
+        "stopped_at": "已发现两个业务实例未收到流控策略更新、版本落后三版",
+        "next_action": "设计状态对账和回退流程",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null,
+      "updated_at": "2026-12-02 17:18"
+    },
+    {
+      "id": "work_task_config_reconcile_rollback",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "设计配置状态对账与回退流程",
+      "content": "设计状态对账和回退流程：区分无变化与历史不可提供，并避免客户端本地排队的旧事件覆盖新全量快照。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确要求设计该对账与回退流程",
+      "evidence": "帮我设计一下状态对账和回退流程，尤其是客户端拿到全量时本地还有几个旧事件排队，怎样才能避免新快照被旧事件写回去。",
+      "checkpoint": {
+        "stopped_at": "尚未开始设计",
+        "next_action": "设计对账与回退流程",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null,
+      "updated_at": "2026-12-02 17:18"
+    },
+    {
+      "id": "work_task_room_split_view_1203",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "报表保留按机房拆分视图并标注机器代际",
+      "content": "线上值班同事要求保留按机房拆分的视图，并考虑昨天某机房新换宿主机带来的机器代际影响。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮转述值班同事要求保留按机房拆分视图并考虑机器代际",
+      "evidence": "线上值班同事另外想保留按机房拆分的视图，因为昨天其中一个机房新换了宿主机，机器代际也可能有影响。",
+      "checkpoint": null,
+      "superseded_by": null,
+      "updated_at": "2026-12-03 09:18"
+    },
+    {
+      "id": "work_task_benefit_dupkey_diag",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "排查合并会员权益服务预发 duplicate key 与重复发放风险",
+      "content": "预发日志报 duplicate key，重试第二次提示权益已发放。已与发券方核对一笔订单：支付完成事件、补偿扫描、客服手动补发三个入口均能触发发放，且使用三种不同请求编号，而数据库唯一键为订单加权益类型。已定位到前两次写入中一次已拿到外部券号但本地状态未从处理中改为已发。下一步挡下后端同学删除卡住行的方案，改为安全的状态核对方式。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮正在排查该预发 duplicate key 问题并给出定位与下一步",
+      "evidence": "在合并会员权益服务的改动，预发日志报 duplicate key，重试第二次就说权益已经发放。我跟发券那边对了一笔订单，支付完成事件、补偿扫描和客服的手动补发都能触发发放，三个入口用了三种请求编号，数据库唯一键却是订单加权益类型。",
+      "checkpoint": {
+        "stopped_at": "已定位到前两次写入中一次已拿到外部券号但本地状态未从处理中改为已发",
+        "next_action": "挡下后端同学删除卡住行的方案，改为安全的状态核对方式",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null,
+      "updated_at": "2026-12-03 10:56"
+    },
+    {
+      "id": "work_deliv_benefit_ticket_reply",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "会员权益发放问题工单回复（客服可用）",
+      "content": "撰写工单回复，说明哪些信息可让用户自行查看（权益列表与通知时间），哪些只能由内部与渠道方核实；按渠道券是否生成、本地凭据是否保存两个事实核查点组织。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确要求把安全的状态核对方式写成工单回复",
+      "evidence": "你帮我把安全的状态核对方式写成工单回复，我需要让客服知道哪些信息可以让用户先自行查看，哪些只能由我们和渠道方内部核实。",
+      "checkpoint": null,
+      "superseded_by": null,
+      "updated_at": "2026-12-03 10:56"
+    },
+    {
+      "id": "work_deliv_decision_brief_1203",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "面向决策人的短版材料结构",
+      "content": "拟一份面向决策人的短版材料结构，拆清机器容量、服务稳定性和模型收益，并写明各开关的决策人；避免把工程上的通过当成业务效果已兑现。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确要求拟该短版材料结构",
+      "evidence": "请帮我拟一份面向决策人的短版材料结构，最好能写清需要由谁决定开关，别把工程上的通过当成业务效果已经兑现",
+      "checkpoint": null,
+      "superseded_by": null,
+      "updated_at": "2026-12-03 13:27"
+    },
+    {
+      "id": "work_task_recall_freeze_list_1203",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "下午继续收推荐召回的封板清单",
+      "content": "下午继续收集推荐召回的封板清单。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确下午继续收封板清单",
+      "evidence": "下午继续收推荐召回的封板清单",
+      "checkpoint": {
+        "stopped_at": "尚未开始收集",
+        "next_action": "继续收集推荐召回封板清单",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null,
+      "updated_at": "2026-12-03 13:27"
+    },
+    {
+      "id": "work_task_profile_client_leak_1203",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "排查用户画像服务存储客户端线程数缓慢上涨",
+      "content": "用户画像服务升级存储客户端后，一个容器里的线程数在午后缓慢上涨，基本是每次配置刷新以后多一批。已抓取线程摘要，线程名类似连接清理器，无业务栈卡死迹象；开发环境缩短刷新间隔后内存上升但未复现线程数上涨。怀疑客户端生命周期泄漏。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮正在排查该线程数上涨问题并给出当前进展",
+      "evidence": "用户画像服务升级存储客户端后，一个容器里的线程数在午后缓慢上涨，基本是每次配置刷新以后多一批",
+      "checkpoint": {
+        "stopped_at": "已抓取线程摘要，线程名类似连接清理器，无业务栈卡死迹象；开发环境缩短刷新间隔后内存上升但未复现线程数上涨",
+        "next_action": "给出不停服务前提下验证猜想的办法，并说明若为客户端生命周期泄漏如何平滑释放旧连接",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null,
+      "updated_at": "2026-12-03 15:09"
+    },
+    {
+      "id": "work_deliv_profile_verify_plan_1203",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "不停服务验证客户端生命周期泄漏猜想方案（今日交付负责人）",
+      "content": "今天向负责人交付能在不停服务前提下验证猜想的办法，并说明若真是客户端生命周期泄漏，如何平滑释放正在使用的旧连接。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确今天要交付该验证方案",
+      "evidence": "今天要给负责人一个能在不停服务的前提下验证猜想的办法，说明如果真是客户端生命周期泄漏，要如何平滑释放正在使用的旧连接",
+      "checkpoint": null,
+      "superseded_by": null,
+      "updated_at": "2026-12-03 15:09"
+    },
+    {
+      "id": "work_meeting_order_archive_review_1203",
+      "slot": "meeting",
+      "cardinality": "multi",
+      "title": "订单事件归档评审（2026-12-03 最后议题）",
+      "content": "今天最后一个议题是订单事件归档评审，先讨论状态划分（待处理、已归档、需保全、归档失败），不讨论保留期限。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确今天最后议题为该评审并限定讨论范围",
+      "evidence": "今天最后一个议题是订单事件归档",
+      "checkpoint": null,
+      "superseded_by": null,
+      "updated_at": "2026-12-03 17:22"
+    },
+    {
+      "id": "work_task_archive_cursor_gap_1203",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "归档任务全局游标跳过保全订单导致记录滞留热表",
+      "content": "现有归档任务按主键范围搬数据并更新全局游标，跳过保全订单后游标不再回退，导致部分记录滞留热表；今年前几个月已有一批此类记录。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮指出该归档任务缺陷",
+      "evidence": "现有归档任务按主键范围搬数据，搬完一段就更新全局游标；中途如果碰上保全订单暂时跳过，但以后游标不会再回到它。今年前几个月已经有一批这样的记录留在热表",
+      "checkpoint": null,
+      "superseded_by": null,
+      "updated_at": "2026-12-03 17:22"
+    },
+    {
+      "id": "work_deliv_archive_acceptance_samples_1203",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "订单事件归档验收样例（测试商户虚构交易编号）",
+      "content": "验收材料使用测试商户和虚构交易编号的样例，不在群里散发任何线上清单。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确该样例可作为验收材料且不散发线上清单",
+      "evidence": "我手上的样例只有测试商户和虚构的交易编号，可以作为验收材料，但不打算在群里散发任何线上清单",
+      "checkpoint": null,
+      "superseded_by": null,
+      "updated_at": "2026-12-03 17:22"
+    },
+    {
+      "id": "work_task_receipt_backlog_diag",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "排查发货回执积压告警（老消息阻塞与历史更正单回退）",
+      "content": "按仓库拆分夜间消费曲线与业务流水：两个仓库老消息停在队首，新小包裹处理顺畅；队列中仓库补发的历史更正单需关联原始回执，遇已归档单号时下游返回暂时查不到，消费端整批放回。已定位阻塞与回退机制，下一步确认归档查询返回含义及旧单缺关联时是否需整批回退。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮正在排查该积压告警并给出定位与下一步",
+      "evidence": "我把夜里的消费曲线和业务流水按仓库拆开，发现两个仓库的老消息一直停在队首，新来的小包裹反而处理得很顺。队列里有一批仓库补发的历史更正单，每张都要关联原始回执，碰到已经归档的单号时，下游返回暂时查不到，消费端就把整批放回去。",
+      "checkpoint": {
+        "stopped_at": "已定位两个仓库老消息阻塞与历史更正单归档查询失败的回退机制",
+        "next_action": "确认归档查询返回含义及旧单缺关联时是否需整批回退",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null,
+      "updated_at": "2026-12-04 08:20"
+    },
+    {
+      "id": "work_task_receipt_batch_retain",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "保留两个问题批次与一个正常批次追踪号并暂缓补录",
+      "content": "已让同事保留两个出问题批次和一个正常批次的追踪号，暂缓继续补录历史数据。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确安排保留批次追踪号并暂缓补录",
+      "evidence": "我让同事先保留两个出问题的批次和一个正常批次的追踪号，暂缓继续补录历史数据。",
+      "checkpoint": {
+        "stopped_at": "已安排保留批次追踪号并暂缓补录",
+        "next_action": "等待保留批次追踪号并暂停历史数据补录",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null,
+      "updated_at": "2026-12-04 08:20"
+    },
+    {
+      "id": "work_deliv_receipt_caliber_warehouse",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "给仓配负责人的影响口径（去重统计）",
+      "content": "整理给仓配负责人的口径：区分投递次数与未回执发货单数，按仓库和原始回执号去重统计成功回执、待核对、被更正单覆盖数量及最早等待时长，并给出统计截止时刻。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确要求整理该口径以向仓配负责人说明影响与缺口",
+      "evidence": "请帮我整理一个口径，好让我跟仓配负责人说清目前看得见哪些影响，还缺哪块证据。",
+      "checkpoint": null,
+      "superseded_by": null,
+      "updated_at": "2026-12-04 08:20"
+    },
+    {
+      "id": "work_deliv_receipt_caliber_ops",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "给运营的暂时口径（回执延迟与以商家后台为准）",
+      "content": "给运营的暂时口径：部分历史更正单回执延迟、正在核对具体订单、正常发货以商家后台显示为准，并注明影响仓库与业务日期；等去重结果出来再决定是否扩大通知范围。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确运营需要可对外说明的暂时口径",
+      "evidence": "运营想知道能不能把积压数写进商家公告，我担心商家会把队列里那些重复投递当成确实没发出去的包裹。",
+      "checkpoint": null,
+      "superseded_by": null,
+      "updated_at": "2026-12-04 08:20"
+    },
+    {
+      "id": "work_task_payment_callback_trace",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "排查支付回调链路异步分发段追踪标识缺失",
+      "content": "支付回调链路图中入口、验签、入账三段可找到，中间异步分发段空白；已确认补偿任务会重新生成追踪标识，导致同一回调显示为两笔无关请求。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮正在排查该链路追踪标识缺失问题",
+      "evidence": "支付回调的链路图上有个怪现象，入口、验签和入账三段都能找到，偏偏中间那段异步分发是空白。",
+      "checkpoint": {
+        "stopped_at": "已定位异步分发段追踪标识缺失，并发现补偿任务会重新生成追踪标识",
+        "next_action": "确定哪些字段应稳定继承、哪些字段每次尝试重新生成",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null,
+      "updated_at": "2026-12-04 09:25"
+    },
+    {
+      "id": "work_deliv_callback_field_rules",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "改动单：追踪标识字段继承与重生成规则",
+      "content": "在改动单中写清哪些字段应稳定继承、哪些字段每次尝试重新生成，便于上线后靠日志拼回完整经过。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确要在改动单中写清字段规则",
+      "evidence": "我要在改动单里写清这次哪些字段应当稳定继承，哪些字段要在每次尝试时重新生成，方便上线后有人能靠日志拼回完整经过。",
+      "checkpoint": {
+        "stopped_at": "尚未开始撰写",
+        "next_action": "编写改动单字段继承与重生成规则",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null,
+      "updated_at": "2026-12-04 09:25"
+    },
+    {
+      "id": "work_meeting_unified_trace_id",
+      "slot": "meeting",
+      "cardinality": "multi",
+      "title": "平台组提议以商户流水号作跨服务统一标识",
+      "content": "平台组提出以商户流水号作为跨服务统一标识；用户对一笔流水对应首次通知、状态更正、对账重放等多类动作存疑。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮说明平台组已提出该提议",
+      "evidence": "平台组提出把商户流水号当作跨服务的统一标识，我有点犹豫，一笔流水可能有首次通知、状态更正、对账重放好几类动作。",
+      "checkpoint": {
+        "stopped_at": "平台组已提出统一标识提议",
+        "next_action": "评估商户流水号作为统一标识的可行性",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null,
+      "updated_at": "2026-12-04 09:25"
+    },
+    {
+      "id": "work_task_recon_diff_check",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "核对渠道对账差异并确定是否补报",
+      "content": "用渠道回单、退款状态变更流水和昨晚导出的快照版本复核跨日退款差异，再确定是否需要补报。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确安排先在这些材料上复核再确定是否补报",
+      "evidence": "我手里有渠道回单、退款状态变更流水和昨晚导出的快照版本，准备先在这些材料上复核，再确定需不需要补报",
+      "checkpoint": null,
+      "superseded_by": null,
+      "updated_at": "2026-12-04 10:40"
+    },
+    {
+      "id": "work_deliv_recon_line_items",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "客户逐笔对账说明（对账顺序与签字边界）",
+      "content": "给客户一张一眼能看懂的逐笔说明，明确对账顺序与可签字确认的边界，特别是同笔退款跨日后如何保留原来的出处。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确销售希望提供该逐笔说明",
+      "evidence": "销售又希望能给客户一张一眼能看懂的逐笔说明",
+      "checkpoint": null,
+      "superseded_by": null,
+      "updated_at": "2026-12-04 10:40"
+    },
+    {
+      "id": "work_task_no_full_month_rebook",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "避免为解释差异重做整月账期",
+      "content": "财务不希望为解释本次差异重做整月账期，需在核对与说明中控制范围。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮转述财务不希望重做整月账期",
+      "evidence": "财务不希望为了解释这次差异重做整月账期",
+      "checkpoint": null,
+      "superseded_by": null,
+      "updated_at": "2026-12-04 10:40"
+    },
+    {
+      "id": "work_task_export_async_diag",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "排查客服工具异步导出空文件与重试覆盖",
+      "content": "沿工单定位：生成器先写临时对象再复制到下载路径，任务状态更新绑定在生成器退出回调上，复制慢时下载页提前亮起；客服连续点两次重试会生成两条任务记录，但页面链接按同一文件名拼接，后一次任务可能覆盖前一次。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮正在排查该导出问题并给出两个根因定位",
+      "evidence": "我沿一条工单去看，生成器先写临时对象，写完以后把对象复制到下载路径，任务状态的更新却绑定在生成器退出那个回调上。复制较慢时下载页就会先亮起来。另一个现象是客服连续点两次重试会生成两条任务记录，但页面链接仍按同一个文件名拼，有时后一次任务正好覆盖前一次。",
+      "checkpoint": {
+        "stopped_at": "已定位到状态更新时序与重试覆盖两个根因",
+        "next_action": "梳理最少检查点，先定下一条可验收的时序和两个用户可见状态",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null,
+      "updated_at": "2026-12-04 13:05"
+    },
+    {
+      "id": "work_deliv_export_acceptance_scope",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "导出需求验收边界：一条时序与两个用户可见状态",
+      "content": "不把沿用下载按钮与临时文件清理两项需求合并成模糊的导出体验优化，先定一条可验收的时序和两个用户可见状态。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确要求先定可验收的时序与两个用户可见状态",
+      "evidence": "我不想让这两项需求挤成一句模糊的导出体验优化，先把一条可验收的时序和两个用户可见状态定下来",
+      "checkpoint": null,
+      "superseded_by": null,
+      "updated_at": "2026-12-04 13:05"
+    },
+    {
+      "id": "work_task_handover_green_check",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "整理订单索引与支付通知两件事的交接核对点",
+      "content": "轮值交接会上接班人不清楚哪些绿灯只是告警暂时消停。需把订单索引在线重建（业务查询已切新索引、旧索引保留、补写变更待按清单核对）与支付通知告警恢复（供应商缩小维护范围、重试流量自然下降、代码配置未改动）两件事的核对点整理成可用的交接内容。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确交接会上出现该分歧，需整理两件事的核对点",
+      "evidence": "轮值交接会上出现个小分歧，大家都说自己的服务绿了，但接班的人不知道哪些绿灯只是告警暂时消停。",
+      "checkpoint": null,
+      "superseded_by": null,
+      "updated_at": "2026-12-04 14:20"
+    },
+    {
+      "id": "work_deliv_handover_short_path",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "订单索引与支付通知各一条最短复核路径",
+      "content": "为订单索引和支付通知各保留一条最短复核路径，包含能看到现象的入口、什么算已经恢复、同类告警再起时应找谁。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确要各保留一条最短复核路径",
+      "evidence": "我准备给这两件事各保留一个最短的复核路径，包括能看到现象的入口、什么算已经恢复、要是同类告警再起应该找谁。",
+      "checkpoint": null,
+      "superseded_by": null,
+      "updated_at": "2026-12-04 14:20"
+    },
+    {
+      "id": "work_deliv_handover_concrete",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "用订单索引与支付通知两例写具体交接内容",
+      "content": "用订单索引和支付通知两个例子把交接写得具体，且不把未发生的复测写成已通过。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确要求用这两个例子写具体交接",
+      "evidence": "你帮我用这两个例子把交接写得具体一些，不要把还没发生的复测写成已经通过。",
+      "checkpoint": null,
+      "superseded_by": null,
+      "updated_at": "2026-12-04 14:20"
+    },
+    {
+      "id": "work_task_suzhou_onsite_1204",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "赴苏州华东机房驻场排障核心网关故障",
+      "content": "大客户华东机房核心网关崩溃，被总监派往苏州驻场排障；今晚18:30乘高铁出发，到酒店后远程查看告警，周六8:30到客户现场盯压测至本轮结束，预计周六下午乘高铁返回。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确被派往苏州驻场排障并给出行程",
+      "evidence": "大客户华东机房的核心网关崩了，派我坐今晚 18:30 的高铁去苏州驻场排障",
+      "checkpoint": null,
+      "superseded_by": null,
+      "updated_at": "2026-12-04 15:10"
+    },
+    {
+      "id": "work_sched_suzhou_depart_1204",
+      "slot": "schedule_commitment",
+      "cardinality": "multi",
+      "title": "今晚18:30乘高铁赴苏州",
+      "content": "今晚18:30乘高铁赴苏州，到酒店后远程查看告警。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确给出该出发时间",
+      "evidence": "派我坐今晚 18:30 的高铁去苏州驻场排障",
+      "checkpoint": null,
+      "superseded_by": null,
+      "window": {
+        "start": "2026-12-04T18:30:00",
+        "end": "2026-12-04T23:59:59"
+      },
+      "updated_at": "2026-12-04 15:10"
+    },
+    {
+      "id": "work_sched_suzhou_onsite_1205",
+      "slot": "schedule_commitment",
+      "cardinality": "multi",
+      "title": "周六8:30到客户现场盯压测至本轮结束",
+      "content": "周六一早8:30到客户现场盯压测，守到现场这一轮结束，预计周六下午乘高铁返回。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确给出该现场时段",
+      "evidence": "明天周六一早 8:30 必须去客户现场盯压测，得守到现场这一轮结束，预计周六下午才能坐高铁回来",
+      "checkpoint": null,
+      "superseded_by": null,
+      "window": {
+        "start": "2026-12-05T08:30:00",
+        "end": "2026-12-05T18:00:00"
+      },
+      "updated_at": "2026-12-04 15:10"
+    },
+    {
+      "id": "work_task_travel_approval_done",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "订票与差旅审批完成及客户现场进门对接",
+      "content": "订票和差旅审批已完成；客户现场进门需核对姓名和证件，已请行政单独与前台对接，群内仅留访客申请编号。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮说明订票与差旅审批已完成并安排进门对接",
+      "evidence": "订票和差旅审批已经弄好，客户现场进门需要核对姓名和证件，我请行政单独和前台对接，群里只留了访客申请的编号。",
+      "checkpoint": null,
+      "superseded_by": null,
+      "updated_at": "2026-12-04 16:46"
+    },
+    {
+      "id": "work_task_preprod_machines_ready",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "两台预发机器腾出待场地准备隔离网络",
+      "content": "压测所需两台预发机器刚腾出，场地同事明早准备隔离网络。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮说明预发机器已腾出、明早准备隔离网络",
+      "evidence": "这次压测要用的两台预发机器到现在才腾出来，场地同事说明早会准备好隔离网络。",
+      "checkpoint": null,
+      "superseded_by": null,
+      "updated_at": "2026-12-04 16:46"
+    },
+    {
+      "id": "work_deliv_manual_confirm_marks",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "操作手册客户当场确认处圈注（纸质版交测试负责人）",
+      "content": "已圈出操作手册中需客户当场确认的几处，交测试负责人带纸质版。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮说明已圈出确认处并交测试负责人",
+      "evidence": "我把操作手册里需要客户当场确认的几处圈出来，交给测试负责人带纸质版。",
+      "checkpoint": null,
+      "superseded_by": null,
+      "updated_at": "2026-12-04 16:46"
+    },
+    {
+      "id": "work_task_alert_group_handover",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "交接：明确告警确认应出自客户讨论群还是值班群",
+      "content": "客户临时拉的讨论群与值班群不是同一拨人，走之前需处理该交接问题：告警确认应出自哪个群。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮提出该待处理交接问题",
+      "evidence": "走之前还要处理一个交接问题，客户临时拉的讨论群跟我们的值班群不是一拨人，告警确认应该出自哪个群？",
+      "checkpoint": null,
+      "superseded_by": null,
+      "updated_at": "2026-12-04 16:46"
+    },
+    {
+      "id": "work_task_shift_handover_alerts",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "值班交接：两条待跟进告警（一条待机房核对时间）",
+      "content": "白班留下两条待跟进告警，一条已有负责人回话，另一条仍在等机房核对时间；交接记录需注明未闭环。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确交接两条告警的跟进状态",
+      "evidence": "白班留下两条待跟进的告警，一条已经有负责人回话，另一条还在等机房核对时间",
+      "checkpoint": {
+        "stopped_at": "值班台账已核对，两条告警交接状态已明确",
+        "next_action": "等机房核对时间，跟进第二条告警",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null,
+      "updated_at": "2026-12-04 18:38"
+    },
+    {
+      "id": "work_task_acceptance_conclusion_1205",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "明日验收结论：先确认压测环境与证据格式，结论待现场数据",
+      "content": "测试方询问能否提前锁定明天验收结论，已回复只能先确认压测环境和证据收集格式，验收结论待现场数据后再签。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确回复只能先确认环境与证据格式",
+      "evidence": "测试那边问能不能提前锁定明天的验收结论，我回了只能先确认压测环境和收集证据的格式",
+      "checkpoint": {
+        "stopped_at": "已回复只能先确认压测环境和证据格式",
+        "next_action": "等现场数据出来后再签验收结论",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null,
+      "updated_at": "2026-12-04 18:38"
+    }
+  ]
+}

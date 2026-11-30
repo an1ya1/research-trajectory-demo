@@ -1,0 +1,97 @@
+{
+  "domain": "work",
+  "last_updated": "2026-11-29 14:15",
+  "items": [
+    {
+      "id": "work_task_redis_cache",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "排查订单服务 Redis 缓存击穿告警",
+      "content": "排查订单服务的 Redis 缓存击穿告警。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确安排该工作任务",
+      "evidence": "一是排查订单服务的 Redis 缓存击穿告警",
+      "checkpoint": null,
+      "superseded_by": null,
+      "updated_at": "2026-11-29 09:30"
+    },
+    {
+      "id": "work_task_auth_pr_review",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "午饭前完成实习生鉴权模块 PR Review",
+      "content": "午饭前把实习生提的鉴权模块 PR Review 完。",
+      "status": "DONE",
+      "status_reason": "用户已完成 PR 审查并在 Jira 和 GitLab 提交修改意见",
+      "evidence": "午饭前把实习生提的鉴权模块 PR 给 Review 完",
+      "checkpoint": null,
+      "superseded_by": null,
+      "updated_at": "2026-11-29 11:40"
+    },
+    {
+      "id": "work_task_auth_pr_followup",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "跟进鉴权 PR 修改意见处理",
+      "content": "PR 审查发现 Token 刷新逻辑存在并发竞态条件，已在 Jira 和 GitLab 提交修改意见，待跟进处理。",
+      "status": "ACTIVE",
+      "status_reason": "用户已提交修改意见，后续需跟进",
+      "evidence": "已经在 Jira 和 GitLab 上提了修改意见",
+      "checkpoint": null,
+      "superseded_by": null,
+      "updated_at": "2026-11-29 11:40"
+    },
+    {
+      "id": "work_meeting_qa_deploy",
+      "slot": "meeting",
+      "cardinality": "multi",
+      "title": "与 QA 对齐下午测试环境部署窗口",
+      "content": "已与 QA 对齐下午测试环境的部署窗口，下午执行部署。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确与 QA 对齐部署窗口",
+      "evidence": "刚也和 QA 对齐了下午测试环境的部署窗口",
+      "checkpoint": null,
+      "superseded_by": null,
+      "updated_at": "2026-11-29 11:40"
+    },
+    {
+      "id": "work_task_api_gateway_incident",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "紧急修复大客户生产环境 API 网关超时",
+      "content": "大客户生产环境 API 网关大面积超时，总监拉紧急作战会，今天必须留在公司修完限流配置并压测通过。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确要求今天必须完成限流配置修复与压测",
+      "evidence": "让我今天必须留在公司修完限流配置、压测通过",
+      "checkpoint": null,
+      "superseded_by": null,
+      "updated_at": "2026-11-29 14:15"
+    },
+    {
+      "id": "work_deliverable_incident_report",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "客户 VP 事故复盘报告",
+      "content": "向客户 VP 输出一份事故复盘报告。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确要求输出事故复盘报告给客户 VP",
+      "evidence": "输出一份事故复盘报告给客户 VP",
+      "checkpoint": null,
+      "superseded_by": null,
+      "updated_at": "2026-11-29 14:15"
+    },
+    {
+      "id": "work_meeting_incident_war_room",
+      "slot": "meeting",
+      "cardinality": "multi",
+      "title": "总监紧急作战会（网关超时事故）",
+      "content": "总监刚拉紧急作战会处理 API 网关超时事故。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确总监已拉紧急作战会",
+      "evidence": "总监刚拉了紧急作战会",
+      "checkpoint": null,
+      "superseded_by": null,
+      "updated_at": "2026-11-29 14:15"
+    }
+  ]
+}

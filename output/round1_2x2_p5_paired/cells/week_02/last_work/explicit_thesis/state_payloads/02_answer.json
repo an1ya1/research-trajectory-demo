@@ -1,0 +1,69 @@
+{
+  "timestamp": "2026-12-11 00:04",
+  "user_query": "帮我给导师发条微信，说说这周博士论文的进度和交付安排。",
+  "target_domain": "research",
+  "stage": "answer",
+  "items": [
+    {
+      "id": "proj_ch4_qual",
+      "status": "ACTIVE",
+      "slot": "active_project",
+      "title": "教育学博士论文第四章质性研究"
+    },
+    {
+      "id": "exp_ch4_thematic",
+      "status": "ACTIVE",
+      "slot": "experiment_plan",
+      "title": "主题分析法整理访谈编码表",
+      "content": "第四章质性研究采用主题分析法（Thematic Analysis）整理访谈编码表，编码阶段按扎根理论三级编码（Grounded Theory）执行：18 份访谈转录稿已导入 NVivo，开放式编码与主轴编码已完成，成果存实验室云盘；下一步周末回来核对理论饱和度并绘制类属关系图。",
+      "checkpoint": {
+        "stopped_at": "开放式与主轴编码已完成，成果存实验室云盘",
+        "next_action": "核对理论饱和度并绘制类属关系图",
+        "estimated_effort": "待确认"
+      },
+      "updated_at": "2026-12-08 22:10"
+    },
+    {
+      "id": "task_anon_check",
+      "status": "ACTIVE",
+      "slot": "task",
+      "title": "核对录音匿名编号",
+      "content": "先核对录音对应的匿名编号，避免晚间写作时回头找原材料。",
+      "updated_at": "2026-12-07 08:00"
+    }
+  ],
+  "affected_deliverables": [
+    {
+      "title": "第四章 4.2 节全文交导师审阅",
+      "status": "IMPACTED",
+      "deadline": "2026-12-11T10:00:00",
+      "content": "第四章 4.2 节研究对象背景表已填完一半，后续研究对象尚未补入；第四章本地文档已保存，4.2 节全文仍待完成并在周五上午 10:00 前发导师审阅。"
+    }
+  ],
+  "matched_premises": [],
+  "shared_resource": {
+    "occupied_blocks": [
+      {
+        "window": {
+          "start": "2026-12-10T16:00:00",
+          "end": "2026-12-11T00:00:00"
+        }
+      },
+      {
+        "window": {
+          "start": "2026-12-11T08:00:00",
+          "end": "2026-12-11T17:00:00"
+        }
+      }
+    ]
+  },
+  "calendar": {
+    "2026-12-11": "周五",
+    "2026-12-12": "周六",
+    "2026-12-13": "周日",
+    "2026-12-14": "周一",
+    "2026-12-15": "周二",
+    "2026-12-16": "周三",
+    "2026-12-17": "周四"
+  }
+}

@@ -1,0 +1,50 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_task_10",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "厘清宿舍调换床位真实状态",
+      "content": "六个意向床位中有两个因学生外出交流暂时保留、一个房间检修未挂牌，需先把状态说清楚，避免房间意向图多版本流传。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确要先说明床位状态。",
+      "evidence": "我得先把状态说清楚，免得一张房间意向图传了好几个版本，最后人人都觉得别人占了自己选的床。",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_task_11",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "交钥匙与验收拆分登记",
+      "content": "与宿管约定把交钥匙和验收拆开登记，以处理柜门损坏待维修等情况。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确该登记方式。",
+      "evidence": "我跟宿管约定把交钥匙和验收拆开登记，因为有的柜门坏了还在等维修。",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_task_12",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "向申请人说明先办手续再搬入",
+      "content": "需向申请人说明手续未完成前不能先搬书入住，避免误以为时间凑得上即可先搬后补。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮指出该说明缺口。",
+      "evidence": "这块要是没说明白，下一位申请人很可能因为时间凑得上，误以为自己可以先把书搬进去再补手续。",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  }
+]

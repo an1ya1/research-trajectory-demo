@@ -1,0 +1,1 @@
+本轮为工作域新增：周五前交一页空间调整汇报材料（deliverable+schedule_commitment），以及焦点小组访谈记录按喜欢/不喜欢两栏编码并保留复杂感受（task）。无新时间窗口与科研 schedule_commitment 重叠，schedule_review_ids 为空。

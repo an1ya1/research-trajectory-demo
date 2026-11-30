@@ -1,0 +1,36 @@
+{
+  "domain": "shared_resource",
+  "last_updated": "2026-11-30 09:12",
+  "single_slots": {
+    "current_active_domain": {
+      "value": "work",
+      "updated_at": "2026-11-30 09:12"
+    },
+    "remaining_time_window": {
+      "value": "当前处于工作域排查库存服务连接超时；今晚连接池扩容仅为待验证提议，未确认执行；科研周五晚 19:00-22:30 远程 GPU 窗口与周六 10:00 交稿截止暂未受本轮工作占用影响",
+      "updated_at": "2026-11-30 09:12"
+    }
+  },
+  "multi_slots": {
+    "occupied_blocks": [
+      {
+        "id": "occ_work_pool_expand_pending",
+        "status": "ACTIVE",
+        "description": "运维提议今晚将库存服务连接池扩大一倍，尚待按样例核对后决定，未确认执行时段",
+        "source_domain": "work",
+        "source_item_id": "work_inv_conn_timeout",
+        "updated_at": "2026-11-30 09:12"
+      }
+    ],
+    "compute_or_env_constraints": [
+      {
+        "id": "env_lab_gpu_home",
+        "status": "ACTIVE",
+        "description": "周五晚 19:00-22:30 在家远程连接实验室 GPU 执行实验收尾",
+        "source_domain": "research",
+        "source_item_id": "sched_ch3_fri_evening",
+        "updated_at": "2026-11-30 08:00"
+      }
+    ]
+  }
+}

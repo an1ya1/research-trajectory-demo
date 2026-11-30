@@ -1,0 +1,22 @@
+[
+  {
+    "op": "REFINE_ITEM",
+    "domain": "research",
+    "target_id": "res_writing_milestone_01",
+    "fields": {
+      "content": "论文4.2节研究对象背景表已填完一半，后续研究对象尚未补入；仍需完成4.2节全文并在周五上午10:00前发导师审阅。",
+      "checkpoint": {
+        "stopped_at": "4.2节研究对象背景表已填完一半",
+        "next_action": "补入后面的研究对象并完成4.2节全文",
+        "estimated_effort": "待确认"
+      },
+      "evidence": "论文 4.2 节研究对象背景表刚填完一半，后面的对象还没补进去。"
+    }
+  },
+  {
+    "op": "UPDATE_SHARED",
+    "single_updates": {
+      "current_active_domain": "research"
+    }
+  }
+]

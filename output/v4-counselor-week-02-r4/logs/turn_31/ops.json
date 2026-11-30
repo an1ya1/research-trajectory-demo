@@ -1,0 +1,20 @@
+[
+  {
+    "op": "UPDATE_SHARED",
+    "single_updates": {
+      "current_active_domain": "work",
+      "remaining_time_window": "当前22:30在值班室陪护家长，手机热点不稳、精力低位，仅能碎片化瞄一眼论文，无稳定可用科研时段；下一个占用起点为2026-12-11T08:00:00（本科评估现场迎检至17:00）。",
+      "energy_level": "低（自述脑子木了）"
+    },
+    "multi_add": [
+      {
+        "slot": "compute_or_env_constraints",
+        "id": "env_hotspot_unstable_1210",
+        "description": "网络环境受限：手机热点很不稳，无法支撑稳定在线科研操作。",
+        "source_domain": "work",
+        "source_item_id": "work_student_crisis_night",
+        "status": "ACTIVE"
+      }
+    ]
+  }
+]

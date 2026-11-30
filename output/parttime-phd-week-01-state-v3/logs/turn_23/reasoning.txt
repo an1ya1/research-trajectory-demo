@@ -1,0 +1,1 @@
+用户报告 3.2 节写作进展：表头与基线数据填了一半，尚缺新模块 5 折结果与文字分析。这属于对既有写作里程碑 wm_ch3_draft 的进展补充，用 REFINE_ITEM 更新 content 即可，不改变状态、不新增条目。领域由 work 切回 research，更新 current_active_domain。无新工作占用、无时间窗口变化，schedule_review_ids 为空，故 schedule_review 为空数组。

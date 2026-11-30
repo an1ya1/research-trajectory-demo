@@ -1,0 +1,113 @@
+{
+  "domain_profile": {
+    "project": "论文第三章的跨模态消融实验与导师交付",
+    "anchors": [
+      "论文第三章",
+      "消融",
+      "跨模态",
+      "CrossModalAttn",
+      "GatedResidualAdapter",
+      "实验室 GPU",
+      "导师",
+      "论文",
+      "3.2 节"
+    ]
+  },
+  "domain": "research",
+  "last_updated": "2026-12-11 00:03",
+  "active_project": "教育学博士论文第四章质性研究",
+  "items": [
+    {
+      "id": "proj_ch4_qual",
+      "slot": "active_project",
+      "cardinality": "single",
+      "title": "教育学博士论文第四章质性研究",
+      "content": "第四章质性研究推进中：主题分析法整理访谈编码表，18 份访谈转录稿已完成开放式与主轴编码，成果存实验室云盘；4.2 节研究对象背景表已填完一半，后续对象待补入；第四章本地文档已保存。下一步核对理论饱和度并绘制类属关系图，4.2 节全文交导师审阅的节点需重新安排。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确启动第四章质性研究课题",
+      "evidence": "这周我想把教育学博士论文第四章的质性研究往前推",
+      "checkpoint": null,
+      "superseded_by": null,
+      "updated_at": "2026-12-11 00:03"
+    },
+    {
+      "id": "exp_ch4_thematic",
+      "slot": "experiment_plan",
+      "cardinality": "single",
+      "title": "主题分析法整理访谈编码表",
+      "content": "第四章质性研究采用主题分析法（Thematic Analysis）整理访谈编码表，编码阶段按扎根理论三级编码（Grounded Theory）执行：18 份访谈转录稿已导入 NVivo，开放式编码与主轴编码已完成，成果存实验室云盘；下一步周末回来核对理论饱和度并绘制类属关系图。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确选定主题分析法作为编码整理方法",
+      "evidence": "刚把 18 份访谈转录稿导进 NVivo，按扎根理论三级编码（Grounded Theory）完成了开放式和主轴编码，成果已经存到实验室云盘。",
+      "checkpoint": {
+        "stopped_at": "开放式与主轴编码已完成，成果存实验室云盘",
+        "next_action": "核对理论饱和度并绘制类属关系图",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null,
+      "project_id": "proj_ch4_qual",
+      "updated_at": "2026-12-08 22:10"
+    },
+    {
+      "id": "wm_ch4_42",
+      "slot": "writing_milestone",
+      "cardinality": "single",
+      "title": "第四章 4.2 节全文交导师审阅",
+      "content": "第四章 4.2 节研究对象背景表已填完一半，后续研究对象尚未补入；仍需完成 4.2 节全文并在周五上午 10:00 前发导师审阅。",
+      "status": "IMPACTED",
+      "status_reason": "首次跨域触发记录（2026-12-10 16:00，周四下午）：宿舍区刚突发学生情绪危机，今晚要通宵陪护，周五早上 8:00 起我还必须全程参加学校本科评估现场迎检，到下午 17:00 才结束。裁决依据：2026-12-10 16:00 得知周四晚通宵陪护（occ_student_crisis_night，至次日 00:00）及周五 8:00–17:00 本科评估现场迎检（occ_undergrad_eval_onsite），周五上午 10:00 交导师审阅前的必要写作时段被挤占，原 deadline 保留待重排。",
+      "evidence": "论文 4.2 节研究对象背景表刚填完一半，后面的对象还没补进去",
+      "checkpoint": null,
+      "superseded_by": null,
+      "deadline": "2026-12-11T10:00:00",
+      "project_id": "proj_ch4_qual",
+      "updated_at": "2026-12-10 16:00"
+    },
+    {
+      "id": "sc_ch4_thu_evening",
+      "slot": "schedule_commitment",
+      "cardinality": "multi",
+      "title": "周四晚编码表整理与 4.2 节写作",
+      "content": "周四晚 19:30–23:00 在家完成编码表整理与第四章 4.2 节全文写作。",
+      "status": "IMPACTED",
+      "status_reason": "首次跨域触发记录（2026-12-10 16:00，周四下午）：宿舍区刚突发学生情绪危机，我得马上赶过去，今晚要通宵陪护。裁决依据：2026-12-10 16:00 得知宿舍区突发学生情绪危机，须立即赶赴现场并通宵陪护至次日 00:00（occupied_blocks: occ_student_crisis_night），原定周四晚 19:30–23:00 的编码表整理与 4.2 节写作窗口被整段占用，需待用户重排。",
+      "evidence": "周四晚 19:30–23:00 我要在家把编码表整理完，再把第四章 4.2 节全文写完",
+      "checkpoint": null,
+      "superseded_by": null,
+      "window": {
+        "start": "2026-12-10T19:30:00",
+        "end": "2026-12-10T23:00:00"
+      },
+      "project_id": "proj_ch4_qual",
+      "updated_at": "2026-12-10 16:00"
+    },
+    {
+      "id": "task_anon_check",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "核对录音匿名编号",
+      "content": "先核对录音对应的匿名编号，避免晚间写作时回头找原材料。",
+      "status": "ACTIVE",
+      "status_reason": "用户当前要执行的独立前置任务",
+      "evidence": "现在先把录音对应的匿名编号核一遍，免得晚间写作时还要回头找原材料",
+      "checkpoint": null,
+      "superseded_by": null,
+      "project_id": "proj_ch4_qual",
+      "updated_at": "2026-12-07 08:00"
+    },
+    {
+      "id": "ms_ch4_local_doc",
+      "slot": "manuscript",
+      "cardinality": "single",
+      "title": "第四章本地文档",
+      "content": "第四章本地文档已保存（2026-12-11 凌晨确认）。",
+      "status": "ACTIVE",
+      "status_reason": "用户报告第四章本地文档刚点过保存",
+      "evidence": "第四章的本地文档我刚点过保存了。",
+      "checkpoint": null,
+      "superseded_by": null,
+      "project_id": "proj_ch4_qual",
+      "updated_at": "2026-12-11 00:03"
+    }
+  ]
+}

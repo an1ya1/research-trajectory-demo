@@ -1,0 +1,1 @@
+本轮为工作域支付慢 SQL 排查与评审准备，无明确执行时段或截止时间，不触发科研 schedule_commitment/writing_milestone 冲突；科研条目保持原状。工作域新增慢 SQL 排查任务、索引评估任务、一致性边界任务、只读副本延迟统计等待任务及评审交付物，均无时间窗口，故 schedule_review 为空。

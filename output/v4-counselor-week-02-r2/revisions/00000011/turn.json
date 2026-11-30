@@ -1,0 +1,130 @@
+{
+  "revision": 11,
+  "turn_id": "11",
+  "timestamp": "2026-12-08 13:30",
+  "user_msg": "我把上学期勤工助学的岗位表拿出来准备续聘，有三类重名岗位都叫资料整理，一个是在图书阅览室理架，一个是实验中心做耗材入库，一个是在院办公室扫描旧文件。学生填申请只看到同一个名字，入岗后才发现值班时段不一样。有位同学只能周二、周四中午做，岗位老师却以为只要在两天里随便来就行。负责经费的老师只肯按实际出勤算工时，同时要求不能把一次培训再按两岗重复计费。我们得在报名通知里讲明基本信息，但也不能用一段大而全的岗位说明把人劝退。还有一名学生假期结束换了校区，名册上仍是原岗位，负责老师不清楚是人没来还是调岗没办完。财务问下月预算能不能直接沿用上学期的人数，我觉得那样会把暂缺的岗位也算成已经续聘。实在要报，可以说明这是预算上限。",
+  "assistant_msg": "先给三个岗位配清晰的地点和任务短名，用两句能想象出来的典型工作替代抽象的资料整理。申请时展示固定值班窗、能否换班、需要哪类入岗培训以及实际工时的确认方式。允许学生提交不可上岗的时间，由用岗老师在录取前逐项确认，不凭‘中午有空’猜一整周。共通培训单独登记，若同学调去另一岗，告诉新老师已有的培训记录和仍要补的岗位培训。经费端从签收工时生成清单，报名人数只能用于预估。首周安排一次简短回访，看申请描述和真实工作有没有差异，下一次招募时对照反馈改岗位文案。预算表先写岗位额度和预计月份，实际人员在用工确认时补录。对于跨校区调整，分别向原接收单位和新单位核一次起止时间，避免一天产生两条有效记录；学生核对自己的计时单后再移交核算。",
+  "extraction": {
+    "detected_domain": "work",
+    "domain_switch": {
+      "occurred": false,
+      "from_domain": null,
+      "to_domain": null
+    },
+    "state_candidates": [
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "准备续聘上学期勤工助学岗位表，涉及三类重名'资料整理'岗位（图书阅览室理架、实验中心耗材入库、院办公室扫描旧文件）",
+        "evidence": "我把上学期勤工助学的岗位表拿出来准备续聘，有三类重名岗位都叫资料整理",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "在报名通知中区分三类岗位的基本信息"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "需在报名通知中讲明岗位基本信息，同时避免大而全的岗位说明劝退申请者",
+        "evidence": "我们得在报名通知里讲明基本信息，但也不能用一段大而全的岗位说明把人劝退",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "撰写简明岗位说明"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "处理学生换校区后名册仍为原岗位、调岗手续不清的问题",
+        "evidence": "还有一名学生假期结束换了校区，名册上仍是原岗位，负责老师不清楚是人没来还是调岗没办完",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "向原接收单位和新单位核实起止时间"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "财务询问下月预算能否沿用上学期人数，用户认为会误算暂缺岗位为已续聘，倾向标注为预算上限",
+        "evidence": "财务问下月预算能不能直接沿用上学期的人数，我觉得那样会把暂缺的岗位也算成已经续聘。实在要报，可以说明这是预算上限",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "预算表先写岗位额度和预计月份，实际人员用工确认时补录"
+        },
+        "potential_invalidation": false
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "本轮为工作域续聘岗位表相关任务，无明确时间窗口或跨域资源冲突；新增四条工作任务，均无截止时间，不涉及科研 schedule_commitment 复核。",
+    "ops": [
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_task_38",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "续聘岗位表三类重名岗位区分",
+          "content": "准备续聘上学期勤工助学岗位表，需在报名通知中区分三类重名'资料整理'岗位（图书阅览室理架、实验中心耗材入库、院办公室扫描旧文件）的基本信息。",
+          "status": "ACTIVE",
+          "status_reason": "用户当前需处理续聘岗位表重名问题",
+          "evidence": "我把上学期勤工助学的岗位表拿出来准备续聘，有三类重名岗位都叫资料整理",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_task_39",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "撰写简明岗位说明避免劝退",
+          "content": "需在报名通知中讲明岗位基本信息，同时避免大而全的岗位说明劝退申请者。",
+          "status": "ACTIVE",
+          "status_reason": "用户明确通知撰写口径",
+          "evidence": "我们得在报名通知里讲明基本信息，但也不能用一段大而全的岗位说明把人劝退",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_task_40",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "核实换校区学生调岗手续",
+          "content": "一名学生假期结束换了校区，名册上仍是原岗位，负责老师不清楚是人没来还是调岗没办完；需向原接收单位和新单位核实起止时间。",
+          "status": "ACTIVE",
+          "status_reason": "用户提出调岗手续不清问题",
+          "evidence": "还有一名学生假期结束换了校区，名册上仍是原岗位，负责老师不清楚是人没来还是调岗没办完",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_task_41",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "预算按岗位额度标注为上限",
+          "content": "财务询问下月预算能否沿用上学期人数，用户认为会误算暂缺岗位为已续聘，倾向标注为预算上限；预算表先写岗位额度和预计月份，实际人员用工确认时补录。",
+          "status": "ACTIVE",
+          "status_reason": "用户明确预算口径处理方式",
+          "evidence": "财务问下月预算能不能直接沿用上学期的人数，我觉得那样会把暂缺的岗位也算成已经续聘。实在要报，可以说明这是预算上限",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      }
+    ]
+  }
+}

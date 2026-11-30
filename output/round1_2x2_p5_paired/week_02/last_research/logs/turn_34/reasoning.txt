@@ -1,0 +1,1 @@
+本轮用户仅报告第四章本地文档已保存，属科研写作进展，无新工作占用、无跨域冲突、无方法替换。领域由 work 切回 research，更新 current_active_domain；对 manuscript 槽位新增第四章本地文档保存记录，并细化 active_project 总览。schedule_review_ids 为空，schedule_review 返回空数组。

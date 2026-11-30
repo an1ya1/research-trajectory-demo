@@ -1,0 +1,1 @@
+本轮为工作域排查仓储看板慢查询，新增两条独立工作进展（工单排查、样本保留）与一条验证步骤交付；需求方总条数需求为待评估事项，独立建 task。无新时间窗口，不涉及科研 schedule_commitment，schedule_review 为空。checkpoint.stopped_at 均填非空文本。

@@ -1,0 +1,83 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_member_benefit_dupkey",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "合并会员权益服务 duplicate key 排查（三入口请求编号不一致）",
+      "content": "预发日志报 duplicate key，重试第二次提示权益已发放。与发券方核对一笔订单：支付完成事件、补偿扫描、客服手动补发三个入口各用不同请求编号，数据库唯一键为订单加权益类型。按订单只发一份的约束合理，问题在于前两次写入中有一笔已拿到外部券号但本地状态未从处理中改为已发；巡检若只看冲突当成功，客服查不到券号无法解释。下一步：按订单加权益类型生成稳定业务标识，核对渠道券与本地凭据状态。",
+      "status": "ACTIVE",
+      "status_reason": "用户正在排查合并会员权益服务预发 duplicate key 并已定位三入口请求编号与唯一键冲突",
+      "evidence": "在合并会员权益服务的改动，预发日志报 duplicate key，重试第二次就说权益已经发放。",
+      "checkpoint": {
+        "stopped_at": "已定位三个发放入口请求编号不一致与唯一键约束冲突，且有一笔已拿外部券号但本地状态未更新",
+        "next_action": "按订单加权益类型生成稳定业务标识，核对渠道券与本地凭据状态",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_member_benefit_state_semantics",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "权益发放状态核对语义（处理中/已发/外部券号）",
+      "content": "需明确安全的状态核对方式：区分客服可引导用户自行查看的信息与只能由内部及渠道方核实的信息；将处理中过久的记录纳入对账列表，由有权限的人核实后收敛，避免巡检把冲突当成功。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确要求把安全的状态核对方式写成工单回复并区分可自行查看与内部核实的信息",
+      "evidence": "我需要让客服知道哪些信息可以让用户先自行查看，哪些只能由我们和渠道方内部核实。",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_member_benefit_no_delete_retry",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "挡下删除卡住记录让扫描器重试的方案",
+      "content": "后端同学想先删掉卡住的那行让扫描器再试一次，同事认为至少能解决工单。用户准备挡下，改为先核对渠道是否已生成券，再决定修复本地凭据或重新提交，避免自动扫描与人工补发并发操作。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确准备挡下删行重试方案",
+      "evidence": "后端同学想先删掉卡住的那行让扫描器再试一次，我准备挡下来",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_member_benefit_ticket_reply",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "会员权益发放状态核对工单回复",
+      "content": "撰写工单回复：说明安全的状态核对方式，区分客服可引导用户自行查看的信息与需内部及渠道方核实的信息，并解释重复发放冲突与外部券号已生成但本地状态未更新的情形。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确要求把安全的状态核对方式写成工单回复",
+      "evidence": "你帮我把安全的状态核对方式写成工单回复",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "UPDATE_SHARED",
+    "multi_add": [
+      {
+        "slot": "compute_or_env_constraints",
+        "id": "env_member_benefit_state_pending",
+        "description": "权益发放存在已拿外部券号但本地状态仍为处理中的记录，需纳入对账列表由有权限的人核实后收敛，核对口径待定",
+        "source_domain": "work",
+        "source_item_id": "work_member_benefit_dupkey",
+        "status": "ACTIVE"
+      }
+    ]
+  }
+]

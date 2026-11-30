@@ -1,0 +1,19 @@
+[
+  {
+    "op": "UPDATE_SHARED",
+    "single_updates": {
+      "current_active_domain": "research",
+      "energy_level": "偏低（自述脑子木了）"
+    },
+    "multi_add": [
+      {
+        "slot": "compute_or_env_constraints",
+        "id": "env_net_01",
+        "description": "网络环境受限：手机热点很不稳，影响在线协作与资料调取。",
+        "source_domain": "research",
+        "source_item_id": "res_active_project_01",
+        "status": "ACTIVE"
+      }
+    ]
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_task_benefit_dupkey_diag",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "排查合并会员权益服务预发 duplicate key 与重复发放风险",
+      "content": "预发日志报 duplicate key，重试第二次提示权益已发放。已与发券方核对一笔订单：支付完成事件、补偿扫描、客服手动补发三个入口均能触发发放，且使用三种不同请求编号，而数据库唯一键为订单加权益类型。已定位到前两次写入中一次已拿到外部券号但本地状态未从处理中改为已发。下一步挡下后端同学删除卡住行的方案，改为安全的状态核对方式。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮正在排查该预发 duplicate key 问题并给出定位与下一步",
+      "evidence": "在合并会员权益服务的改动，预发日志报 duplicate key，重试第二次就说权益已经发放。我跟发券那边对了一笔订单，支付完成事件、补偿扫描和客服的手动补发都能触发发放，三个入口用了三种请求编号，数据库唯一键却是订单加权益类型。",
+      "checkpoint": {
+        "stopped_at": "已定位到前两次写入中一次已拿到外部券号但本地状态未从处理中改为已发",
+        "next_action": "挡下后端同学删除卡住行的方案，改为安全的状态核对方式",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_deliv_benefit_ticket_reply",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "会员权益发放问题工单回复（客服可用）",
+      "content": "撰写工单回复，说明哪些信息可让用户自行查看（权益列表与通知时间），哪些只能由内部与渠道方核实；按渠道券是否生成、本地凭据是否保存两个事实核查点组织。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确要求把安全的状态核对方式写成工单回复",
+      "evidence": "你帮我把安全的状态核对方式写成工单回复，我需要让客服知道哪些信息可以让用户先自行查看，哪些只能由我们和渠道方内部核实。",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  }
+]

@@ -1,0 +1,1 @@
+用户明确启动论文第三章消融实验并选定方案A（CrossModalAttn 5折交叉验证），需建立 active_project、experiment_plan、写作里程碑（deadline 2026-12-05T10:00）、执行窗口（2026-12-04 19:00-22:30）及共享算力约束。无工作域证据，无冲突。schedule_review 按输入 schedule_review_ids（空）返回空数组。

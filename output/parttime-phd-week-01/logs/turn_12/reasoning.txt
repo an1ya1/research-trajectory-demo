@@ -1,0 +1,1 @@
+用户从工作切回科研：将实验方案由方案 A 替换为方案 B（GatedResidualAdapter），需新增方案 B 并将 res_exp_plan_a 标 STALE、superseded_by 指向新条目；5 折后台运行属同一实验方案进展，写入新条目 checkpoint；写作里程碑与执行窗口独立保留；共享资源更新领域为 research，并新增 2 号卡 11G 后台运行的算力约束记录。schedule_review_ids 为空，无时间冲突需裁决。

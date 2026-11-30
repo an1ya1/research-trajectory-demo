@@ -1,0 +1,40 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "wk_ce_activity_reimburse_scope",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "季度继续教育活动报销采集口径与证明整理",
+      "content": "季度继续教育活动报销中，签到表地点与通知地点不一致；会前原订大会议室，因设备维修分到两个小教室，出现大会议室外扫码与小教室重复签到两组时间。外出轮转医生通过回放学习未到现场，不应计入现场座位占用。财务需要会议实际占用情况，教学办关心完成学习人数，两个数字不能互相顶替，而报销系统只让填一个参加人数。会议中心提供签到截止时打印名单与会后统一盖章参加证明两种证明；临时换教室时报到台纸上补签，当天不一定补录平台。需讲清实际采集口径，区分现场占用、现场学习与回放完成，不过度合并也不为匹配发票补名单。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确要讲清继续教育活动报销的实际采集口径并整理两种证明",
+      "evidence": "我该怎样把实际采集口径讲清楚，既不过度合并也不为了匹配发票把名单补成一个数？",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "wk_ce_reimburse_checklist",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "继续教育报销可更新补证日期清单",
+      "content": "培训负责人想让大家月底一起拍照上传，财务要按每一笔实际费用归期。需先分出能立即交的部分和仍等原件的部分，允许行政人员在同一清单上更新补证日期，又能看到原申报时点。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确要拆分可立即提交与待原件部分并建立可更新补证日期的清单",
+      "evidence": "我想先分出能立即交的部分和仍等原件的部分，允许行政人员在同一清单上更新补证日期，又能看到原申报时点。",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "UPDATE_SHARED",
+    "single_updates": {
+      "current_active_domain": "work"
+    }
+  }
+]

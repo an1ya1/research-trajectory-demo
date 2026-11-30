@@ -1,0 +1,139 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_survey_report_fri_deck",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "周五学风调研汇报展示版（可展示且留出处）",
+      "content": "周五向学院提交学风调研汇报材料，需一版能展示又留得住出处的版本：第一页放焦点小组原话引出问卷样本覆盖率；原话需处理小班可识别风险（去掉名字仍可能被熟悉课表者认出）与语气改写问题（抱怨语气被换成问句，与纪要和录音笔记不一致）；六条意见需区分一人多次与多人一次；副院长要求几分钟内讲完，需在不额外占一页的前提下讲清样本范围，并给想细看的人留核查入口。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确周五交学院汇报材料及展示版要求",
+      "evidence": "学院要交周五的学风调研汇报材料",
+      "checkpoint": null,
+      "superseded_by": null,
+      "deadline": "2026-12-11T23:59:00"
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_survey_quote_anonymity",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "焦点小组原话可识别性与语气忠实度核对",
+      "content": "挑出的例子涉及非常小的选修班和固定上课时间，去掉名字后熟悉课表的人仍能认出，需替换或模糊化；另一例子把抱怨语气换成问句，与纪要和录音笔记意思不完全一致，需按原始记录还原语气。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮报告原话可识别与语气改写问题",
+      "evidence": "我挑出的一个例子说到某个非常小的选修班和固定上课时间，哪怕去掉名字，熟悉课表的人还是能认出来",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_survey_opinion_count",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "六条意见区分一人多次与多人一次",
+      "content": "学生会干事版式把六条意见放同一栏，未区分是一个人说了六次还是六个人说了一次；需在展示版中标注意见来源人数与发言次数口径。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮报告意见计数口径缺失",
+      "evidence": "把六条意见放同一栏，没分清是一个人说了六次还是六个人说了一次",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_survey_scope_onepage",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "不额外占页讲清样本范围并留核查入口",
+      "content": "副院长要求几分钟内讲完，问能否删方法页直接讲结论；但样本覆盖率分母若放末尾，小班意见可能被误读为全院多数。需找不额外占一页的办法讲清范围，并给想细看材料的人留继续核查的入口。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确范围说明与核查入口要求",
+      "evidence": "最好找一个不额外占一页的办法讲清范围，也让想细看材料的人有地方继续核查",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_survey_fri_meeting",
+      "slot": "meeting",
+      "cardinality": "multi",
+      "title": "周五上午跨学院参会汇报学风调研",
+      "content": "周五上午参会，还有其他学院老师；副院长说当天只有几分钟讲这个部分。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确周五上午参会及时间限制",
+      "evidence": "周五上午参会的还有其他学院的老师",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_survey_fri_meeting_window",
+      "slot": "schedule_commitment",
+      "cardinality": "multi",
+      "title": "周五上午参会汇报窗口",
+      "content": "周五上午 08:00–12:00 参会汇报学风调研材料。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确周五上午参会",
+      "evidence": "周五上午参会的还有其他学院的老师",
+      "checkpoint": null,
+      "superseded_by": null,
+      "window": {
+        "start": "2026-12-11T08:00:00",
+        "end": "2026-12-11T12:00:00"
+      }
+    }
+  },
+  {
+    "op": "UPDATE_STATUS",
+    "domain": "research",
+    "target_id": "wm_ch4_42_draft",
+    "fields": {
+      "status": "IMPACTED",
+      "status_reason": "首次跨域触发记录（2026-12-10 14:30，周四下午）：学院要交周五的学风调研汇报材料，周五上午参会的还有其他学院的老师，副院长说当天只有几分钟讲这个部分。裁决依据：2026-12-10 14:30 得知周五上午需参加跨学院学风调研汇报（08:00–12:00，占用记录 occ_survey_fri_meeting_1211），覆盖原定 2026-12-11 10:00 前发导师审阅的交稿点；4.2 节全文仍待完成，需重新安排交期。",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "REFINE_ITEM",
+    "domain": "research",
+    "target_id": "proj_edu_ch4_qual",
+    "fields": {
+      "content": "第四章质性研究推进中：沿用主题分析法整理访谈编码表，18 份访谈转录稿已导入 NVivo，按扎根理论三级编码完成开放式与主轴编码并存入实验室云盘；下一步核对理论饱和度并绘制类属关系图，随后完成 4.2 节全文交导师审阅。4.2 节交稿节点需重新安排。"
+    }
+  },
+  {
+    "op": "UPDATE_SHARED",
+    "single_updates": {
+      "current_active_domain": "work",
+      "remaining_time_window": "2026-12-10 14:30 起至 2026-12-10 19:30 为工作时段；2026-12-10 19:30–23:00 为科研写作窗口；2026-12-11 08:00–12:00 为跨学院参会占用，之后暂无可用连续时段"
+    },
+    "multi_add": [
+      {
+        "slot": "occupied_blocks",
+        "id": "occ_survey_fri_meeting_1211",
+        "description": "2026-12-11 08:00–12:00 参加跨学院学风调研汇报，占用工作时段",
+        "source_domain": "work",
+        "source_item_id": "work_survey_fri_meeting_window",
+        "status": "ACTIVE"
+      }
+    ]
+  }
+]

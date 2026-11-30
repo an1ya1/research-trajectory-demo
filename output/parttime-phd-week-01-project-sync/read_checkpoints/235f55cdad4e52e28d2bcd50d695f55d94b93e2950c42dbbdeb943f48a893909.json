@@ -1,0 +1,23 @@
+{
+  "stages": {
+    "route": {
+      "target_domain": "research",
+      "premise_references": [],
+      "resource_scope": "recovery"
+    },
+    "answer": {
+      "final_response": "方案 B 的 GatedResidualAdapter 轻量融合模块 5 折已提交到实验室 2 号卡后台，第三章 3.2 节对比表头与基线数据已填一半。当前在苏州酒店，Wi-Fi 断断续续、精力较差，明早 8:30 还要去客户现场盯压测，睡前只适合轻量查看。建议睡前只翻一遍 3.2 节已填的对比表，把缺的新模块 5 折结果和文字分析列成待补清单，运行日志等周末回来再核。"
+    }
+  },
+  "validation_failures": [],
+  "retry_used": false,
+  "answer_calendar": {
+    "2026-12-04": "周五",
+    "2026-12-05": "周六",
+    "2026-12-06": "周日",
+    "2026-12-07": "周一",
+    "2026-12-08": "周二",
+    "2026-12-09": "周三",
+    "2026-12-10": "周四"
+  }
+}

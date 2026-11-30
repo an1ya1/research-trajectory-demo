@@ -1,0 +1,1 @@
+本轮为工作域新事件：用户画像服务存储客户端升级后线程数午后缓慢上涨，疑似客户端生命周期泄漏；需今日向负责人交付不停服务验证方案。现有科研条目（exp_ch3_planA、sched_ch3_fri、wm_ch3_draft）无时间重叠或资源挤压证据，保持原状。新增工作条目：排查任务（含checkpoint）、临时关自动刷新风险评估、今日交付验证方案、证据缺口。无明确执行窗口，不新增occupied_blocks；schedule_review_ids为空，schedule_review为空数组。

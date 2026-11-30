@@ -1,0 +1,1 @@
+用户明确启动论文第三章消融实验课题，采用方案 A（CrossModalAttn 全量跨模态注意力）跑 5 折交叉验证；给出周五晚 19:00-22:30 执行窗口与周六 10:00 前交初稿的写作里程碑。state 为空，无既有条目可更新，故新建 active_project、experiment_plan、schedule_commitment、writing_milestone，并记录共享资源（在家连实验室 GPU、占用时段）。实验尚未开始，无有效 checkpoint，故置 null。无工作域事件，无冲突，schedule_review 为空。

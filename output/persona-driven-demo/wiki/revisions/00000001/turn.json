@@ -1,0 +1,60 @@
+{
+  "revision": 1,
+  "turn_id": "day1-research-start",
+  "timestamp": "2026-11-28T09:00:00+08:00",
+  "user_msg": "今天做论文第三章消融实验。先跑方案 A（加权拼接）的五折验证。原定下午 13:00 到 15:00 整理消融表格。",
+  "assistant_msg": "",
+  "extraction": {
+    "event_id": "day1-research-start",
+    "detected_domain": "research",
+    "domain_switch": {
+      "occurred": false,
+      "from_domain": null,
+      "to_domain": null
+    }
+  },
+  "decision": {
+    "reasoning": "隐藏事件账本 day1-research-start 的已核验状态补丁。",
+    "ops": [
+      {
+        "op": "ADD_ITEM",
+        "domain": "research",
+        "item": {
+          "id": "res_001",
+          "slot": "experiment_plan",
+          "cardinality": "multi",
+          "title": "方案 A（加权拼接）的五折验证",
+          "content": "方案 A（加权拼接）的五折验证",
+          "status": "ACTIVE",
+          "status_reason": "人物确认当前记录。",
+          "checkpoint": null,
+          "superseded_by": null,
+          "evidence": "方案 A（加权拼接）的五折验证"
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "research",
+        "item": {
+          "id": "res_003",
+          "slot": "schedule_commitment",
+          "cardinality": "multi",
+          "title": "原定消融表格窗口",
+          "content": "下午 13:00 到 15:00 整理消融表格",
+          "status": "ACTIVE",
+          "status_reason": "人物确认当前记录。",
+          "checkpoint": null,
+          "superseded_by": null,
+          "evidence": "下午 13:00 到 15:00 整理消融表格"
+        }
+      },
+      {
+        "op": "UPDATE_SHARED",
+        "single_updates": {
+          "current_active_domain": "research"
+        },
+        "multi_add": []
+      }
+    ]
+  }
+}

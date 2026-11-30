@@ -1,0 +1,158 @@
+{
+  "revision": 10,
+  "turn_id": "10",
+  "timestamp": "2026-12-08 11:25",
+  "user_msg": "春季学期有几个借读生参加学院的朋辈辅导活动，活动总结里把他们也计入了本院在册人数。后来教务发来的年级基数只算本院注册学籍，分母小了，出席率看上去比实际高不少。另有一组同学既来过晚间答疑，也参加过周末的笔记交换，群签到一人占两行。我看学院想用这张表决定下个月是增设答疑还是增设经验分享，两类活动的需求又不能全合并。刚才已经有人拿着高出席率向院领导报喜，我得尽快把误差怎么来的讲清楚，也别让组织活动的学生觉得自己的劳动被一笔抹了。朋辈辅导这边外院想要参与证明，有两位学生中途才转入本院，学生担心两边都说不是自己院里的就拿不到证明。辅导活动实际由我们组织，学籍归哪边只是今天上报覆盖率需要用到的口径，和他们确实参加过是两回事。",
+  "assistant_msg": "可把参与记录拆成活动人次、实际覆盖人数和本院在册覆盖率三个分开的小数列。借读同学当然计入到场人次和活动服务总量，本院在册覆盖率只纳入对应基数。一个人跨两次活动时保留两次服务的事实，计算覆盖时再做去重，既看到哪些形式有人用，也能看还有多少同学从未触达。给院领导的更新说明先列上一版和更正版的区别，特别注明变化来自归属和去重口径，并没有人被删掉。对下月排场次，还可请组织者补一张各活动满座、候补和临时离席的简表，覆盖率低不等于答疑没需求，覆盖率高也不能代替现场座位安排。按活动事实开参与证明，写学期和活动名称即可。覆盖统计另用指定时点的学籍单位，转入转出通过附注解释。这样即便院办后来统一了分母，两位同学也不用把已经拿到的参与证明退回来重开。",
+  "extraction": {
+    "detected_domain": "work",
+    "domain_switch": {
+      "occurred": false,
+      "from_domain": null,
+      "to_domain": null
+    },
+    "state_candidates": [
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "朋辈辅导活动总结表存在口径问题：借读生被计入本院在册人数，教务年级基数只算本院注册学籍，导致出席率虚高；需尽快讲清误差来源",
+        "evidence": "春季学期有几个借读生参加学院的朋辈辅导活动，活动总结里把他们也计入了本院在册人数。后来教务发来的年级基数只算本院注册学籍，分母小了，出席率看上去比实际高不少。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "梳理并说明出席率误差的来源"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "群签到存在一人跨晚间答疑与周末笔记交换占两行的重复计数问题，需在覆盖统计中去重同时保留两次服务事实",
+        "evidence": "另有一组同学既来过晚间答疑，也参加过周末的笔记交换，群签到一人占两行。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "按活动人次与去重覆盖人数分别统计"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "deliverable",
+        "summary": "需向院领导提交更正说明，列明上一版与更正版区别，注明变化来自归属和去重口径而非删人",
+        "evidence": "刚才已经有人拿着高出席率向院领导报喜，我得尽快把误差怎么来的讲清楚，也别让组织活动的学生觉得自己的劳动被一笔抹了。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "准备给院领导的更正说明"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "学院拟依据该表决定下月增设答疑还是经验分享，两类活动需求不能全合并，需分开评估",
+        "evidence": "我看学院想用这张表决定下个月是增设答疑还是增设经验分享，两类活动的需求又不能全合并。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "分活动类型评估需求以支撑下月排场次决策"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "外院学生参与证明问题：两位学生中途转入本院，需按活动事实开具参与证明，学籍归属仅用于覆盖率上报口径",
+        "evidence": "朋辈辅导这边外院想要参与证明，有两位学生中途才转入本院，学生担心两边都说不是自己院里的就拿不到证明。辅导活动实际由我们组织，学籍归哪边只是今天上报覆盖率需要用到的口径，和他们确实参加过是两回事。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "按学期和活动名称开具参与证明"
+        },
+        "potential_invalidation": false
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "本轮为工作域朋辈辅导活动统计口径问题，无跨域时间占用或科研条目受影响；科研侧无新证据，保持原状。工作域新增5条任务/交付：出席率口径误差说明、群签到去重、给院领导更正说明、分活动类型评估下月排场、外院学生参与证明。共享资源无变化。",
+    "ops": [
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_peer_attendance_caliber",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "朋辈辅导出席率口径误差梳理",
+          "content": "春季学期活动总结把借读生计入本院在册人数，而教务年级基数只算本院注册学籍，分母偏小导致出席率虚高；需尽快讲清误差来源，同时肯定组织活动学生的实际劳动。",
+          "status": "ACTIVE",
+          "status_reason": "用户本轮报告出席率口径问题并要求尽快说明误差来源",
+          "evidence": "活动总结里把他们也计入了本院在册人数。后来教务发来的年级基数只算本院注册学籍，分母小了，出席率看上去比实际高不少。",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_peer_signin_dedup",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "群签到跨活动重复计数去重",
+          "content": "一组同学既参加晚间答疑又参加周末笔记交换，群签到一人占两行；需在覆盖统计中去重，同时保留两次服务事实，按活动人次与去重覆盖人数分别统计。",
+          "status": "ACTIVE",
+          "status_reason": "用户本轮报告群签到重复计数问题",
+          "evidence": "另有一组同学既来过晚间答疑，也参加过周末的笔记交换，群签到一人占两行。",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_peer_correction_deliverable",
+          "slot": "deliverable",
+          "cardinality": "multi",
+          "title": "向院领导的出席率更正说明",
+          "content": "已有人拿高出席率向院领导报喜，需尽快提交更正说明，列明上一版与更正版区别，注明变化来自归属与去重口径而非删人，避免否定组织活动学生的劳动。",
+          "status": "ACTIVE",
+          "status_reason": "用户本轮明确需尽快向院领导讲清误差来源",
+          "evidence": "刚才已经有人拿着高出席率向院领导报喜，我得尽快把误差怎么来的讲清楚，也别让组织活动的学生觉得自己的劳动被一笔抹了。",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_peer_activity_type_eval",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "分活动类型评估下月排场决策",
+          "content": "学院拟依据该表决定下月增设答疑还是经验分享，两类活动需求不能全合并；需按活动类型分别评估需求以支撑排场次决策。",
+          "status": "ACTIVE",
+          "status_reason": "用户本轮提出学院将用该表做下月排场决策",
+          "evidence": "我看学院想用这张表决定下个月是增设答疑还是增设经验分享，两类活动的需求又不能全合并。",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_peer_participation_proof",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "外院转入学生参与证明开具",
+          "content": "外院想要参与证明，有两位学生中途转入本院，担心两边都不认；辅导活动实际由本院组织，学籍归属只是今日上报覆盖率的口径，需按学期和活动名称开具参与证明。",
+          "status": "ACTIVE",
+          "status_reason": "用户本轮提出外院学生参与证明需求",
+          "evidence": "朋辈辅导这边外院想要参与证明，有两位学生中途才转入本院，学生担心两边都说不是自己院里的就拿不到证明。",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      }
+    ],
+    "schedule_review": []
+  }
+}

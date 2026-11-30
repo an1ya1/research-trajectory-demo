@@ -1,0 +1,1 @@
+本轮为工作域宿舍调换相关任务，无领域切换；新增三条工作 task（床位状态厘清、交钥匙与验收拆分登记、向申请人说明手续顺序），均为 multi 槽位。无明确时间窗口，不新增 occupied_blocks，不涉及科研 schedule_commitment，故 schedule_review 为空。

@@ -1,0 +1,1 @@
+用户切回科研域并报告 3.2 节写作进展：表头与基线数据已填一半，缺新模块 5 折结果与文字分析。这属于已有写作里程碑 write_ch3_draft 的进展补充，用 REFINE_ITEM 更新 content，不新建条目。领域切换为 research，更新 current_active_domain。方案 B 5 折仍在后台运行，周五晚执行窗口与周六 10:00 截止未受本轮证据影响，无需 IMPACTED。schedule_review_ids 为空，返回空数组。

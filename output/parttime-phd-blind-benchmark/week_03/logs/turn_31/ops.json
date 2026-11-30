@@ -1,0 +1,19 @@
+[
+  {
+    "op": "UPDATE_SHARED",
+    "single_updates": {
+      "remaining_time_window": "当前2026-12-17 23:10，在急诊值班台仅有约五分钟碎片时间，内网连不上课题组机器，精力低（眼皮直打架），无法开展科研计算或写作；下一个占用起点为周五08:30示教室补质控病历至11:30，周五11:30后才有连续可用时段，科研写作窗口仍需重排。",
+      "energy_level": "低：自述眼皮直打架，值班间隙精力不足"
+    },
+    "multi_add": [
+      {
+        "slot": "compute_or_env_constraints",
+        "id": "cmp_intranet_unreachable",
+        "description": "值班地点内网无法连接课题组机器，当前无法访问科研计算环境（Bootstrap 验证仍挂在工作站后台运行，不受影响）",
+        "source_domain": "research",
+        "source_item_id": "exp_psm_cox_main",
+        "status": "ACTIVE"
+      }
+    ]
+  }
+]

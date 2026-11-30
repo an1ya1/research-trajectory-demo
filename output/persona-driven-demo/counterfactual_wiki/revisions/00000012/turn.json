@@ -1,0 +1,40 @@
+{
+  "revision": 12,
+  "turn_id": "day3-switch-research",
+  "timestamp": "2026-11-30T18:00:00+08:00",
+  "user_msg": "公司的季度服务复盘材料已经准备好。我回到博士课题，现在只有 15 分钟。",
+  "assistant_msg": "",
+  "extraction": {
+    "event_id": "day3-switch-research",
+    "detected_domain": "mixed",
+    "domain_switch": {
+      "occurred": true,
+      "from_domain": "work",
+      "to_domain": "research"
+    }
+  },
+  "decision": {
+    "reasoning": "隐藏事件账本 day3-switch-research 的已核验状态补丁。",
+    "ops": [
+      {
+        "op": "UPDATE_STATUS",
+        "domain": "work",
+        "target_id": "work_review",
+        "fields": {
+          "status": "DONE",
+          "status_reason": "人物确认季度服务复盘材料已准备好。",
+          "evidence": "公司的季度服务复盘材料已经准备好"
+        }
+      },
+      {
+        "op": "UPDATE_SHARED",
+        "single_updates": {
+          "current_active_domain": "research",
+          "remaining_time_window": "约 15 分钟",
+          "energy_level": "低"
+        },
+        "multi_add": []
+      }
+    ]
+  }
+}

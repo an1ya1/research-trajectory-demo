@@ -1,0 +1,37 @@
+{
+  "requests": [
+    {
+      "stage": "route",
+      "attempt": 1,
+      "http_status": 200,
+      "prompt_tokens": 367,
+      "payload_file": "state_payloads/01_route.json",
+      "work_item_ids": [],
+      "research_item_ids": []
+    },
+    {
+      "stage": "answer",
+      "attempt": 1,
+      "http_status": 200,
+      "prompt_tokens": 1402,
+      "payload_file": "state_payloads/02_answer.json",
+      "work_item_ids": [],
+      "research_item_ids": [
+        "exp_logistic_main",
+        "exp_psm_cox_main",
+        "ms_response_letter",
+        "proj_sci_revision",
+        "wm_submit_revision"
+      ]
+    }
+  ],
+  "answer_work_item_ids": [],
+  "audit_work_item_ids": [],
+  "work_items_read": false,
+  "route": "research",
+  "resource_scope": "external",
+  "selected_ids": null,
+  "checkpoint": "week_03/last_research/read_checkpoints/c3d1934edeb4e35764319876f8f28f6fdff5538145837e2251475cb6f35fe61d.json",
+  "retry_used": false,
+  "validation_failures": []
+}

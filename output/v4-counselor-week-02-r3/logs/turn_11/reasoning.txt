@@ -1,0 +1,1 @@
+本轮为工作域续聘岗位表相关新任务，无领域切换；新增四条工作 task（重名岗位梳理、报名通知口径、换校区调岗核对、预算沿用人数口径）。未出现新的明确时间窗口或工作占用，故不新增 occupied_blocks，也不影响科研 schedule_commitment（schedule_review_ids 为空）。

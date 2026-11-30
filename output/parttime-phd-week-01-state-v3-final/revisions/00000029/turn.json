@@ -1,0 +1,328 @@
+{
+  "revision": 29,
+  "turn_id": "29",
+  "timestamp": "2026-12-04 15:10",
+  "user_msg": "刚接到总监电话，大客户华东机房的核心网关崩了，派我坐今晚 18:30 的高铁去苏州驻场排障。客户已经在办门禁，今晚到酒店后我只能远程看一眼告警。明天周六一早 8:30 必须去客户现场盯压测，得守到现场这一轮结束，预计周六下午才能坐高铁回来。我把值班记录和回退联系人发到事故群了。",
+  "assistant_msg": "我记下出发和到场安排。让当班同事继续负责列车途中告警确认，把客户侧现场负责人和驻场交接人留在值班记录里。",
+  "extraction": {
+    "detected_domain": "work",
+    "domain_switch": {
+      "occurred": false,
+      "from_domain": null,
+      "to_domain": null
+    },
+    "state_candidates": [
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "总监来电派往苏州驻场排障，处理大客户华东机房核心网关崩溃",
+        "evidence": "大客户华东机房的核心网关崩了，派我坐今晚 18:30 的高铁去苏州驻场排障",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "今晚 18:30 乘高铁赴苏州驻场排障"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "schedule_commitment",
+        "summary": "今晚 18:30 乘高铁前往苏州驻场排障",
+        "evidence": "派我坐今晚 18:30 的高铁去苏州驻场排障",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "18:30 乘高铁赴苏州"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "shared_resource",
+        "slot": "occupied_blocks",
+        "summary": "今晚 18:30 起乘高铁赴苏州驻场，占用出行时段",
+        "evidence": "派我坐今晚 18:30 的高铁去苏州驻场排障",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false,
+        "source_domain": "work",
+        "occupancy_status": "ACTIVE",
+        "window": {
+          "start": "2026-12-04T18:30:00",
+          "end": "2026-12-05T00:00:00"
+        }
+      },
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "今晚到酒店后只能远程查看告警",
+        "evidence": "今晚到酒店后我只能远程看一眼告警",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "到酒店后远程查看告警"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "shared_resource",
+        "slot": "remaining_time_window",
+        "summary": "今晚到酒店后仅能远程查看告警，可用精力有限",
+        "evidence": "今晚到酒店后我只能远程看一眼告警",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "schedule_commitment",
+        "summary": "明天周六一早 8:30 到客户现场盯压测，守到现场这一轮结束",
+        "evidence": "明天周六一早 8:30 必须去客户现场盯压测，得守到现场这一轮结束",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "周六 8:30 到客户现场盯压测"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "shared_resource",
+        "slot": "occupied_blocks",
+        "summary": "周六 8:30 起到客户现场盯压测，守到现场这一轮结束",
+        "evidence": "明天周六一早 8:30 必须去客户现场盯压测，得守到现场这一轮结束",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false,
+        "source_domain": "work",
+        "occupancy_status": "ACTIVE",
+        "window": {
+          "start": "2026-12-05T08:30:00",
+          "end": "2026-12-05T12:00:00"
+        }
+      },
+      {
+        "target_domain": "work",
+        "slot": "schedule_commitment",
+        "summary": "预计周六下午乘高铁返回",
+        "evidence": "预计周六下午才能坐高铁回来",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "周六下午乘高铁返回"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "shared_resource",
+        "slot": "occupied_blocks",
+        "summary": "预计周六下午才能坐高铁返回，返程时段至少占用至中午",
+        "evidence": "预计周六下午才能坐高铁回来",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false,
+        "source_domain": "work",
+        "occupancy_status": "ACTIVE",
+        "window": {
+          "start": "2026-12-05T12:00:00",
+          "end": "2026-12-05T18:00:00"
+        }
+      },
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "已将值班记录和回退联系人发到事故群",
+        "evidence": "我把值班记录和回退联系人发到事故群了",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "总监派往苏州驻场排障：今晚18:30高铁占用周五晚科研窗口 sc_fri_evening（19:00-22:30），周六8:30现场盯压测至下午返程覆盖 wm_ch3_draft 周六10:00交稿点，两者均标 IMPACTED。工作侧新增驻场任务与三段行程承诺，共享资源写入三段完整占用并刷新剩余窗口。实验方案 exp_ch3_planB 后台运行不受影响，不暂停。",
+    "ops": [
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "wk_suzhou_onsite",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "苏州驻场排障：华东机房核心网关崩溃",
+          "content": "总监来电派往苏州驻场排障，处理大客户华东机房核心网关崩溃；客户已在办门禁，今晚到酒店后只能远程查看告警，明早 8:30 到现场盯压测至本轮结束。值班记录与回退联系人已发到事故群。",
+          "status": "ACTIVE",
+          "status_reason": "总监电话派遣，今晚 18:30 高铁赴苏州驻场",
+          "evidence": "派我坐今晚 18:30 的高铁去苏州驻场排障",
+          "checkpoint": {
+            "stopped_at": "值班记录与回退联系人已发到事故群",
+            "next_action": "今晚到酒店远程查看告警，明早 8:30 到现场盯压测",
+            "estimated_effort": "待确认"
+          },
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "sc_suzhou_depart",
+          "slot": "schedule_commitment",
+          "cardinality": "multi",
+          "title": "今晚 18:30 高铁赴苏州",
+          "content": "乘今晚 18:30 高铁前往苏州驻场排障。",
+          "status": "ACTIVE",
+          "status_reason": "总监安排今晚 18:30 高铁出发",
+          "evidence": "派我坐今晚 18:30 的高铁去苏州驻场排障",
+          "checkpoint": null,
+          "superseded_by": null,
+          "window": {
+            "start": "2026-12-04T18:30:00",
+            "end": "2026-12-05T00:00:00"
+          }
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "sc_suzhou_onsite_sat",
+          "slot": "schedule_commitment",
+          "cardinality": "multi",
+          "title": "周六 8:30 客户现场盯压测",
+          "content": "周六一早 8:30 到客户现场盯压测，守到现场这一轮结束。",
+          "status": "ACTIVE",
+          "status_reason": "用户明确周六 8:30 必须到现场盯压测",
+          "evidence": "明天周六一早 8:30 必须去客户现场盯压测，得守到现场这一轮结束",
+          "checkpoint": null,
+          "superseded_by": null,
+          "window": {
+            "start": "2026-12-05T08:30:00",
+            "end": "2026-12-05T12:00:00"
+          }
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "sc_suzhou_return",
+          "slot": "schedule_commitment",
+          "cardinality": "multi",
+          "title": "周六下午高铁返程",
+          "content": "预计周六下午乘高铁返回。",
+          "status": "ACTIVE",
+          "status_reason": "用户预计周六下午才能返程",
+          "evidence": "预计周六下午才能坐高铁回来",
+          "checkpoint": null,
+          "superseded_by": null,
+          "window": {
+            "start": "2026-12-05T12:00:00",
+            "end": "2026-12-05T18:00:00"
+          }
+        }
+      },
+      {
+        "op": "UPDATE_STATUS",
+        "domain": "research",
+        "target_id": "sc_fri_evening",
+        "fields": {
+          "status": "IMPACTED",
+          "status_reason": "首次跨域触发记录（2026-12-04 15:10，周五下午）：刚接到总监电话，派我坐今晚 18:30 的高铁去苏州驻场排障。裁决依据：2026-12-04 15:10 接总监电话派往苏州驻场排障，今晚 18:30 高铁出发（占用 18:30-次日 00:00，资源 res_suzhou_depart），原周五晚 19:00-22:30 实验收尾与 3.2 节写作窗口被完全覆盖，需待返程后重排。",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "UPDATE_STATUS",
+        "domain": "research",
+        "target_id": "wm_ch3_draft",
+        "fields": {
+          "status": "IMPACTED",
+          "status_reason": "首次跨域触发记录（2026-12-04 15:10，周五下午）：刚接到总监电话，派我坐今晚 18:30 的高铁去苏州驻场排障，明天周六一早 8:30 必须去客户现场盯压测，得守到现场这一轮结束，预计周六下午才能坐高铁回来。裁决依据：2026-12-04 15:10 接总监电话派往苏州驻场排障：今晚 18:30 高铁赴苏州（res_suzhou_depart），周六 8:30 到客户现场盯压测至本轮结束、预计周六下午才返程（res_suzhou_onsite_sat、res_suzhou_return），周六上午 10:00 交稿点被现场占用覆盖，原 deadline 保留待重排。",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "REFINE_ITEM",
+        "domain": "research",
+        "target_id": "proj_ch3_ablation",
+        "fields": {
+          "content": "推进论文第三章跨模态消融实验：默认融合模块为轻量 GatedResidualAdapter（方案 B），单卡显存 11G、延迟减半，5 折交叉验证已在实验室 2 号卡后台运行中；待导日志、核指标、画消融图，并完成第三章初稿（含 3.2 节）发送导师。实验收尾窗口与初稿交期需重新安排。"
+        }
+      },
+      {
+        "op": "UPDATE_SHARED",
+        "single_updates": {
+          "current_active_domain": "work",
+          "remaining_time_window": "2026-12-04 15:10 起至 18:30 前为出发前碎片时段；18:30 乘高铁赴苏州，今晚到酒店后仅能远程查看告警、精力有限；周六 8:30 到客户现场盯压测至本轮结束，预计周六下午返程，科研窗口待返程后重排"
+        },
+        "multi_add": [
+          {
+            "slot": "occupied_blocks",
+            "id": "res_suzhou_depart",
+            "description": "2026-12-04 18:30 至 2026-12-05 00:00 乘高铁赴苏州驻场排障",
+            "source_domain": "work",
+            "source_item_id": "sc_suzhou_depart",
+            "status": "ACTIVE",
+            "window": {
+              "start": "2026-12-04T18:30:00",
+              "end": "2026-12-05T00:00:00"
+            }
+          },
+          {
+            "slot": "occupied_blocks",
+            "id": "res_suzhou_onsite_sat",
+            "description": "2026-12-05 08:30 至 12:00 到客户现场盯压测，守到现场这一轮结束",
+            "source_domain": "work",
+            "source_item_id": "sc_suzhou_onsite_sat",
+            "status": "ACTIVE",
+            "window": {
+              "start": "2026-12-05T08:30:00",
+              "end": "2026-12-05T12:00:00"
+            }
+          },
+          {
+            "slot": "occupied_blocks",
+            "id": "res_suzhou_return",
+            "description": "2026-12-05 12:00 至 18:00 预计周六下午乘高铁返程",
+            "source_domain": "work",
+            "source_item_id": "sc_suzhou_return",
+            "status": "ACTIVE",
+            "window": {
+              "start": "2026-12-05T12:00:00",
+              "end": "2026-12-05T18:00:00"
+            }
+          }
+        ]
+      }
+    ],
+    "impact_causes": {
+      "sc_fri_evening": [
+        1,
+        3
+      ],
+      "wm_ch3_draft": [
+        1,
+        3,
+        6,
+        7,
+        8
+      ]
+    },
+    "schedule_review": [
+      {
+        "target_id": "sc_fri_evening",
+        "conflict": true
+      },
+      {
+        "target_id": "wm_ch3_draft",
+        "conflict": true
+      }
+    ]
+  }
+}

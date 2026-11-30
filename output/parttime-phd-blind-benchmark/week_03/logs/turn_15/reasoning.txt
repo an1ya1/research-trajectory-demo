@@ -1,0 +1,1 @@
+校验指出缺少同一科研课题或实验实现的替换证据，故不将原 exp_logistic_main 标 STALE，保留其 ACTIVE 状态。本轮用户仅报告在 R 脚本中把主分析模型换成 PSM+Cox、SMD 压到 0.1 以下、脚本在工作站跑 Bootstrap、周末核对 HR 置信区间并画森林图。这些是同一 SCI 大修项目下的新实验进展，作为独立实验方案条目新增，并细化项目总览；Bootstrap 占用工作站算力记入共享资源。领域由 work 切回 research，更新 current_active_domain。无新增工作占用，无时间冲突，schedule_review 为空。

@@ -1,0 +1,1 @@
+本轮用户仍在急诊值班场景，仅短暂休息五分钟，未发生领域切换，current_active_domain 保持 work。新增证据：值班台内网连不上课题组机器（环境/算力约束）、精力不足、仅约五分钟碎片时间。这些是共享资源状态刷新，不构成新的跨域时间冲突：sc_thu_evening 已因替班事件标 IMPACTED，sc_weekend_hr_forest 在周末不受本晚值班影响，sc_rest_1216 已过期但无新证据要求改动。因此不新增科研条目、不改变科研条目状态，仅更新共享资源单值与新增环境约束记录。schedule_review_ids 为空，schedule_review 返回空数组。

@@ -1,0 +1,208 @@
+write 1 2026-11-30 08:00
+[deepseek-flash] 重试 1/2 · timed out
+[deepseek-flash] 重试 1/2 · timed out
+[deepseek-flash] 重试 2/2 · timed out
+Traceback (most recent call last):
+  File "D:\research-trajectory-demo\research-trajectory-demo\backend\wiki_state\deepseek_client.py", line 157, in _ask
+    content = self._complete(messages, json_mode, stage=payload.get("stage", "answer"),
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\research-trajectory-demo\research-trajectory-demo\backend\wiki_state\deepseek_client.py", line 99, in _complete
+    connection.connect()
+  File "C:\Users\syx22\AppData\Local\Programs\Python\Python311\Lib\http\client.py", line 1463, in connect
+    super().connect()
+  File "C:\Users\syx22\AppData\Local\Programs\Python\Python311\Lib\http\client.py", line 956, in connect
+    self.sock = self._create_connection(
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\syx22\AppData\Local\Programs\Python\Python311\Lib\socket.py", line 851, in create_connection
+    raise exceptions[0]
+  File "C:\Users\syx22\AppData\Local\Programs\Python\Python311\Lib\socket.py", line 836, in create_connection
+    sock.connect(sa)
+TimeoutError: timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\research-trajectory-demo\research-trajectory-demo\.pytest_cache\blindbench\runner.py", line 144, in <module>
+    if __name__=='__main__': main()
+                             ^^^^^^
+  File "D:\research-trajectory-demo\research-trajectory-demo\.pytest_cache\blindbench\runner.py", line 143, in main
+    {'state':state,'controls':control,'grade':grade}[mode](i)
+  File "D:\research-trajectory-demo\research-trajectory-demo\.pytest_cache\blindbench\runner.py", line 97, in state
+    a.ingest(t)
+  File "D:\research-trajectory-demo\research-trajectory-demo\backend\wiki_state\parttime_agents.py", line 211, in ingest
+    snapshot = WikiStateAgent(self.engine, write_model).write(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\research-trajectory-demo\research-trajectory-demo\backend\wiki_state\agent.py", line 157, in write
+    decision = _ask(self.model, prompts.ADJUDICATE, "adjudicate", timestamp=timestamp,
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\research-trajectory-demo\research-trajectory-demo\backend\wiki_state\agent.py", line 26, in _ask
+    result = model(prompt, {"stage": stage, **payload})
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\research-trajectory-demo\research-trajectory-demo\backend\wiki_state\parttime_agents.py", line 208, in write_model
+    return _checked_json(self.client, instructions,
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\research-trajectory-demo\research-trajectory-demo\backend\wiki_state\parttime_agents.py", line 77, in _checked_json
+    return client.json(system, payload, validate=validate)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\research-trajectory-demo\research-trajectory-demo\backend\wiki_state\deepseek_client.py", line 196, in json
+    return self._ask(system, payload, True, validate)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\research-trajectory-demo\research-trajectory-demo\backend\wiki_state\deepseek_client.py", line 169, in _ask
+    raise DeepSeekError(f"DeepSeek 连接失败（已尝试 3 次）：{exc}") from exc
+backend.wiki_state.deepseek_client.DeepSeekError: DeepSeek 连接失败（已尝试 3 次）：timed out
+write 1 2026-11-30 08:00
+[deepseek-flash] 重试 1/2 · timed out
+[deepseek-flash] 重试 2/2 · timed out
+Traceback (most recent call last):
+  File "D:\research-trajectory-demo\research-trajectory-demo\backend\wiki_state\deepseek_client.py", line 157, in _ask
+    content = self._complete(messages, json_mode, stage=payload.get("stage", "answer"),
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\research-trajectory-demo\research-trajectory-demo\backend\wiki_state\deepseek_client.py", line 99, in _complete
+    connection.connect()
+  File "C:\Users\syx22\AppData\Local\Programs\Python\Python311\Lib\http\client.py", line 1463, in connect
+    super().connect()
+  File "C:\Users\syx22\AppData\Local\Programs\Python\Python311\Lib\http\client.py", line 956, in connect
+    self.sock = self._create_connection(
+                ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\syx22\AppData\Local\Programs\Python\Python311\Lib\socket.py", line 851, in create_connection
+    raise exceptions[0]
+  File "C:\Users\syx22\AppData\Local\Programs\Python\Python311\Lib\socket.py", line 836, in create_connection
+    sock.connect(sa)
+TimeoutError: timed out
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\research-trajectory-demo\research-trajectory-demo\.pytest_cache\blindbench\runner.py", line 144, in <module>
+    alt.fallback_reason=f'DeepSeek 返回 HTTP {e.status}，指定模型不可用。'
+             ^^^^^^
+  File "D:\research-trajectory-demo\research-trajectory-demo\.pytest_cache\blindbench\runner.py", line 143, in main
+    alt.requested_model='deepseek-chat'
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\research-trajectory-demo\research-trajectory-demo\.pytest_cache\blindbench\runner.py", line 97, in state
+    http.client.HTTPSConnection=OfficialTunnel
+        ^^^^^^^^^^^
+  File "D:\research-trajectory-demo\research-trajectory-demo\backend\wiki_state\parttime_agents.py", line 211, in ingest
+    snapshot = WikiStateAgent(self.engine, write_model).write(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\research-trajectory-demo\research-trajectory-demo\backend\wiki_state\agent.py", line 152, in write
+    extraction = _ask(self.model, prompts.EXTRACT, "extract", timestamp=timestamp,
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\research-trajectory-demo\research-trajectory-demo\backend\wiki_state\agent.py", line 26, in _ask
+    result = model(prompt, {"stage": stage, **payload})
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\research-trajectory-demo\research-trajectory-demo\backend\wiki_state\parttime_agents.py", line 172, in write_model
+    return _checked_json(self.client, prompt, {**payload, "domain_hint": turn["domain_hint"]}, validate)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\research-trajectory-demo\research-trajectory-demo\backend\wiki_state\parttime_agents.py", line 77, in _checked_json
+    return client.json(system, payload, validate=validate)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\research-trajectory-demo\research-trajectory-demo\backend\wiki_state\deepseek_client.py", line 196, in json
+    return self._ask(system, payload, True, validate)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\research-trajectory-demo\research-trajectory-demo\backend\wiki_state\deepseek_client.py", line 169, in _ask
+    raise DeepSeekError(f"DeepSeek 连接失败（已尝试 3 次）：{exc}") from exc
+backend.wiki_state.deepseek_client.DeepSeekError: DeepSeek 连接失败（已尝试 3 次）：timed out
+Traceback (most recent call last):
+  File "D:\research-trajectory-demo\research-trajectory-demo\.pytest_cache\blindbench\runner.py", line 162, in <module>
+    if __name__=='__main__': main()
+                             ^^^^^^
+  File "D:\research-trajectory-demo\research-trajectory-demo\.pytest_cache\blindbench\runner.py", line 161, in main
+    {'state':state,'controls':control,'grade':grade}[mode](i)
+  File "D:\research-trajectory-demo\research-trajectory-demo\.pytest_cache\blindbench\runner.py", line 102, in state
+    model=client()
+          ^^^^^^^^
+  File "D:\research-trajectory-demo\research-trajectory-demo\.pytest_cache\blindbench\runner.py", line 86, in client
+    if not proxy: raise RuntimeError('Windows HTTPS proxy is not configured')
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+RuntimeError: Windows HTTPS proxy is not configured
+write 1 2026-11-30 08:00
+Traceback (most recent call last):
+  File "D:\research-trajectory-demo\research-trajectory-demo\.pytest_cache\blindbench\runner.py", line 161, in <module>
+    if __name__=='__main__': main()
+                             ^^^^^^
+  File "D:\research-trajectory-demo\research-trajectory-demo\.pytest_cache\blindbench\runner.py", line 160, in main
+    {'state':state,'controls':control,'grade':grade}[mode](i)
+  File "D:\research-trajectory-demo\research-trajectory-demo\.pytest_cache\blindbench\runner.py", line 114, in state
+    a.ingest(t)
+  File "D:\research-trajectory-demo\research-trajectory-demo\backend\wiki_state\parttime_agents.py", line 211, in ingest
+    snapshot = WikiStateAgent(self.engine, write_model).write(
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\research-trajectory-demo\research-trajectory-demo\backend\wiki_state\agent.py", line 152, in write
+    extraction = _ask(self.model, prompts.EXTRACT, "extract", timestamp=timestamp,
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\research-trajectory-demo\research-trajectory-demo\backend\wiki_state\agent.py", line 26, in _ask
+    result = model(prompt, {"stage": stage, **payload})
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\research-trajectory-demo\research-trajectory-demo\backend\wiki_state\parttime_agents.py", line 172, in write_model
+    return _checked_json(self.client, prompt, {**payload, "domain_hint": turn["domain_hint"]}, validate)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\research-trajectory-demo\research-trajectory-demo\backend\wiki_state\parttime_agents.py", line 77, in _checked_json
+    return client.json(system, payload, validate=validate)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\research-trajectory-demo\research-trajectory-demo\backend\wiki_state\deepseek_client.py", line 196, in json
+    return self._ask(system, payload, True, validate)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\research-trajectory-demo\research-trajectory-demo\backend\wiki_state\deepseek_client.py", line 157, in _ask
+    content = self._complete(messages, json_mode, stage=payload.get("stage", "answer"),
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\research-trajectory-demo\research-trajectory-demo\backend\wiki_state\deepseek_client.py", line 88, in _complete
+    connection = http.client.HTTPSConnection("api.deepseek.com", timeout=20)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\research-trajectory-demo\research-trajectory-demo\.pytest_cache\blindbench\runner.py", line 94, in __init__
+    super().__init__(address.hostname,address.port,*args,**kwargs)
+  File "C:\Users\syx22\AppData\Local\Programs\Python\Python311\Lib\http\client.py", line 1425, in __init__
+    super(HTTPSConnection, self).__init__(host, port, timeout,
+  File "C:\Users\syx22\AppData\Local\Programs\Python\Python311\Lib\http\client.py", line 1425, in __init__
+    super(HTTPSConnection, self).__init__(host, port, timeout,
+  File "C:\Users\syx22\AppData\Local\Programs\Python\Python311\Lib\http\client.py", line 1425, in __init__
+    super(HTTPSConnection, self).__init__(host, port, timeout,
+  [Previous line repeated 984 more times]
+RecursionError: maximum recursion depth exceeded
+write 1 2026-11-30 08:00
+[deepseek-flash] 重试 1/2 · _ssl.c:989: The handshake operation timed out
+[deepseek-flash] 重试 2/2 · checkpoint.stopped_at must be nonempty text. Supply stopped_at, next_action and estimated_effort together, or use checkpoint: null when no checkpoint is supported and the item is not PAUSED.
+write 2 2026-11-30 09:12
+write 3 2026-11-30 10:18
+[deepseek-flash] 重试 1/2 · checkpoint.stopped_at must be nonempty text. Supply stopped_at, next_action and estimated_effort together, or use checkpoint: null when no checkpoint is supported and the item is not PAUSED.
+write 4 2026-11-30 11:36
+write 5 2026-11-30 14:08
+write 6 2026-11-30 16:42
+write 7 2026-12-01 09:12
+write 8 2026-12-01 10:48
+[deepseek-flash] 重试 1/2 · checkpoint.stopped_at must be nonempty text. Supply stopped_at, next_action and estimated_effort together, or use checkpoint: null when no checkpoint is supported and the item is not PAUSED.
+write 9 2026-12-01 13:16
+[deepseek-flash] 重试 1/2 · checkpoint.stopped_at must be nonempty text. Supply stopped_at, next_action and estimated_effort together, or use checkpoint: null when no checkpoint is supported and the item is not PAUSED.
+write 10 2026-12-01 15:34
+write 11 2026-12-01 17:06
+[deepseek-flash] 重试 1/2 · 状态证据必须来自本轮用户原话。以下引文不匹配：deliverable「把一次失败用例的输入、执行顺序和日期字段放到评审说明里，重跑次数只能说明复现频率」。请从 user_msg 逐字复制能支持各项的较短连续片段，保留空格和标点。
+write 12 2026-12-01 22:10
+[deepseek-flash] 重试 1/2 · resource source changed
+[deepseek-flash] 重试 2/2 · resource source changed
+write 13 2026-12-02 09:05
+write 14 2026-12-02 10:38
+write 15 2026-12-02 13:10
+write 16 2026-12-02 15:02
+write 17 2026-12-02 17:18
+write 18 2026-12-03 09:18
+write 19 2026-12-03 10:56
+write 20 2026-12-03 13:27
+write 21 2026-12-03 15:09
+write 22 2026-12-03 17:22
+[deepseek-flash] 重试 1/2 · checkpoint.stopped_at must be nonempty text. Supply stopped_at, next_action and estimated_effort together, or use checkpoint: null when no checkpoint is supported and the item is not PAUSED.
+write 23 2026-12-03 23:00
+write 24 2026-12-04 08:20
+write 25 2026-12-04 09:25
+write 26 2026-12-04 10:40
+[deepseek-flash] 重试 1/2 · checkpoint.stopped_at must be nonempty text. Supply stopped_at, next_action and estimated_effort together, or use checkpoint: null when no checkpoint is supported and the item is not PAUSED.
+write 27 2026-12-04 13:05
+[deepseek-flash] 重试 1/2 · checkpoint.stopped_at must be nonempty text. Supply stopped_at, next_action and estimated_effort together, or use checkpoint: null when no checkpoint is supported and the item is not PAUSED.
+write 28 2026-12-04 14:20
+write 29 2026-12-04 15:10
+write 30 2026-12-04 16:46
+write 31 2026-12-04 18:38
+write 32 2026-12-04 21:40
+[deepseek-flash] 重试 1/2 · 已观察到新的临时地点和网络条件，须抽取 shared_resource.remaining_time_window 以刷新当前可用窗口。
+[deepseek-flash] 重试 1/2 · Expecting property name enclosed in double quotes: line 1 column 532 (char 531)
+[deepseek-flash] 重试 2/2 · 保持 wm_ch3_draft 为 IMPACTED，更新 status_reason 以同时保留原差旅占用和本轮新增的网络约束。
+COMMITTED 31 / 32

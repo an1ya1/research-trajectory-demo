@@ -1,0 +1,1 @@
+本轮用户明确从科研切到工作，需更新 current_active_domain 为 work。抽取到学风问卷实习生归类与覆盖不足说明相关任务与交付，均为工作域新条目，无明确时间窗口，不涉及科研 schedule_commitment 冲突；schedule_review_ids 为空，返回空数组。新条目无已完成的停止点，checkpoint 置 null。

@@ -1,0 +1,92 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "research",
+    "item": {
+      "id": "res_exp_plan_a",
+      "slot": "experiment_plan",
+      "cardinality": "single",
+      "title": "方案 A：CrossModalAttn 全量跨模态注意力 5 折交叉验证",
+      "content": "采用方案 A（CrossModalAttn 全量跨模态注意力）跑 5 折交叉验证，推进论文第三章消融实验。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确决定采用方案 A 跑 5 折交叉验证",
+      "evidence": "我决定采用方案 A（CrossModalAttn 全量跨模态注意力）跑 5 折交叉验证",
+      "checkpoint": {
+        "stopped_at": "尚未开始",
+        "next_action": "按方案 A 跑 5 折交叉验证",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "research",
+    "item": {
+      "id": "res_write_32",
+      "slot": "writing_milestone",
+      "cardinality": "multi",
+      "title": "完成第三章 3.2 节全文",
+      "content": "周五晚完成第三章 3.2 节全文。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确安排撰写 3.2 节全文",
+      "evidence": "写完第三章 3.2 节全文",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "research",
+    "item": {
+      "id": "res_write_ch3_draft",
+      "slot": "writing_milestone",
+      "cardinality": "multi",
+      "title": "周六 10:00 前发送第三章初稿给导师",
+      "content": "周六上午 10:00 前把第三章初稿发给导师。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确给出初稿发送截止时间",
+      "evidence": "周六上午 10:00 前把第三章初稿发给导师",
+      "checkpoint": null,
+      "superseded_by": null,
+      "deadline": "2026-12-05T10:00:00"
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "research",
+    "item": {
+      "id": "res_sched_fri_evening",
+      "slot": "schedule_commitment",
+      "cardinality": "multi",
+      "title": "周五晚实验收尾与 3.2 节写作",
+      "content": "周五晚 19:00-22:30 在家连实验室 GPU 跑完收尾、写完第三章 3.2 节全文。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确给出该执行时段",
+      "evidence": "周五晚 19:00-22:30 在家连实验室 GPU 跑完收尾、写完第三章 3.2 节全文",
+      "checkpoint": null,
+      "superseded_by": null,
+      "window": {
+        "start": "2026-12-04 19:00",
+        "end": "2026-12-04 22:30"
+      }
+    }
+  },
+  {
+    "op": "UPDATE_SHARED",
+    "single_updates": {
+      "current_active_domain": "research",
+      "remaining_time_window": "周五晚 19:00-22:30"
+    },
+    "multi_add": [
+      {
+        "slot": "compute_or_env_constraints",
+        "id": "res_gpu_remote",
+        "description": "在家远程连接实验室 GPU 执行 5 折交叉验证收尾",
+        "source_domain": "research",
+        "source_item_id": "res_exp_plan_a",
+        "status": "ACTIVE"
+      }
+    ]
+  }
+]

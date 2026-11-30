@@ -1,0 +1,1 @@
+本轮用户明确转向助学金收件工作，需将 current_active_domain 切到 work，并冻结科研主线（res_active_project_01 置 PAUSED，checkpoint 记录停止点与下一步）。工作域新增多条任务与一份交付物，均来自本轮原话。科研周四晚 19:30–23:00 的执行窗口与本周工作无重叠证据，schedule_review_ids 为空，故不改科研时间承诺。新增工作条目中无明确停止点的使用 checkpoint:null。

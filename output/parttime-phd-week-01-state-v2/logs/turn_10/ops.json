@@ -1,0 +1,83 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_notify_empty_channel_parse",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "通知协议升级后预发 Java 消费者空字符串渠道解析异常",
+      "content": "通知协议升级为可带多个收件渠道，预发上 Java 消费者解析新消息抛 IllegalArgumentException。生产者字段与文档均为数组；已保存样本，定位到第一条渠道为空字符串、后两个渠道有值。旧消费者遇空字段走默认短信，新消费者把空字符串当枚举名直接抛错。空值语义（继承旧设置/明确不发/上游写错）尚未确定。",
+      "status": "ACTIVE",
+      "status_reason": "用户报告预发解析异常并已保存样本定位到空字符串渠道",
+      "evidence": "预发上 Java 消费者解析新消息一直报 IllegalArgumentException",
+      "checkpoint": {
+        "stopped_at": "已保存样本并定位到第一条渠道为空字符串、后两个渠道有值",
+        "next_action": "确定空值语义并修复消费者解析",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_notify_semantic_boundary",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "通知渠道空值与未知枚举的双方可签字语义边界",
+      "content": "通知组希望统一忽略未知枚举以尽快上线；客服要求通知是否发出可事后查清，尤其商户自行关闭短信的情形。需列出双方都能签字的语义边界，明确空值表示继承旧设置、明确不发还是上游写错。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确要求列一份双方都能签字的语义边界",
+      "evidence": "你帮我列一份双方都能签字的语义边界",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_notify_review_minutes_merge",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "通知协议评审纪要补齐并合代码",
+      "content": "补齐评审纪要（含语义边界结论）后再合代码。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确准备补齐评审纪要再合代码",
+      "evidence": "我准备把评审纪要补齐再合代码",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_notify_online_empty_count",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "线上空字符串渠道旧记录只读计数",
+      "content": "目前仅在测试租户看过样本，线上是否存在空字符串渠道旧记录尚未统计，需跑只读计数确认影响范围。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确线上旧记录尚未跑过计数",
+      "evidence": "线上是否有这种旧记录还没有跑过计数",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "UPDATE_SHARED",
+    "multi_add": [
+      {
+        "slot": "compute_or_env_constraints",
+        "id": "env_notify_online_count_pending",
+        "description": "线上空字符串渠道旧记录数量未统计，影响范围待只读计数确认",
+        "source_domain": "work",
+        "source_item_id": "work_notify_online_empty_count",
+        "status": "ACTIVE"
+      }
+    ]
+  }
+]

@@ -1,0 +1,31 @@
+[
+  {
+    "op": "UPDATE_SHARED",
+    "single_updates": {
+      "current_active_domain": "research",
+      "remaining_time_window": "2026-12-04 21:40 已入住苏州酒店，睡前碎片时段可看论文；房间 Wi-Fi 断断续续、精力偏低，仅适合轻量阅读与整理，不宜依赖网络的重任务；次日 8:30 需赴客户现场盯压测，预计占用至中午、下午返程，科研窗口待返程后重排",
+      "energy_level": "偏低：一路折腾后脑子嗡嗡响，睡前仅能轻量处理"
+    },
+    "multi_add": [
+      {
+        "slot": "compute_or_env_constraints",
+        "id": "res_hotel_wifi_flaky",
+        "description": "2026-12-04 21:40 苏州酒店房间 Wi-Fi 断断续续，网络不稳定，不宜安排依赖远程连接实验室 GPU 的重任务",
+        "source_domain": "research",
+        "source_item_id": "exp_ch3_planB",
+        "status": "ACTIVE"
+      }
+    ]
+  },
+  {
+    "op": "UPDATE_STATUS",
+    "domain": "research",
+    "target_id": "wm_ch3_draft",
+    "fields": {
+      "status": "IMPACTED",
+      "status_reason": "首次跨域触发记录（2026-12-04 15:10，周五下午）：刚接到总监电话，派我坐今晚 18:30 的高铁去苏州驻场排障，明天周六一早 8:30 必须去客户现场盯压测，得守到现场这一轮结束，预计周六下午才能坐高铁回来。裁决依据：2026-12-04 15:10 接总监电话派往苏州驻场排障：今晚 18:30 高铁赴苏州（res_suzhou_depart），周六 8:30 到客户现场盯压测至本轮结束、预计周六下午才返程（res_suzhou_onsite_sat、res_suzhou_return），周六上午 10:00 交稿点被现场占用覆盖，原 deadline 保留待重排。补充（2026-12-04 21:40）：已入住苏州酒店，房间 Wi-Fi 断断续续（res_hotel_wifi_flaky）、精力偏低，睡前仅能轻量处理，交稿前置写作时段进一步受限，原 deadline 仍待重排。",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  }
+]

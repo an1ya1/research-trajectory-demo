@@ -1,0 +1,1 @@
+用户已入住苏州酒店并转向论文（领域切换 work→research），但仅表示睡前看看论文，未给出新的执行时段或恢复具体科研任务，故只更新共享资源：current_active_domain 改为 research，remaining_time_window 按当前环境重算，新增酒店 Wi-Fi 断续约束记录。科研侧无新证据改变实验方案，exp_ch3_planB 后台运行不受影响，不暂停。wm_ch3_draft 仍为 IMPACTED，本轮新增网络约束需累积进其 status_reason，保留原差旅占用原因。sc_fri_evening 已为 IMPACTED，过期承诺需用户重排，本轮无重排证据，保持原状。schedule_review_ids 为空，故 schedule_review 为空数组。

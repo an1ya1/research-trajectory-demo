@@ -1,0 +1,1 @@
+用户从工作切换到睡前查看论文，需更新 current_active_domain 为 research；酒店 Wi-Fi 不稳定与精力差作为共享资源约束记录。科研侧无新实验方案或写作承诺，现有 schedule_commitment 中 res_sched_fri_evening 已 IMPACTED，res_sched_cache_proof_1202 与 res_sched_review_conclusion_1203 窗口已过期且无新工作占用重叠证据，不新增变更。schedule_review_ids 为空，返回空数组。

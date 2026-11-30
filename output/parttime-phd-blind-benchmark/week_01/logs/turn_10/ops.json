@@ -1,0 +1,59 @@
+[
+  {
+    "op": "REFINE_ITEM",
+    "domain": "work",
+    "target_id": "work_msg_contract_compat",
+    "fields": {
+      "content": "预发环境通知协议升级为可带多个收件渠道后，Java 消费者解析新消息报 IllegalArgumentException；已保存样本确认字段为数组、首条渠道为空字符串、后两条有值。旧消费者遇空字段走默认短信，新消费者把空字符串当枚举名直接抛错。通知组希望统一忽略未知枚举快速上线，客服要求通知是否发出可事后查清（尤其商户自行关闭短信场景）。空值语义（继承旧设置/明确不发/上游写错）尚未确定，需补齐评审纪要并列出双方可签字的语义边界后再合代码。",
+      "evidence": "我把样本保存下来才看出第一条渠道为空字符串"
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_msg_semantic_boundary",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "通知协议空值语义边界与评审纪要",
+      "content": "补齐评审纪要并列出通知组与消费方双方可签字的语义边界：明确空字符串表示继承旧设置、明确不发还是上游写错，约定字段缺失、数组为空、数组含空元素、未知渠道四种报文的期望结果，并写入契约测试。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确准备补齐评审纪要并需要双方可签字的语义边界",
+      "evidence": "我准备把评审纪要补齐再合代码，你帮我列一份双方都能签字的语义边界",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_msg_audit_fields",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "通知可查性审计字段约定",
+      "content": "客服要求通知是否真的发出可事后查清（尤其商户自行关闭短信场景），需在语义边界中约定保留通知编号、协议版本与错误类别，以区分未发送与发送后失败，回应通知组统一忽略未知枚举的诉求。",
+      "status": "ACTIVE",
+      "status_reason": "用户转述客服对通知可查性的明确要求",
+      "evidence": "客服说通知是否真的发出事后得能查清，尤其是商户自己关掉短信的情况",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_msg_online_count",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "线上旧记录空渠道只读计数",
+      "content": "目前仅在测试租户观察过样本，线上是否存在此类旧记录尚未统计；需按生产者版本做只读计数，输出总量与比例。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确线上旧记录尚未跑过计数",
+      "evidence": "我们只在测试租户里看过样本，线上是否有这种旧记录还没有跑过计数",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  }
+]

@@ -1,0 +1,90 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_shift_handover_alerts",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "白班两条待跟进告警交接",
+      "content": "白班留下两条待跟进告警：一条已有负责人回话，另一条仍在等机房核对时间；交接记录需标明机房待确认的一条仍开放，避免同事只看到群里最后一条回复就误以为已闭环。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确要求把值班交接记到这个位置",
+      "evidence": "白班留下两条待跟进的告警，一条已经有负责人回话，另一条还在等机房核对时间",
+      "checkpoint": {
+        "stopped_at": "交接记录已写到两条告警跟进状态",
+        "next_action": "等机房核对时间，确认第二条告警",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_shift_escalation_path",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "列车断网期间值班电话升级路径",
+      "content": "列车过隧道会断网，已告知同事急事直接走值班电话，不要等群里已读。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确告知升级路径",
+      "evidence": "列车过隧道会断网，我告诉他们急事直接走值班电话，不要等我在群里已读",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_suzhou_acceptance_scope",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "测试方提前锁定验收结论诉求回复",
+      "content": "测试方询问能否提前锁定明天验收结论，已回复只能先确认压测环境和收集证据的格式，验收结论待现场数据出来后再签。",
+      "status": "ACTIVE",
+      "status_reason": "用户已回复测试方只能先确认压测环境与证据格式",
+      "evidence": "测试那边问能不能提前锁定明天的验收结论，我回了只能先确认压测环境和收集证据的格式",
+      "checkpoint": {
+        "stopped_at": "已回复只能先确认压测环境和证据格式",
+        "next_action": "现场数据出来后再签验收结论",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_shift_handover_record",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "值班交接记录（告警跟进人与开放状态）",
+      "content": "交接记录需注明两条告警分别由谁跟进、机房待确认一条仍开放，并附值班电话升级路径，避免同事误以为已闭环。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确要求记下交接位置",
+      "evidence": "帮我记一下交接到这个位置，免得同事只看到群里最后一条回复就误以为已经闭环",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "UPDATE_SHARED",
+    "single_updates": {
+      "remaining_time_window": "当前在赴苏州高铁上，列车过隧道会断网，急事走值班电话；到酒店后仅能远程查看告警，今晚无可用科研时段；明天周六8:30到客户现场盯压测，预计周六下午坐高铁返回。科研方案B 5折仍在实验室2号卡后台运行；周五晚19:00-22:30执行窗口与周六10:00交稿截止已受影响，待用户重排。"
+    },
+    "multi_add": [
+      {
+        "slot": "occupied_blocks",
+        "id": "occ_work_suzhou_travel",
+        "description": "已在赴苏州高铁上，列车过隧道断网，急事走值班电话；到酒店后仅能远程查看告警，占用至次日零点",
+        "source_domain": "work",
+        "source_item_id": "work_suzhou_onsite_sched",
+        "status": "ACTIVE"
+      }
+    ]
+  }
+]

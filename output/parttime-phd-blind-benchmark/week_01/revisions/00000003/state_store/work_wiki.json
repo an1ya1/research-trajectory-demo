@@ -1,0 +1,87 @@
+{
+  "domain_profile": {
+    "project": "公司后端服务、推荐召回及客户生产运维",
+    "anchors": [
+      "后端服务",
+      "推荐召回",
+      "商户",
+      "租户",
+      "缓存",
+      "网关",
+      "QPS",
+      "P99",
+      "产品",
+      "运维",
+      "封板",
+      "客户",
+      "驻场",
+      "值班",
+      "机房",
+      "线上流量"
+    ]
+  },
+  "domain": "work",
+  "last_updated": "2026-11-30 10:18",
+  "items": [
+    {
+      "id": "work_inv_timeout",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "排查库存服务连接超时",
+      "content": "活跃连接接近上限但数据库语句执行时间未变长；变更记录显示库存余额与冻结明细由两次单独查询改为同一只读事务内查完再传格式化函数，补库位名称时事务仍开着；两条追踪记录显示库存查询耗时占比小，主要耗时在字典服务补名称和排序。",
+      "status": "ACTIVE",
+      "status_reason": "用户正在排查库存服务连接超时",
+      "evidence": "我在看库存服务报出来的一串连接超时",
+      "checkpoint": {
+        "stopped_at": "已抽取两条追踪记录，定位到补名称和排序耗时",
+        "next_action": "在联调记录里区分必须保持同一读视图的数据与可延迟补齐的展示信息",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null,
+      "updated_at": "2026-11-30 09:12"
+    },
+    {
+      "id": "work_joint_debug_record",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "联调记录区分读视图数据与可延迟展示信息",
+      "content": "在联调记录里区分必须保持同一读视图的数据和可以晚一点补齐的展示信息，留一份大家能共同核对的样例，避免高峰时各自看不同指标。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确下一步动作",
+      "evidence": "我想先在联调记录里区分必须保持同一读视图的数据和可以晚一点补齐的展示信息",
+      "checkpoint": null,
+      "superseded_by": null,
+      "updated_at": "2026-11-30 09:12"
+    },
+    {
+      "id": "work_freight_review",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "运费试算需求评审结论",
+      "content": "已完成运费试算需求评审：免运费分买家下单不收运费与商家按合同结算履约费用两层；现有接口仅一个运费金额字段，客服后台同时当作买家实付与商家成本，平台补贴时出现一头显示零、一头要求开票的矛盾。已从历史订单梳理三种情形：商家自行包邮、平台补贴部分、超配送范围人工改价；部分老单未存补贴来源，靠今日活动表反推会引入已下线活动。下一步把本期必须回答的问题、可延后的数据修复、前端历史缺项展示方式写成结论，并说明易被误读之处。",
+      "status": "ACTIVE",
+      "status_reason": "用户刚完成需求评审并明确要输出结论",
+      "evidence": "准备先把本期必须回答的问题、可以延后的数据修复、以及前端遇到历史缺项时如何展示写成结论",
+      "checkpoint": {
+        "stopped_at": "需求评审已完成，历史订单三种情形已梳理",
+        "next_action": "撰写评审结论文档，说明易被误读之处",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null,
+      "updated_at": "2026-11-30 10:18"
+    },
+    {
+      "id": "work_settle_migration_dep",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "结算接口迁移与字段冻结日期确认",
+      "content": "评审中有人建议顺手把结算接口一并迁走，尚未与结算团队约定字段冻结日期，属待确认依赖。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确该事项尚未与结算团队约定字段冻结日期",
+      "evidence": "我还没有同结算团队约好字段冻结的日期",
+      "checkpoint": null,
+      "superseded_by": null,
+      "updated_at": "2026-11-30 10:18"
+    }
+  ]
+}

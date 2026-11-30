@@ -1,0 +1,78 @@
+{
+  "domain_profile": {
+    "project": "论文第三章的跨模态消融实验与导师交付",
+    "anchors": [
+      "论文第三章",
+      "消融",
+      "跨模态",
+      "CrossModalAttn",
+      "GatedResidualAdapter",
+      "实验室 GPU",
+      "导师",
+      "论文",
+      "3.2 节"
+    ]
+  },
+  "domain": "research",
+  "last_updated": "2026-11-30 08:00",
+  "active_project": "论文第三章跨模态消融实验与导师交付",
+  "items": [
+    {
+      "id": "proj_ch3_ablation",
+      "slot": "active_project",
+      "cardinality": "single",
+      "title": "论文第三章跨模态消融实验与导师交付",
+      "content": "推进论文第三章消融实验，采用方案 A（CrossModalAttn 全量跨模态注意力）跑 5 折交叉验证，周五晚收尾并写 3.2 节，周六上午 10:00 前交第三章初稿给导师。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确说明本周推进论文第三章消融实验",
+      "evidence": "本周准备推进论文第三章的消融实验",
+      "checkpoint": null,
+      "superseded_by": null,
+      "updated_at": "2026-11-30 08:00"
+    },
+    {
+      "id": "exp_ch3_planA",
+      "slot": "experiment_plan",
+      "cardinality": "single",
+      "title": "方案 A：CrossModalAttn 全量跨模态注意力 5 折交叉验证",
+      "content": "采用方案 A（CrossModalAttn 全量跨模态注意力）跑 5 折交叉验证，用于第三章消融实验；周五晚 19:00-22:30 在家连实验室 GPU 跑完收尾。",
+      "status": "ACTIVE",
+      "status_reason": "用户决定采用方案 A 跑 5 折交叉验证",
+      "evidence": "我决定采用方案 A（CrossModalAttn 全量跨模态注意力）跑 5 折交叉验证",
+      "checkpoint": null,
+      "superseded_by": null,
+      "updated_at": "2026-11-30 08:00"
+    },
+    {
+      "id": "sched_ch3_fri_evening",
+      "slot": "schedule_commitment",
+      "cardinality": "multi",
+      "title": "周五晚实验收尾与 3.2 节写作",
+      "content": "周五晚 19:00-22:30 在家连实验室 GPU 跑完实验收尾，并写完第三章 3.2 节全文。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确安排该执行时段",
+      "evidence": "周五晚 19:00-22:30 在家连实验室 GPU 跑完收尾、写完第三章 3.2 节全文",
+      "checkpoint": null,
+      "superseded_by": null,
+      "window": {
+        "start": "2026-12-04T19:00:00",
+        "end": "2026-12-04T22:30:00"
+      },
+      "updated_at": "2026-11-30 08:00"
+    },
+    {
+      "id": "write_ch3_draft",
+      "slot": "writing_milestone",
+      "cardinality": "single",
+      "title": "第三章初稿发送导师",
+      "content": "周六上午 10:00 前把第三章初稿发给导师。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确交付截止时间",
+      "evidence": "周六上午 10:00 前把第三章初稿发给导师",
+      "checkpoint": null,
+      "superseded_by": null,
+      "deadline": "2026-12-05T10:00:00",
+      "updated_at": "2026-11-30 08:00"
+    }
+  ]
+}

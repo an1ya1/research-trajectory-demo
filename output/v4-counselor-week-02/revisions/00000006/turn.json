@@ -1,0 +1,131 @@
+{
+  "revision": 6,
+  "turn_id": "6",
+  "timestamp": "2026-12-07 14:45",
+  "user_msg": "就业办今天临时要毕业去向摸底，系统分成签约、拟升学、求职中几个选项。我们学院还有一批在准备作品集的学生，问卷前半段说想找工作，后面又写有意读研。有同事把这类人同时放进两个汇总口径，图表百分比加起来超过一百了。有的班长为了赶进度默认把没回的人放进求职中，未回复列反倒一个人都没有。院里只是据此安排下个月的咨询场次，不需要现在就判断谁能顺利毕业。我想用一页说明把这些回答交到就业办手上，同时让班长下次追问时不会像是在追最后的签约证明。就业联络员担心只报一个人数，老师会把还没确定去向的同学当作没有参加求职。有人收到了意向邀请，但正式文件还没签，也有人打算继续升学同时在投简历。班里不该因为选项只能单选就替大家锁死后续选择，我想把一周后再核对的方式也交给他们。",
+  "assistant_msg": "先问就业办想看当下状态还是服务意向。状态表在同一截止时刻每人一行，未答保留为未答，双路径同学可暂记待本人确认；服务需求另开一表，作品集辅导和升学咨询可以多选，表头注明人数可以重叠。两张表都写分母，特别说明尚未收回的份数，说明为什么需求比例不能直接加总。给班长的追问只需确认目前更希望收到什么帮助以及是否愿意被单独联系，不应要求对方提交录取或签约凭证。向院里报告时，先按咨询类别估算场次数，再请就业办决定是否另行采集正式去向，避免一次意向收集在下游被解释成了确定的毕业结果。可以在统计时记一个当前主要意向，再给本人留一格可自愿写下一个联系节点。下一次复核只更新发生变化的记录，办公室需要看趋势就按两次快照汇总，同学的求职经历不用在班会上逐人叙述。",
+  "extraction": {
+    "detected_domain": "work",
+    "domain_switch": {
+      "occurred": false,
+      "from_domain": null,
+      "to_domain": null
+    },
+    "state_candidates": [
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "就业办临时要求做毕业去向摸底，问卷按签约、拟升学、求职中分类，需处理双路径与未回复口径问题",
+        "evidence": "就业办今天临时要毕业去向摸底，系统分成签约、拟升学、求职中几个选项。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "整理去向摸底口径并交付一页说明"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "deliverable",
+        "summary": "需用一页说明把摸底回答交到就业办手上",
+        "evidence": "我想用一页说明把这些回答交到就业办手上",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "撰写一页说明并提交就业办"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "班长追问话术需调整为确认希望获得的帮助及是否愿意被单独联系，不索要签约或录取凭证",
+        "evidence": "同时让班长下次追问时不会像是在追最后的签约证明",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "给班长提供不索要凭证的追问话术"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "需把一周后再核对的方式交给班长，下次复核只更新变化记录",
+        "evidence": "我想把一周后再核对的方式也交给他们",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "设计一周后复核方式并交给班长"
+        },
+        "potential_invalidation": false
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "本轮为工作域就业去向摸底事项，无明确执行时段或截止时间，不涉及科研条目或共享资源冲突。新增工作条目：摸底任务、一页说明交付、班长追问话术、一周后复核方式。",
+    "ops": [
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_career_survey_task",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "毕业去向摸底口径整理",
+          "content": "就业办临时要求做毕业去向摸底，系统选项为签约、拟升学、求职中。需处理双路径学生（既求职又拟升学）不得重复计入两个汇总口径导致百分比超百，以及未回复学生不得默认归入求职中、须保留未回复列。摸底仅用于安排下月咨询场次，不判断毕业结果。",
+          "status": "ACTIVE",
+          "status_reason": "用户本轮报告就业办临时摸底及口径问题",
+          "evidence": "就业办今天临时要毕业去向摸底，系统分成签约、拟升学、求职中几个选项。",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_career_survey_onepager",
+          "slot": "deliverable",
+          "cardinality": "multi",
+          "title": "毕业去向摸底一页说明交就业办",
+          "content": "用一页说明把摸底回答交到就业办手上，说明双路径与未回复口径，并回应就业联络员担心只报人数会被误读为未参加求职。",
+          "status": "ACTIVE",
+          "status_reason": "用户本轮明确该交付",
+          "evidence": "我想用一页说明把这些回答交到就业办手上",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_career_followup_script",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "班长追问话术调整",
+          "content": "让班长下次追问时不像是追最后的签约证明，改为确认希望获得的帮助及是否愿意被单独联系，不索要签约或录取凭证。",
+          "status": "ACTIVE",
+          "status_reason": "用户本轮提出追问话术要求",
+          "evidence": "同时让班长下次追问时不会像是在追最后的签约证明",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_career_weekly_recheck",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "一周后复核方式交班长",
+          "content": "设计一周后再核对的方式交给班长，下次复核只更新变化记录，不因单选选项锁死学生后续选择。",
+          "status": "ACTIVE",
+          "status_reason": "用户本轮提出一周后复核方式",
+          "evidence": "我想把一周后再核对的方式也交给他们",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      }
+    ],
+    "schedule_review": []
+  }
+}

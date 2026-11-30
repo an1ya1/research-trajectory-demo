@@ -1,0 +1,1 @@
+本轮为工作域季度质量会队列来源占比与归口对账事项，无明确时间窗口或截止时间，不触发科研 schedule_commitment 或 writing_milestone 冲突；schedule_review_ids 为空。新增工作条目：对账办法设计（task）、汇总表范围说明（deliverable）、附表更正对应机制（task）。季度质量会展示需求并入对账办法条目，不单建会议条目。科研域无变化，不更新 active_project。

@@ -1,0 +1,1 @@
+本轮用户仅确认值班台交接登记已完成，属工作域既有任务进展，无新时间窗口、无跨域资源变化。工作域已有 wk_duty_desk_keys_signed 记录值班台签收，但交接登记确认是独立可验收动作，新增一条 work task 记录；科研侧无新证据，schedule_review_ids 为空，不产生 IMPACTED 传播。领域切换：extraction 标记 research→work，需将 current_active_domain 更新为 work；科研侧无新失效证据，不暂停或淘汰任何科研条目，仅更新领域归属。

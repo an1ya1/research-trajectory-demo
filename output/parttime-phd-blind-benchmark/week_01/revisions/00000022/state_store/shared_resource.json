@@ -1,0 +1,52 @@
+{
+  "domain": "shared_resource",
+  "last_updated": "2026-12-03 23:00",
+  "single_slots": {
+    "current_active_domain": {
+      "value": "research",
+      "updated_at": "2026-12-03 23:00"
+    },
+    "remaining_time_window": {
+      "value": "周三 15:02 起至 18:00 为工作占用（A/B 分桶核对流程）；科研周五晚 19:00-22:30 在家连实验室 GPU 窗口与周六上午 10:00 前初稿发送节点暂不受影响",
+      "updated_at": "2026-12-02 15:02"
+    }
+  },
+  "multi_slots": {
+    "occupied_blocks": [
+      {
+        "id": "blk_ch3_fri",
+        "status": "ACTIVE",
+        "description": "周五晚 19:00-22:30 在家连实验室 GPU 执行实验收尾与 3.2 节写作",
+        "source_domain": "research",
+        "source_item_id": "sched_ch3_fri",
+        "updated_at": "2026-11-30 08:00"
+      },
+      {
+        "id": "blk_recall_ab_wed",
+        "status": "ACTIVE",
+        "description": "周三 15:02-18:00 处理推荐项目 A/B 分桶异常核对流程，今天下班前排掉一种可能性",
+        "source_domain": "work",
+        "source_item_id": "work_recall_ab_window",
+        "updated_at": "2026-12-02 15:02"
+      }
+    ],
+    "compute_or_env_constraints": [
+      {
+        "id": "env_ch3_gpu",
+        "status": "ACTIVE",
+        "description": "在家远程连接实验室 GPU 执行实验",
+        "source_domain": "research",
+        "source_item_id": "exp_ch3_planA",
+        "updated_at": "2026-11-30 08:00"
+      },
+      {
+        "id": "env_recall_test_tenant",
+        "status": "ACTIVE",
+        "description": "测试商户主动提供的样本数据，候选内容不得贴到公共频道",
+        "source_domain": "work",
+        "source_item_id": "work_recall_cache_partition",
+        "updated_at": "2026-12-02 10:38"
+      }
+    ]
+  }
+}

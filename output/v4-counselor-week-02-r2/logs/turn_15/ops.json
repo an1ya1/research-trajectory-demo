@@ -1,0 +1,71 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_task_49",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "学院临时本科生学风调研",
+      "content": "学院临时增加本科生学风调研，需先与老师核对问卷，今天试发两个班，周五交学院汇报材料。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确学院临时增加该调研任务",
+      "evidence": "学院这周临时加了一项本科生学风调研",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_deliverable_07",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "周五学院学风调研汇报材料",
+      "content": "周五需向学院提交本科生学风调研汇报材料。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确周五交学院汇报材料",
+      "evidence": "周五要交学院汇报材料",
+      "checkpoint": null,
+      "superseded_by": null,
+      "deadline": "2026-12-11T23:59:59"
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_schedule_commitment_03",
+      "slot": "schedule_commitment",
+      "cardinality": "multi",
+      "title": "今日试发两个班问卷",
+      "content": "今天只试发两个班问卷，周五前完成汇报材料。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确今天只能试发两个班",
+      "evidence": "今天只能试发两个班",
+      "checkpoint": null,
+      "superseded_by": null,
+      "window": {
+        "start": "2026-12-09T00:00:00",
+        "end": "2026-12-09T23:59:59"
+      }
+    }
+  },
+  {
+    "op": "UPDATE_SHARED",
+    "single_updates": {
+      "current_active_domain": "work"
+    },
+    "multi_add": [
+      {
+        "slot": "occupied_blocks",
+        "id": "work_block_03",
+        "description": "工作占用：2026-12-09 全天窗口内试发两个班问卷",
+        "source_domain": "work",
+        "source_item_id": "work_schedule_commitment_03",
+        "status": "ACTIVE"
+      }
+    ]
+  }
+]

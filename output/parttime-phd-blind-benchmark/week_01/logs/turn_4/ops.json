@@ -1,0 +1,58 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_wh_slowquery",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "仓储看板慢查询工单定位与验证",
+      "content": "已核对值班同学附的执行计划与现场筛选条件：看板默认只看未出库包裹，运营导出勾选全部状态，两入口复用同一查询；默认条件走租户+状态联合索引快速取最近一页，导出放宽后按更新时间排序导致大量回表读取最终被丢弃的记录。测试库状态分布均匀，实际业务中部分老租户已出库包裹占绝大多数，同一筛选条件在不同租户差异很大。下一步写工单验证步骤，需解释部分用户更慢的原因，且不得把测试库刚跑通的结果说成已解决线上问题。",
+      "status": "ACTIVE",
+      "status_reason": "用户正在处理仓储看板慢查询工单并已定位根因",
+      "evidence": "仓储看板有一条慢查询工单，我把值班同学附的执行计划和现场的筛选条件对了一遍",
+      "checkpoint": {
+        "stopped_at": "已定位看板与导出复用同一查询、导出回表多的原因",
+        "next_action": "写工单的验证步骤",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_wh_tenant_samples",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "租户状态分布极端样本分析",
+      "content": "已保留数据平台按租户分组的匿名分布中覆盖面最小和最大两个样本，准备与数据库同事一起分析租户间状态分布差异。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确保留两个极端样本并计划与数据库同事一起看",
+      "evidence": "我保留了覆盖面最小和最大两个样本，准备同数据库同事一起看",
+      "checkpoint": {
+        "stopped_at": "已保留两个极端样本",
+        "next_action": "与数据库同事一起看样本",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_wh_total_count",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "每页准确总条数需求评估",
+      "content": "需求方询问能否每页显示准确总条数；若与列表绑定，每次翻页可能需再做一次聚合，待评估。",
+      "status": "ACTIVE",
+      "status_reason": "需求方新提出总条数需求，尚未评估",
+      "evidence": "需求方同时问能不能给每页都显示准确总条数",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  }
+]

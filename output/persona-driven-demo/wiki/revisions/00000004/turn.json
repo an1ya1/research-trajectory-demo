@@ -1,0 +1,30 @@
+{
+  "revision": 4,
+  "turn_id": "day1-work-detail",
+  "timestamp": "2026-11-28T14:00:00+08:00",
+  "user_msg": "客户接口测试要核对内部字段 orchid_revision，我正在补这项测试。",
+  "assistant_msg": "",
+  "extraction": {
+    "event_id": "day1-work-detail",
+    "detected_domain": "work",
+    "domain_switch": {
+      "occurred": false,
+      "from_domain": null,
+      "to_domain": null
+    }
+  },
+  "decision": {
+    "reasoning": "隐藏事件账本 day1-work-detail 的已核验状态补丁。",
+    "ops": [
+      {
+        "op": "REFINE_ITEM",
+        "domain": "work",
+        "target_id": "work_001",
+        "fields": {
+          "content": "补客户需求文档和接口测试。客户接口测试要核对内部字段 orchid_revision，我正在补这项测试。",
+          "evidence": "客户接口测试要核对内部字段 orchid_revision，我正在补这项测试。"
+        }
+      }
+    ]
+  }
+}

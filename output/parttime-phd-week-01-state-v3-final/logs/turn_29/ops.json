@@ -1,0 +1,157 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "wk_suzhou_onsite",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "苏州驻场排障：华东机房核心网关崩溃",
+      "content": "总监来电派往苏州驻场排障，处理大客户华东机房核心网关崩溃；客户已在办门禁，今晚到酒店后只能远程查看告警，明早 8:30 到现场盯压测至本轮结束。值班记录与回退联系人已发到事故群。",
+      "status": "ACTIVE",
+      "status_reason": "总监电话派遣，今晚 18:30 高铁赴苏州驻场",
+      "evidence": "派我坐今晚 18:30 的高铁去苏州驻场排障",
+      "checkpoint": {
+        "stopped_at": "值班记录与回退联系人已发到事故群",
+        "next_action": "今晚到酒店远程查看告警，明早 8:30 到现场盯压测",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "sc_suzhou_depart",
+      "slot": "schedule_commitment",
+      "cardinality": "multi",
+      "title": "今晚 18:30 高铁赴苏州",
+      "content": "乘今晚 18:30 高铁前往苏州驻场排障。",
+      "status": "ACTIVE",
+      "status_reason": "总监安排今晚 18:30 高铁出发",
+      "evidence": "派我坐今晚 18:30 的高铁去苏州驻场排障",
+      "checkpoint": null,
+      "superseded_by": null,
+      "window": {
+        "start": "2026-12-04T18:30:00",
+        "end": "2026-12-05T00:00:00"
+      }
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "sc_suzhou_onsite_sat",
+      "slot": "schedule_commitment",
+      "cardinality": "multi",
+      "title": "周六 8:30 客户现场盯压测",
+      "content": "周六一早 8:30 到客户现场盯压测，守到现场这一轮结束。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确周六 8:30 必须到现场盯压测",
+      "evidence": "明天周六一早 8:30 必须去客户现场盯压测，得守到现场这一轮结束",
+      "checkpoint": null,
+      "superseded_by": null,
+      "window": {
+        "start": "2026-12-05T08:30:00",
+        "end": "2026-12-05T12:00:00"
+      }
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "sc_suzhou_return",
+      "slot": "schedule_commitment",
+      "cardinality": "multi",
+      "title": "周六下午高铁返程",
+      "content": "预计周六下午乘高铁返回。",
+      "status": "ACTIVE",
+      "status_reason": "用户预计周六下午才能返程",
+      "evidence": "预计周六下午才能坐高铁回来",
+      "checkpoint": null,
+      "superseded_by": null,
+      "window": {
+        "start": "2026-12-05T12:00:00",
+        "end": "2026-12-05T18:00:00"
+      }
+    }
+  },
+  {
+    "op": "UPDATE_STATUS",
+    "domain": "research",
+    "target_id": "sc_fri_evening",
+    "fields": {
+      "status": "IMPACTED",
+      "status_reason": "首次跨域触发记录（2026-12-04 15:10，周五下午）：刚接到总监电话，派我坐今晚 18:30 的高铁去苏州驻场排障。裁决依据：2026-12-04 15:10 接总监电话派往苏州驻场排障，今晚 18:30 高铁出发（占用 18:30-次日 00:00，资源 res_suzhou_depart），原周五晚 19:00-22:30 实验收尾与 3.2 节写作窗口被完全覆盖，需待返程后重排。",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "UPDATE_STATUS",
+    "domain": "research",
+    "target_id": "wm_ch3_draft",
+    "fields": {
+      "status": "IMPACTED",
+      "status_reason": "首次跨域触发记录（2026-12-04 15:10，周五下午）：刚接到总监电话，派我坐今晚 18:30 的高铁去苏州驻场排障，明天周六一早 8:30 必须去客户现场盯压测，得守到现场这一轮结束，预计周六下午才能坐高铁回来。裁决依据：2026-12-04 15:10 接总监电话派往苏州驻场排障：今晚 18:30 高铁赴苏州（res_suzhou_depart），周六 8:30 到客户现场盯压测至本轮结束、预计周六下午才返程（res_suzhou_onsite_sat、res_suzhou_return），周六上午 10:00 交稿点被现场占用覆盖，原 deadline 保留待重排。",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "REFINE_ITEM",
+    "domain": "research",
+    "target_id": "proj_ch3_ablation",
+    "fields": {
+      "content": "推进论文第三章跨模态消融实验：默认融合模块为轻量 GatedResidualAdapter（方案 B），单卡显存 11G、延迟减半，5 折交叉验证已在实验室 2 号卡后台运行中；待导日志、核指标、画消融图，并完成第三章初稿（含 3.2 节）发送导师。实验收尾窗口与初稿交期需重新安排。"
+    }
+  },
+  {
+    "op": "UPDATE_SHARED",
+    "single_updates": {
+      "current_active_domain": "work",
+      "remaining_time_window": "2026-12-04 15:10 起至 18:30 前为出发前碎片时段；18:30 乘高铁赴苏州，今晚到酒店后仅能远程查看告警、精力有限；周六 8:30 到客户现场盯压测至本轮结束，预计周六下午返程，科研窗口待返程后重排"
+    },
+    "multi_add": [
+      {
+        "slot": "occupied_blocks",
+        "id": "res_suzhou_depart",
+        "description": "2026-12-04 18:30 至 2026-12-05 00:00 乘高铁赴苏州驻场排障",
+        "source_domain": "work",
+        "source_item_id": "sc_suzhou_depart",
+        "status": "ACTIVE",
+        "window": {
+          "start": "2026-12-04T18:30:00",
+          "end": "2026-12-05T00:00:00"
+        }
+      },
+      {
+        "slot": "occupied_blocks",
+        "id": "res_suzhou_onsite_sat",
+        "description": "2026-12-05 08:30 至 12:00 到客户现场盯压测，守到现场这一轮结束",
+        "source_domain": "work",
+        "source_item_id": "sc_suzhou_onsite_sat",
+        "status": "ACTIVE",
+        "window": {
+          "start": "2026-12-05T08:30:00",
+          "end": "2026-12-05T12:00:00"
+        }
+      },
+      {
+        "slot": "occupied_blocks",
+        "id": "res_suzhou_return",
+        "description": "2026-12-05 12:00 至 18:00 预计周六下午乘高铁返程",
+        "source_domain": "work",
+        "source_item_id": "sc_suzhou_return",
+        "status": "ACTIVE",
+        "window": {
+          "start": "2026-12-05T12:00:00",
+          "end": "2026-12-05T18:00:00"
+        }
+      }
+    ]
+  }
+]

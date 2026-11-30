@@ -1,0 +1,1 @@
+本轮为工作域，无领域切换。抽取到毕业去向摸底相关新工作条目：一页说明交付就业办（deliverable）、班长追问话术（task）、一周后复核方式交付（task）、一周后复核时间承诺（schedule_commitment）。均为新增，无冲突证据，不修改科研条目；共享资源仅记录一周后复核占用，current_active_domain 保持 work。

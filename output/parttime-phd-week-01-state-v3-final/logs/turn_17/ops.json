@@ -1,0 +1,38 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "wk_config_cursor_stale",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "配置中心旧游标早于保留窗口导致流控策略未更新排查",
+      "content": "配置中心切换订阅协议后两个业务实例未收到流控策略更新，日志显示订阅成功、控制面心跳正常，但业务版本落后三版。问题发生前实例在滚动重启，重连携带旧游标，服务端仅从游标之后推增量；怀疑游标早于保留窗口，而控制台未将此类情况视为异常，仅返回空变更列表。同事建议每次重连先拉全量，但大租户配置几十兆、全实例同时启动压力过大，需保留增量收益并区分“确实无变化”与“无法提供历史”。",
+      "status": "ACTIVE",
+      "status_reason": "用户正在排查配置中心订阅协议切换后实例未收到流控策略更新",
+      "evidence": "配置中心切换订阅协议以后，有两个很安静的业务实例没收到流控策略更新",
+      "checkpoint": {
+        "stopped_at": "已定位到滚动重启携带旧游标、服务端仅推增量且空变更列表未被视为异常；已评估全量重连压力过大",
+        "next_action": "在保留增量的前提下设计状态对账与回退流程",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "wk_config_reconcile_design",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "配置订阅状态对账与回退流程设计",
+      "content": "设计状态对账与回退流程：明确区分“确实没有变化”与“已无法提供这段历史”，并解决客户端拿到全量快照时本地仍有旧事件排队、避免新快照被旧事件回写覆盖的问题。",
+      "status": "ACTIVE",
+      "status_reason": "用户要求设计状态对账和回退流程",
+      "evidence": "帮我设计一下状态对账和回退流程，尤其是客户端拿到全量时本地还有几个旧事件排队，怎样才能避免新快照被旧事件写回去。",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  }
+]

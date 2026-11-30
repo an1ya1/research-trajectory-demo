@@ -1,0 +1,31 @@
+[
+  {
+    "op": "UPDATE_STATUS",
+    "domain": "work",
+    "target_id": "work_deliverable_incident_report",
+    "fields": {
+      "status": "DONE",
+      "status_reason": "用户明确表示客户复盘报告已发出并完成交付",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "UPDATE_SHARED",
+    "single_updates": {
+      "current_active_domain": "research",
+      "remaining_time_window": "睡前约 45 分钟（2026-11-29 21:40 起）",
+      "energy_level": "低，脑子快烧干了"
+    },
+    "multi_add": [
+      {
+        "slot": "occupied_blocks",
+        "id": "work_block_1129_incident",
+        "description": "工作占用：紧急事故处理，2026-11-29T14:15:00 至 2026-11-29T21:30:00，已结束",
+        "source_domain": "work",
+        "source_item_id": "work_task_api_gateway_incident",
+        "status": "DONE"
+      }
+    ]
+  }
+]

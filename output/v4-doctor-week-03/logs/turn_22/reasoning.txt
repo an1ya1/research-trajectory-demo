@@ -1,0 +1,1 @@
+本轮为工作域新任务：病区实习秘书轮转训练包因界面调整需重新设计验收方式。现有工作条目中无对应训练包验收条目，新增一条 work/task。该任务无明确执行时段或截止时间，不产生 occupied_blocks，不挤压科研 schedule_commitment（sc_thu_evening 已 IMPACTED，sc_weekend_hr_forest 无窗口冲突），故不改科研条目与共享资源。新条目尚无已完成的执行步骤，checkpoint 置 null。

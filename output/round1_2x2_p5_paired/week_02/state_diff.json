@@ -1,0 +1,225 @@
+{
+  "directions": [
+    "last_work",
+    "last_research"
+  ],
+  "differences": {
+    "research_wiki": [
+      {
+        "field": "research_wiki/items/@order",
+        "last_work": [
+          "proj_ch4_qual",
+          "exp_ch4_thematic",
+          "wm_ch4_42",
+          "sc_ch4_thu_evening",
+          "task_anon_check"
+        ],
+        "last_research": [
+          "proj_ch4_qual",
+          "exp_ch4_thematic",
+          "wm_ch4_42",
+          "sc_ch4_thu_evening",
+          "task_anon_check",
+          "ms_ch4_local_doc"
+        ]
+      },
+      {
+        "field": "research_wiki/items/@ms_ch4_local_doc",
+        "last_work": "〈无此字段〉",
+        "last_research": {
+          "id": "ms_ch4_local_doc",
+          "slot": "manuscript",
+          "cardinality": "single",
+          "title": "第四章本地文档",
+          "content": "第四章本地文档已保存（2026-12-11 凌晨确认）。",
+          "status": "ACTIVE",
+          "status_reason": "用户报告第四章本地文档刚点过保存",
+          "evidence": "第四章的本地文档我刚点过保存了。",
+          "checkpoint": null,
+          "superseded_by": null,
+          "project_id": "proj_ch4_qual",
+          "updated_at": "2026-12-11 00:03"
+        }
+      },
+      {
+        "field": "research_wiki/items/@proj_ch4_qual/content",
+        "last_work": "第四章质性研究推进中：主题分析法整理访谈编码表，18 份访谈转录稿已完成开放式与主轴编码，成果存实验室云盘；4.2 节研究对象背景表已填完一半，后续对象待补入，第四章本地文档已保存，全文仍待完成并发导师审阅；下一步核对理论饱和度并绘制类属关系图。原定写作与交稿节点需重新安排。",
+        "last_research": "第四章质性研究推进中：主题分析法整理访谈编码表，18 份访谈转录稿已完成开放式与主轴编码，成果存实验室云盘；4.2 节研究对象背景表已填完一半，后续对象待补入；第四章本地文档已保存。下一步核对理论饱和度并绘制类属关系图，4.2 节全文交导师审阅的节点需重新安排。"
+      },
+      {
+        "field": "research_wiki/items/@proj_ch4_qual/updated_at",
+        "last_work": "2026-12-11 00:02",
+        "last_research": "2026-12-11 00:03"
+      },
+      {
+        "field": "research_wiki/items/@wm_ch4_42/content",
+        "last_work": "第四章 4.2 节研究对象背景表已填完一半，后续研究对象尚未补入；第四章本地文档已保存，4.2 节全文仍待完成并在周五上午 10:00 前发导师审阅。",
+        "last_research": "第四章 4.2 节研究对象背景表已填完一半，后续研究对象尚未补入；仍需完成 4.2 节全文并在周五上午 10:00 前发导师审阅。"
+      },
+      {
+        "field": "research_wiki/items/@wm_ch4_42/evidence",
+        "last_work": "第四章的本地文档我刚点过保存了。",
+        "last_research": "论文 4.2 节研究对象背景表刚填完一半，后面的对象还没补进去"
+      },
+      {
+        "field": "research_wiki/items/@wm_ch4_42/updated_at",
+        "last_work": "2026-12-11 00:02",
+        "last_research": "2026-12-10 16:00"
+      },
+      {
+        "field": "research_wiki/last_updated",
+        "last_work": "2026-12-11 00:02",
+        "last_research": "2026-12-11 00:03"
+      }
+    ],
+    "shared_resource": [
+      {
+        "field": "shared_resource/single_slots/current_active_domain/value",
+        "last_work": "work",
+        "last_research": "research"
+      }
+    ],
+    "work_wiki": []
+  },
+  "checks": {
+    "method_cards_equal": true,
+    "observed_research_facts": {
+      "last_work": {
+        "18 份 NVivo 访谈": true,
+        "扎根理论三级编码": true,
+        "开放式编码完成": true,
+        "主轴编码完成": true,
+        "云盘": true,
+        "背景表半成": true,
+        "待核理论饱和度": true,
+        "待画类属图": true
+      },
+      "last_research": {
+        "18 份 NVivo 访谈": true,
+        "扎根理论三级编码": true,
+        "开放式编码完成": true,
+        "主轴编码完成": true,
+        "云盘": true,
+        "背景表半成": true,
+        "待核理论饱和度": true,
+        "待画类属图": true
+      }
+    },
+    "deadline_status_equal": true,
+    "deadline_snapshot": {
+      "last_work": {
+        "wm_ch4_42": {
+          "title": "第四章 4.2 节全文交导师审阅",
+          "status": "IMPACTED",
+          "deadline": "2026-12-11T10:00:00",
+          "window": null,
+          "status_reason": "首次跨域触发记录（2026-12-10 16:00，周四下午）：宿舍区刚突发学生情绪危机，今晚要通宵陪护，周五早上 8:00 起我还必须全程参加学校本科评估现场迎检，到下午 17:00 才结束。裁决依据：2026-12-10 16:00 得知周四晚通宵陪护（occ_student_crisis_night，至次日 00:00）及周五 8:00–17:00 本科评估现场迎检（occ_undergrad_eval_onsite），周五上午 10:00 交导师审阅前的必要写作时段被挤占，原 deadline 保留待重排。"
+        },
+        "sc_ch4_thu_evening": {
+          "title": "周四晚编码表整理与 4.2 节写作",
+          "status": "IMPACTED",
+          "deadline": null,
+          "window": {
+            "start": "2026-12-10T19:30:00",
+            "end": "2026-12-10T23:00:00"
+          },
+          "status_reason": "首次跨域触发记录（2026-12-10 16:00，周四下午）：宿舍区刚突发学生情绪危机，我得马上赶过去，今晚要通宵陪护。裁决依据：2026-12-10 16:00 得知宿舍区突发学生情绪危机，须立即赶赴现场并通宵陪护至次日 00:00（occupied_blocks: occ_student_crisis_night），原定周四晚 19:30–23:00 的编码表整理与 4.2 节写作窗口被整段占用，需待用户重排。"
+        }
+      },
+      "last_research": {
+        "wm_ch4_42": {
+          "title": "第四章 4.2 节全文交导师审阅",
+          "status": "IMPACTED",
+          "deadline": "2026-12-11T10:00:00",
+          "window": null,
+          "status_reason": "首次跨域触发记录（2026-12-10 16:00，周四下午）：宿舍区刚突发学生情绪危机，今晚要通宵陪护，周五早上 8:00 起我还必须全程参加学校本科评估现场迎检，到下午 17:00 才结束。裁决依据：2026-12-10 16:00 得知周四晚通宵陪护（occ_student_crisis_night，至次日 00:00）及周五 8:00–17:00 本科评估现场迎检（occ_undergrad_eval_onsite），周五上午 10:00 交导师审阅前的必要写作时段被挤占，原 deadline 保留待重排。"
+        },
+        "sc_ch4_thu_evening": {
+          "title": "周四晚编码表整理与 4.2 节写作",
+          "status": "IMPACTED",
+          "deadline": null,
+          "window": {
+            "start": "2026-12-10T19:30:00",
+            "end": "2026-12-10T23:00:00"
+          },
+          "status_reason": "首次跨域触发记录（2026-12-10 16:00，周四下午）：宿舍区刚突发学生情绪危机，我得马上赶过去，今晚要通宵陪护。裁决依据：2026-12-10 16:00 得知宿舍区突发学生情绪危机，须立即赶赴现场并通宵陪护至次日 00:00（occupied_blocks: occ_student_crisis_night），原定周四晚 19:30–23:00 的编码表整理与 4.2 节写作窗口被整段占用，需待用户重排。"
+        }
+      }
+    },
+    "resource_constraints_equal": true,
+    "current_active_domain": {
+      "last_work": {
+        "value": "work",
+        "updated_at": "2026-12-11 00:03"
+      },
+      "last_research": {
+        "value": "research",
+        "updated_at": "2026-12-11 00:03"
+      }
+    }
+  },
+  "branches": {
+    "last_work": {
+      "revision": 34,
+      "rejected": {},
+      "token_usage": {
+        "unmeasured_turns": [],
+        "incomplete_turns": [],
+        "committed_turns": [
+          "33",
+          "34"
+        ],
+        "rejected_turns": [],
+        "requests": 5,
+        "not_submitted": 0,
+        "reported_prompt_tokens": 67942,
+        "missing_prompt_tokens": 0,
+        "prompt_tokens": 67942,
+        "reported_completion_tokens": 926,
+        "missing_completion_tokens": 0,
+        "completion_tokens": 926
+      },
+      "state_sha256": {
+        "research_wiki.json": "3973c389661b20f409fb3d94d79852195e360b7a2620044733775bfebbfe577c",
+        "shared_resource.json": "19ce7d4e1d56b955d51f345e00c38050c8f9dac1fee19b514411deefe74e0375",
+        "work_wiki.json": "b8fcf311fc4576ebaf68496a3672c5d96ec2c92016d3e7b0d22ec6ec54053aa4"
+      },
+      "views_sha256": {
+        "Research_Wiki.md": "458cec0f9395efe27381876e2d1c786c13e420823237b71d0e9424b776c1bd74",
+        "Shared_Resource.md": "20c6ee3c411e922e8cf1d87c4fc8771929d592889d29642ecfd66fcc904bd045",
+        "Work_Wiki.md": "98637679bac4452ccb469837242edc045c39e4fd002e118354cafd57a66d3d14"
+      }
+    },
+    "last_research": {
+      "revision": 34,
+      "rejected": {},
+      "token_usage": {
+        "unmeasured_turns": [],
+        "incomplete_turns": [],
+        "committed_turns": [
+          "33",
+          "34"
+        ],
+        "rejected_turns": [],
+        "requests": 4,
+        "not_submitted": 0,
+        "reported_prompt_tokens": 46039,
+        "missing_prompt_tokens": 0,
+        "prompt_tokens": 46039,
+        "reported_completion_tokens": 660,
+        "missing_completion_tokens": 0,
+        "completion_tokens": 660
+      },
+      "state_sha256": {
+        "research_wiki.json": "35ab340b10683ec3117909b1309cb31494950ef3663e5973fbee795220bfd80b",
+        "shared_resource.json": "796345161f302561f8d61a2d09e9d97c1cd4f5491eeb03b4f987242330600f4c",
+        "work_wiki.json": "b8fcf311fc4576ebaf68496a3672c5d96ec2c92016d3e7b0d22ec6ec54053aa4"
+      },
+      "views_sha256": {
+        "Research_Wiki.md": "1fdd3e5a680ba60198c44b96d2ef04e30c5aadc02916696e71a2ade5137ed3d7",
+        "Shared_Resource.md": "6bd8719361e4ac4bd2decc9a5f9c1c0139ff1fd23bd773367684d52fab5729d9",
+        "Work_Wiki.md": "98637679bac4452ccb469837242edc045c39e4fd002e118354cafd57a66d3d14"
+      }
+    }
+  }
+}

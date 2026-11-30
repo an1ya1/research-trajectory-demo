@@ -1,0 +1,79 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "wk_qc_dual_version_material",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "季度基线表双用途版本（核查版与共享摘要）",
+      "content": "制作两种用途版本：小范围核查版保留逐项依据供授权人员内网核对底表；共享摘要按最小展示规则合并小类、同步排序与脚注、检查合计能否倒推隐藏小格，图例改用纹理与色彩共同区分，避免小样本重识别。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确要求做两种用途版本并防小样本重识别",
+      "evidence": "材料怎样做两种用途的版本，既让审核人能判断计算有没有错，又别让小样本一眼看出某个具体经历？",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "wk_qc_summary_readthrough",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "不了解底表的同事只读试读摘要",
+      "content": "审批前找不了解底表明细的同事，只告知汇报对象，以只读授权视角试读摘要，检查是否还能从摘要拼回特定对象。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确要求安排不了解底表的同事试读摘要",
+      "evidence": "审批时最好找不了解底表明细的同事读一遍，只告诉他汇报对象是谁，看是否还能从摘要把特定对象拼回去",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "wk_qc_file_version_control",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "防止旧附件误发的文件管理机制",
+      "content": "文件名加入用途、批准日期与版本；发布目录只放经复核的摘要，工作目录不对外共享；发出前由另一位同事核对附件标题与隐藏页，防止带隐藏工作表的核查版被当作摘要发送。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确要求防止旧附件被拖进大群",
+      "evidence": "我们还需要一个防止旧附件被拖进大群的办法，临近交付容易找错文件",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "wk_qc_summary_send_1218",
+      "slot": "schedule_commitment",
+      "cardinality": "multi",
+      "title": "周五早医务科接收摘要并进入院内交流材料",
+      "content": "周五早上医务科接收摘要，该摘要还会进入大范围院内交流材料；两份用途不同的材料各自签好后由秘书处理发送。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确周五早上医务科接收摘要",
+      "evidence": "周五早上医务科接收的摘要还会进大范围的院内交流材料",
+      "checkpoint": null,
+      "superseded_by": null,
+      "deadline": "2026-12-18T08:00:00",
+      "window": {
+        "start": "2026-12-18T00:00:00",
+        "end": "2026-12-18T12:00:00"
+      }
+    }
+  },
+  {
+    "op": "UPDATE_SHARED",
+    "single_updates": {
+      "current_active_domain": "work",
+      "remaining_time_window": "当前 2026-12-17 10:45 处于工作域，处理质控材料双用途版本与防误发机制；周五早上医务科接收摘要，科研写作与实验执行时段待重排"
+    },
+    "multi_add": []
+  }
+]

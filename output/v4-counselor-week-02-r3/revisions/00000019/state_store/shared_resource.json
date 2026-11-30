@@ -1,0 +1,67 @@
+{
+  "domain": "shared_resource",
+  "last_updated": "2026-12-09 14:10",
+  "single_slots": {
+    "current_active_domain": {
+      "value": "work",
+      "updated_at": "2026-12-09 08:35"
+    },
+    "remaining_time_window": {
+      "value": "距明天中午交稿截止约 2026-12-09 14:10 至 2026-12-10 12:00",
+      "updated_at": "2026-12-09 14:10"
+    }
+  },
+  "multi_slots": {
+    "occupied_blocks": [
+      {
+        "id": "work_block_01",
+        "status": "ACTIVE",
+        "description": "工作占用：今天中午前完成各班志愿服务参与情况摸底上报（10:05–12:00）。",
+        "source_domain": "work",
+        "source_item_id": "work_task_08",
+        "updated_at": "2026-12-07 10:05"
+      },
+      {
+        "id": "work_block_02",
+        "status": "ACTIVE",
+        "description": "工作占用：一周后进行去向记录复核（2026-12-14 全天窗口）。",
+        "source_domain": "work",
+        "source_item_id": "work_schedule_commitment_01",
+        "updated_at": "2026-12-07 14:45"
+      },
+      {
+        "id": "work_block_03",
+        "status": "ACTIVE",
+        "description": "工作占用：明天（2026-12-09 全天窗口）向全班发出活动通知；教室确认过晚将导致已印海报作废。",
+        "source_domain": "work",
+        "source_item_id": "work_schedule_commitment_02",
+        "updated_at": "2026-12-08 09:12"
+      },
+      {
+        "id": "work_block_04",
+        "status": "ACTIVE",
+        "description": "工作占用：下午与双方老师协商自习室共用排班（2026-12-08 13:00–18:00）。",
+        "source_domain": "work",
+        "source_item_id": "work_schedule_commitment_03",
+        "updated_at": "2026-12-08 15:12"
+      },
+      {
+        "id": "work_block_05",
+        "status": "ACTIVE",
+        "description": "工作占用：今天（2026-12-09 全天窗口）试发两个班学风调研问卷。",
+        "source_domain": "work",
+        "source_item_id": "work_schedule_commitment_04",
+        "updated_at": "2026-12-09 08:35"
+      },
+      {
+        "id": "work_block_06",
+        "status": "ACTIVE",
+        "description": "工作占用：明天中午前交付社团年度风采项目作品（2026-12-09 14:10–2026-12-10 12:00）。",
+        "source_domain": "work",
+        "source_item_id": "work_schedule_commitment_06",
+        "updated_at": "2026-12-09 14:10"
+      }
+    ],
+    "compute_or_env_constraints": []
+  }
+}

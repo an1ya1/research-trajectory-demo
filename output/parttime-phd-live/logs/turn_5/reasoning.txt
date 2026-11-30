@@ -1,0 +1,1 @@
+本轮用户明确工作域紧急事故：需今天留在公司修复大客户生产环境 API 网关限流配置并压测通过、向客户 VP 输出事故复盘报告、总监已拉紧急作战会；最早 21:30 到家。新增工作 task/deliverable/meeting 条目，并更新共享资源：current_active_domain 保持 work，remaining_time_window 改为今日全天在公司、最早 21:30 到家，新增 occupied_blocks 记录今日全天被事故处理占用。科研侧无新指令，方案B后台任务维持 ACTIVE，不标 IMPACTED（后台运行不受影响）。

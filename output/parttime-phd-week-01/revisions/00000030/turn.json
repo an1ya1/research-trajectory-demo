@@ -1,0 +1,130 @@
+{
+  "revision": 30,
+  "turn_id": "30",
+  "timestamp": "2026-12-04 16:46",
+  "user_msg": "订票和差旅审批已经弄好，客户现场进门需要核对姓名和证件，我请行政单独和前台对接，群里只留了访客申请的编号。这次压测要用的两台预发机器到现在才腾出来，场地同事说明早会准备好隔离网络。我把操作手册里需要客户当场确认的几处圈出来，交给测试负责人带纸质版。走之前还要处理一个交接问题，客户临时拉的讨论群跟我们的值班群不是一拨人，告警确认应该出自哪个群？我不想双方都以为对方已经通知了。",
+  "assistant_msg": "用已有的值班记录作为主线，每条告警标出接单人、首次确认时间和下一次同步时间。需要客户配合时由指定接口人把同一编号转入客户群，客户的确认再回填原记录。这样两个群都能讨论，各自能看到的资料也可以不同。纸质材料只带现场需要签字的操作项，服务内部的访问地址和凭据继续走公司批准的交付渠道。",
+  "extraction": {
+    "detected_domain": "work",
+    "domain_switch": {
+      "occurred": false,
+      "from_domain": null,
+      "to_domain": null
+    },
+    "state_candidates": [
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "订票和差旅审批已完成，客户现场进门需核对姓名和证件，行政单独对接前台，群内仅留访客申请编号",
+        "evidence": "订票和差旅审批已经弄好，客户现场进门需要核对姓名和证件，我请行政单独和前台对接，群里只留了访客申请的编号。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "两台预发机器刚腾出，场地同事明早准备隔离网络",
+        "evidence": "这次压测要用的两台预发机器到现在才腾出来，场地同事说明早会准备好隔离网络。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "deliverable",
+        "summary": "操作手册中需客户当场确认的几处已圈出，交测试负责人带纸质版",
+        "evidence": "我把操作手册里需要客户当场确认的几处圈出来，交给测试负责人带纸质版。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "待处理交接问题：客户临时讨论群与值班群不同，需明确告警确认出自哪个群",
+        "evidence": "走之前还要处理一个交接问题，客户临时拉的讨论群跟我们的值班群不是一拨人，告警确认应该出自哪个群？",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "本轮为工作域进展：订票差旅审批完成、预发机器腾出待隔离网络、操作手册圈注交测试负责人、客户临时讨论群与值班群告警确认归属待交接。均为工作域独立任务/交付，新增条目；无科研时间承诺受影响，schedule_review_ids 为空。",
+    "ops": [
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_task_travel_approval_done",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "订票与差旅审批完成及客户现场进门对接",
+          "content": "订票和差旅审批已完成；客户现场进门需核对姓名和证件，已请行政单独与前台对接，群内仅留访客申请编号。",
+          "status": "ACTIVE",
+          "status_reason": "用户本轮说明订票与差旅审批已完成并安排进门对接",
+          "evidence": "订票和差旅审批已经弄好，客户现场进门需要核对姓名和证件，我请行政单独和前台对接，群里只留了访客申请的编号。",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_task_preprod_machines_ready",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "两台预发机器腾出待场地准备隔离网络",
+          "content": "压测所需两台预发机器刚腾出，场地同事明早准备隔离网络。",
+          "status": "ACTIVE",
+          "status_reason": "用户本轮说明预发机器已腾出、明早准备隔离网络",
+          "evidence": "这次压测要用的两台预发机器到现在才腾出来，场地同事说明早会准备好隔离网络。",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_deliv_manual_confirm_marks",
+          "slot": "deliverable",
+          "cardinality": "multi",
+          "title": "操作手册客户当场确认处圈注（纸质版交测试负责人）",
+          "content": "已圈出操作手册中需客户当场确认的几处，交测试负责人带纸质版。",
+          "status": "ACTIVE",
+          "status_reason": "用户本轮说明已圈出确认处并交测试负责人",
+          "evidence": "我把操作手册里需要客户当场确认的几处圈出来，交给测试负责人带纸质版。",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_task_alert_group_handover",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "交接：明确告警确认应出自客户讨论群还是值班群",
+          "content": "客户临时拉的讨论群与值班群不是同一拨人，走之前需处理该交接问题：告警确认应出自哪个群。",
+          "status": "ACTIVE",
+          "status_reason": "用户本轮提出该待处理交接问题",
+          "evidence": "走之前还要处理一个交接问题，客户临时拉的讨论群跟我们的值班群不是一拨人，告警确认应该出自哪个群？",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      }
+    ]
+  }
+}

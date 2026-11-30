@@ -1,0 +1,55 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_inv_conn_timeout",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "库存服务连接超时排查",
+      "content": "晨会已散。仪表盘活跃连接接近上限，但数据库语句执行时间未变长。变更记录显示库存余额与冻结明细由两次单独查询改为在一个只读事务内查完再传格式化函数；带多库位的商品会在事务内调用字典服务补库位名称并排序。两条追踪记录显示库存查询仅占很小一段，其余时间花在补名称和排序上。下一步：在联调记录中区分必须保持同一读视图的数据与可延迟补齐的展示信息，留一份可共同核对的样例。仓配团队担心缩小事务范围会导致客服看到余额与明细不一致；运维提议今晚把连接池扩大一倍，需先按样例核对余额与冻结数、记录峰值空闲连接后再评估。",
+      "status": "ACTIVE",
+      "status_reason": "用户正在排查库存服务连接超时并计划整理联调样例",
+      "evidence": "我想先在联调记录里区分必须保持同一读视图的数据和可以晚一点补齐的展示信息，留一份大家能共同核对的样例",
+      "checkpoint": {
+        "stopped_at": "已查看仪表盘连接数与数据库执行时间，抽取两条追踪记录",
+        "next_action": "在联调记录中区分必须保持同一读视图的数据与可延迟补齐的展示信息，并留可共同核对的样例",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_meeting_1130",
+      "slot": "meeting",
+      "cardinality": "multi",
+      "title": "11-30 晨会",
+      "content": "晨会已结束，会上涉及库存服务连接超时问题。",
+      "status": "DONE",
+      "status_reason": "用户明确晨会刚散，会议已结束",
+      "evidence": "晨会刚散",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "UPDATE_SHARED",
+    "single_updates": {
+      "current_active_domain": "work",
+      "remaining_time_window": "当前处于工作域排查库存服务连接超时；今晚连接池扩容仅为待验证提议，未确认执行；科研周五晚 19:00-22:30 远程 GPU 窗口与周六 10:00 交稿截止暂未受本轮工作占用影响"
+    },
+    "multi_add": [
+      {
+        "slot": "occupied_blocks",
+        "id": "occ_work_pool_expand_pending",
+        "description": "运维提议今晚将库存服务连接池扩大一倍，尚待按样例核对后决定，未确认执行时段",
+        "source_domain": "work",
+        "source_item_id": "work_inv_conn_timeout",
+        "status": "ACTIVE"
+      }
+    ]
+  }
+]
