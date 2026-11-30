@@ -9,7 +9,7 @@ import type {
 } from './types'
 
 export let modelMode = ''
-async function request<T>(path: string, method = 'GET', data?: unknown): Promise<T> {
+export async function request<T>(path: string, method = 'GET', data?: unknown): Promise<T> {
   const response = await fetch('/api' + path, {
     method,
     headers: data === undefined ? undefined : { 'Content-Type': 'application/json' },

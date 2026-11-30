@@ -1,0 +1,76 @@
+.wiki-app { min-height: 100dvh; color: #23372f; background: #f6f7f3; font-family: Inter, 'Microsoft YaHei', system-ui, sans-serif; }
+.wiki-top { display: flex; align-items: center; gap: 54px; padding: 0 max(5vw, 24px); border-bottom: 1px solid #d5ddd5; background: #fff; }
+.wiki-brand { display: flex; align-items: center; gap: 9px; color: #214f40; font-size: 21px; font-weight: 750; }
+.wiki-top nav { display: flex; gap: 30px; align-items: stretch; }
+.wiki-top a { display: block; padding: 20px 0 17px; border-bottom: 3px solid transparent; color: #67736e; font-size: 14px; }
+.wiki-top a[aria-current] { color: #175d47; border-color: #397a62; font-weight: 650; }
+.wiki-top a:hover, .wiki-offline a:hover { text-decoration: underline; }
+.wiki-main { margin: auto; padding: 38px 5vw 70px; max-width: 1440px; }
+.wiki-title, .wiki-ledger-head, .wiki-item header, .wiki-panel h2, .wiki-ledger h2, .wiki-primary { display: flex; align-items: center; }
+.wiki-title { justify-content: space-between; gap: 16px; margin-bottom: 24px; }
+.wiki-title h1 { font-size: clamp(23px, 3.2vw, 36px); font-weight: 680; letter-spacing: -.045em; }
+.wiki-title p, .wiki-hint, .wiki-item small, .wiki-resources dt, .wiki-answer small, .wiki-panel time { color: #5e6b63; font-size: 13px; }
+.wiki-title p { margin-top: 6px; }
+.wiki-timeline { display: flex; gap: 0; margin-bottom: 24px; border: 1px solid #cdd8cd; background: #fff; border-radius: 10px; overflow: hidden; }
+.wiki-timeline button { min-width: 0; flex: 1; text-align: left; padding: 14px 16px; border-right: 1px solid #dbe3dc; }
+.wiki-timeline button:last-child { border-right: 0; }
+.wiki-timeline time { display: block; font: 600 16px 'IBM Plex Mono', Consolas, monospace; color: #285c47; margin-bottom: 6px; }
+.wiki-timeline span { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; font-size: 12px; line-height: 1.6; }
+.wiki-timeline button[aria-pressed=true] { background: #e2efe6; box-shadow: inset 0 -3px #3d785f; }
+.wiki-timeline button:hover { background: #f1f6ef; }
+.wiki-columns { display: grid; grid-template-columns: minmax(0, 1.8fr) minmax(280px, 1fr); gap: 22px; align-items: start; }
+.wiki-ledger, .wiki-panel { background: #fff; border: 1px solid #d5ded6; border-radius: 12px; overflow-wrap: anywhere; }
+.wiki-ledger-head { padding: 18px 22px; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.wiki-ledger h2, .wiki-panel h2 { gap: 9px; font-size: 17px; }
+.wiki-tabs { display: flex; background: #f2f4ee; border-radius: 7px; padding: 3px; }
+.wiki-tabs button { font-size: 13px; border-radius: 5px; padding: 4px 9px; color: #526758; }
+.wiki-tabs button[aria-pressed=true] { background: #fff; color: #245b42; box-shadow: 0 1px 4px #1e453023; }
+.wiki-item, .wiki-empty { border-top: 1px solid #e3e9e2; padding: 20px 22px; }
+.wiki-item header { gap: 10px; }
+.wiki-item code { font: 12px 'IBM Plex Mono', Consolas, monospace; color: #6a756d; }
+.wiki-status { padding: 3px 8px; border-radius: 4px; color: #126145; background: #e2f4e9; font-size: 12px; font-weight: 650; }
+[data-status=PAUSED] .wiki-status { color: #3f6191; background: #eaf2fd; }
+[data-status=IMPACTED] .wiki-status { color: #8b5315; background: #fff0d5; }
+[data-status=STALE] .wiki-status, [data-status=DONE] .wiki-status { color: #535d57; background: #ecf0ec; }
+.wiki-item h3 { font-size: 18px; margin: 10px 0 5px; }
+.wiki-item p, .wiki-panel p, .wiki-panel dd, .checkpoint dd, .wiki-item blockquote, .wiki-panel blockquote { font-size: 14px; line-height: 1.75; }
+.wiki-reason { color: #55645a; margin-top: 4px; }
+.wiki-item details, .wiki-panel details { margin-top: 12px; font-size: 13px; }
+.wiki-app summary { cursor: pointer; color: #496955; }
+.wiki-app blockquote { border-left: 2px solid #a9bdab; padding-left: 12px; margin: 10px 0; color: #43534b; }
+.checkpoint { display: grid; grid-template-columns: auto 1fr; gap: 4px 12px; background: #f1f6f2; border-radius: 6px; padding: 12px; margin-top: 12px; }
+.checkpoint dt { font-size: 12px; line-height: 24px; color: #67756b; }
+.wiki-aside { display: grid; gap: 16px; min-width: 0; }
+.wiki-panel { padding: 18px 20px; }
+.wiki-panel h2 { margin-bottom: 10px; }
+.wiki-panel h2 time { margin-left: auto; font-weight: 400; }
+.wiki-panel details p { margin-top: 9px; }
+.wiki-panel pre { max-height: 300px; overflow: auto; white-space: pre-wrap; background: #f3f6f2; padding: 12px; }
+.wiki-resources > div { display: grid; grid-template-columns: 62px 1fr; gap: 12px; padding-top: 8px; }
+.wiki-resources dt { line-height: 25px; }
+.wiki-blocks { border-top: 1px solid #e1e7df; padding-top: 9px; margin-top: 12px; }
+.wiki-blocks h4 { font-size: 12px; color: #627067; }
+.wiki-blocks small, .wiki-question time { font-size: 12px; color: #637468; }
+.wiki-question { display: flex; width: 100%; align-items: center; gap: 6px; justify-content: space-between; padding: 9px 0; text-align: left; border-bottom: 1px solid #e3e8e2; font-size: 14px; }
+.wiki-question:hover { color: #157049; }
+.wiki-question svg { flex-shrink: 0; }
+.wiki-answer { background: #f1f6f2; padding: 12px; margin-top: 12px; border-radius: 6px; }
+.wiki-answer strong { font-size: 14px; color: #245639; }
+.wiki-answer p { margin-top: 5px; white-space: pre-line; }
+.wiki-app textarea { width: 100%; background: #fff; padding: 10px; border: 1px solid #bccdc1; border-radius: 6px; resize: vertical; font-size: 14px; }
+.wiki-primary { display: inline-flex; gap: 7px; padding: 8px 14px; border-radius: 6px; color: #fff; background: #285e48; font-size: 14px; }
+.wiki-panel .wiki-primary { margin-top: 6px; }
+.wiki-editor { display: grid; gap: 12px; justify-items: start; padding: 20px; }
+.wiki-editor label { font-size: 14px; }
+.wiki-offline { padding: 12px 16px; background: #e9eee6; font-size: 14px; margin-bottom: 20px; }
+.wiki-offline a, .legacy-wiki-link { text-decoration: underline; }
+.legacy-wiki-link { margin-right: 16px; font-size: 13px; }
+.wiki-app .error { margin-bottom: 10px; }
+@media (max-width: 800px) {
+  .wiki-top { gap: 25px; padding: 0 16px; }
+  .wiki-top nav { gap: 15px; }
+  .wiki-main { padding: 24px 15px 40px; }
+  .wiki-columns { grid-template-columns: 1fr; }
+  .wiki-timeline { overflow: auto; }
+  .wiki-timeline button { min-width: 112px; }
+}

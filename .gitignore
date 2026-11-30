@@ -3,6 +3,10 @@ __pycache__/
 .venv/
 backend/data/workspace.json
 backend/data/workspace.v1.bak
+backend/data/wiki/
+simulations/wiki-state-runs/**/.writer.lock
+output/**/*.lock
+output/**/.*.lock
 .pytest_cache/
 node_modules/
 dist/

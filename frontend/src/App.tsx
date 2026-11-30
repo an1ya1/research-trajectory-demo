@@ -131,6 +131,7 @@ export default function App() {
         <div className="nav-divider" />
         <span className="work-label">科研工作台</span>
         <div className="topbar-right">
+          <a className="legacy-wiki-link" href="?view=wiki">状态 Wiki</a>
           <span className="mode">
             <i />
             {modelMode === 'mock' ? '本地 Mock' : modelMode === 'live' ? '模型服务' : '连接中'}

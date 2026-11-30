@@ -8,7 +8,7 @@ from contextlib import contextmanager
 from pathlib import Path
 from threading import RLock
 
-from flask import Flask, jsonify, request
+from flask import Flask, jsonify, request, send_from_directory
 from flask_cors import CORS
 from werkzeug.exceptions import BadRequest, HTTPException, NotFound
 
@@ -17,11 +17,13 @@ if __package__:
     from .constraint_schema import validate_constraints
     from .migrate_v1_to_v2 import migrate_workspace, write_workspace_file
     from .seed_data import CONSTRAINT_PRESETS, make_seed
+    from .wiki_api import wiki
 else:
     import llm_service
     from constraint_schema import validate_constraints
     from migrate_v1_to_v2 import migrate_workspace, write_workspace_file
     from seed_data import CONSTRAINT_PRESETS, make_seed
+    from wiki_api import wiki
 
 
 WORKSPACE_PATH = Path(os.environ.get("WORKSPACE_PATH") or Path(__file__).parent / "data" / "workspace.json")
@@ -30,6 +32,8 @@ NODE_TYPES = ("RQ", "I", "IN", "C", "L", "R")
 STATUSES = ("active", "abandoned_epistemic", "blocked_by_constraint")
 lock = RLock()
 app = Flask(__name__)
+app.register_blueprint(wiki)
+FRONTEND_DIST = Path(__file__).resolve().parents[1] / "frontend" / "dist"
 app.json.ensure_ascii = False
 CORS(app, resources={r"/api/.*": {"origins": [r"^https?://(?:localhost|127\.0\.0\.1)(?::\d+)?$"]}},
      expose_headers=["X-LLM-Mode"])
@@ -67,6 +71,18 @@ def mode_header(response):
 @app.errorhandler(HTTPException)
 def api_error(error):
     return jsonify(error=error.description), error.code
+
+
+@app.get("/")
+def web_workspace():
+    if not (FRONTEND_DIST / "index.html").is_file():
+        raise NotFound("请先在 frontend 目录运行 npm run build，或通过 Vite 开发服务打开工作台。")
+    return send_from_directory(FRONTEND_DIST, "index.html")
+
+
+@app.get("/assets/<path:name>")
+def web_asset(name):
+    return send_from_directory(FRONTEND_DIST / "assets", name)
 
 
 @app.errorhandler(llm_service.LLMError)
@@ -312,5 +328,4 @@ def generate_brief():
 
 
 if __name__ == "__main__":
-    load_workspace()
     app.run(host="127.0.0.1", port=5000, threaded=True)

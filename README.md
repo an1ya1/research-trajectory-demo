@@ -1,6 +1,58 @@
-# 研迹 · 科研轨迹工作台
+# 研迹 · 科研与工作状态 Wiki
 
-用研究者的算力、时间、已有资产和技能约束科研构思。演示场景为低资源多模态情感识别。架构、字段定义、HTTP 路由和三份核心 Prompt 见同目录的 [SPEC.md](SPEC.md)。
+研迹按对话轮次维护科研、工作和共享资源的当前状态。模型从用户原话抽取证据，再提出新增条目、改变状态、补充进展或更新资源的操作。Python 验证整批操作后，一次发布三个 JSON 和对应的 Markdown 视图。读者可以从任意版本追到原话、裁决依据和替代方案。
+
+设计借鉴 CUPMem 的领域与槽位基数、写入时失效裁决和查询时前提校验。这里用 `PAUSED` 保存可恢复的任务，用 `IMPACTED` 记录资源变化导致的计划失效。这两个状态是本项目针对科研与工作交替作出的扩展。[STALE，附录 F](https://arxiv.org/html/2605.06527v1#A6)
+
+## 先跑一天的离线剧本
+
+在项目根目录运行，离线模式只依赖 Python 标准库。
+
+```powershell
+python -m backend.wiki_state.eval_day_sim
+```
+
+剧本按五个时间片写入。10:30，方案 A 第一折显存溢出，被轻量方案 B 替代。11:30，工作占用下午时段，实验保留恢复点，原表格计划进入待重排。17:15，客户交付完成，切回科研仍需从检查后台指标开始。三次提问分别测试旧时间窗口、任务恢复和继续旧方案的错误前提。
+
+每次运行会在 `simulations/wiki-state-runs/` 下生成独立目录。`comparison.md` 并排展示两组在各时点的回答，`report.json` 保存逐轮状态、操作和场景核查。离线模式使用手写模型回包，可以检验状态迁移和读取边界。模型效果需用在线模式另行测量。
+
+配置下文的模型环境后，运行 `python -m backend.wiki_state.eval_day_sim --live`。全对话基线与状态 Wiki 使用相同的模型、时间和提问。基线在每个提问点看到截至当时的完整对话；Wiki 读取当时已经提交的状态。可用 `--output <空目录>` 指定实验位置。
+
+## 在职博士三组在线对照
+
+同一份 7 轮历史交给完整对话、静态追加 Wiki 和写入时状态裁决 Wiki，分别独立回答 4 道探针。DeepSeek 裁判按原始判据逐项评分，报告并列展示通过数、归因和原始回答。[运行说明与场景文件](simulations/parttime-phd/README.md)
+
+另有一套固定的跨周压力测试，三个 Agent 读取同一份 32 轮对话。静态笔记组额外预置 20 条历史笔记，每题用 BM25 召回 5 条；五道独立探针检验隐式方案替换、跨域撞词、出差造成的计划失效和给导师的交稿安排。[跨周场景与重现命令](simulations/parttime-phd-week/README.md)
+
+## 跑 persona 驱动的记忆条件对照
+
+论文关注一位习惯用 Wiki 记录进展的在职研究者。工作结束、重新打开论文时，个人 agent 能否从上次停下的位置接续，依据当前时间和最新进展给出可执行的建议，同时避开已失效的计划和另一领域的细节？[三天的在职读博人物剧本](backend/wiki_state/persona_fixture.py)
+
+```powershell
+python -m backend.wiki_state.eval_day_sim --persona
+```
+
+该实验把人物模拟器与被测 agent 分开。事件约束的人物在三天内产生 12 次进展消息和 8 次工作/科研双向切换；隐藏事件账本负责写入已核验的正确 Wiki，使主实验单独检验读取与建议。六个只读探针分别比较完整对话、最近两条消息、同快照生成的普通便签和状态 Wiki。所有条件共用相同的人物消息、查询、模型配置和 Wiki 版本。
+
+`comparison.md` 汇总恢复探针、过期/失效前提探针、跨域污染和 Wiki 接地结果；`report.json` 另存每组实际读取的 `reader_inputs`、回答引用的 `selected_ids` 和输入配对核查。最后还会只修改 Wiki 中的一个恢复点，检查相同提问是否转而使用新下一步。
+
+离线模式的人物和回答均为确定性回包，只验证实验流程、信息隔离与指标计算，不能作为模型效果证据。配置模型后使用 `python -m backend.wiki_state.eval_day_sim --persona --live`；在线自动词组核查需要结合保存的回答进行人工语义复核。
+
+另有一组[辅助机制评测](simulations/paired-recovery/README.md)。其中四个场景由 Codex（LLM）为检查恢复点、计划失效和领域隔离而编写，单独报告[各题的依据可得性](simulations/paired-recovery/prepared-v1/audit.json)和[字面匹配对照](simulations/paired-recovery/prepared-v1/lexical.json)。多模型在线效果待测。
+
+## 如何读状态
+
+已生成的示例包含[三道提问的对照记录](simulations/wiki-state-runs/day-demo/comparison.md)、[切换时的科研 Wiki](simulations/wiki-state-runs/day-demo/revisions/00000003/wiki_views/Research_Wiki.md) 和[该轮裁决操作](simulations/wiki-state-runs/day-demo/revisions/00000003/turn.json)。
+
+| 状态 | 在查询中的用途 |
+| --- | --- |
+| ACTIVE | 当前可推进的任务或计划 |
+| PAUSED | 以停下的位置、下一步和预计用时恢复 |
+| STALE | 纠正已放弃或被替换的前提，必要时沿引用找到接续项 |
+| IMPACTED | 说明哪个共享时段或资源使承诺失效，等待用户重排 |
+| DONE | 完成交付的历史凭据 |
+
+个人 Wiki 默认写入 `backend/data/wiki/`，可通过 `WIKI_STATE_DIR` 指定其他目录。`revisions/<八位版本号>/state_store/` 分别保存 `research_wiki.json`、`work_wiki.json` 和 `shared_resource.json`，同一版本的 `wiki_views/` 保存三个渲染视图，`turn.json` 保存写入记录。版本 0 是空状态。并发写入会检查裁决所依据的版本，重复提交同一轮可按 `turn_id` 重试。
 
 ## 本地启动
 
@@ -23,13 +75,20 @@ npm.cmd ci
 npm.cmd run dev
 ```
 
-打开 [本地工作台](http://localhost:5173)。Vite 将同源的 `/api` 请求转发到 `127.0.0.1:5000`。可以直接访问 [工作区 JSON](http://127.0.0.1:5000/api/workspace) 查看服务器状态。macOS 或 Linux 可将以上 Python 路径换为 `.venv/bin/python`，将 `npm.cmd` 换为 `npm`。
+打开 [本地工作台](http://localhost:5173)。首次离线进入时会展示示例回放。点击时间片可以核对两个领域的状态、共享资源、操作和证据。点击预设问题可跳回提问时的版本，对照当时的答复。进入“我的 Wiki”可查看个人记录，配置模型后可自由输入进展和提问。示例在独立临时目录中运行。
 
-首次读取会用 `backend/seed_data.py` 创建 `backend/data/workspace.json`。后续启动会读取已保存的图谱。工具栏的“重置演示数据”可恢复内置场景，会覆盖当前工作区。
+Vite 将同源的 `/api` 请求转发到 `127.0.0.1:5000`。macOS 或 Linux 可将以上 Python 路径换为 `.venv/bin/python`，将 `npm.cmd` 换为 `npm`。
 
-## 模型与离线演示
+| HTTP 入口 | 用途 |
+| --- | --- |
+| GET /api/wiki | 当前个人快照、最新写入记录和模型可用性 |
+| POST /api/wiki/turns | 提交 `timestamp`、`turn_id`、`user_msg`，可选 `assistant_msg` |
+| POST /api/wiki/query | 提交 `user_query`，可选 `domain`（research / work / cross_domain）和 `timestamp` |
+| GET /api/wiki/demo | 读取隔离的离线示例、各时间片快照和对照回答 |
 
-留空 `OPENAI_API_KEY` 即可使用 Mock。安装依赖后，Mock 在本地完成摘要解析、建议、局部演化与简报生成。它使用规则和模板，适合演示交互。
+写入使用 ISO 8601 时间。重试同一轮时复用时间、消息和 ID。查询返回前提判定、命中条目和答复。询问下一步只读取所选领域和共享资源，查询本身不会推进版本。
+
+## 在线模型
 
 调用兼容服务时，在启动后端的同一终端设置以下变量。将占位值替换为服务商实际提供的配置。
 
@@ -40,7 +99,11 @@ $env:OPENAI_MODEL = "<支持 JSON 对象输出的模型 ID>"
 .\.venv\Scripts\python.exe app.py
 ```
 
-## 建议的演示顺序
+默认底座为 `gpt-4o-mini`。从项目根目录运行在线实验时，可用 `.\backend\.venv\Scripts\python.exe -m backend.wiki_state.eval_day_sim --live` 复用后端依赖。
+
+## 既有科研轨迹图
+
+导航中的“科研轨迹图”打开原有的构思画布，读取 `backend/data/workspace.json`。图谱节点描述想法和文献，缺少部分当前状态与原话证据，因此个人 Wiki 从空状态开始。图谱接口、字段和演示数据见 [图谱规格](SPEC.md)。图谱在离线时支持原有的模板生成，以下步骤适用于该画布。
 
 1. 选中 `I1` 全量微调方案。分别应用“单卡 3 周极限模式”和“资源充裕模式”，各获取一次情境化建议，比较诊断和实验规模。
 2. 采纳一条建议。点击新节点查看高亮切面，再点击入边查看演化推理、触发来源和时间编号。
@@ -51,4 +114,4 @@ $env:OPENAI_MODEL = "<支持 JSON 对象输出的模型 ID>"
 
 ## 前端构建
 
-在 `frontend` 目录执行 `npm.cmd run build`，会先进行 TypeScript 检查，再生成 `dist/`。构建预览可运行 `npm.cmd run preview` 并访问 Vite 打印的地址。使用预览时也需要启动 Flask。
+在 `frontend` 目录执行 `npm.cmd run build`，会先进行 TypeScript 检查，再生成 `dist/`。构建完成后，单独启动 Flask 即可通过 [5000 端口](http://127.0.0.1:5000/) 打开整个工作台。
