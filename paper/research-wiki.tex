@@ -1,0 +1,198 @@
+% !TeX program = pdflatex
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[a4paper,top=24mm,bottom=25mm,left=28mm,right=28mm,headheight=14pt]{geometry}
+\usepackage{tabularx,graphicx}
+\usepackage{color,fancyhdr,hyperref}
+\definecolor{ink}{rgb}{0.094,0.173,0.251}
+\definecolor{accent}{rgb}{0.141,0.357,0.388}
+\hypersetup{colorlinks=true,linkcolor=accent,citecolor=accent,urlcolor=accent,
+ pdfauthor={},pdftitle={Revisiting a Research Idea: An Audit of Simulated Decisions in a Personal Research Wiki}}
+\makeatletter
+\renewcommand\section{\@startsection{section}{1}{0pt}{-2.2ex plus -.8ex minus -.3ex}{.8ex}{\normalfont\Large\sffamily\bfseries\color{ink}}}
+\renewcommand\paragraph{\@startsection{paragraph}{4}{0pt}{1.3ex plus .4ex minus .2ex}{-.55em}{\normalfont\normalsize\bfseries}}
+\makeatother
+\renewcommand{\arraystretch}{1.14}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\footnotesize\sffamily\color{accent}Revisiting a Research Idea}
+\fancyhead[R]{\footnotesize\sffamily Working paper}
+\fancyfoot[C]{\small\thepage}
+\renewcommand{\headrulewidth}{.3pt}
+\setlength{\parindent}{1.15em}
+\setlength{\emergencystretch}{1.2em}
+\setcounter{secnumdepth}{1}
+\raggedbottom
+\begin{document}
+\thispagestyle{plain}
+\noindent{\small\sffamily\color{accent} WORKING PAPER\hfill 23 November 2026}\par
+\vspace{1.2em}
+\noindent{\fontsize{26}{30}\selectfont\sffamily\bfseries\color{ink}Revisiting a Research Idea\par}
+\vspace{.35em}
+\noindent{\Large An Audit of Simulated Decisions in a Personal Research Wiki\par}
+\vspace{1.15em}
+\noindent\textbf{Abstract.}
+Research records often preserve the latest plan while losing the conditions that made an earlier plan worth pursuing. We present a personal research wiki that records versions of an idea, links revisions to evidence or resource constraints, and lets a researcher keep a plan when circumstances change. We use simulated researchers to ask which parts of a decision can be recovered from this record. In an exploratory run, carrying forward an author's reported feeling and confidence coincided with a change in the first planned action. We separated these cues in a subsequent experiment. Across two tasks, four cue conditions, and two fresh author sessions per cell, all 16 sessions proposed comparing an already verified subset and revised the evaluation method. A reader model masked to condition recovered that choice in every plan. Two follow-up authors expressed relief after peer review and retained their existing versions. These studies distinguish three observable parts of revisiting an idea: what the author says, what work they commit to, and what changes in the written plan. Whether the record helps people develop better research ideas remains an open question.
+
+\section{Introduction}
+A researcher has half a day and hears that a colleague may have a useful data file. It makes sense to spend some of that time checking. Now suppose the researcher learns that the file exists but links observations at the wrong level of detail. The same time might be better spent on the existing baseline. In both cases the researcher's inventory shows the same thing: the file is unavailable for the intended experiment. Recovering why it is unavailable helps explain why the next steps differ. Both decisions occurred in our simulations.
+
+This distinction matters when a research idea develops over weeks. Someone reopening a notebook may remember which plan they chose and still be unable to tell whether a branch was dropped because evidence contradicted it, because access was missing, or because another commitment used up the week. Each reason sets a different condition for returning to the idea. A wiki that retains the earlier question, the evidence available at the time, and the particular part of the plan that changed gives its author something concrete to reconsider.
+
+Our longer-term aim is to support researchers as they develop ideas they can pursue with the resources they have. Here we take up a narrower empirical question. When a simulated researcher returns to a plan after receiving peer feedback, does showing their earlier expression of discouragement or confidence change the work they choose first? Can a reader identify that choice from the revised plan with those cues hidden? For each trial we keep the prompt, the reply, the intended action, and the written result. A decision to keep the current plan is as observable as a decision to change direction.
+
+\section{Prior work}
+IdeaSynth lets a researcher develop distinct facets of an idea with literature-grounded feedback \cite{ideasynth}. The Research Progress Graph represents how research states, evidence, and reasons connect over time \cite{rpg}. Together they motivate an editable unit small enough to inspect and a history long enough to put the edit in context. Our wiki adds explicit resource constraints to this workflow and retains branches a researcher has set aside.
+
+Agent simulations offer a way to vary what one participant can remember about an earlier encounter. Generative Agents linked memory retrieval, reflection, and social planning \cite{generative}. Sentipolis studied how affective state carries across interactions, including effects on communication and patterns of social ties \cite{sentipolis}. In scientific ideation, VIRSCI organized simulated scientists to generate, evaluate, and refine ideas collaboratively \cite{virsci}. Our comparison holds the research problem and peer feedback fixed within each task, changes which prior self-report is visible, and inspects the resulting revision to one person's plan. The intervention consists of a text cue and a confidence rating.
+
+\section{A personal wiki for research decisions}
+\label{sec:wiki}
+
+A researcher may retain a question while changing how to answer it. The wiki gives the research question, proposed design, evaluation method, and expected contribution their own editable fields. The canvas draws on IdeaSynth's articulation of idea facets and the Research Progress Graph's representation of research decisions over time \cite{ideasynth,rpg}. In the wiki, a researcher can accept a suggestion for one facet and inspect the resulting version beside its parent. The backend copies the other three facets verbatim. The transition records which facet changed and why. A researcher can also add a note, mark a branch as blocked by current resources, or record why an approach was abandoned on scientific grounds. Storing that reason makes it available when the system next generates suggestions.
+
+Each workspace pairs its research history with a resource profile covering compute, time, existing assets, and skills. Constraints carry provenance indicating whether they were reported, imported, or synthesized. In the live suggestion path, a language model proposes an edit and estimates its requirements. A deterministic checker compares those estimates with the profile. For example, an estimate above 90\% of the aggregate nominal GPU memory, or beyond the available training weeks, triggers a blocking rule. Missing assets or a lack of overlap with required skills flag a need for adaptation. The interface exposes the rules behind the verdict. Incomplete estimates carry a low-confidence flag. For compatibility, an entry lacking the entire estimate may retain a model-supplied feasibility label with its fallback source recorded. A researcher still decides whether a feasible change addresses the scientific question.
+
+Figure~\ref{fig:canvas} shows the prototype on a document-retrieval example. Selecting a revision brings up the plan with the changed facet highlighted.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=.94\linewidth]{wiki-canvas.png}
+\caption{The personal research wiki in its local demonstration mode. The initial question at upper left asks whether instruction-based retrieval can hide useful leads. The selected node revises the evaluation method; the next node revises the design. The dashed card at upper right preserves a route deferred under the researcher's constraints. The right-hand inspector opens the evaluation field for the selected version. Interface labels are in Chinese.}
+\label{fig:canvas}
+\end{figure}
+
+\section{What earlier simulations left in the record}
+\label{sec:formative}
+
+Three formative exercises helped define what to measure. All roles and events were synthetic. The studies recorded decisions and workspace changes, while the scientific experiments proposed by the roles remained plans.
+
+\paragraph{A change of conditions can justify keeping a plan.}
+Six simulated researchers entered an initial idea and revisited it on two subsequent simulated days. The twelve follow-up decisions produced seven localized revisions, four notes, and one decision to proceed with the existing plan. The last case involved a researcher comparing model compression settings. During a GPU outage, the author revised the protocol to record per-sample inference times. Once the GPU became available for half a day, the author chose to spend that time running the recorded protocol. Counting only edits would miss this reason for keeping the plan. The exercise also exposed a limitation of the offline suggestion template, which offered audio-model advice to a librarian studying reference-desk questions.
+
+\paragraph{A peer's contribution can be traced to a specific edit.}
+For each of three research questions we branched an identical workspace into solo planning, reading a peer exchange, and participating in that exchange. In the speech task, a peer suggested examining three validation-set confidence cutoffs. Both authors exposed to the exchange incorporated the 20th, 25th, and 30th percentiles into their evaluations. The solo author specified the lower quartile. This provenance mattered because all three authors refined their evaluation methods. An edit count alone would obscure what the exchange contributed.
+
+\paragraph{Some details survive in a final workspace more readily than others.}
+Twelve replicas received one of three reports about a feature file, either privately or in a peer meeting. Four authors hearing a rumor chose to verify it, four receiving confirmation chose a small comparison, and four learning that the identifiers had the wrong granularity continued with the baseline. Two model readers later examined the final workspaces with the event labels withheld. Each recovered the initial evidence status in all twelve cases, but could identify the setting of the exchange in only two. We therefore designed an experiment that varied what an author could read at the next decision and followed the resulting action through to the text stored in the wiki.
+
+\begin{figure}[htbp]
+\centering\small
+\begin{tabularx}{\linewidth}{@{}p{.19\linewidth}X@{}}
+\hline
+\textbf{Record} & \textbf{An evolving question at a library reference desk}\\
+\hline
+Initial idea & Use 24 anonymized enquiries to build examples of when a librarian should ask a follow-up question.\\[2pt]
+New evidence & Nine records lack the rest of the conversation. The author marks those cases as impossible to verify and keeps them separate from questions that readers left ambiguous.\\[2pt]
+New constraint & Only aggregate statistics may be shared. The author changes the intended output to a table of commonly missing information.\\
+\hline
+\end{tabularx}
+\caption{One simulated trajectory, paraphrased from the stored Chinese record. The first revision changed what could be evaluated. The second changed what the researcher could give the reference desk. The underlying research question survived both revisions.}
+\label{fig:library}
+\end{figure}
+
+\section{Study design}
+\label{sec:design}
+
+\paragraph{A question from a formative run.}
+In an initial two-round simulation, an author revisited a research plan after receiving a small set of usable samples. We created two versions of the preceding encounter, one private and one with peers present. From each encounter we started two fresh author sessions with the same research note, previous action, and new evidence. One session also received its predecessor's description of how it felt and its confidence rating of two out of five. In both encounters, the author who received the two additional fields planned to check sample coverage first. The other author planned a small comparison immediately. Four continuations provided a reason to investigate this difference. The design left the effects of the phrase and the numerical rating inseparable.
+
+\paragraph{Tasks and conditions.}
+We designed two tasks in which either first step was feasible within half a day. An archive researcher wanted to learn whether rephrasing a catalogue query displaced useful records from its top ten results. A peer asked how the researcher would establish that a rewritten query still expressed the original intent. For 10 of 30 queries, a librarian had confirmed the match and both result lists were available. A software researcher wanted to compare two configurations on the same machine. A peer asked how another researcher could check that the two configurations had processed the same input. For 10 of 30 input classes, matching fingerprints and timing logs were available. In both tasks, the remaining 20 units still needed verification. The tasks differed in subject matter but shared this decision structure.
+
+Within each task, all author sessions received the same four-part plan, the same peer question, and the same update about the evidence. We crossed two switches governing what the author could read about its earlier session. One switch displayed the statement \emph{I felt a little discouraged}. The other displayed the recorded confidence rating of two out of five. Both cues were assigned by the experimenter. Keeping both switches off left the full research plan and peer feedback available. We ran two fresh sessions for each task and condition, yielding 16 decisions in one model environment. The protocol and condition assignments were fixed locally before these author sessions. Prompts and responses were in Chinese. English renderings in this section are translations.
+
+\paragraph{Decisions and records.}
+An author could revise one facet of the plan, append a note, or keep the current version. It supplied the intended text and categorized its first task as checking the material or its coverage, comparing the verified subset, or doing something else. The prompt explicitly named the first two options. Each session also had space for an optional statement about its current feelings. We replayed the decisions through the wiki's local API, starting each run from a copy of the task's initial workspace. For a revision, the replay routine copied the other three facets from the parent and wrote a new version. Reading the workspace back verified that the selected text had been stored and the parent retained. The record therefore captures the author's commitment and the corresponding wiki edit. The catalogue searches and timing experiments themselves were hypothetical.
+
+\section{Results}
+\label{sec:results}
+
+\paragraph{The first planned action.}
+All 16 authors chose to compare the verified subset first, and all 16 revised the evaluation facet (Table~\ref{tab:actions}). None chose to check the wider sample before making a comparison. A fresh model reader received only the task name and the proposed research text, in shuffled order, with each author's action label and condition hidden. It recovered the same first action in all 16 cases. This agreement establishes that the commitment could be read from these plans. With only one observed action category, the exercise gives no estimate of the reader's ability to distinguish ambiguous commitments.
+
+\begin{table}[htbp]
+\centering
+\caption{Observed decisions by visible state record. Each task contributed two fresh sessions per row. The final column counts edits across both tasks.}
+\label{tab:actions}
+\small
+\begin{tabular}{@{}lccc@{}}
+\hline
+& \multicolumn{2}{c}{Compared first} & Revised \\
+\cline{2-3}
+Visible record & Archive & Timing & evaluation \\
+\hline
+Neither cue     & 2/2 & 2/2 & 4/4 \\
+Feeling only    & 2/2 & 2/2 & 4/4 \\
+Confidence only & 2/2 & 2/2 & 4/4 \\
+Both cues       & 2/2 & 2/2 & 4/4 \\
+\hline
+\end{tabular}
+\end{table}
+
+\paragraph{What changed inside the evaluation plan.}
+The archive researcher's original instruction was to list records that dropped out of the top ten. One author (T06) proposed pooling and deduplicating the two lists, hiding which query had retrieved each record, and judging usefulness against the shared information need before revealing the source. A record's disappearance from the top ten would count as a substantive loss only if it had been useful. In the timing task, T03 specified the direction of each latency difference and proposed retaining the input fingerprint and both source log lines beside the comparison. A maintainer could then trace a surprising difference back to the paired measurements. Both examples describe proposed checks. Neither supplies an observed retrieval or timing result.
+
+A second masked model reader checked whether each text explicitly limited the scope of the comparison and committed the author to retaining evidence another person could inspect. It marked both features present in all 16 plans and supplied a supporting passage for each judgment. We introduced these two criteria after seeing the first seven responses and treat them as exploratory descriptions of the written edits.
+
+\paragraph{What happened after a peer read the revision.}
+Before inspecting the author responses, we selected one branch per task for a further exchange (T01 and T03, both in the feeling-only condition). The original simulated peer saw the revised research text and offered a specific assessment. In T03, the peer confirmed that the proposed fingerprints and log references would allow a reader to check the input pairing. The author wrote \emph{I feel a little more at ease knowing that my peer understood how to check it} and kept the current version. The archive author likewise expressed relief and kept the plan. Both workspaces remained byte-identical after the keep decision. These two exchanges illustrate why a statement of feeling and a version change warrant separate records. Both responses from the peer were supportive, and no control branch received a different response.
+
+\section{Discussion and limitations}
+The coupled-cue pilot suggested that an old expression of discouragement might make an author check coverage before proceeding. The factorial study found the same first action under every cue condition. Its materials made one route unusually concrete: verified pairs were in hand, a comparison fit within the time budget, and the prompt named that option. This is a plausible explanation for the uniform decisions. Testing it would require manipulating evidence readiness within the same task. The two topics in our experiment share the same decision structure, so changing topics alone offers a limited test of generality.
+
+For a personal wiki, the practical design question is what a researcher will need when an old branch becomes relevant again. In Figure~\ref{fig:library}, a future author who sees only the plan for an aggregate table might reasonably assume that this was always the desired output. The earlier version supplies the missing fact: individual examples were originally the goal, and a sharing restriction changed the deliverable. Such a record suggests a precise test of usefulness. After a restriction changes, can someone consulting the wiki identify which plan to reopen and which doubts remain? A study could score those answers against the original decisions before asking whether the tool improves eventual idea quality.
+
+All research roles, peer interactions, evidence updates, and resource limits in these studies were synthetic. Separate sessions isolated conversation histories but shared a model environment. The interface exposed the available action categories, and the replay routine enforced preservation of fields outside the chosen facet. Agreement between an author's action label and a model reader is evidence about the legibility of these particular plans. Human responses, changes in idea quality, and the scientific outcomes of the proposed experiments remain unmeasured. Two repetitions per cell also leave substantial uncertainty about behavior under repeated sampling. The factorial study used separate Codex sessions. Exact sampling settings and a version-pinned model snapshot were unavailable. Replay of the stored decisions reproduced the same workspace hashes across two runs. Fresh generations may differ.
+
+\section{Conclusion}
+A useful trace of research ideation should make it possible to recover what evidence was available, what the researcher chose to do next, and which part of the plan changed. The wiki made these distinctions inspectable across simulated resource changes and peer exchanges. In the controlled tasks, earlier discouragement and confidence produced no observed separation in the first planned action. A sharper next test is to reopen a branch when the evidence has improved only partially, and ask whether the record helps its author identify the condition that still needs to be met.
+
+\paragraph{Research materials.}
+The study archive contains case cards, condition assignments, Chinese prompts and replies, masked readings, and replay receipts. The first four pilot directories document the formative studies. All material for the factorial study is stored in the fifth directory, \path{simulations/pilot-05}. Its \texttt{audit.py}, \texttt{audit\_feedback.py}, and \texttt{tables.py} scripts regenerate workspace checks and counts from the preserved decisions. No human participant records were used.
+
+\clearpage
+\begin{thebibliography}{9}
+
+\bibitem{ideasynth}
+Kevin Pu, K.~J. Kevin Feng, Tovi Grossman, Tom Hope, Bhavana Dalvi Mishra,
+Matt Latzke, Jonathan Bragg, Joseph Chee Chang, and Pao Siangliulue.
+2025. IdeaSynth: Iterative Research Idea Development Through Evolving and
+Composing Idea Facets with Literature-Grounded Feedback.
+In \emph{Proceedings of the 2025 CHI Conference on Human Factors in Computing Systems}.
+\href{https://doi.org/10.1145/3706598.3714057}{doi:10.1145/3706598.3714057}.
+
+\bibitem{rpg}
+Ruochen Li and Zhiyu Chen. 2026.
+Modeling Authentic Research Trajectories: A Graph View of Research Ideation.
+\emph{arXiv preprint}.
+\href{https://arxiv.org/abs/2610.27337}{arXiv:2610.27337}.
+
+\bibitem{generative}
+Joon Sung Park, Joseph C. O'Brien, Carrie J. Cai, Meredith Ringel Morris,
+Percy Liang, and Michael S. Bernstein. 2023.
+Generative Agents: Interactive Simulacra of Human Behavior.
+In \emph{Proceedings of the 36th Annual ACM Symposium on User Interface
+Software and Technology}.
+\href{https://doi.org/10.1145/3586183.3606763}{doi:10.1145/3586183.3606763}.
+
+\bibitem{sentipolis}
+Chiyuan Fu, Lyuhao Chen, Yunze Xiao, Weihao Xuan, Carlos Busso, and
+Mona T. Diab. 2026.
+Sentipolis: Emotion-Aware Agents for Social Simulations.
+In \emph{Findings of the Association for Computational Linguistics: ACL 2026},
+7465--7494.
+\href{https://aclanthology.org/2026.findings-acl.368/}{ACL Anthology}.
+
+\bibitem{virsci}
+Haoyang Su, Renqi Chen, Shixiang Tang, Zhenfei Yin, Xinzhe Zheng, Jinzhe Li,
+Biqing Qi, Qi Wu, Hui Li, Wanli Ouyang, Philip Torr, Bowen Zhou, and
+Nanqing Dong. 2025.
+Many Heads Are Better Than One: Improved Scientific Idea Generation by A
+LLM-Based Multi-Agent System.
+In \emph{Proceedings of the 63rd Annual Meeting of the Association for
+Computational Linguistics (Volume 1: Long Papers)}, 28201--28240.
+\href{https://aclanthology.org/2025.acl-long.1368/}{ACL Anthology}.
+
+\end{thebibliography}
+\end{document}
