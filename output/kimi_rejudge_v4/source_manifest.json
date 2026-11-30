@@ -1,0 +1,33 @@
+{
+  "candidates": 30,
+  "criteria": 60,
+  "abstentions": 0,
+  "original_judge_response_model": "deepseek-flash",
+  "state_agent_version": 4,
+  "requests": {
+    "week_02_v4": {
+      "questions": 5,
+      "candidates": 15,
+      "request_sha256": "26a316ebc14365349aad2a6abfaac591e8fa4d2c119e583acaf34dfe9a1647eb",
+      "frozen_prompt_sha256": "a598674652573cd289442f4556ca29f52e95b202e6ae01947edb17179143d4e5",
+      "old_machine_verdicts_and_evidence_replayed": 15
+    },
+    "week_03_v4": {
+      "questions": 5,
+      "candidates": 15,
+      "request_sha256": "46e240122351060d69f39c8581f491f358d11990717b3c64ff51c885b3589a75",
+      "frozen_prompt_sha256": "a598674652573cd289442f4556ca29f52e95b202e6ae01947edb17179143d4e5",
+      "old_machine_verdicts_and_evidence_replayed": 15
+    }
+  },
+  "sources": {
+    "output/v4-counselor-week-02-final3/answers.json": "2b10ee7a96857e79ba922a4e51425cb1d7569b38705a408dfb093011a9694bbc",
+    "output/v4-counselor-week-02-final3/judge_results.json": "87c6d0a7d7006db883e5960dda1992209beda62691bca01ce2dfb34d68de2b0e",
+    "output/v4-counselor-week-02-final3/scenario.json": "cb3c7c024ad6cf6598103cacbb7ff7d6b3acebd3e4be7b211a29a9ba59464278",
+    "output/v4-doctor-week-03/answers.json": "b2709199710c256727adcec0e56ff88820073ffe521f5caa46bbd0bd004eba86",
+    "output/v4-doctor-week-03/judge_results.json": "c67d81310ef9ef5aec23e34cc71184922d8c22037db85a6b2e9a78925bb0388e",
+    "output/v4-doctor-week-03/scenario.json": "413faffa6e1b23a652368ea2609ba9bcbf223cc69729c3a632448ef34e4b3b6a",
+    "simulations/parttime-phd-week/scenario_counselor_phd_week_02.json": "7ab13b8da806e7960218d3f01a87e0b4809e360c568bda8c28596329012b9143",
+    "simulations/parttime-phd-week/scenario_doctor_phd_week_03.json": "413faffa6e1b23a652368ea2609ba9bcbf223cc69729c3a632448ef34e4b3b6a"
+  }
+}

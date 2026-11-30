@@ -1,0 +1,5 @@
+models api.moonshot.cn 200 target listed True
+week_02_v4 1 started
+week_02_v4 validated 15 kimi-k3.1-pro {'prompt_tokens': 15748, 'completion_tokens': 6636, 'total_tokens': 22384, 'completion_tokens_details': {'reasoning_tokens': 5493}, 'prompt_tokens_details': {'cache_write_tokens': 15616}}
+week_03_v4 1 started
+week_03_v4 validated 15 kimi-k3.1-pro {'prompt_tokens': 16919, 'completion_tokens': 7946, 'total_tokens': 24865, 'cached_tokens': 256, 'completion_tokens_details': {'reasoning_tokens': 6327}, 'prompt_tokens_details': {'cached_tokens': 256, 'cache_write_tokens': 16640}}

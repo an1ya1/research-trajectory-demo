@@ -1,0 +1,68 @@
+{
+  "preflight": [
+    {
+      "endpoint": "https://api.moonshot.cn/v1/models",
+      "http_status": 200,
+      "model_list_contains_target": true,
+      "at_utc": "2026-11-30T11:46:10.427541+00:00"
+    }
+  ],
+  "attempts": [
+    {
+      "batch": "week_02_v4",
+      "attempt": 1,
+      "requested_model": "kimi-k3.1-pro",
+      "model": "kimi-k3.1-pro",
+      "http_status": 200,
+      "usage": {
+        "prompt_tokens": 15748,
+        "completion_tokens": 6636,
+        "total_tokens": 22384,
+        "completion_tokens_details": {
+          "reasoning_tokens": 5493
+        },
+        "prompt_tokens_details": {
+          "cache_write_tokens": 15616
+        }
+      },
+      "submitted": true,
+      "state": "validated",
+      "request_sha256": "369b692cbd6aa1dead3f2b1d6ab8e7ceb9c7c2985a2d7c8aaa6d1e164ba3377e",
+      "at_utc": "2026-11-30T11:46:10.475833+00:00",
+      "request_id": null,
+      "response_id": "chatcmpl-6b0d6204ab0db968ac4d2918",
+      "ended_at_utc": "2026-11-30T11:48:24.006425+00:00",
+      "finish_reason": "stop",
+      "candidates": 15
+    },
+    {
+      "batch": "week_03_v4",
+      "attempt": 1,
+      "requested_model": "kimi-k3.1-pro",
+      "model": "kimi-k3.1-pro",
+      "http_status": 200,
+      "usage": {
+        "prompt_tokens": 16919,
+        "completion_tokens": 7946,
+        "total_tokens": 24865,
+        "cached_tokens": 256,
+        "completion_tokens_details": {
+          "reasoning_tokens": 6327
+        },
+        "prompt_tokens_details": {
+          "cached_tokens": 256,
+          "cache_write_tokens": 16640
+        }
+      },
+      "submitted": true,
+      "state": "validated",
+      "request_sha256": "c043a64ffdd9446c62df07bce5f6ce4807df418af09942b681016f656bf0d1bc",
+      "at_utc": "2026-11-30T11:48:24.015210+00:00",
+      "request_id": null,
+      "response_id": "chatcmpl-01a22c48f5cb76ae96b8798c",
+      "ended_at_utc": "2026-11-30T11:51:42.062148+00:00",
+      "finish_reason": "stop",
+      "candidates": 15
+    }
+  ]
+}

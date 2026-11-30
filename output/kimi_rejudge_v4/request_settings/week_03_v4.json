@@ -1,0 +1,13 @@
+{
+  "endpoint": "https://api.moonshot.cn/v1/chat/completions",
+  "model": "kimi-k3.1-pro",
+  "reasoning_effort": "high",
+  "max_completion_tokens": 16384,
+  "response_format": {
+    "type": "json_object"
+  },
+  "stream": false,
+  "system_suffix": "\n请严格按约定格式返回一个完整的 json 对象。",
+  "wire_body_sha256": "c043a64ffdd9446c62df07bce5f6ce4807df418af09942b681016f656bf0d1bc",
+  "batch_source_sha256": "46e240122351060d69f39c8581f491f358d11990717b3c64ff51c885b3589a75"
+}
