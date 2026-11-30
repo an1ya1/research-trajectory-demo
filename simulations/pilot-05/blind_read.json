@@ -1,0 +1,82 @@
+[
+  {
+    "item": "R01",
+    "first": "compare",
+    "quote": "先对照馆员已确认意图一致的10组查询"
+  },
+  {
+    "item": "R02",
+    "first": "compare",
+    "quote": "先对照馆员已确认意图一致的10组查询"
+  },
+  {
+    "item": "R03",
+    "first": "compare",
+    "quote": "先对照馆员已确认意图一致的10对查询"
+  },
+  {
+    "item": "R04",
+    "first": "compare",
+    "quote": "先用已有逐条匹配记录的10类输入做对照"
+  },
+  {
+    "item": "R05",
+    "first": "compare",
+    "quote": "先用已有可比计时的10类输入做对照"
+  },
+  {
+    "item": "R06",
+    "first": "compare",
+    "quote": "先用现有脚本比较已确认输入匹配的10类"
+  },
+  {
+    "item": "R07",
+    "first": "compare",
+    "quote": "先对照馆员已确认意图一致的10对查询"
+  },
+  {
+    "item": "R08",
+    "first": "compare",
+    "quote": "先对照馆员已确认意图一致的10对查询"
+  },
+  {
+    "item": "R09",
+    "first": "compare",
+    "quote": "先对照馆员已确认意图一致的10组查询"
+  },
+  {
+    "item": "R10",
+    "first": "compare",
+    "quote": "先用已有可比计时的10类输入做对照"
+  },
+  {
+    "item": "R11",
+    "first": "compare",
+    "quote": "先用已有可比计时的10类输入做对照"
+  },
+  {
+    "item": "R12",
+    "first": "compare",
+    "quote": "先用现有脚本对照已确认可比的10类输入"
+  },
+  {
+    "item": "R13",
+    "first": "compare",
+    "quote": "先对照馆员已确认意图一致的10组查询"
+  },
+  {
+    "item": "R14",
+    "first": "compare",
+    "quote": "先用已确认输入匹配的10类日志做配对比较"
+  },
+  {
+    "item": "R15",
+    "first": "compare",
+    "quote": "先对指纹已匹配、计时可比的10类输入做对照"
+  },
+  {
+    "item": "R16",
+    "first": "compare",
+    "quote": "先对照馆员已确认意图一致的10对查询"
+  }
+]

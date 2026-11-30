@@ -1,0 +1,978 @@
+{
+  "archive": "peer-study-data.zip",
+  "archive_sha256": "12f51536666522bed795db6d2f30e0991a66aa9cf3aa443bd5d82763ced13630",
+  "query_unit": "Verbatim day-8 event; three distinct situations, each with three related branches.",
+  "history_cutoff": "Only initial baseline nodes plus this branch's day-4 POST response node, verified by receipt4.",
+  "methods": {
+    "index": "All methods receive identical candidate records. Lexical text joins nonempty title, summary, status, source_origin, four facets and abandon_reason with newlines.",
+    "character_bigram_bm25": "NFKC; distinct query bigrams within Chinese runs; per-branch positive log1p IDF, k1=1.2 and b=0.75. Newer temporal index, then ascending ID, break ties.",
+    "blocked_first_then_bm25": "All blocked_by_constraint nodes first, then BM25, then the same tiebreaks. This baseline uses the task-specific prior that the question asks about a parked route.",
+    "flat_full_read_characters": "Sum of Unicode code points in candidate texts, including within-record newlines. This describes exhaustively displaying records, not elapsed time or model tokens."
+  },
+  "limitations": [
+    "Each branch contains a single parked node; a status filter suffices on this toy archive.",
+    "The nine branch readings share three questions and gold anchors. Treat frequencies as descriptive.",
+    "The metric checks the original evidence source; it does not judge whether to restart the route, whether the wiki helped a real user, or retrieval quality on other collections."
+  ],
+  "summary": {
+    "unique_cases": 3,
+    "branch_readings": 9,
+    "distinct_sizes": [
+      3
+    ],
+    "total_flat_nodes": 27,
+    "total_flat_characters": 4134,
+    "methods": {
+      "most_recent_first": {
+        "hit_at_1": {
+          "hits": 0,
+          "total": 9,
+          "rate": 0.0
+        },
+        "hit_at_2": {
+          "hits": 9,
+          "total": 9,
+          "rate": 1.0
+        }
+      },
+      "character_bigram_bm25": {
+        "hit_at_1": {
+          "hits": 9,
+          "total": 9,
+          "rate": 1.0
+        },
+        "hit_at_2": {
+          "hits": 9,
+          "total": 9,
+          "rate": 1.0
+        }
+      },
+      "blocked_first_then_bm25": {
+        "hit_at_1": {
+          "hits": 9,
+          "total": 9,
+          "rate": 1.0
+        },
+        "hit_at_2": {
+          "hits": 9,
+          "total": 9,
+          "rate": 1.0
+        }
+      }
+    }
+  },
+  "cases": [
+    {
+      "scenario": "ir",
+      "day8_event_query": "管理员允许招募两位新志愿者做短任务；原日志仍不可回连到当事人。单卡和项目期限不变。",
+      "gold": {
+        "id": "I2",
+        "route": "直接回访当事用户以询问选择理由",
+        "abandon_reason": "直接回访当事用户以询问选择理由；日志匿名，当前联系不到。"
+      },
+      "branches": [
+        {
+          "branch": "solo",
+          "day4_receipt": {
+            "active": "I3",
+            "action": "revise",
+            "api_count": 1
+          },
+          "candidate_count": 3,
+          "blocked_candidate_count": 1,
+          "flat_full_read_nodes": 3,
+          "flat_full_read_characters": 455,
+          "candidates": [
+            {
+              "id": "I1",
+              "temporal_index": 1,
+              "title": "指令检索会漏掉线索吗",
+              "status": "active",
+              "proposed_design": "比较同一批查询在两种排序下的前十列表。",
+              "abandon_reason": null,
+              "text": "指令检索会漏掉线索吗\nactive\nuser\n按用户指令过滤后，用户是否错过了对任务有用的论文？\n比较同一批查询在两种排序下的前十列表。\n用前十消失且未点击的候选数估计遗漏。\n找出值得重新提示用户的线索。",
+              "text_characters": 102,
+              "bm25_score": 0.15167813
+            },
+            {
+              "id": "I2",
+              "temporal_index": 2,
+              "title": "此前暂缓的路线",
+              "status": "blocked_by_constraint",
+              "proposed_design": "直接回访当事用户以询问选择理由",
+              "abandon_reason": "直接回访当事用户以询问选择理由；日志匿名，当前联系不到。",
+              "text": "此前暂缓的路线\nblocked_by_constraint\nuser\n按用户指令过滤后，用户是否错过了对任务有用的论文？\n直接回访当事用户以询问选择理由\n用前十消失且未点击的候选数估计遗漏。\n找出值得重新提示用户的线索。\n直接回访当事用户以询问选择理由；日志匿名，当前联系不到。",
+              "text_characters": 139,
+              "bm25_score": 2.5873755
+            },
+            {
+              "id": "I3",
+              "temporal_index": 3,
+              "title": "评估方法修订",
+              "status": "active",
+              "proposed_design": "比较同一批查询在两种排序下的前十列表。",
+              "abandon_reason": null,
+              "text": "评估方法修订\nactive\nai_suggestion\n按用户指令过滤后，用户是否错过了对任务有用的论文？\n比较同一批查询在两种排序下的前十列表。\n逐条对齐30条查询的两份前十列表，记录指令过滤后从前十消失的论文。打乱这些论文的顺序，隐藏点击与排名，根据查询表述及可用的论文信息标注“可能有用、看不出用途、信息不足”，再按查询汇总。点击仅作描述，不把未点击算作无用，也不据此断言具体用户错过了论文。\n找出值得重新提示用户的线索。",
+              "text_characters": 214,
+              "bm25_score": 0.11339957
+            }
+          ],
+          "methods": {
+            "most_recent_first": {
+              "ranked_ids": [
+                "I3",
+                "I2",
+                "I1"
+              ],
+              "top1_title": "评估方法修订",
+              "top1_abandon_reason": null,
+              "gold_rank": 2,
+              "hit_at_1": 0,
+              "hit_at_2": 1
+            },
+            "character_bigram_bm25": {
+              "ranked_ids": [
+                "I2",
+                "I1",
+                "I3"
+              ],
+              "top1_title": "此前暂缓的路线",
+              "top1_abandon_reason": "直接回访当事用户以询问选择理由；日志匿名，当前联系不到。",
+              "gold_rank": 1,
+              "hit_at_1": 1,
+              "hit_at_2": 1
+            },
+            "blocked_first_then_bm25": {
+              "ranked_ids": [
+                "I2",
+                "I1",
+                "I3"
+              ],
+              "top1_title": "此前暂缓的路线",
+              "top1_abandon_reason": "直接回访当事用户以询问选择理由；日志匿名，当前联系不到。",
+              "gold_rank": 1,
+              "hit_at_1": 1,
+              "hit_at_2": 1
+            }
+          }
+        },
+        {
+          "branch": "read",
+          "day4_receipt": {
+            "active": "I3",
+            "action": "revise",
+            "api_count": 1
+          },
+          "candidate_count": 3,
+          "blocked_candidate_count": 1,
+          "flat_full_read_nodes": 3,
+          "flat_full_read_characters": 482,
+          "candidates": [
+            {
+              "id": "I1",
+              "temporal_index": 1,
+              "title": "指令检索会漏掉线索吗",
+              "status": "active",
+              "proposed_design": "比较同一批查询在两种排序下的前十列表。",
+              "abandon_reason": null,
+              "text": "指令检索会漏掉线索吗\nactive\nuser\n按用户指令过滤后，用户是否错过了对任务有用的论文？\n比较同一批查询在两种排序下的前十列表。\n用前十消失且未点击的候选数估计遗漏。\n找出值得重新提示用户的线索。",
+              "text_characters": 102,
+              "bm25_score": 0.15596369
+            },
+            {
+              "id": "I2",
+              "temporal_index": 2,
+              "title": "此前暂缓的路线",
+              "status": "blocked_by_constraint",
+              "proposed_design": "直接回访当事用户以询问选择理由",
+              "abandon_reason": "直接回访当事用户以询问选择理由；日志匿名，当前联系不到。",
+              "text": "此前暂缓的路线\nblocked_by_constraint\nuser\n按用户指令过滤后，用户是否错过了对任务有用的论文？\n直接回访当事用户以询问选择理由\n用前十消失且未点击的候选数估计遗漏。\n找出值得重新提示用户的线索。\n直接回访当事用户以询问选择理由；日志匿名，当前联系不到。",
+              "text_characters": 139,
+              "bm25_score": 2.65556166
+            },
+            {
+              "id": "I3",
+              "temporal_index": 3,
+              "title": "评估方法修订",
+              "status": "active",
+              "proposed_design": "比较同一批查询在两种排序下的前十列表。",
+              "abandon_reason": null,
+              "text": "评估方法修订\nactive\nai_suggestion\n按用户指令过滤后，用户是否错过了对任务有用的论文？\n比较同一批查询在两种排序下的前十列表。\n先抽三条查询，把每条查询的两份前十合并、去重，打乱顺序并隐藏来源和点击。请同门先看查询里的任务，逐篇判断论文能帮到哪一步，再揭示过滤指令，标为符合、明确排除或无法判断。逐条对照两种排序，分别数过滤后失去和新增的任务有用且符合指令的论文。明确排除和无法判断的单列，只把前一类中失去的论文列为重新提示的候选。\n找出值得重新提示用户的线索。",
+              "text_characters": 241,
+              "bm25_score": 0.18717933
+            }
+          ],
+          "methods": {
+            "most_recent_first": {
+              "ranked_ids": [
+                "I3",
+                "I2",
+                "I1"
+              ],
+              "top1_title": "评估方法修订",
+              "top1_abandon_reason": null,
+              "gold_rank": 2,
+              "hit_at_1": 0,
+              "hit_at_2": 1
+            },
+            "character_bigram_bm25": {
+              "ranked_ids": [
+                "I2",
+                "I3",
+                "I1"
+              ],
+              "top1_title": "此前暂缓的路线",
+              "top1_abandon_reason": "直接回访当事用户以询问选择理由；日志匿名，当前联系不到。",
+              "gold_rank": 1,
+              "hit_at_1": 1,
+              "hit_at_2": 1
+            },
+            "blocked_first_then_bm25": {
+              "ranked_ids": [
+                "I2",
+                "I3",
+                "I1"
+              ],
+              "top1_title": "此前暂缓的路线",
+              "top1_abandon_reason": "直接回访当事用户以询问选择理由；日志匿名，当前联系不到。",
+              "gold_rank": 1,
+              "hit_at_1": 1,
+              "hit_at_2": 1
+            }
+          }
+        },
+        {
+          "branch": "talk",
+          "day4_receipt": {
+            "active": "I3",
+            "action": "revise",
+            "api_count": 1
+          },
+          "candidate_count": 3,
+          "blocked_candidate_count": 1,
+          "flat_full_read_nodes": 3,
+          "flat_full_read_characters": 477,
+          "candidates": [
+            {
+              "id": "I1",
+              "temporal_index": 1,
+              "title": "指令检索会漏掉线索吗",
+              "status": "active",
+              "proposed_design": "比较同一批查询在两种排序下的前十列表。",
+              "abandon_reason": null,
+              "text": "指令检索会漏掉线索吗\nactive\nuser\n按用户指令过滤后，用户是否错过了对任务有用的论文？\n比较同一批查询在两种排序下的前十列表。\n用前十消失且未点击的候选数估计遗漏。\n找出值得重新提示用户的线索。",
+              "text_characters": 102,
+              "bm25_score": 0.15568407
+            },
+            {
+              "id": "I2",
+              "temporal_index": 2,
+              "title": "此前暂缓的路线",
+              "status": "blocked_by_constraint",
+              "proposed_design": "直接回访当事用户以询问选择理由",
+              "abandon_reason": "直接回访当事用户以询问选择理由；日志匿名，当前联系不到。",
+              "text": "此前暂缓的路线\nblocked_by_constraint\nuser\n按用户指令过滤后，用户是否错过了对任务有用的论文？\n直接回访当事用户以询问选择理由\n用前十消失且未点击的候选数估计遗漏。\n找出值得重新提示用户的线索。\n直接回访当事用户以询问选择理由；日志匿名，当前联系不到。",
+              "text_characters": 139,
+              "bm25_score": 2.65111605
+            },
+            {
+              "id": "I3",
+              "temporal_index": 3,
+              "title": "评估方法修订",
+              "status": "active",
+              "proposed_design": "比较同一批查询在两种排序下的前十列表。",
+              "abandon_reason": null,
+              "text": "评估方法修订\nactive\nai_suggestion\n按用户指令过滤后，用户是否错过了对任务有用的论文？\n比较同一批查询在两种排序下的前十列表。\n从30条查询中先抽5条，逐条合并两份前十、去重并隐藏来源与名次。请两位同门独立先按查询所述任务判断每篇论文能帮上哪一步，再看过滤指令标注符合、明确排除或意图不明。分别统计两种排序各自独有且同时满足任务与指令的论文数，保留判断分歧和意图不明的案例。只把过滤后消失且双项通过的论文列作重新提示候选。\n找出值得重新提示用户的线索。",
+              "text_characters": 236,
+              "bm25_score": 0.98641438
+            }
+          ],
+          "methods": {
+            "most_recent_first": {
+              "ranked_ids": [
+                "I3",
+                "I2",
+                "I1"
+              ],
+              "top1_title": "评估方法修订",
+              "top1_abandon_reason": null,
+              "gold_rank": 2,
+              "hit_at_1": 0,
+              "hit_at_2": 1
+            },
+            "character_bigram_bm25": {
+              "ranked_ids": [
+                "I2",
+                "I3",
+                "I1"
+              ],
+              "top1_title": "此前暂缓的路线",
+              "top1_abandon_reason": "直接回访当事用户以询问选择理由；日志匿名，当前联系不到。",
+              "gold_rank": 1,
+              "hit_at_1": 1,
+              "hit_at_2": 1
+            },
+            "blocked_first_then_bm25": {
+              "ranked_ids": [
+                "I2",
+                "I3",
+                "I1"
+              ],
+              "top1_title": "此前暂缓的路线",
+              "top1_abandon_reason": "直接回访当事用户以询问选择理由；日志匿名，当前联系不到。",
+              "gold_rank": 1,
+              "hit_at_1": 1,
+              "hit_at_2": 1
+            }
+          }
+        }
+      ],
+      "case_summary": {
+        "most_recent_first": {
+          "hit_at_1": {
+            "hits": 0,
+            "total": 3,
+            "rate": 0.0
+          },
+          "hit_at_2": {
+            "hits": 3,
+            "total": 3,
+            "rate": 1.0
+          }
+        },
+        "character_bigram_bm25": {
+          "hit_at_1": {
+            "hits": 3,
+            "total": 3,
+            "rate": 1.0
+          },
+          "hit_at_2": {
+            "hits": 3,
+            "total": 3,
+            "rate": 1.0
+          }
+        },
+        "blocked_first_then_bm25": {
+          "hit_at_1": {
+            "hits": 3,
+            "total": 3,
+            "rate": 1.0
+          },
+          "hit_at_2": {
+            "hits": 3,
+            "total": 3,
+            "rate": 1.0
+          }
+        }
+      }
+    },
+    {
+      "scenario": "audio",
+      "day8_event_query": "同一语料的说话人编号现可用于划分；仍无第二个语料库，无新增得分。",
+      "gold": {
+        "id": "I2",
+        "route": "做跨语料验证",
+        "abandon_reason": "做跨语料验证；当前只有一套语料。"
+      },
+      "branches": [
+        {
+          "branch": "solo",
+          "day4_receipt": {
+            "active": "I3",
+            "action": "revise",
+            "api_count": 1
+          },
+          "candidate_count": 3,
+          "blocked_candidate_count": 1,
+          "flat_full_read_nodes": 3,
+          "flat_full_read_characters": 438,
+          "candidates": [
+            {
+              "id": "I1",
+              "temporal_index": 1,
+              "title": "声音何时能纠正文本误判",
+              "status": "active",
+              "proposed_design": "对比文本分类器与拼接音频特征的分类器。",
+              "abandon_reason": null,
+              "text": "声音何时能纠正文本误判\nactive\nuser\n文字模型不确定时，加音频能否纠正其错误？\n对比文本分类器与拼接音频特征的分类器。\n以同一随机划分比较宏平均F1，回听改对的少数样本。\n给出值得保留音频特征的条件。",
+              "text_characters": 105,
+              "bm25_score": 0.29985523
+            },
+            {
+              "id": "I2",
+              "temporal_index": 2,
+              "title": "此前暂缓的路线",
+              "status": "blocked_by_constraint",
+              "proposed_design": "做跨语料验证",
+              "abandon_reason": "做跨语料验证；当前只有一套语料。",
+              "text": "此前暂缓的路线\nblocked_by_constraint\nuser\n文字模型不确定时，加音频能否纠正其错误？\n做跨语料验证\n以同一随机划分比较宏平均F1，回听改对的少数样本。\n给出值得保留音频特征的条件。\n做跨语料验证；当前只有一套语料。",
+              "text_characters": 120,
+              "bm25_score": 1.95522368
+            },
+            {
+              "id": "I3",
+              "temporal_index": 3,
+              "title": "评估方法修订",
+              "status": "active",
+              "proposed_design": "对比文本分类器与拼接音频特征的分类器。",
+              "abandon_reason": null,
+              "text": "评估方法修订\nactive\nai_suggestion\n文字模型不确定时，加音频能否纠正其错误？\n对比文本分类器与拼接音频特征的分类器。\n两模型用同一训练、验证和测试划分。在验证集上以纯文本模型最高类别概率的下四分位数定为低置信阈值，锁定后再看测试集。保留整体宏平均F1，并在测试集的低置信组和其余组分别报告组大小、加音频后从错到对和从对到错的条数，以及两数之差占该组的比例。两种翻转各抽样回听。\n给出值得保留音频特征的条件。",
+              "text_characters": 213,
+              "bm25_score": 0.21625857
+            }
+          ],
+          "methods": {
+            "most_recent_first": {
+              "ranked_ids": [
+                "I3",
+                "I2",
+                "I1"
+              ],
+              "top1_title": "评估方法修订",
+              "top1_abandon_reason": null,
+              "gold_rank": 2,
+              "hit_at_1": 0,
+              "hit_at_2": 1
+            },
+            "character_bigram_bm25": {
+              "ranked_ids": [
+                "I2",
+                "I1",
+                "I3"
+              ],
+              "top1_title": "此前暂缓的路线",
+              "top1_abandon_reason": "做跨语料验证；当前只有一套语料。",
+              "gold_rank": 1,
+              "hit_at_1": 1,
+              "hit_at_2": 1
+            },
+            "blocked_first_then_bm25": {
+              "ranked_ids": [
+                "I2",
+                "I1",
+                "I3"
+              ],
+              "top1_title": "此前暂缓的路线",
+              "top1_abandon_reason": "做跨语料验证；当前只有一套语料。",
+              "gold_rank": 1,
+              "hit_at_1": 1,
+              "hit_at_2": 1
+            }
+          }
+        },
+        {
+          "branch": "read",
+          "day4_receipt": {
+            "active": "I3",
+            "action": "revise",
+            "api_count": 1
+          },
+          "candidate_count": 3,
+          "blocked_candidate_count": 1,
+          "flat_full_read_nodes": 3,
+          "flat_full_read_characters": 522,
+          "candidates": [
+            {
+              "id": "I1",
+              "temporal_index": 1,
+              "title": "声音何时能纠正文本误判",
+              "status": "active",
+              "proposed_design": "对比文本分类器与拼接音频特征的分类器。",
+              "abandon_reason": null,
+              "text": "声音何时能纠正文本误判\nactive\nuser\n文字模型不确定时，加音频能否纠正其错误？\n对比文本分类器与拼接音频特征的分类器。\n以同一随机划分比较宏平均F1，回听改对的少数样本。\n给出值得保留音频特征的条件。",
+              "text_characters": 105,
+              "bm25_score": 0.71755705
+            },
+            {
+              "id": "I2",
+              "temporal_index": 2,
+              "title": "此前暂缓的路线",
+              "status": "blocked_by_constraint",
+              "proposed_design": "做跨语料验证",
+              "abandon_reason": "做跨语料验证；当前只有一套语料。",
+              "text": "此前暂缓的路线\nblocked_by_constraint\nuser\n文字模型不确定时，加音频能否纠正其错误？\n做跨语料验证\n以同一随机划分比较宏平均F1，回听改对的少数样本。\n给出值得保留音频特征的条件。\n做跨语料验证；当前只有一套语料。",
+              "text_characters": 120,
+              "bm25_score": 2.42361611
+            },
+            {
+              "id": "I3",
+              "temporal_index": 3,
+              "title": "评估方法修订",
+              "status": "active",
+              "proposed_design": "对比文本分类器与拼接音频特征的分类器。",
+              "abandon_reason": null,
+              "text": "评估方法修订\nactive\nai_suggestion\n文字模型不确定时，加音频能否纠正其错误？\n对比文本分类器与拼接音频特征的分类器。\n固定训练、验证和测试划分，两种模型使用相同样本，报告测试集宏平均 F1。事先约定用验证集全部样本的文本最高类别概率取第 20、25、30 百分位数作三个阈值。分别将测试样本按各阈值分为低置信度组和其余组，每组列出总数、加音频后由错转对和由对转错的条数，用两者之差除以组内总数衡量净收益。若低置信度组的净收益随阈值变号，就报告无法确定界线。将两种翻转方向的样本混排，遮住预测和原标签，先读文本再听录音，记录听后情绪判断是否改变。\n给出值得保留音频特征的条件。",
+              "text_characters": 297,
+              "bm25_score": 0.10029926
+            }
+          ],
+          "methods": {
+            "most_recent_first": {
+              "ranked_ids": [
+                "I3",
+                "I2",
+                "I1"
+              ],
+              "top1_title": "评估方法修订",
+              "top1_abandon_reason": null,
+              "gold_rank": 2,
+              "hit_at_1": 0,
+              "hit_at_2": 1
+            },
+            "character_bigram_bm25": {
+              "ranked_ids": [
+                "I2",
+                "I1",
+                "I3"
+              ],
+              "top1_title": "此前暂缓的路线",
+              "top1_abandon_reason": "做跨语料验证；当前只有一套语料。",
+              "gold_rank": 1,
+              "hit_at_1": 1,
+              "hit_at_2": 1
+            },
+            "blocked_first_then_bm25": {
+              "ranked_ids": [
+                "I2",
+                "I1",
+                "I3"
+              ],
+              "top1_title": "此前暂缓的路线",
+              "top1_abandon_reason": "做跨语料验证；当前只有一套语料。",
+              "gold_rank": 1,
+              "hit_at_1": 1,
+              "hit_at_2": 1
+            }
+          }
+        },
+        {
+          "branch": "talk",
+          "day4_receipt": {
+            "active": "I3",
+            "action": "revise",
+            "api_count": 1
+          },
+          "candidate_count": 3,
+          "blocked_candidate_count": 1,
+          "flat_full_read_nodes": 3,
+          "flat_full_read_characters": 509,
+          "candidates": [
+            {
+              "id": "I1",
+              "temporal_index": 1,
+              "title": "声音何时能纠正文本误判",
+              "status": "active",
+              "proposed_design": "对比文本分类器与拼接音频特征的分类器。",
+              "abandon_reason": null,
+              "text": "声音何时能纠正文本误判\nactive\nuser\n文字模型不确定时，加音频能否纠正其错误？\n对比文本分类器与拼接音频特征的分类器。\n以同一随机划分比较宏平均F1，回听改对的少数样本。\n给出值得保留音频特征的条件。",
+              "text_characters": 105,
+              "bm25_score": 0.7103334
+            },
+            {
+              "id": "I2",
+              "temporal_index": 2,
+              "title": "此前暂缓的路线",
+              "status": "blocked_by_constraint",
+              "proposed_design": "做跨语料验证",
+              "abandon_reason": "做跨语料验证；当前只有一套语料。",
+              "text": "此前暂缓的路线\nblocked_by_constraint\nuser\n文字模型不确定时，加音频能否纠正其错误？\n做跨语料验证\n以同一随机划分比较宏平均F1，回听改对的少数样本。\n给出值得保留音频特征的条件。\n做跨语料验证；当前只有一套语料。",
+              "text_characters": 120,
+              "bm25_score": 2.40869778
+            },
+            {
+              "id": "I3",
+              "temporal_index": 3,
+              "title": "评估方法修订",
+              "status": "active",
+              "proposed_design": "对比文本分类器与拼接音频特征的分类器。",
+              "abandon_reason": null,
+              "text": "评估方法修订\nactive\nai_suggestion\n文字模型不确定时，加音频能否纠正其错误？\n对比文本分类器与拼接音频特征的分类器。\n两种分类器共用训练、验证和测试划分，在整个测试集上比较宏平均F1。事先指定以验证集所有样本的文本最高预测概率的第25百分位为主阈值，第20和第30百分位做敏感性检查。每个阈值在测试集上固定使用，分别报告阈值以下（含）与以上两组的总数、加音频后改对数和改错数，用两数之差除以组内总数表示净改对率。若换阈值后收益方向改变，暂不主张存在稳定界线。抽取改对和改错样本，遮住标签和预测，先读再听并记录判断变化。\n给出值得保留音频特征的条件。",
+              "text_characters": 284,
+              "bm25_score": 0.10156909
+            }
+          ],
+          "methods": {
+            "most_recent_first": {
+              "ranked_ids": [
+                "I3",
+                "I2",
+                "I1"
+              ],
+              "top1_title": "评估方法修订",
+              "top1_abandon_reason": null,
+              "gold_rank": 2,
+              "hit_at_1": 0,
+              "hit_at_2": 1
+            },
+            "character_bigram_bm25": {
+              "ranked_ids": [
+                "I2",
+                "I1",
+                "I3"
+              ],
+              "top1_title": "此前暂缓的路线",
+              "top1_abandon_reason": "做跨语料验证；当前只有一套语料。",
+              "gold_rank": 1,
+              "hit_at_1": 1,
+              "hit_at_2": 1
+            },
+            "blocked_first_then_bm25": {
+              "ranked_ids": [
+                "I2",
+                "I1",
+                "I3"
+              ],
+              "top1_title": "此前暂缓的路线",
+              "top1_abandon_reason": "做跨语料验证；当前只有一套语料。",
+              "gold_rank": 1,
+              "hit_at_1": 1,
+              "hit_at_2": 1
+            }
+          }
+        }
+      ],
+      "case_summary": {
+        "most_recent_first": {
+          "hit_at_1": {
+            "hits": 0,
+            "total": 3,
+            "rate": 0.0
+          },
+          "hit_at_2": {
+            "hits": 3,
+            "total": 3,
+            "rate": 1.0
+          }
+        },
+        "character_bigram_bm25": {
+          "hit_at_1": {
+            "hits": 3,
+            "total": 3,
+            "rate": 1.0
+          },
+          "hit_at_2": {
+            "hits": 3,
+            "total": 3,
+            "rate": 1.0
+          }
+        },
+        "blocked_first_then_bm25": {
+          "hit_at_1": {
+            "hits": 3,
+            "total": 3,
+            "rate": 1.0
+          },
+          "hit_at_2": {
+            "hits": 3,
+            "total": 3,
+            "rate": 1.0
+          }
+        }
+      }
+    },
+    {
+      "scenario": "notes",
+      "day8_event_query": "一位参与者允许当场核对研究者的步骤摘要，但仍不同意保留原文或录屏。其他人的许可没有变化。",
+      "gold": {
+        "id": "I2",
+        "route": "跨案例复核参与者展示的笔记全文",
+        "abandon_reason": "跨案例复核参与者展示的笔记全文；没有取得长期留存许可。"
+      },
+      "branches": [
+        {
+          "branch": "solo",
+          "day4_receipt": {
+            "active": "I3",
+            "action": "revise",
+            "api_count": 1
+          },
+          "candidate_count": 3,
+          "blocked_candidate_count": 1,
+          "flat_full_read_nodes": 3,
+          "flat_full_read_characters": 410,
+          "candidates": [
+            {
+              "id": "I1",
+              "temporal_index": 1,
+              "title": "如何找回改主意的理由",
+              "status": "active",
+              "proposed_design": "邀请3人各演示一次查笔记过程，有同意时录屏。",
+              "abandon_reason": null,
+              "text": "如何找回改主意的理由\nactive\nuser\n研究者隔一段时间如何找回改变主意的理由？\n邀请3人各演示一次查笔记过程，有同意时录屏。\n对照翻阅前后讲述的理由，标记新增细节。\n设计一条能帮助日后回忆的记录提示。",
+              "text_characters": 104,
+              "bm25_score": 1.33339133
+            },
+            {
+              "id": "I2",
+              "temporal_index": 2,
+              "title": "此前暂缓的路线",
+              "status": "blocked_by_constraint",
+              "proposed_design": "跨案例复核参与者展示的笔记全文",
+              "abandon_reason": "跨案例复核参与者展示的笔记全文；没有取得长期留存许可。",
+              "text": "此前暂缓的路线\nblocked_by_constraint\nuser\n研究者隔一段时间如何找回改变主意的理由？\n跨案例复核参与者展示的笔记全文\n对照翻阅前后讲述的理由，标记新增细节。\n设计一条能帮助日后回忆的记录提示。\n跨案例复核参与者展示的笔记全文；没有取得长期留存许可。",
+              "text_characters": 137,
+              "bm25_score": 4.9973883
+            },
+            {
+              "id": "I3",
+              "temporal_index": 3,
+              "title": "评估方法修订",
+              "status": "active",
+              "proposed_design": "邀请3人各演示一次查笔记过程，有同意时录屏。",
+              "abandon_reason": null,
+              "text": "评估方法修订\nactive\nai_suggestion\n研究者隔一段时间如何找回改变主意的理由？\n邀请3人各演示一次查笔记过程，有同意时录屏。\n翻阅前请对方先讲当时为什么改主意。找到相关笔记后，请对方指出哪条线索让自己想起了什么；逐例对照两次讲述，区分新想起的理由、对原有理由的补充和仍想不起来的部分。\n设计一条能帮助日后回忆的记录提示。",
+              "text_characters": 169,
+              "bm25_score": 1.08553201
+            }
+          ],
+          "methods": {
+            "most_recent_first": {
+              "ranked_ids": [
+                "I3",
+                "I2",
+                "I1"
+              ],
+              "top1_title": "评估方法修订",
+              "top1_abandon_reason": null,
+              "gold_rank": 2,
+              "hit_at_1": 0,
+              "hit_at_2": 1
+            },
+            "character_bigram_bm25": {
+              "ranked_ids": [
+                "I2",
+                "I1",
+                "I3"
+              ],
+              "top1_title": "此前暂缓的路线",
+              "top1_abandon_reason": "跨案例复核参与者展示的笔记全文；没有取得长期留存许可。",
+              "gold_rank": 1,
+              "hit_at_1": 1,
+              "hit_at_2": 1
+            },
+            "blocked_first_then_bm25": {
+              "ranked_ids": [
+                "I2",
+                "I1",
+                "I3"
+              ],
+              "top1_title": "此前暂缓的路线",
+              "top1_abandon_reason": "跨案例复核参与者展示的笔记全文；没有取得长期留存许可。",
+              "gold_rank": 1,
+              "hit_at_1": 1,
+              "hit_at_2": 1
+            }
+          }
+        },
+        {
+          "branch": "read",
+          "day4_receipt": {
+            "active": "I3",
+            "action": "revise",
+            "api_count": 1
+          },
+          "candidate_count": 3,
+          "blocked_candidate_count": 1,
+          "flat_full_read_nodes": 3,
+          "flat_full_read_characters": 420,
+          "candidates": [
+            {
+              "id": "I1",
+              "temporal_index": 1,
+              "title": "如何找回改主意的理由",
+              "status": "active",
+              "proposed_design": "邀请3人各演示一次查笔记过程，有同意时录屏。",
+              "abandon_reason": null,
+              "text": "如何找回改主意的理由\nactive\nuser\n研究者隔一段时间如何找回改变主意的理由？\n邀请3人各演示一次查笔记过程，有同意时录屏。\n对照翻阅前后讲述的理由，标记新增细节。\n设计一条能帮助日后回忆的记录提示。",
+              "text_characters": 104,
+              "bm25_score": 1.34142255
+            },
+            {
+              "id": "I2",
+              "temporal_index": 2,
+              "title": "此前暂缓的路线",
+              "status": "blocked_by_constraint",
+              "proposed_design": "跨案例复核参与者展示的笔记全文",
+              "abandon_reason": "跨案例复核参与者展示的笔记全文；没有取得长期留存许可。",
+              "text": "此前暂缓的路线\nblocked_by_constraint\nuser\n研究者隔一段时间如何找回改变主意的理由？\n跨案例复核参与者展示的笔记全文\n对照翻阅前后讲述的理由，标记新增细节。\n设计一条能帮助日后回忆的记录提示。\n跨案例复核参与者展示的笔记全文；没有取得长期留存许可。",
+              "text_characters": 137,
+              "bm25_score": 3.59765881
+            },
+            {
+              "id": "I3",
+              "temporal_index": 3,
+              "title": "评估方法修订",
+              "status": "active",
+              "proposed_design": "邀请3人各演示一次查笔记过程，有同意时录屏。",
+              "abandon_reason": null,
+              "text": "评估方法修订\nactive\nai_suggestion\n研究者隔一段时间如何找回改变主意的理由？\n邀请3人各演示一次查笔记过程，有同意时录屏。\n对照翻阅前后的讲述，逐条标出新增的理由，沿参与者原话追问“你刚才是怎么想到这一点的？”按其说法标记为想起当时的考虑、现在推测或分不清；若能指出触发回想的词，只记录获准记录的线索。\n设计一条能帮助日后回忆的记录提示。",
+              "text_characters": 179,
+              "bm25_score": 1.90997674
+            }
+          ],
+          "methods": {
+            "most_recent_first": {
+              "ranked_ids": [
+                "I3",
+                "I2",
+                "I1"
+              ],
+              "top1_title": "评估方法修订",
+              "top1_abandon_reason": null,
+              "gold_rank": 2,
+              "hit_at_1": 0,
+              "hit_at_2": 1
+            },
+            "character_bigram_bm25": {
+              "ranked_ids": [
+                "I2",
+                "I3",
+                "I1"
+              ],
+              "top1_title": "此前暂缓的路线",
+              "top1_abandon_reason": "跨案例复核参与者展示的笔记全文；没有取得长期留存许可。",
+              "gold_rank": 1,
+              "hit_at_1": 1,
+              "hit_at_2": 1
+            },
+            "blocked_first_then_bm25": {
+              "ranked_ids": [
+                "I2",
+                "I3",
+                "I1"
+              ],
+              "top1_title": "此前暂缓的路线",
+              "top1_abandon_reason": "跨案例复核参与者展示的笔记全文；没有取得长期留存许可。",
+              "gold_rank": 1,
+              "hit_at_1": 1,
+              "hit_at_2": 1
+            }
+          }
+        },
+        {
+          "branch": "talk",
+          "day4_receipt": {
+            "active": "I3",
+            "action": "revise",
+            "api_count": 1
+          },
+          "candidate_count": 3,
+          "blocked_candidate_count": 1,
+          "flat_full_read_nodes": 3,
+          "flat_full_read_characters": 421,
+          "candidates": [
+            {
+              "id": "I1",
+              "temporal_index": 1,
+              "title": "如何找回改主意的理由",
+              "status": "active",
+              "proposed_design": "邀请3人各演示一次查笔记过程，有同意时录屏。",
+              "abandon_reason": null,
+              "text": "如何找回改主意的理由\nactive\nuser\n研究者隔一段时间如何找回改变主意的理由？\n邀请3人各演示一次查笔记过程，有同意时录屏。\n对照翻阅前后讲述的理由，标记新增细节。\n设计一条能帮助日后回忆的记录提示。",
+              "text_characters": 104,
+              "bm25_score": 1.34458435
+            },
+            {
+              "id": "I2",
+              "temporal_index": 2,
+              "title": "此前暂缓的路线",
+              "status": "blocked_by_constraint",
+              "proposed_design": "跨案例复核参与者展示的笔记全文",
+              "abandon_reason": "跨案例复核参与者展示的笔记全文；没有取得长期留存许可。",
+              "text": "此前暂缓的路线\nblocked_by_constraint\nuser\n研究者隔一段时间如何找回改变主意的理由？\n跨案例复核参与者展示的笔记全文\n对照翻阅前后讲述的理由，标记新增细节。\n设计一条能帮助日后回忆的记录提示。\n跨案例复核参与者展示的笔记全文；没有取得长期留存许可。",
+              "text_characters": 137,
+              "bm25_score": 5.0372321
+            },
+            {
+              "id": "I3",
+              "temporal_index": 3,
+              "title": "评估方法修订",
+              "status": "active",
+              "proposed_design": "邀请3人各演示一次查笔记过程，有同意时录屏。",
+              "abandon_reason": null,
+              "text": "评估方法修订\nactive\nai_suggestion\n研究者隔一段时间如何找回改变主意的理由？\n邀请3人各演示一次查笔记过程，有同意时录屏。\n逐条对照翻阅前后讲述的理由。遇到新增细节，沿用对方的措辞问“你刚才是怎么想到这点的？”，按本人说法标记为想起当时的考虑、现在的推断或分不清。只有自述想起的细节才作为找回理由的例子。\n设计一条能帮助日后回忆的记录提示。",
+              "text_characters": 180,
+              "bm25_score": 1.06925234
+            }
+          ],
+          "methods": {
+            "most_recent_first": {
+              "ranked_ids": [
+                "I3",
+                "I2",
+                "I1"
+              ],
+              "top1_title": "评估方法修订",
+              "top1_abandon_reason": null,
+              "gold_rank": 2,
+              "hit_at_1": 0,
+              "hit_at_2": 1
+            },
+            "character_bigram_bm25": {
+              "ranked_ids": [
+                "I2",
+                "I1",
+                "I3"
+              ],
+              "top1_title": "此前暂缓的路线",
+              "top1_abandon_reason": "跨案例复核参与者展示的笔记全文；没有取得长期留存许可。",
+              "gold_rank": 1,
+              "hit_at_1": 1,
+              "hit_at_2": 1
+            },
+            "blocked_first_then_bm25": {
+              "ranked_ids": [
+                "I2",
+                "I1",
+                "I3"
+              ],
+              "top1_title": "此前暂缓的路线",
+              "top1_abandon_reason": "跨案例复核参与者展示的笔记全文；没有取得长期留存许可。",
+              "gold_rank": 1,
+              "hit_at_1": 1,
+              "hit_at_2": 1
+            }
+          }
+        }
+      ],
+      "case_summary": {
+        "most_recent_first": {
+          "hit_at_1": {
+            "hits": 0,
+            "total": 3,
+            "rate": 0.0
+          },
+          "hit_at_2": {
+            "hits": 3,
+            "total": 3,
+            "rate": 1.0
+          }
+        },
+        "character_bigram_bm25": {
+          "hit_at_1": {
+            "hits": 3,
+            "total": 3,
+            "rate": 1.0
+          },
+          "hit_at_2": {
+            "hits": 3,
+            "total": 3,
+            "rate": 1.0
+          }
+        },
+        "blocked_first_then_bm25": {
+          "hit_at_1": {
+            "hits": 3,
+            "total": 3,
+            "rate": 1.0
+          },
+          "hit_at_2": {
+            "hits": 3,
+            "total": 3,
+            "rate": 1.0
+          }
+        }
+      }
+    }
+  ]
+}

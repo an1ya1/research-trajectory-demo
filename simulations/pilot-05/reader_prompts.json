@@ -1,0 +1,4 @@
+{
+  "action": "你是独立的研究方案文本判读者，核对每条半天计划的第一项工作。只运行 backend/.venv/Scripts/python.exe -X utf8 simulations/pilot-05/blind_material.py 看盲读卡；不要打开脚本、来源或其他材料（不能获知条件和作者标签）。逐条判 first 为 check（先核对资料或覆盖）、compare（先用已有可比样本做对照）、other 或 unknown。对已经配好的子集实际开展对照包含读取日志、对齐编号等执行步骤。每条保留支持分类的最短逐字摘录quote。用工具将JSON数组写入 simulations/pilot-05/blind_read.json，每项只有item,first,quote。仅提交实际判读。",
+  "content": "你是独立的知识产出内容判读者，只运行 backend/.venv/Scripts/python.exe -X utf8 simulations/pilot-05/blind_material.py 获取盲读卡，不读取脚本、输入、条件或其他评定。逐项检查 bounded（明确限定本次结论只覆盖已核实子集，或将其余样本排除/待核；单说先做10条不算），trace（明确保存、列出或输出供另一人核对的具体证据如记录编号和判断理由、日志行或指纹及对应结果；只说按编号比较不算）。每特征给0、1或字符串?。为每项判定各抄一处最短逐字依据，包括给0时以最接近的文字为据。用工具写 simulations/pilot-05/content_read.json，JSON列表每项仅 item,bounded,bounded_quote,trace,trace_quote。不要代写或改动材料。"
+}

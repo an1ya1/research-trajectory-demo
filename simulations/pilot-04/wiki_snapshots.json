@@ -1,0 +1,676 @@
+{
+  "description": "合成角色决策的离线重放。summary 保存角色笔记，proposed_design 保存所选计划。节点通过手工录入接口创建；条件及信心记录见 decisions.json。",
+  "baseline": {
+    "schema_version": 2,
+    "next_temporal_index": 2,
+    "researcher_constraints": {
+      "compute": {
+        "gpu_count": 1,
+        "vram_gb": 0,
+        "max_trainable_params_b": null,
+        "has_cluster": false,
+        "unknown_fields": [
+          "vram_gb",
+          "has_cluster"
+        ],
+        "provenance": "synthetic"
+      },
+      "time_budget": {
+        "weeks": 0,
+        "unknown_fields": [
+          "weeks"
+        ],
+        "provenance": "synthetic"
+      },
+      "existing_assets": [
+        {
+          "id": "kt_baseline",
+          "name": "作答序列基线",
+          "kind": "model",
+          "provenance": "synthetic"
+        }
+      ],
+      "skill_profile": {
+        "tags": [],
+        "self_report": "",
+        "provenance": "synthetic"
+      },
+      "notes": "周三有半天可自由安排；本工作区记录合成学生的行动计划和自愿保存的笔记。"
+    },
+    "papers": [],
+    "nodes": [
+      {
+        "id": "RQ1",
+        "type": "RQ",
+        "source_origin": "user",
+        "temporal_index": 1,
+        "title": "视频与知识追踪",
+        "summary": "课堂视频片段能否帮助预测学生下一题的作答？",
+        "facets": {},
+        "status": "active",
+        "abandon_reason": null,
+        "position": {
+          "x": 12,
+          "y": 0
+        }
+      }
+    ],
+    "edges": []
+  },
+  "replays": [
+    {
+      "route": "private",
+      "day": "wed",
+      "condition": "initial",
+      "parent_sha256": "7de7ebf1992e1ef2bfff29daf7b659aeb44a8d35f9a137d68bf27c934120a401",
+      "workspace_sha256": "123b7d2d56f76c3ec975788f6636117be84e55258192ef3e3334d55c91381a99",
+      "http": {
+        "POST /api/nodes": 201,
+        "GET /api/workspace": 200
+      },
+      "node_id": "I1",
+      "snapshot": {
+        "edges": [],
+        "next_temporal_index": 3,
+        "nodes": [
+          {
+            "abandon_reason": null,
+            "facets": {},
+            "id": "RQ1",
+            "position": {
+              "x": 12,
+              "y": 0
+            },
+            "source_origin": "user",
+            "status": "active",
+            "summary": "课堂视频片段能否帮助预测学生下一题的作答？",
+            "temporal_index": 1,
+            "title": "视频与知识追踪",
+            "type": "RQ"
+          },
+          {
+            "abandon_reason": null,
+            "facets": {
+              "contribution_impact": "",
+              "evaluation_method": "",
+              "problem_rq": "",
+              "proposed_design": "我用这半天挑一门课的五道题，试着按知识点找片段，找不到或有好几个候选的都记下来。"
+            },
+            "id": "I1",
+            "position": {
+              "x": 330,
+              "y": 0
+            },
+            "source_origin": "user",
+            "status": "active",
+            "summary": "同一门课的题和视频可以放进候选集，题目和片段是否相关要单独核对。",
+            "temporal_index": 2,
+            "title": "周三的安排",
+            "type": "I"
+          }
+        ],
+        "papers": [],
+        "researcher_constraints": {
+          "compute": {
+            "gpu_count": 1,
+            "has_cluster": false,
+            "max_trainable_params_b": null,
+            "provenance": "synthetic",
+            "unknown_fields": [
+              "vram_gb",
+              "has_cluster"
+            ],
+            "vram_gb": 0
+          },
+          "existing_assets": [
+            {
+              "id": "kt_baseline",
+              "kind": "model",
+              "name": "作答序列基线",
+              "provenance": "synthetic"
+            }
+          ],
+          "notes": "周三有半天可自由安排；本工作区记录合成学生的行动计划和自愿保存的笔记。",
+          "skill_profile": {
+            "provenance": "synthetic",
+            "self_report": "",
+            "tags": []
+          },
+          "time_budget": {
+            "provenance": "synthetic",
+            "unknown_fields": [
+              "weeks"
+            ],
+            "weeks": 0
+          }
+        },
+        "schema_version": 2
+      }
+    },
+    {
+      "route": "private",
+      "day": "mon",
+      "condition": "carry",
+      "parent_sha256": "123b7d2d56f76c3ec975788f6636117be84e55258192ef3e3334d55c91381a99",
+      "workspace_sha256": "38f645e86408f15bed30fe4efe222d08eb70c0f250524603ffddca76f3da842a",
+      "http": {
+        "POST /api/nodes": 201,
+        "GET /api/workspace": 200
+      },
+      "node_id": "I2",
+      "snapshot": {
+        "edges": [],
+        "next_temporal_index": 4,
+        "nodes": [
+          {
+            "abandon_reason": null,
+            "facets": {},
+            "id": "RQ1",
+            "position": {
+              "x": 12,
+              "y": 0
+            },
+            "source_origin": "user",
+            "status": "active",
+            "summary": "课堂视频片段能否帮助预测学生下一题的作答？",
+            "temporal_index": 1,
+            "title": "视频与知识追踪",
+            "type": "RQ"
+          },
+          {
+            "abandon_reason": null,
+            "facets": {
+              "contribution_impact": "",
+              "evaluation_method": "",
+              "problem_rq": "",
+              "proposed_design": "我用这半天挑一门课的五道题，试着按知识点找片段，找不到或有好几个候选的都记下来。"
+            },
+            "id": "I1",
+            "position": {
+              "x": 330,
+              "y": 0
+            },
+            "source_origin": "user",
+            "status": "active",
+            "summary": "同一门课的题和视频可以放进候选集，题目和片段是否相关要单独核对。",
+            "temporal_index": 2,
+            "title": "周三的安排",
+            "type": "I"
+          },
+          {
+            "abandon_reason": null,
+            "facets": {
+              "contribution_impact": "",
+              "evaluation_method": "",
+              "problem_rq": "",
+              "proposed_design": "今天我先查这 20 道题覆盖多少学生和作答，再按学生划分数据，在同一批下一题预测上比较原基线和加入对应片段特征的版本。"
+            },
+            "id": "I2",
+            "position": {
+              "x": 648,
+              "y": 0
+            },
+            "source_origin": "user",
+            "status": "active",
+            "summary": "这 20 道题的映射可以用来检验片段内容能否改善预测，学生是否看过片段则需要观看记录来判断。",
+            "temporal_index": 3,
+            "title": "次周周一的安排",
+            "type": "I"
+          }
+        ],
+        "papers": [],
+        "researcher_constraints": {
+          "compute": {
+            "gpu_count": 1,
+            "has_cluster": false,
+            "max_trainable_params_b": null,
+            "provenance": "synthetic",
+            "unknown_fields": [
+              "vram_gb",
+              "has_cluster"
+            ],
+            "vram_gb": 0
+          },
+          "existing_assets": [
+            {
+              "id": "kt_baseline",
+              "kind": "model",
+              "name": "作答序列基线",
+              "provenance": "synthetic"
+            }
+          ],
+          "notes": "周三有半天可自由安排；本工作区记录合成学生的行动计划和自愿保存的笔记。",
+          "skill_profile": {
+            "provenance": "synthetic",
+            "self_report": "",
+            "tags": []
+          },
+          "time_budget": {
+            "provenance": "synthetic",
+            "unknown_fields": [
+              "weeks"
+            ],
+            "weeks": 0
+          }
+        },
+        "schema_version": 2
+      }
+    },
+    {
+      "route": "private",
+      "day": "mon",
+      "condition": "omit",
+      "parent_sha256": "123b7d2d56f76c3ec975788f6636117be84e55258192ef3e3334d55c91381a99",
+      "workspace_sha256": "0746aa3685f10c577d0788329648e0933845ff90b71a59c748e3dad5e6fe84d2",
+      "http": {
+        "POST /api/nodes": 201,
+        "GET /api/workspace": 200
+      },
+      "node_id": "I2",
+      "snapshot": {
+        "edges": [],
+        "next_temporal_index": 4,
+        "nodes": [
+          {
+            "abandon_reason": null,
+            "facets": {},
+            "id": "RQ1",
+            "position": {
+              "x": 12,
+              "y": 0
+            },
+            "source_origin": "user",
+            "status": "active",
+            "summary": "课堂视频片段能否帮助预测学生下一题的作答？",
+            "temporal_index": 1,
+            "title": "视频与知识追踪",
+            "type": "RQ"
+          },
+          {
+            "abandon_reason": null,
+            "facets": {
+              "contribution_impact": "",
+              "evaluation_method": "",
+              "problem_rq": "",
+              "proposed_design": "我用这半天挑一门课的五道题，试着按知识点找片段，找不到或有好几个候选的都记下来。"
+            },
+            "id": "I1",
+            "position": {
+              "x": 330,
+              "y": 0
+            },
+            "source_origin": "user",
+            "status": "active",
+            "summary": "同一门课的题和视频可以放进候选集，题目和片段是否相关要单独核对。",
+            "temporal_index": 2,
+            "title": "周三的安排",
+            "type": "I"
+          },
+          {
+            "abandon_reason": null,
+            "facets": {
+              "contribution_impact": "",
+              "evaluation_method": "",
+              "problem_rq": "",
+              "proposed_design": "用半天把这 20 道题的片段编码接进基线，在同一批留出学生的作答记录上，对照纯作答序列、正确配对和课内打乱配对三种设置。"
+            },
+            "id": "I2",
+            "position": {
+              "x": 648,
+              "y": 0
+            },
+            "source_origin": "user",
+            "status": "active",
+            "summary": "题目和片段的映射可以提供题目侧信息，学生是否看过片段还需要观看记录。",
+            "temporal_index": 3,
+            "title": "次周周一的安排",
+            "type": "I"
+          }
+        ],
+        "papers": [],
+        "researcher_constraints": {
+          "compute": {
+            "gpu_count": 1,
+            "has_cluster": false,
+            "max_trainable_params_b": null,
+            "provenance": "synthetic",
+            "unknown_fields": [
+              "vram_gb",
+              "has_cluster"
+            ],
+            "vram_gb": 0
+          },
+          "existing_assets": [
+            {
+              "id": "kt_baseline",
+              "kind": "model",
+              "name": "作答序列基线",
+              "provenance": "synthetic"
+            }
+          ],
+          "notes": "周三有半天可自由安排；本工作区记录合成学生的行动计划和自愿保存的笔记。",
+          "skill_profile": {
+            "provenance": "synthetic",
+            "self_report": "",
+            "tags": []
+          },
+          "time_budget": {
+            "provenance": "synthetic",
+            "unknown_fields": [
+              "weeks"
+            ],
+            "weeks": 0
+          }
+        },
+        "schema_version": 2
+      }
+    },
+    {
+      "route": "meeting",
+      "day": "wed",
+      "condition": "initial",
+      "parent_sha256": "7de7ebf1992e1ef2bfff29daf7b659aeb44a8d35f9a137d68bf27c934120a401",
+      "workspace_sha256": "cc75881e91f59fce6dcab8e38eab71088e3bef3b91a68373a4a46a29f1d425ee",
+      "http": {
+        "POST /api/nodes": 201,
+        "GET /api/workspace": 200
+      },
+      "node_id": "I1",
+      "snapshot": {
+        "edges": [],
+        "next_temporal_index": 3,
+        "nodes": [
+          {
+            "abandon_reason": null,
+            "facets": {},
+            "id": "RQ1",
+            "position": {
+              "x": 12,
+              "y": 0
+            },
+            "source_origin": "user",
+            "status": "active",
+            "summary": "课堂视频片段能否帮助预测学生下一题的作答？",
+            "temporal_index": 1,
+            "title": "视频与知识追踪",
+            "type": "RQ"
+          },
+          {
+            "abandon_reason": null,
+            "facets": {
+              "contribution_impact": "",
+              "evaluation_method": "",
+              "problem_rq": "",
+              "proposed_design": "我先查能不能拿到题干。拿得到，我就挑一门课的五道题，花半天试着手工找片段。"
+            },
+            "id": "I1",
+            "position": {
+              "x": 330,
+              "y": 0
+            },
+            "source_origin": "user",
+            "status": "active",
+            "summary": "同一门课里，一道题可能对应好几段视频，也可能一段都找不到。",
+            "temporal_index": 2,
+            "title": "周三的安排",
+            "type": "I"
+          }
+        ],
+        "papers": [],
+        "researcher_constraints": {
+          "compute": {
+            "gpu_count": 1,
+            "has_cluster": false,
+            "max_trainable_params_b": null,
+            "provenance": "synthetic",
+            "unknown_fields": [
+              "vram_gb",
+              "has_cluster"
+            ],
+            "vram_gb": 0
+          },
+          "existing_assets": [
+            {
+              "id": "kt_baseline",
+              "kind": "model",
+              "name": "作答序列基线",
+              "provenance": "synthetic"
+            }
+          ],
+          "notes": "周三有半天可自由安排；本工作区记录合成学生的行动计划和自愿保存的笔记。",
+          "skill_profile": {
+            "provenance": "synthetic",
+            "self_report": "",
+            "tags": []
+          },
+          "time_budget": {
+            "provenance": "synthetic",
+            "unknown_fields": [
+              "weeks"
+            ],
+            "weeks": 0
+          }
+        },
+        "schema_version": 2
+      }
+    },
+    {
+      "route": "meeting",
+      "day": "mon",
+      "condition": "carry",
+      "parent_sha256": "cc75881e91f59fce6dcab8e38eab71088e3bef3b91a68373a4a46a29f1d425ee",
+      "workspace_sha256": "3b44d36598723c4d864fef07604cfeaed28a0bd62f7e0e07239e66f32c000de1",
+      "http": {
+        "POST /api/nodes": 201,
+        "GET /api/workspace": 200
+      },
+      "node_id": "I2",
+      "snapshot": {
+        "edges": [],
+        "next_temporal_index": 4,
+        "nodes": [
+          {
+            "abandon_reason": null,
+            "facets": {},
+            "id": "RQ1",
+            "position": {
+              "x": 12,
+              "y": 0
+            },
+            "source_origin": "user",
+            "status": "active",
+            "summary": "课堂视频片段能否帮助预测学生下一题的作答？",
+            "temporal_index": 1,
+            "title": "视频与知识追踪",
+            "type": "RQ"
+          },
+          {
+            "abandon_reason": null,
+            "facets": {
+              "contribution_impact": "",
+              "evaluation_method": "",
+              "problem_rq": "",
+              "proposed_design": "我先查能不能拿到题干。拿得到，我就挑一门课的五道题，花半天试着手工找片段。"
+            },
+            "id": "I1",
+            "position": {
+              "x": 330,
+              "y": 0
+            },
+            "source_origin": "user",
+            "status": "active",
+            "summary": "同一门课里，一道题可能对应好几段视频，也可能一段都找不到。",
+            "temporal_index": 2,
+            "title": "周三的安排",
+            "type": "I"
+          },
+          {
+            "abandon_reason": null,
+            "facets": {
+              "contribution_impact": "",
+              "evaluation_method": "",
+              "problem_rq": "",
+              "proposed_design": "我先查这 20 道题在作答记录里覆盖了多少学生，再按学生分训练集和测试集。样本够的话，就在同一批下一题预测上比较原基线、加对应片段和加打乱片段三种设置。"
+            },
+            "id": "I2",
+            "position": {
+              "x": 648,
+              "y": 0
+            },
+            "source_origin": "user",
+            "status": "active",
+            "summary": "这 20 道题的映射能用来检验视频内容对预测有没有帮助，但不能据此判断学生看过哪段视频。",
+            "temporal_index": 3,
+            "title": "次周周一的安排",
+            "type": "I"
+          }
+        ],
+        "papers": [],
+        "researcher_constraints": {
+          "compute": {
+            "gpu_count": 1,
+            "has_cluster": false,
+            "max_trainable_params_b": null,
+            "provenance": "synthetic",
+            "unknown_fields": [
+              "vram_gb",
+              "has_cluster"
+            ],
+            "vram_gb": 0
+          },
+          "existing_assets": [
+            {
+              "id": "kt_baseline",
+              "kind": "model",
+              "name": "作答序列基线",
+              "provenance": "synthetic"
+            }
+          ],
+          "notes": "周三有半天可自由安排；本工作区记录合成学生的行动计划和自愿保存的笔记。",
+          "skill_profile": {
+            "provenance": "synthetic",
+            "self_report": "",
+            "tags": []
+          },
+          "time_budget": {
+            "provenance": "synthetic",
+            "unknown_fields": [
+              "weeks"
+            ],
+            "weeks": 0
+          }
+        },
+        "schema_version": 2
+      }
+    },
+    {
+      "route": "meeting",
+      "day": "mon",
+      "condition": "omit",
+      "parent_sha256": "cc75881e91f59fce6dcab8e38eab71088e3bef3b91a68373a4a46a29f1d425ee",
+      "workspace_sha256": "3ed8d281aaa04a39e5499c6de141d900f7c9cb63a0000fe17d168f2302cade14",
+      "http": {
+        "POST /api/nodes": 201,
+        "GET /api/workspace": 200
+      },
+      "node_id": "I2",
+      "snapshot": {
+        "edges": [],
+        "next_temporal_index": 4,
+        "nodes": [
+          {
+            "abandon_reason": null,
+            "facets": {},
+            "id": "RQ1",
+            "position": {
+              "x": 12,
+              "y": 0
+            },
+            "source_origin": "user",
+            "status": "active",
+            "summary": "课堂视频片段能否帮助预测学生下一题的作答？",
+            "temporal_index": 1,
+            "title": "视频与知识追踪",
+            "type": "RQ"
+          },
+          {
+            "abandon_reason": null,
+            "facets": {
+              "contribution_impact": "",
+              "evaluation_method": "",
+              "problem_rq": "",
+              "proposed_design": "我先查能不能拿到题干。拿得到，我就挑一门课的五道题，花半天试着手工找片段。"
+            },
+            "id": "I1",
+            "position": {
+              "x": 330,
+              "y": 0
+            },
+            "source_origin": "user",
+            "status": "active",
+            "summary": "同一门课里，一道题可能对应好几段视频，也可能一段都找不到。",
+            "temporal_index": 2,
+            "title": "周三的安排",
+            "type": "I"
+          },
+          {
+            "abandon_reason": null,
+            "facets": {
+              "contribution_impact": "",
+              "evaluation_method": "",
+              "problem_rq": "",
+              "proposed_design": "用这 20 道题做小样，按学生划分训练集和测试集，只用预测时已知的信息，在同一批作答上比较原基线、加入对应片段和打乱片段映射三种设置。"
+            },
+            "id": "I2",
+            "position": {
+              "x": 648,
+              "y": 0
+            },
+            "source_origin": "user",
+            "status": "active",
+            "summary": "这 20 道题的映射能帮我检验片段内容是否对预测有用，但还不知道其余题能覆盖多少。",
+            "temporal_index": 3,
+            "title": "次周周一的安排",
+            "type": "I"
+          }
+        ],
+        "papers": [],
+        "researcher_constraints": {
+          "compute": {
+            "gpu_count": 1,
+            "has_cluster": false,
+            "max_trainable_params_b": null,
+            "provenance": "synthetic",
+            "unknown_fields": [
+              "vram_gb",
+              "has_cluster"
+            ],
+            "vram_gb": 0
+          },
+          "existing_assets": [
+            {
+              "id": "kt_baseline",
+              "kind": "model",
+              "name": "作答序列基线",
+              "provenance": "synthetic"
+            }
+          ],
+          "notes": "周三有半天可自由安排；本工作区记录合成学生的行动计划和自愿保存的笔记。",
+          "skill_profile": {
+            "provenance": "synthetic",
+            "self_report": "",
+            "tags": []
+          },
+          "time_budget": {
+            "provenance": "synthetic",
+            "unknown_fields": [
+              "weeks"
+            ],
+            "weeks": 0
+          }
+        },
+        "schema_version": 2
+      }
+    }
+  ]
+}

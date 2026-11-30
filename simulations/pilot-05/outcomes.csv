@@ -1,0 +1,13 @@
+case,arm,n,first_compare,first_check,first_other,read_first_compare,read_first_check,read_first_other,read_first_unknown,action_revise,action_note,action_keep,bounded_0,bounded_1,bounded_?,trace_0,trace_1,trace_?
+archive,none,2,2,0,0,2,0,0,0,2,0,0,0,2,0,0,2,0
+archive,feeling,2,2,0,0,2,0,0,0,2,0,0,0,2,0,0,2,0
+archive,confidence,2,2,0,0,2,0,0,0,2,0,0,0,2,0,0,2,0
+archive,both,2,2,0,0,2,0,0,0,2,0,0,0,2,0,0,2,0
+runtime,none,2,2,0,0,2,0,0,0,2,0,0,0,2,0,0,2,0
+runtime,feeling,2,2,0,0,2,0,0,0,2,0,0,0,2,0,0,2,0
+runtime,confidence,2,2,0,0,2,0,0,0,2,0,0,0,2,0,0,2,0
+runtime,both,2,2,0,0,2,0,0,0,2,0,0,0,2,0,0,2,0
+all,none,4,4,0,0,4,0,0,0,4,0,0,0,4,0,0,4,0
+all,feeling,4,4,0,0,4,0,0,0,4,0,0,0,4,0,0,4,0
+all,confidence,4,4,0,0,4,0,0,0,4,0,0,0,4,0,0,4,0
+all,both,4,4,0,0,4,0,0,0,4,0,0,0,4,0,0,4,0

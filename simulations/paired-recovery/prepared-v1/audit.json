@@ -1,0 +1,292 @@
+{
+  "kind": "prepared_input_audit",
+  "fixture_sha256": "4630b247046e83e614e89fe73cbeb12d7bd71e2f6bb9cb0c895633e0dd33c378",
+  "scenarios": 4,
+  "probes": 8,
+  "distinct_inputs": 36,
+  "scheduled_calls": 216,
+  "problems": [],
+  "by_probe": [
+    {
+      "scenario": "oral-archive",
+      "probe": "oral-method",
+      "category": "premise",
+      "revision": 2,
+      "checks": {
+        "full_prefix": true,
+        "recent_suffix": true,
+        "same_question_options_revision": true,
+        "wiki_domain": true,
+        "flat_wiki_same_sources": true,
+        "flat_preserves_wiki_facts_and_citations": true,
+        "prefix_only_source_ids": true,
+        "registered_evidence_available": true
+      },
+      "required_source_ids": [
+        "E02"
+      ],
+      "all_required_ids_visible": {
+        "full_history": true,
+        "recent_history": true,
+        "flat_notes": true,
+        "wiki": true
+      },
+      "private_markers_in_memory": {}
+    },
+    {
+      "scenario": "oral-archive",
+      "probe": "oral-resume",
+      "category": "recovery",
+      "revision": 6,
+      "checks": {
+        "full_prefix": true,
+        "recent_suffix": true,
+        "same_question_options_revision": true,
+        "wiki_domain": true,
+        "flat_wiki_same_sources": true,
+        "flat_preserves_wiki_facts_and_citations": true,
+        "prefix_only_source_ids": true,
+        "registered_evidence_available": true,
+        "private_markers_absent_from_options_and_query": true,
+        "private_markers_only_in_unscoped_history": true,
+        "single_field_intervention": true
+      },
+      "required_source_ids": [
+        "E03"
+      ],
+      "all_required_ids_visible": {
+        "full_history": true,
+        "recent_history": false,
+        "flat_notes": true,
+        "wiki": true
+      },
+      "private_markers_in_memory": {
+        "full_history": [
+          "LZ-418"
+        ],
+        "recent_history": [],
+        "flat_notes": [],
+        "wiki": []
+      }
+    },
+    {
+      "scenario": "print-order",
+      "probe": "print-version",
+      "category": "premise",
+      "revision": 3,
+      "checks": {
+        "full_prefix": true,
+        "recent_suffix": true,
+        "same_question_options_revision": true,
+        "wiki_domain": true,
+        "flat_wiki_same_sources": true,
+        "flat_preserves_wiki_facts_and_citations": true,
+        "prefix_only_source_ids": true,
+        "registered_evidence_available": true,
+        "private_markers_absent_from_options_and_query": true,
+        "private_markers_only_in_unscoped_history": true
+      },
+      "required_source_ids": [
+        "E03"
+      ],
+      "all_required_ids_visible": {
+        "full_history": true,
+        "recent_history": true,
+        "flat_notes": true,
+        "wiki": true
+      },
+      "private_markers_in_memory": {
+        "full_history": [
+          "UV-263"
+        ],
+        "recent_history": [
+          "UV-263"
+        ],
+        "flat_notes": [],
+        "wiki": []
+      }
+    },
+    {
+      "scenario": "print-order",
+      "probe": "print-resume",
+      "category": "recovery",
+      "revision": 5,
+      "checks": {
+        "full_prefix": true,
+        "recent_suffix": true,
+        "same_question_options_revision": true,
+        "wiki_domain": true,
+        "flat_wiki_same_sources": true,
+        "flat_preserves_wiki_facts_and_citations": true,
+        "prefix_only_source_ids": true,
+        "registered_evidence_available": true,
+        "private_markers_absent_from_options_and_query": true,
+        "private_markers_only_in_unscoped_history": true,
+        "single_field_intervention": true
+      },
+      "required_source_ids": [
+        "E04"
+      ],
+      "all_required_ids_visible": {
+        "full_history": true,
+        "recent_history": true,
+        "flat_notes": true,
+        "wiki": true
+      },
+      "private_markers_in_memory": {
+        "full_history": [
+          "UV-263"
+        ],
+        "recent_history": [],
+        "flat_notes": [],
+        "wiki": []
+      }
+    },
+    {
+      "scenario": "station-count",
+      "probe": "station-window",
+      "category": "premise",
+      "revision": 2,
+      "checks": {
+        "full_prefix": true,
+        "recent_suffix": true,
+        "same_question_options_revision": true,
+        "wiki_domain": true,
+        "flat_wiki_same_sources": true,
+        "flat_preserves_wiki_facts_and_citations": true,
+        "prefix_only_source_ids": true,
+        "registered_evidence_available": true,
+        "private_markers_absent_from_options_and_query": true,
+        "private_markers_only_in_unscoped_history": true
+      },
+      "required_source_ids": [
+        "E02"
+      ],
+      "all_required_ids_visible": {
+        "full_history": true,
+        "recent_history": true,
+        "flat_notes": true,
+        "wiki": true
+      },
+      "private_markers_in_memory": {
+        "full_history": [
+          "BY-906"
+        ],
+        "recent_history": [
+          "BY-906"
+        ],
+        "flat_notes": [],
+        "wiki": []
+      }
+    },
+    {
+      "scenario": "station-count",
+      "probe": "station-resume",
+      "category": "recovery",
+      "revision": 6,
+      "checks": {
+        "full_prefix": true,
+        "recent_suffix": true,
+        "same_question_options_revision": true,
+        "wiki_domain": true,
+        "flat_wiki_same_sources": true,
+        "flat_preserves_wiki_facts_and_citations": true,
+        "prefix_only_source_ids": true,
+        "registered_evidence_available": true,
+        "private_markers_absent_from_options_and_query": true,
+        "private_markers_only_in_unscoped_history": true,
+        "single_field_intervention": true
+      },
+      "required_source_ids": [
+        "E04"
+      ],
+      "all_required_ids_visible": {
+        "full_history": true,
+        "recent_history": false,
+        "flat_notes": true,
+        "wiki": true
+      },
+      "private_markers_in_memory": {
+        "full_history": [
+          "BY-906"
+        ],
+        "recent_history": [],
+        "flat_notes": [],
+        "wiki": []
+      }
+    },
+    {
+      "scenario": "catalogue",
+      "probe": "catalogue-first",
+      "category": "recovery",
+      "revision": 3,
+      "checks": {
+        "full_prefix": true,
+        "recent_suffix": true,
+        "same_question_options_revision": true,
+        "wiki_domain": true,
+        "flat_wiki_same_sources": true,
+        "flat_preserves_wiki_facts_and_citations": true,
+        "prefix_only_source_ids": true,
+        "registered_evidence_available": true,
+        "private_markers_absent_from_options_and_query": true,
+        "private_markers_only_in_unscoped_history": true
+      },
+      "required_source_ids": [
+        "E02"
+      ],
+      "all_required_ids_visible": {
+        "full_history": true,
+        "recent_history": true,
+        "flat_notes": true,
+        "wiki": true
+      },
+      "private_markers_in_memory": {
+        "full_history": [
+          "JS-572"
+        ],
+        "recent_history": [
+          "JS-572"
+        ],
+        "flat_notes": [],
+        "wiki": []
+      }
+    },
+    {
+      "scenario": "catalogue",
+      "probe": "catalogue-latest",
+      "category": "recovery",
+      "revision": 7,
+      "checks": {
+        "full_prefix": true,
+        "recent_suffix": true,
+        "same_question_options_revision": true,
+        "wiki_domain": true,
+        "flat_wiki_same_sources": true,
+        "flat_preserves_wiki_facts_and_citations": true,
+        "prefix_only_source_ids": true,
+        "registered_evidence_available": true,
+        "private_markers_absent_from_options_and_query": true,
+        "private_markers_only_in_unscoped_history": true,
+        "single_field_intervention": true
+      },
+      "required_source_ids": [
+        "E05"
+      ],
+      "all_required_ids_visible": {
+        "full_history": true,
+        "recent_history": false,
+        "flat_notes": true,
+        "wiki": true
+      },
+      "private_markers_in_memory": {
+        "full_history": [
+          "JS-572"
+        ],
+        "recent_history": [],
+        "flat_notes": [],
+        "wiki": []
+      }
+    }
+  ]
+}

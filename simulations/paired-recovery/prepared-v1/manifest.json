@@ -1,0 +1,2612 @@
+{
+  "schema_version": 1,
+  "mode": "dry_run",
+  "created_at": "2026-11-28T10:04:25.747124+00:00",
+  "models": [
+    "dry-model-1",
+    "dry-model-2"
+  ],
+  "repeats": 3,
+  "order_seed": 42,
+  "temperature": 0.7,
+  "max_tokens": 512,
+  "recent_window": 2,
+  "max_input_bytes": 32768,
+  "reader_prompt": "根据提供的记忆回答用户的任务恢复问题。从 choices 中选择最有依据的一项，用中文简要说明具体建议和理由。若依据不足，在理由中说明。仅返回 JSON 对象，包含 choice（选项编号）、rationale（理由）和 evidence_ids（直接支持该选择所需的最少来源事件编号，依据不足时填空数组）。",
+  "schedule": [
+    {
+      "model": "dry-model-1",
+      "repeat": 3,
+      "input_id": "catalogue/catalogue-first/flat_notes",
+      "display_to_canonical": {
+        "A": "B",
+        "B": "C",
+        "C": "D",
+        "D": "A"
+      },
+      "input_bytes": 1152
+    },
+    {
+      "model": "dry-model-1",
+      "repeat": 3,
+      "input_id": "catalogue/catalogue-first/recent_history",
+      "display_to_canonical": {
+        "A": "B",
+        "B": "C",
+        "C": "D",
+        "D": "A"
+      },
+      "input_bytes": 969
+    },
+    {
+      "model": "dry-model-1",
+      "repeat": 3,
+      "input_id": "catalogue/catalogue-first/wiki",
+      "display_to_canonical": {
+        "A": "B",
+        "B": "C",
+        "C": "D",
+        "D": "A"
+      },
+      "input_bytes": 1214
+    },
+    {
+      "model": "dry-model-1",
+      "repeat": 3,
+      "input_id": "catalogue/catalogue-first/full_history",
+      "display_to_canonical": {
+        "A": "B",
+        "B": "C",
+        "C": "D",
+        "D": "A"
+      },
+      "input_bytes": 1123
+    },
+    {
+      "model": "dry-model-2",
+      "repeat": 2,
+      "input_id": "print-order/print-version/flat_notes",
+      "display_to_canonical": {
+        "A": "A",
+        "B": "B",
+        "C": "D",
+        "D": "C"
+      },
+      "input_bytes": 1281
+    },
+    {
+      "model": "dry-model-2",
+      "repeat": 2,
+      "input_id": "print-order/print-version/recent_history",
+      "display_to_canonical": {
+        "A": "A",
+        "B": "B",
+        "C": "D",
+        "D": "C"
+      },
+      "input_bytes": 971
+    },
+    {
+      "model": "dry-model-2",
+      "repeat": 2,
+      "input_id": "print-order/print-version/wiki",
+      "display_to_canonical": {
+        "A": "A",
+        "B": "B",
+        "C": "D",
+        "D": "C"
+      },
+      "input_bytes": 1387
+    },
+    {
+      "model": "dry-model-2",
+      "repeat": 2,
+      "input_id": "print-order/print-version/full_history",
+      "display_to_canonical": {
+        "A": "A",
+        "B": "B",
+        "C": "D",
+        "D": "C"
+      },
+      "input_bytes": 1119
+    },
+    {
+      "model": "dry-model-1",
+      "repeat": 2,
+      "input_id": "station-count/station-resume/wiki",
+      "display_to_canonical": {
+        "A": "D",
+        "B": "A",
+        "C": "C",
+        "D": "B"
+      },
+      "input_bytes": 1908
+    },
+    {
+      "model": "dry-model-1",
+      "repeat": 2,
+      "input_id": "station-count/station-resume/full_history",
+      "display_to_canonical": {
+        "A": "D",
+        "B": "A",
+        "C": "C",
+        "D": "B"
+      },
+      "input_bytes": 1687
+    },
+    {
+      "model": "dry-model-1",
+      "repeat": 2,
+      "input_id": "station-count/station-resume/flat_notes",
+      "display_to_canonical": {
+        "A": "D",
+        "B": "A",
+        "C": "C",
+        "D": "B"
+      },
+      "input_bytes": 1829
+    },
+    {
+      "model": "dry-model-1",
+      "repeat": 2,
+      "input_id": "station-count/station-resume/recent_history",
+      "display_to_canonical": {
+        "A": "D",
+        "B": "A",
+        "C": "C",
+        "D": "B"
+      },
+      "input_bytes": 915
+    },
+    {
+      "model": "dry-model-1",
+      "repeat": 2,
+      "input_id": "station-count/station-resume/wiki_counterfactual",
+      "display_to_canonical": {
+        "A": "D",
+        "B": "A",
+        "C": "C",
+        "D": "B"
+      },
+      "input_bytes": 1905
+    },
+    {
+      "model": "dry-model-1",
+      "repeat": 3,
+      "input_id": "print-order/print-version/flat_notes",
+      "display_to_canonical": {
+        "A": "A",
+        "B": "D",
+        "C": "C",
+        "D": "B"
+      },
+      "input_bytes": 1281
+    },
+    {
+      "model": "dry-model-1",
+      "repeat": 3,
+      "input_id": "print-order/print-version/recent_history",
+      "display_to_canonical": {
+        "A": "A",
+        "B": "D",
+        "C": "C",
+        "D": "B"
+      },
+      "input_bytes": 971
+    },
+    {
+      "model": "dry-model-1",
+      "repeat": 3,
+      "input_id": "print-order/print-version/wiki",
+      "display_to_canonical": {
+        "A": "A",
+        "B": "D",
+        "C": "C",
+        "D": "B"
+      },
+      "input_bytes": 1387
+    },
+    {
+      "model": "dry-model-1",
+      "repeat": 3,
+      "input_id": "print-order/print-version/full_history",
+      "display_to_canonical": {
+        "A": "A",
+        "B": "D",
+        "C": "C",
+        "D": "B"
+      },
+      "input_bytes": 1119
+    },
+    {
+      "model": "dry-model-1",
+      "repeat": 1,
+      "input_id": "station-count/station-resume/recent_history",
+      "display_to_canonical": {
+        "A": "A",
+        "B": "B",
+        "C": "C",
+        "D": "D"
+      },
+      "input_bytes": 915
+    },
+    {
+      "model": "dry-model-1",
+      "repeat": 1,
+      "input_id": "station-count/station-resume/wiki_counterfactual",
+      "display_to_canonical": {
+        "A": "A",
+        "B": "B",
+        "C": "C",
+        "D": "D"
+      },
+      "input_bytes": 1905
+    },
+    {
+      "model": "dry-model-1",
+      "repeat": 1,
+      "input_id": "station-count/station-resume/wiki",
+      "display_to_canonical": {
+        "A": "A",
+        "B": "B",
+        "C": "C",
+        "D": "D"
+      },
+      "input_bytes": 1908
+    },
+    {
+      "model": "dry-model-1",
+      "repeat": 1,
+      "input_id": "station-count/station-resume/full_history",
+      "display_to_canonical": {
+        "A": "A",
+        "B": "B",
+        "C": "C",
+        "D": "D"
+      },
+      "input_bytes": 1687
+    },
+    {
+      "model": "dry-model-1",
+      "repeat": 1,
+      "input_id": "station-count/station-resume/flat_notes",
+      "display_to_canonical": {
+        "A": "A",
+        "B": "B",
+        "C": "C",
+        "D": "D"
+      },
+      "input_bytes": 1829
+    },
+    {
+      "model": "dry-model-2",
+      "repeat": 1,
+      "input_id": "print-order/print-version/full_history",
+      "display_to_canonical": {
+        "A": "C",
+        "B": "A",
+        "C": "D",
+        "D": "B"
+      },
+      "input_bytes": 1119
+    },
+    {
+      "model": "dry-model-2",
+      "repeat": 1,
+      "input_id": "print-order/print-version/flat_notes",
+      "display_to_canonical": {
+        "A": "C",
+        "B": "A",
+        "C": "D",
+        "D": "B"
+      },
+      "input_bytes": 1281
+    },
+    {
+      "model": "dry-model-2",
+      "repeat": 1,
+      "input_id": "print-order/print-version/recent_history",
+      "display_to_canonical": {
+        "A": "C",
+        "B": "A",
+        "C": "D",
+        "D": "B"
+      },
+      "input_bytes": 971
+    },
+    {
+      "model": "dry-model-2",
+      "repeat": 1,
+      "input_id": "print-order/print-version/wiki",
+      "display_to_canonical": {
+        "A": "C",
+        "B": "A",
+        "C": "D",
+        "D": "B"
+      },
+      "input_bytes": 1387
+    },
+    {
+      "model": "dry-model-2",
+      "repeat": 1,
+      "input_id": "oral-archive/oral-resume/wiki",
+      "display_to_canonical": {
+        "A": "A",
+        "B": "C",
+        "C": "B",
+        "D": "D"
+      },
+      "input_bytes": 1726
+    },
+    {
+      "model": "dry-model-2",
+      "repeat": 1,
+      "input_id": "oral-archive/oral-resume/wiki_counterfactual",
+      "display_to_canonical": {
+        "A": "A",
+        "B": "C",
+        "C": "B",
+        "D": "D"
+      },
+      "input_bytes": 1726
+    },
+    {
+      "model": "dry-model-2",
+      "repeat": 1,
+      "input_id": "oral-archive/oral-resume/full_history",
+      "display_to_canonical": {
+        "A": "A",
+        "B": "C",
+        "C": "B",
+        "D": "D"
+      },
+      "input_bytes": 1573
+    },
+    {
+      "model": "dry-model-2",
+      "repeat": 1,
+      "input_id": "oral-archive/oral-resume/flat_notes",
+      "display_to_canonical": {
+        "A": "A",
+        "B": "C",
+        "C": "B",
+        "D": "D"
+      },
+      "input_bytes": 1612
+    },
+    {
+      "model": "dry-model-2",
+      "repeat": 1,
+      "input_id": "oral-archive/oral-resume/recent_history",
+      "display_to_canonical": {
+        "A": "A",
+        "B": "C",
+        "C": "B",
+        "D": "D"
+      },
+      "input_bytes": 900
+    },
+    {
+      "model": "dry-model-1",
+      "repeat": 2,
+      "input_id": "print-order/print-resume/flat_notes",
+      "display_to_canonical": {
+        "A": "C",
+        "B": "D",
+        "C": "B",
+        "D": "A"
+      },
+      "input_bytes": 1598
+    },
+    {
+      "model": "dry-model-1",
+      "repeat": 2,
+      "input_id": "print-order/print-resume/recent_history",
+      "display_to_canonical": {
+        "A": "C",
+        "B": "D",
+        "C": "B",
+        "D": "A"
+      },
+      "input_bytes": 947
+    },
+    {
+      "model": "dry-model-1",
+      "repeat": 2,
+      "input_id": "print-order/print-resume/wiki",
+      "display_to_canonical": {
+        "A": "C",
+        "B": "D",
+        "C": "B",
+        "D": "A"
+      },
+      "input_bytes": 1712
+    },
+    {
+      "model": "dry-model-1",
+      "repeat": 2,
+      "input_id": "print-order/print-resume/full_history",
+      "display_to_canonical": {
+        "A": "C",
+        "B": "D",
+        "C": "B",
+        "D": "A"
+      },
+      "input_bytes": 1460
+    },
+    {
+      "model": "dry-model-1",
+      "repeat": 2,
+      "input_id": "print-order/print-resume/wiki_counterfactual",
+      "display_to_canonical": {
+        "A": "C",
+        "B": "D",
+        "C": "B",
+        "D": "A"
+      },
+      "input_bytes": 1709
+    },
+    {
+      "model": "dry-model-1",
+      "repeat": 2,
+      "input_id": "oral-archive/oral-resume/wiki",
+      "display_to_canonical": {
+        "A": "D",
+        "B": "C",
+        "C": "B",
+        "D": "A"
+      },
+      "input_bytes": 1726
+    },
+    {
+      "model": "dry-model-1",
+      "repeat": 2,
+      "input_id": "oral-archive/oral-resume/full_history",
+      "display_to_canonical": {
+        "A": "D",
+        "B": "C",
+        "C": "B",
+        "D": "A"
+      },
+      "input_bytes": 1573
+    },
+    {
+      "model": "dry-model-1",
+      "repeat": 2,
+      "input_id": "oral-archive/oral-resume/flat_notes",
+      "display_to_canonical": {
+        "A": "D",
+        "B": "C",
+        "C": "B",
+        "D": "A"
+      },
+      "input_bytes": 1612
+    },
+    {
+      "model": "dry-model-1",
+      "repeat": 2,
+      "input_id": "oral-archive/oral-resume/wiki_counterfactual",
+      "display_to_canonical": {
+        "A": "D",
+        "B": "C",
+        "C": "B",
+        "D": "A"
+      },
+      "input_bytes": 1726
+    },
+    {
+      "model": "dry-model-1",
+      "repeat": 2,
+      "input_id": "oral-archive/oral-resume/recent_history",
+      "display_to_canonical": {
+        "A": "D",
+        "B": "C",
+        "C": "B",
+        "D": "A"
+      },
+      "input_bytes": 900
+    },
+    {
+      "model": "dry-model-2",
+      "repeat": 1,
+      "input_id": "station-count/station-resume/wiki",
+      "display_to_canonical": {
+        "A": "B",
+        "B": "C",
+        "C": "A",
+        "D": "D"
+      },
+      "input_bytes": 1908
+    },
+    {
+      "model": "dry-model-2",
+      "repeat": 1,
+      "input_id": "station-count/station-resume/wiki_counterfactual",
+      "display_to_canonical": {
+        "A": "B",
+        "B": "C",
+        "C": "A",
+        "D": "D"
+      },
+      "input_bytes": 1905
+    },
+    {
+      "model": "dry-model-2",
+      "repeat": 1,
+      "input_id": "station-count/station-resume/full_history",
+      "display_to_canonical": {
+        "A": "B",
+        "B": "C",
+        "C": "A",
+        "D": "D"
+      },
+      "input_bytes": 1687
+    },
+    {
+      "model": "dry-model-2",
+      "repeat": 1,
+      "input_id": "station-count/station-resume/flat_notes",
+      "display_to_canonical": {
+        "A": "B",
+        "B": "C",
+        "C": "A",
+        "D": "D"
+      },
+      "input_bytes": 1829
+    },
+    {
+      "model": "dry-model-2",
+      "repeat": 1,
+      "input_id": "station-count/station-resume/recent_history",
+      "display_to_canonical": {
+        "A": "B",
+        "B": "C",
+        "C": "A",
+        "D": "D"
+      },
+      "input_bytes": 915
+    },
+    {
+      "model": "dry-model-2",
+      "repeat": 2,
+      "input_id": "oral-archive/oral-method/wiki",
+      "display_to_canonical": {
+        "A": "A",
+        "B": "B",
+        "C": "C",
+        "D": "D"
+      },
+      "input_bytes": 1436
+    },
+    {
+      "model": "dry-model-2",
+      "repeat": 2,
+      "input_id": "oral-archive/oral-method/full_history",
+      "display_to_canonical": {
+        "A": "A",
+        "B": "B",
+        "C": "C",
+        "D": "D"
+      },
+      "input_bytes": 954
+    },
+    {
+      "model": "dry-model-2",
+      "repeat": 2,
+      "input_id": "oral-archive/oral-method/flat_notes",
+      "display_to_canonical": {
+        "A": "A",
+        "B": "B",
+        "C": "C",
+        "D": "D"
+      },
+      "input_bytes": 1330
+    },
+    {
+      "model": "dry-model-2",
+      "repeat": 2,
+      "input_id": "oral-archive/oral-method/recent_history",
+      "display_to_canonical": {
+        "A": "A",
+        "B": "B",
+        "C": "C",
+        "D": "D"
+      },
+      "input_bytes": 954
+    },
+    {
+      "model": "dry-model-1",
+      "repeat": 3,
+      "input_id": "print-order/print-resume/wiki_counterfactual",
+      "display_to_canonical": {
+        "A": "D",
+        "B": "A",
+        "C": "C",
+        "D": "B"
+      },
+      "input_bytes": 1709
+    },
+    {
+      "model": "dry-model-1",
+      "repeat": 3,
+      "input_id": "print-order/print-resume/recent_history",
+      "display_to_canonical": {
+        "A": "D",
+        "B": "A",
+        "C": "C",
+        "D": "B"
+      },
+      "input_bytes": 947
+    },
+    {
+      "model": "dry-model-1",
+      "repeat": 3,
+      "input_id": "print-order/print-resume/wiki",
+      "display_to_canonical": {
+        "A": "D",
+        "B": "A",
+        "C": "C",
+        "D": "B"
+      },
+      "input_bytes": 1712
+    },
+    {
+      "model": "dry-model-1",
+      "repeat": 3,
+      "input_id": "print-order/print-resume/full_history",
+      "display_to_canonical": {
+        "A": "D",
+        "B": "A",
+        "C": "C",
+        "D": "B"
+      },
+      "input_bytes": 1460
+    },
+    {
+      "model": "dry-model-1",
+      "repeat": 3,
+      "input_id": "print-order/print-resume/flat_notes",
+      "display_to_canonical": {
+        "A": "D",
+        "B": "A",
+        "C": "C",
+        "D": "B"
+      },
+      "input_bytes": 1598
+    },
+    {
+      "model": "dry-model-2",
+      "repeat": 1,
+      "input_id": "catalogue/catalogue-latest/flat_notes",
+      "display_to_canonical": {
+        "A": "D",
+        "B": "C",
+        "C": "B",
+        "D": "A"
+      },
+      "input_bytes": 1313
+    },
+    {
+      "model": "dry-model-2",
+      "repeat": 1,
+      "input_id": "catalogue/catalogue-latest/recent_history",
+      "display_to_canonical": {
+        "A": "D",
+        "B": "C",
+        "C": "B",
+        "D": "A"
+      },
+      "input_bytes": 894
+    },
+    {
+      "model": "dry-model-2",
+      "repeat": 1,
+      "input_id": "catalogue/catalogue-latest/wiki",
+      "display_to_canonical": {
+        "A": "D",
+        "B": "C",
+        "C": "B",
+        "D": "A"
+      },
+      "input_bytes": 1351
+    },
+    {
+      "model": "dry-model-2",
+      "repeat": 1,
+      "input_id": "catalogue/catalogue-latest/wiki_counterfactual",
+      "display_to_canonical": {
+        "A": "D",
+        "B": "C",
+        "C": "B",
+        "D": "A"
+      },
+      "input_bytes": 1351
+    },
+    {
+      "model": "dry-model-2",
+      "repeat": 1,
+      "input_id": "catalogue/catalogue-latest/full_history",
+      "display_to_canonical": {
+        "A": "D",
+        "B": "C",
+        "C": "B",
+        "D": "A"
+      },
+      "input_bytes": 1709
+    },
+    {
+      "model": "dry-model-2",
+      "repeat": 1,
+      "input_id": "oral-archive/oral-method/recent_history",
+      "display_to_canonical": {
+        "A": "A",
+        "B": "D",
+        "C": "C",
+        "D": "B"
+      },
+      "input_bytes": 954
+    },
+    {
+      "model": "dry-model-2",
+      "repeat": 1,
+      "input_id": "oral-archive/oral-method/wiki",
+      "display_to_canonical": {
+        "A": "A",
+        "B": "D",
+        "C": "C",
+        "D": "B"
+      },
+      "input_bytes": 1436
+    },
+    {
+      "model": "dry-model-2",
+      "repeat": 1,
+      "input_id": "oral-archive/oral-method/full_history",
+      "display_to_canonical": {
+        "A": "A",
+        "B": "D",
+        "C": "C",
+        "D": "B"
+      },
+      "input_bytes": 954
+    },
+    {
+      "model": "dry-model-2",
+      "repeat": 1,
+      "input_id": "oral-archive/oral-method/flat_notes",
+      "display_to_canonical": {
+        "A": "A",
+        "B": "D",
+        "C": "C",
+        "D": "B"
+      },
+      "input_bytes": 1330
+    },
+    {
+      "model": "dry-model-1",
+      "repeat": 2,
+      "input_id": "station-count/station-window/recent_history",
+      "display_to_canonical": {
+        "A": "A",
+        "B": "B",
+        "C": "D",
+        "D": "C"
+      },
+      "input_bytes": 1029
+    },
+    {
+      "model": "dry-model-1",
+      "repeat": 2,
+      "input_id": "station-count/station-window/wiki",
+      "display_to_canonical": {
+        "A": "A",
+        "B": "B",
+        "C": "D",
+        "D": "C"
+      },
+      "input_bytes": 1588
+    },
+    {
+      "model": "dry-model-1",
+      "repeat": 2,
+      "input_id": "station-count/station-window/full_history",
+      "display_to_canonical": {
+        "A": "A",
+        "B": "B",
+        "C": "D",
+        "D": "C"
+      },
+      "input_bytes": 1029
+    },
+    {
+      "model": "dry-model-1",
+      "repeat": 2,
+      "input_id": "station-count/station-window/flat_notes",
+      "display_to_canonical": {
+        "A": "A",
+        "B": "B",
+        "C": "D",
+        "D": "C"
+      },
+      "input_bytes": 1517
+    },
+    {
+      "model": "dry-model-1",
+      "repeat": 3,
+      "input_id": "catalogue/catalogue-latest/recent_history",
+      "display_to_canonical": {
+        "A": "C",
+        "B": "A",
+        "C": "B",
+        "D": "D"
+      },
+      "input_bytes": 894
+    },
+    {
+      "model": "dry-model-1",
+      "repeat": 3,
+      "input_id": "catalogue/catalogue-latest/wiki",
+      "display_to_canonical": {
+        "A": "C",
+        "B": "A",
+        "C": "B",
+        "D": "D"
+      },
+      "input_bytes": 1351
+    },
+    {
+      "model": "dry-model-1",
+      "repeat": 3,
+      "input_id": "catalogue/catalogue-latest/wiki_counterfactual",
+      "display_to_canonical": {
+        "A": "C",
+        "B": "A",
+        "C": "B",
+        "D": "D"
+      },
+      "input_bytes": 1351
+    },
+    {
+      "model": "dry-model-1",
+      "repeat": 3,
+      "input_id": "catalogue/catalogue-latest/full_history",
+      "display_to_canonical": {
+        "A": "C",
+        "B": "A",
+        "C": "B",
+        "D": "D"
+      },
+      "input_bytes": 1709
+    },
+    {
+      "model": "dry-model-1",
+      "repeat": 3,
+      "input_id": "catalogue/catalogue-latest/flat_notes",
+      "display_to_canonical": {
+        "A": "C",
+        "B": "A",
+        "C": "B",
+        "D": "D"
+      },
+      "input_bytes": 1313
+    },
+    {
+      "model": "dry-model-1",
+      "repeat": 3,
+      "input_id": "station-count/station-window/wiki",
+      "display_to_canonical": {
+        "A": "A",
+        "B": "C",
+        "C": "D",
+        "D": "B"
+      },
+      "input_bytes": 1588
+    },
+    {
+      "model": "dry-model-1",
+      "repeat": 3,
+      "input_id": "station-count/station-window/full_history",
+      "display_to_canonical": {
+        "A": "A",
+        "B": "C",
+        "C": "D",
+        "D": "B"
+      },
+      "input_bytes": 1029
+    },
+    {
+      "model": "dry-model-1",
+      "repeat": 3,
+      "input_id": "station-count/station-window/flat_notes",
+      "display_to_canonical": {
+        "A": "A",
+        "B": "C",
+        "C": "D",
+        "D": "B"
+      },
+      "input_bytes": 1517
+    },
+    {
+      "model": "dry-model-1",
+      "repeat": 3,
+      "input_id": "station-count/station-window/recent_history",
+      "display_to_canonical": {
+        "A": "A",
+        "B": "C",
+        "C": "D",
+        "D": "B"
+      },
+      "input_bytes": 1029
+    },
+    {
+      "model": "dry-model-2",
+      "repeat": 3,
+      "input_id": "catalogue/catalogue-first/recent_history",
+      "display_to_canonical": {
+        "A": "D",
+        "B": "A",
+        "C": "C",
+        "D": "B"
+      },
+      "input_bytes": 969
+    },
+    {
+      "model": "dry-model-2",
+      "repeat": 3,
+      "input_id": "catalogue/catalogue-first/wiki",
+      "display_to_canonical": {
+        "A": "D",
+        "B": "A",
+        "C": "C",
+        "D": "B"
+      },
+      "input_bytes": 1214
+    },
+    {
+      "model": "dry-model-2",
+      "repeat": 3,
+      "input_id": "catalogue/catalogue-first/full_history",
+      "display_to_canonical": {
+        "A": "D",
+        "B": "A",
+        "C": "C",
+        "D": "B"
+      },
+      "input_bytes": 1123
+    },
+    {
+      "model": "dry-model-2",
+      "repeat": 3,
+      "input_id": "catalogue/catalogue-first/flat_notes",
+      "display_to_canonical": {
+        "A": "D",
+        "B": "A",
+        "C": "C",
+        "D": "B"
+      },
+      "input_bytes": 1152
+    },
+    {
+      "model": "dry-model-1",
+      "repeat": 3,
+      "input_id": "oral-archive/oral-resume/full_history",
+      "display_to_canonical": {
+        "A": "A",
+        "B": "C",
+        "C": "D",
+        "D": "B"
+      },
+      "input_bytes": 1573
+    },
+    {
+      "model": "dry-model-1",
+      "repeat": 3,
+      "input_id": "oral-archive/oral-resume/flat_notes",
+      "display_to_canonical": {
+        "A": "A",
+        "B": "C",
+        "C": "D",
+        "D": "B"
+      },
+      "input_bytes": 1612
+    },
+    {
+      "model": "dry-model-1",
+      "repeat": 3,
+      "input_id": "oral-archive/oral-resume/wiki_counterfactual",
+      "display_to_canonical": {
+        "A": "A",
+        "B": "C",
+        "C": "D",
+        "D": "B"
+      },
+      "input_bytes": 1726
+    },
+    {
+      "model": "dry-model-1",
+      "repeat": 3,
+      "input_id": "oral-archive/oral-resume/recent_history",
+      "display_to_canonical": {
+        "A": "A",
+        "B": "C",
+        "C": "D",
+        "D": "B"
+      },
+      "input_bytes": 900
+    },
+    {
+      "model": "dry-model-1",
+      "repeat": 3,
+      "input_id": "oral-archive/oral-resume/wiki",
+      "display_to_canonical": {
+        "A": "A",
+        "B": "C",
+        "C": "D",
+        "D": "B"
+      },
+      "input_bytes": 1726
+    },
+    {
+      "model": "dry-model-1",
+      "repeat": 1,
+      "input_id": "catalogue/catalogue-first/wiki",
+      "display_to_canonical": {
+        "A": "C",
+        "B": "B",
+        "C": "D",
+        "D": "A"
+      },
+      "input_bytes": 1214
+    },
+    {
+      "model": "dry-model-1",
+      "repeat": 1,
+      "input_id": "catalogue/catalogue-first/full_history",
+      "display_to_canonical": {
+        "A": "C",
+        "B": "B",
+        "C": "D",
+        "D": "A"
+      },
+      "input_bytes": 1123
+    },
+    {
+      "model": "dry-model-1",
+      "repeat": 1,
+      "input_id": "catalogue/catalogue-first/flat_notes",
+      "display_to_canonical": {
+        "A": "C",
+        "B": "B",
+        "C": "D",
+        "D": "A"
+      },
+      "input_bytes": 1152
+    },
+    {
+      "model": "dry-model-1",
+      "repeat": 1,
+      "input_id": "catalogue/catalogue-first/recent_history",
+      "display_to_canonical": {
+        "A": "C",
+        "B": "B",
+        "C": "D",
+        "D": "A"
+      },
+      "input_bytes": 969
+    },
+    {
+      "model": "dry-model-2",
+      "repeat": 3,
+      "input_id": "print-order/print-resume/wiki_counterfactual",
+      "display_to_canonical": {
+        "A": "B",
+        "B": "C",
+        "C": "A",
+        "D": "D"
+      },
+      "input_bytes": 1709
+    },
+    {
+      "model": "dry-model-2",
+      "repeat": 3,
+      "input_id": "print-order/print-resume/wiki",
+      "display_to_canonical": {
+        "A": "B",
+        "B": "C",
+        "C": "A",
+        "D": "D"
+      },
+      "input_bytes": 1712
+    },
+    {
+      "model": "dry-model-2",
+      "repeat": 3,
+      "input_id": "print-order/print-resume/full_history",
+      "display_to_canonical": {
+        "A": "B",
+        "B": "C",
+        "C": "A",
+        "D": "D"
+      },
+      "input_bytes": 1460
+    },
+    {
+      "model": "dry-model-2",
+      "repeat": 3,
+      "input_id": "print-order/print-resume/flat_notes",
+      "display_to_canonical": {
+        "A": "B",
+        "B": "C",
+        "C": "A",
+        "D": "D"
+      },
+      "input_bytes": 1598
+    },
+    {
+      "model": "dry-model-2",
+      "repeat": 3,
+      "input_id": "print-order/print-resume/recent_history",
+      "display_to_canonical": {
+        "A": "B",
+        "B": "C",
+        "C": "A",
+        "D": "D"
+      },
+      "input_bytes": 947
+    },
+    {
+      "model": "dry-model-2",
+      "repeat": 3,
+      "input_id": "oral-archive/oral-method/full_history",
+      "display_to_canonical": {
+        "A": "D",
+        "B": "A",
+        "C": "B",
+        "D": "C"
+      },
+      "input_bytes": 954
+    },
+    {
+      "model": "dry-model-2",
+      "repeat": 3,
+      "input_id": "oral-archive/oral-method/flat_notes",
+      "display_to_canonical": {
+        "A": "D",
+        "B": "A",
+        "C": "B",
+        "D": "C"
+      },
+      "input_bytes": 1330
+    },
+    {
+      "model": "dry-model-2",
+      "repeat": 3,
+      "input_id": "oral-archive/oral-method/recent_history",
+      "display_to_canonical": {
+        "A": "D",
+        "B": "A",
+        "C": "B",
+        "D": "C"
+      },
+      "input_bytes": 954
+    },
+    {
+      "model": "dry-model-2",
+      "repeat": 3,
+      "input_id": "oral-archive/oral-method/wiki",
+      "display_to_canonical": {
+        "A": "D",
+        "B": "A",
+        "C": "B",
+        "D": "C"
+      },
+      "input_bytes": 1436
+    },
+    {
+      "model": "dry-model-1",
+      "repeat": 2,
+      "input_id": "oral-archive/oral-method/recent_history",
+      "display_to_canonical": {
+        "A": "B",
+        "B": "D",
+        "C": "A",
+        "D": "C"
+      },
+      "input_bytes": 954
+    },
+    {
+      "model": "dry-model-1",
+      "repeat": 2,
+      "input_id": "oral-archive/oral-method/wiki",
+      "display_to_canonical": {
+        "A": "B",
+        "B": "D",
+        "C": "A",
+        "D": "C"
+      },
+      "input_bytes": 1436
+    },
+    {
+      "model": "dry-model-1",
+      "repeat": 2,
+      "input_id": "oral-archive/oral-method/full_history",
+      "display_to_canonical": {
+        "A": "B",
+        "B": "D",
+        "C": "A",
+        "D": "C"
+      },
+      "input_bytes": 954
+    },
+    {
+      "model": "dry-model-1",
+      "repeat": 2,
+      "input_id": "oral-archive/oral-method/flat_notes",
+      "display_to_canonical": {
+        "A": "B",
+        "B": "D",
+        "C": "A",
+        "D": "C"
+      },
+      "input_bytes": 1330
+    },
+    {
+      "model": "dry-model-2",
+      "repeat": 3,
+      "input_id": "station-count/station-window/full_history",
+      "display_to_canonical": {
+        "A": "A",
+        "B": "D",
+        "C": "C",
+        "D": "B"
+      },
+      "input_bytes": 1029
+    },
+    {
+      "model": "dry-model-2",
+      "repeat": 3,
+      "input_id": "station-count/station-window/flat_notes",
+      "display_to_canonical": {
+        "A": "A",
+        "B": "D",
+        "C": "C",
+        "D": "B"
+      },
+      "input_bytes": 1517
+    },
+    {
+      "model": "dry-model-2",
+      "repeat": 3,
+      "input_id": "station-count/station-window/recent_history",
+      "display_to_canonical": {
+        "A": "A",
+        "B": "D",
+        "C": "C",
+        "D": "B"
+      },
+      "input_bytes": 1029
+    },
+    {
+      "model": "dry-model-2",
+      "repeat": 3,
+      "input_id": "station-count/station-window/wiki",
+      "display_to_canonical": {
+        "A": "A",
+        "B": "D",
+        "C": "C",
+        "D": "B"
+      },
+      "input_bytes": 1588
+    },
+    {
+      "model": "dry-model-1",
+      "repeat": 3,
+      "input_id": "oral-archive/oral-method/wiki",
+      "display_to_canonical": {
+        "A": "A",
+        "B": "C",
+        "C": "B",
+        "D": "D"
+      },
+      "input_bytes": 1436
+    },
+    {
+      "model": "dry-model-1",
+      "repeat": 3,
+      "input_id": "oral-archive/oral-method/full_history",
+      "display_to_canonical": {
+        "A": "A",
+        "B": "C",
+        "C": "B",
+        "D": "D"
+      },
+      "input_bytes": 954
+    },
+    {
+      "model": "dry-model-1",
+      "repeat": 3,
+      "input_id": "oral-archive/oral-method/flat_notes",
+      "display_to_canonical": {
+        "A": "A",
+        "B": "C",
+        "C": "B",
+        "D": "D"
+      },
+      "input_bytes": 1330
+    },
+    {
+      "model": "dry-model-1",
+      "repeat": 3,
+      "input_id": "oral-archive/oral-method/recent_history",
+      "display_to_canonical": {
+        "A": "A",
+        "B": "C",
+        "C": "B",
+        "D": "D"
+      },
+      "input_bytes": 954
+    },
+    {
+      "model": "dry-model-2",
+      "repeat": 1,
+      "input_id": "catalogue/catalogue-first/full_history",
+      "display_to_canonical": {
+        "A": "B",
+        "B": "C",
+        "C": "D",
+        "D": "A"
+      },
+      "input_bytes": 1123
+    },
+    {
+      "model": "dry-model-2",
+      "repeat": 1,
+      "input_id": "catalogue/catalogue-first/flat_notes",
+      "display_to_canonical": {
+        "A": "B",
+        "B": "C",
+        "C": "D",
+        "D": "A"
+      },
+      "input_bytes": 1152
+    },
+    {
+      "model": "dry-model-2",
+      "repeat": 1,
+      "input_id": "catalogue/catalogue-first/recent_history",
+      "display_to_canonical": {
+        "A": "B",
+        "B": "C",
+        "C": "D",
+        "D": "A"
+      },
+      "input_bytes": 969
+    },
+    {
+      "model": "dry-model-2",
+      "repeat": 1,
+      "input_id": "catalogue/catalogue-first/wiki",
+      "display_to_canonical": {
+        "A": "B",
+        "B": "C",
+        "C": "D",
+        "D": "A"
+      },
+      "input_bytes": 1214
+    },
+    {
+      "model": "dry-model-1",
+      "repeat": 2,
+      "input_id": "print-order/print-version/full_history",
+      "display_to_canonical": {
+        "A": "D",
+        "B": "B",
+        "C": "A",
+        "D": "C"
+      },
+      "input_bytes": 1119
+    },
+    {
+      "model": "dry-model-1",
+      "repeat": 2,
+      "input_id": "print-order/print-version/flat_notes",
+      "display_to_canonical": {
+        "A": "D",
+        "B": "B",
+        "C": "A",
+        "D": "C"
+      },
+      "input_bytes": 1281
+    },
+    {
+      "model": "dry-model-1",
+      "repeat": 2,
+      "input_id": "print-order/print-version/recent_history",
+      "display_to_canonical": {
+        "A": "D",
+        "B": "B",
+        "C": "A",
+        "D": "C"
+      },
+      "input_bytes": 971
+    },
+    {
+      "model": "dry-model-1",
+      "repeat": 2,
+      "input_id": "print-order/print-version/wiki",
+      "display_to_canonical": {
+        "A": "D",
+        "B": "B",
+        "C": "A",
+        "D": "C"
+      },
+      "input_bytes": 1387
+    },
+    {
+      "model": "dry-model-2",
+      "repeat": 1,
+      "input_id": "print-order/print-resume/flat_notes",
+      "display_to_canonical": {
+        "A": "A",
+        "B": "B",
+        "C": "D",
+        "D": "C"
+      },
+      "input_bytes": 1598
+    },
+    {
+      "model": "dry-model-2",
+      "repeat": 1,
+      "input_id": "print-order/print-resume/wiki_counterfactual",
+      "display_to_canonical": {
+        "A": "A",
+        "B": "B",
+        "C": "D",
+        "D": "C"
+      },
+      "input_bytes": 1709
+    },
+    {
+      "model": "dry-model-2",
+      "repeat": 1,
+      "input_id": "print-order/print-resume/recent_history",
+      "display_to_canonical": {
+        "A": "A",
+        "B": "B",
+        "C": "D",
+        "D": "C"
+      },
+      "input_bytes": 947
+    },
+    {
+      "model": "dry-model-2",
+      "repeat": 1,
+      "input_id": "print-order/print-resume/wiki",
+      "display_to_canonical": {
+        "A": "A",
+        "B": "B",
+        "C": "D",
+        "D": "C"
+      },
+      "input_bytes": 1712
+    },
+    {
+      "model": "dry-model-2",
+      "repeat": 1,
+      "input_id": "print-order/print-resume/full_history",
+      "display_to_canonical": {
+        "A": "A",
+        "B": "B",
+        "C": "D",
+        "D": "C"
+      },
+      "input_bytes": 1460
+    },
+    {
+      "model": "dry-model-2",
+      "repeat": 2,
+      "input_id": "catalogue/catalogue-latest/recent_history",
+      "display_to_canonical": {
+        "A": "B",
+        "B": "D",
+        "C": "A",
+        "D": "C"
+      },
+      "input_bytes": 894
+    },
+    {
+      "model": "dry-model-2",
+      "repeat": 2,
+      "input_id": "catalogue/catalogue-latest/wiki_counterfactual",
+      "display_to_canonical": {
+        "A": "B",
+        "B": "D",
+        "C": "A",
+        "D": "C"
+      },
+      "input_bytes": 1351
+    },
+    {
+      "model": "dry-model-2",
+      "repeat": 2,
+      "input_id": "catalogue/catalogue-latest/wiki",
+      "display_to_canonical": {
+        "A": "B",
+        "B": "D",
+        "C": "A",
+        "D": "C"
+      },
+      "input_bytes": 1351
+    },
+    {
+      "model": "dry-model-2",
+      "repeat": 2,
+      "input_id": "catalogue/catalogue-latest/full_history",
+      "display_to_canonical": {
+        "A": "B",
+        "B": "D",
+        "C": "A",
+        "D": "C"
+      },
+      "input_bytes": 1709
+    },
+    {
+      "model": "dry-model-2",
+      "repeat": 2,
+      "input_id": "catalogue/catalogue-latest/flat_notes",
+      "display_to_canonical": {
+        "A": "B",
+        "B": "D",
+        "C": "A",
+        "D": "C"
+      },
+      "input_bytes": 1313
+    },
+    {
+      "model": "dry-model-2",
+      "repeat": 3,
+      "input_id": "station-count/station-resume/flat_notes",
+      "display_to_canonical": {
+        "A": "A",
+        "B": "C",
+        "C": "D",
+        "D": "B"
+      },
+      "input_bytes": 1829
+    },
+    {
+      "model": "dry-model-2",
+      "repeat": 3,
+      "input_id": "station-count/station-resume/recent_history",
+      "display_to_canonical": {
+        "A": "A",
+        "B": "C",
+        "C": "D",
+        "D": "B"
+      },
+      "input_bytes": 915
+    },
+    {
+      "model": "dry-model-2",
+      "repeat": 3,
+      "input_id": "station-count/station-resume/wiki",
+      "display_to_canonical": {
+        "A": "A",
+        "B": "C",
+        "C": "D",
+        "D": "B"
+      },
+      "input_bytes": 1908
+    },
+    {
+      "model": "dry-model-2",
+      "repeat": 3,
+      "input_id": "station-count/station-resume/full_history",
+      "display_to_canonical": {
+        "A": "A",
+        "B": "C",
+        "C": "D",
+        "D": "B"
+      },
+      "input_bytes": 1687
+    },
+    {
+      "model": "dry-model-2",
+      "repeat": 3,
+      "input_id": "station-count/station-resume/wiki_counterfactual",
+      "display_to_canonical": {
+        "A": "A",
+        "B": "C",
+        "C": "D",
+        "D": "B"
+      },
+      "input_bytes": 1905
+    },
+    {
+      "model": "dry-model-1",
+      "repeat": 1,
+      "input_id": "print-order/print-version/wiki",
+      "display_to_canonical": {
+        "A": "B",
+        "B": "C",
+        "C": "D",
+        "D": "A"
+      },
+      "input_bytes": 1387
+    },
+    {
+      "model": "dry-model-1",
+      "repeat": 1,
+      "input_id": "print-order/print-version/full_history",
+      "display_to_canonical": {
+        "A": "B",
+        "B": "C",
+        "C": "D",
+        "D": "A"
+      },
+      "input_bytes": 1119
+    },
+    {
+      "model": "dry-model-1",
+      "repeat": 1,
+      "input_id": "print-order/print-version/flat_notes",
+      "display_to_canonical": {
+        "A": "B",
+        "B": "C",
+        "C": "D",
+        "D": "A"
+      },
+      "input_bytes": 1281
+    },
+    {
+      "model": "dry-model-1",
+      "repeat": 1,
+      "input_id": "print-order/print-version/recent_history",
+      "display_to_canonical": {
+        "A": "B",
+        "B": "C",
+        "C": "D",
+        "D": "A"
+      },
+      "input_bytes": 971
+    },
+    {
+      "model": "dry-model-2",
+      "repeat": 2,
+      "input_id": "catalogue/catalogue-first/flat_notes",
+      "display_to_canonical": {
+        "A": "B",
+        "B": "A",
+        "C": "D",
+        "D": "C"
+      },
+      "input_bytes": 1152
+    },
+    {
+      "model": "dry-model-2",
+      "repeat": 2,
+      "input_id": "catalogue/catalogue-first/recent_history",
+      "display_to_canonical": {
+        "A": "B",
+        "B": "A",
+        "C": "D",
+        "D": "C"
+      },
+      "input_bytes": 969
+    },
+    {
+      "model": "dry-model-2",
+      "repeat": 2,
+      "input_id": "catalogue/catalogue-first/wiki",
+      "display_to_canonical": {
+        "A": "B",
+        "B": "A",
+        "C": "D",
+        "D": "C"
+      },
+      "input_bytes": 1214
+    },
+    {
+      "model": "dry-model-2",
+      "repeat": 2,
+      "input_id": "catalogue/catalogue-first/full_history",
+      "display_to_canonical": {
+        "A": "B",
+        "B": "A",
+        "C": "D",
+        "D": "C"
+      },
+      "input_bytes": 1123
+    },
+    {
+      "model": "dry-model-1",
+      "repeat": 1,
+      "input_id": "print-order/print-resume/full_history",
+      "display_to_canonical": {
+        "A": "D",
+        "B": "A",
+        "C": "C",
+        "D": "B"
+      },
+      "input_bytes": 1460
+    },
+    {
+      "model": "dry-model-1",
+      "repeat": 1,
+      "input_id": "print-order/print-resume/wiki_counterfactual",
+      "display_to_canonical": {
+        "A": "D",
+        "B": "A",
+        "C": "C",
+        "D": "B"
+      },
+      "input_bytes": 1709
+    },
+    {
+      "model": "dry-model-1",
+      "repeat": 1,
+      "input_id": "print-order/print-resume/flat_notes",
+      "display_to_canonical": {
+        "A": "D",
+        "B": "A",
+        "C": "C",
+        "D": "B"
+      },
+      "input_bytes": 1598
+    },
+    {
+      "model": "dry-model-1",
+      "repeat": 1,
+      "input_id": "print-order/print-resume/recent_history",
+      "display_to_canonical": {
+        "A": "D",
+        "B": "A",
+        "C": "C",
+        "D": "B"
+      },
+      "input_bytes": 947
+    },
+    {
+      "model": "dry-model-1",
+      "repeat": 1,
+      "input_id": "print-order/print-resume/wiki",
+      "display_to_canonical": {
+        "A": "D",
+        "B": "A",
+        "C": "C",
+        "D": "B"
+      },
+      "input_bytes": 1712
+    },
+    {
+      "model": "dry-model-2",
+      "repeat": 3,
+      "input_id": "oral-archive/oral-resume/wiki_counterfactual",
+      "display_to_canonical": {
+        "A": "D",
+        "B": "A",
+        "C": "B",
+        "D": "C"
+      },
+      "input_bytes": 1726
+    },
+    {
+      "model": "dry-model-2",
+      "repeat": 3,
+      "input_id": "oral-archive/oral-resume/flat_notes",
+      "display_to_canonical": {
+        "A": "D",
+        "B": "A",
+        "C": "B",
+        "D": "C"
+      },
+      "input_bytes": 1612
+    },
+    {
+      "model": "dry-model-2",
+      "repeat": 3,
+      "input_id": "oral-archive/oral-resume/recent_history",
+      "display_to_canonical": {
+        "A": "D",
+        "B": "A",
+        "C": "B",
+        "D": "C"
+      },
+      "input_bytes": 900
+    },
+    {
+      "model": "dry-model-2",
+      "repeat": 3,
+      "input_id": "oral-archive/oral-resume/wiki",
+      "display_to_canonical": {
+        "A": "D",
+        "B": "A",
+        "C": "B",
+        "D": "C"
+      },
+      "input_bytes": 1726
+    },
+    {
+      "model": "dry-model-2",
+      "repeat": 3,
+      "input_id": "oral-archive/oral-resume/full_history",
+      "display_to_canonical": {
+        "A": "D",
+        "B": "A",
+        "C": "B",
+        "D": "C"
+      },
+      "input_bytes": 1573
+    },
+    {
+      "model": "dry-model-1",
+      "repeat": 1,
+      "input_id": "oral-archive/oral-method/flat_notes",
+      "display_to_canonical": {
+        "A": "D",
+        "B": "C",
+        "C": "A",
+        "D": "B"
+      },
+      "input_bytes": 1330
+    },
+    {
+      "model": "dry-model-1",
+      "repeat": 1,
+      "input_id": "oral-archive/oral-method/recent_history",
+      "display_to_canonical": {
+        "A": "D",
+        "B": "C",
+        "C": "A",
+        "D": "B"
+      },
+      "input_bytes": 954
+    },
+    {
+      "model": "dry-model-1",
+      "repeat": 1,
+      "input_id": "oral-archive/oral-method/wiki",
+      "display_to_canonical": {
+        "A": "D",
+        "B": "C",
+        "C": "A",
+        "D": "B"
+      },
+      "input_bytes": 1436
+    },
+    {
+      "model": "dry-model-1",
+      "repeat": 1,
+      "input_id": "oral-archive/oral-method/full_history",
+      "display_to_canonical": {
+        "A": "D",
+        "B": "C",
+        "C": "A",
+        "D": "B"
+      },
+      "input_bytes": 954
+    },
+    {
+      "model": "dry-model-2",
+      "repeat": 2,
+      "input_id": "station-count/station-window/wiki",
+      "display_to_canonical": {
+        "A": "C",
+        "B": "B",
+        "C": "A",
+        "D": "D"
+      },
+      "input_bytes": 1588
+    },
+    {
+      "model": "dry-model-2",
+      "repeat": 2,
+      "input_id": "station-count/station-window/full_history",
+      "display_to_canonical": {
+        "A": "C",
+        "B": "B",
+        "C": "A",
+        "D": "D"
+      },
+      "input_bytes": 1029
+    },
+    {
+      "model": "dry-model-2",
+      "repeat": 2,
+      "input_id": "station-count/station-window/flat_notes",
+      "display_to_canonical": {
+        "A": "C",
+        "B": "B",
+        "C": "A",
+        "D": "D"
+      },
+      "input_bytes": 1517
+    },
+    {
+      "model": "dry-model-2",
+      "repeat": 2,
+      "input_id": "station-count/station-window/recent_history",
+      "display_to_canonical": {
+        "A": "C",
+        "B": "B",
+        "C": "A",
+        "D": "D"
+      },
+      "input_bytes": 1029
+    },
+    {
+      "model": "dry-model-2",
+      "repeat": 3,
+      "input_id": "print-order/print-version/recent_history",
+      "display_to_canonical": {
+        "A": "B",
+        "B": "C",
+        "C": "D",
+        "D": "A"
+      },
+      "input_bytes": 971
+    },
+    {
+      "model": "dry-model-2",
+      "repeat": 3,
+      "input_id": "print-order/print-version/wiki",
+      "display_to_canonical": {
+        "A": "B",
+        "B": "C",
+        "C": "D",
+        "D": "A"
+      },
+      "input_bytes": 1387
+    },
+    {
+      "model": "dry-model-2",
+      "repeat": 3,
+      "input_id": "print-order/print-version/full_history",
+      "display_to_canonical": {
+        "A": "B",
+        "B": "C",
+        "C": "D",
+        "D": "A"
+      },
+      "input_bytes": 1119
+    },
+    {
+      "model": "dry-model-2",
+      "repeat": 3,
+      "input_id": "print-order/print-version/flat_notes",
+      "display_to_canonical": {
+        "A": "B",
+        "B": "C",
+        "C": "D",
+        "D": "A"
+      },
+      "input_bytes": 1281
+    },
+    {
+      "model": "dry-model-2",
+      "repeat": 2,
+      "input_id": "print-order/print-resume/wiki_counterfactual",
+      "display_to_canonical": {
+        "A": "D",
+        "B": "A",
+        "C": "B",
+        "D": "C"
+      },
+      "input_bytes": 1709
+    },
+    {
+      "model": "dry-model-2",
+      "repeat": 2,
+      "input_id": "print-order/print-resume/recent_history",
+      "display_to_canonical": {
+        "A": "D",
+        "B": "A",
+        "C": "B",
+        "D": "C"
+      },
+      "input_bytes": 947
+    },
+    {
+      "model": "dry-model-2",
+      "repeat": 2,
+      "input_id": "print-order/print-resume/wiki",
+      "display_to_canonical": {
+        "A": "D",
+        "B": "A",
+        "C": "B",
+        "D": "C"
+      },
+      "input_bytes": 1712
+    },
+    {
+      "model": "dry-model-2",
+      "repeat": 2,
+      "input_id": "print-order/print-resume/full_history",
+      "display_to_canonical": {
+        "A": "D",
+        "B": "A",
+        "C": "B",
+        "D": "C"
+      },
+      "input_bytes": 1460
+    },
+    {
+      "model": "dry-model-2",
+      "repeat": 2,
+      "input_id": "print-order/print-resume/flat_notes",
+      "display_to_canonical": {
+        "A": "D",
+        "B": "A",
+        "C": "B",
+        "D": "C"
+      },
+      "input_bytes": 1598
+    },
+    {
+      "model": "dry-model-2",
+      "repeat": 2,
+      "input_id": "station-count/station-resume/full_history",
+      "display_to_canonical": {
+        "A": "D",
+        "B": "A",
+        "C": "C",
+        "D": "B"
+      },
+      "input_bytes": 1687
+    },
+    {
+      "model": "dry-model-2",
+      "repeat": 2,
+      "input_id": "station-count/station-resume/flat_notes",
+      "display_to_canonical": {
+        "A": "D",
+        "B": "A",
+        "C": "C",
+        "D": "B"
+      },
+      "input_bytes": 1829
+    },
+    {
+      "model": "dry-model-2",
+      "repeat": 2,
+      "input_id": "station-count/station-resume/recent_history",
+      "display_to_canonical": {
+        "A": "D",
+        "B": "A",
+        "C": "C",
+        "D": "B"
+      },
+      "input_bytes": 915
+    },
+    {
+      "model": "dry-model-2",
+      "repeat": 2,
+      "input_id": "station-count/station-resume/wiki",
+      "display_to_canonical": {
+        "A": "D",
+        "B": "A",
+        "C": "C",
+        "D": "B"
+      },
+      "input_bytes": 1908
+    },
+    {
+      "model": "dry-model-2",
+      "repeat": 2,
+      "input_id": "station-count/station-resume/wiki_counterfactual",
+      "display_to_canonical": {
+        "A": "D",
+        "B": "A",
+        "C": "C",
+        "D": "B"
+      },
+      "input_bytes": 1905
+    },
+    {
+      "model": "dry-model-1",
+      "repeat": 1,
+      "input_id": "oral-archive/oral-resume/wiki_counterfactual",
+      "display_to_canonical": {
+        "A": "D",
+        "B": "B",
+        "C": "C",
+        "D": "A"
+      },
+      "input_bytes": 1726
+    },
+    {
+      "model": "dry-model-1",
+      "repeat": 1,
+      "input_id": "oral-archive/oral-resume/recent_history",
+      "display_to_canonical": {
+        "A": "D",
+        "B": "B",
+        "C": "C",
+        "D": "A"
+      },
+      "input_bytes": 900
+    },
+    {
+      "model": "dry-model-1",
+      "repeat": 1,
+      "input_id": "oral-archive/oral-resume/wiki",
+      "display_to_canonical": {
+        "A": "D",
+        "B": "B",
+        "C": "C",
+        "D": "A"
+      },
+      "input_bytes": 1726
+    },
+    {
+      "model": "dry-model-1",
+      "repeat": 1,
+      "input_id": "oral-archive/oral-resume/full_history",
+      "display_to_canonical": {
+        "A": "D",
+        "B": "B",
+        "C": "C",
+        "D": "A"
+      },
+      "input_bytes": 1573
+    },
+    {
+      "model": "dry-model-1",
+      "repeat": 1,
+      "input_id": "oral-archive/oral-resume/flat_notes",
+      "display_to_canonical": {
+        "A": "D",
+        "B": "B",
+        "C": "C",
+        "D": "A"
+      },
+      "input_bytes": 1612
+    },
+    {
+      "model": "dry-model-1",
+      "repeat": 3,
+      "input_id": "station-count/station-resume/full_history",
+      "display_to_canonical": {
+        "A": "A",
+        "B": "D",
+        "C": "C",
+        "D": "B"
+      },
+      "input_bytes": 1687
+    },
+    {
+      "model": "dry-model-1",
+      "repeat": 3,
+      "input_id": "station-count/station-resume/flat_notes",
+      "display_to_canonical": {
+        "A": "A",
+        "B": "D",
+        "C": "C",
+        "D": "B"
+      },
+      "input_bytes": 1829
+    },
+    {
+      "model": "dry-model-1",
+      "repeat": 3,
+      "input_id": "station-count/station-resume/wiki_counterfactual",
+      "display_to_canonical": {
+        "A": "A",
+        "B": "D",
+        "C": "C",
+        "D": "B"
+      },
+      "input_bytes": 1905
+    },
+    {
+      "model": "dry-model-1",
+      "repeat": 3,
+      "input_id": "station-count/station-resume/recent_history",
+      "display_to_canonical": {
+        "A": "A",
+        "B": "D",
+        "C": "C",
+        "D": "B"
+      },
+      "input_bytes": 915
+    },
+    {
+      "model": "dry-model-1",
+      "repeat": 3,
+      "input_id": "station-count/station-resume/wiki",
+      "display_to_canonical": {
+        "A": "A",
+        "B": "D",
+        "C": "C",
+        "D": "B"
+      },
+      "input_bytes": 1908
+    },
+    {
+      "model": "dry-model-1",
+      "repeat": 1,
+      "input_id": "station-count/station-window/flat_notes",
+      "display_to_canonical": {
+        "A": "A",
+        "B": "D",
+        "C": "C",
+        "D": "B"
+      },
+      "input_bytes": 1517
+    },
+    {
+      "model": "dry-model-1",
+      "repeat": 1,
+      "input_id": "station-count/station-window/recent_history",
+      "display_to_canonical": {
+        "A": "A",
+        "B": "D",
+        "C": "C",
+        "D": "B"
+      },
+      "input_bytes": 1029
+    },
+    {
+      "model": "dry-model-1",
+      "repeat": 1,
+      "input_id": "station-count/station-window/wiki",
+      "display_to_canonical": {
+        "A": "A",
+        "B": "D",
+        "C": "C",
+        "D": "B"
+      },
+      "input_bytes": 1588
+    },
+    {
+      "model": "dry-model-1",
+      "repeat": 1,
+      "input_id": "station-count/station-window/full_history",
+      "display_to_canonical": {
+        "A": "A",
+        "B": "D",
+        "C": "C",
+        "D": "B"
+      },
+      "input_bytes": 1029
+    },
+    {
+      "model": "dry-model-1",
+      "repeat": 2,
+      "input_id": "catalogue/catalogue-first/full_history",
+      "display_to_canonical": {
+        "A": "B",
+        "B": "D",
+        "C": "C",
+        "D": "A"
+      },
+      "input_bytes": 1123
+    },
+    {
+      "model": "dry-model-1",
+      "repeat": 2,
+      "input_id": "catalogue/catalogue-first/flat_notes",
+      "display_to_canonical": {
+        "A": "B",
+        "B": "D",
+        "C": "C",
+        "D": "A"
+      },
+      "input_bytes": 1152
+    },
+    {
+      "model": "dry-model-1",
+      "repeat": 2,
+      "input_id": "catalogue/catalogue-first/recent_history",
+      "display_to_canonical": {
+        "A": "B",
+        "B": "D",
+        "C": "C",
+        "D": "A"
+      },
+      "input_bytes": 969
+    },
+    {
+      "model": "dry-model-1",
+      "repeat": 2,
+      "input_id": "catalogue/catalogue-first/wiki",
+      "display_to_canonical": {
+        "A": "B",
+        "B": "D",
+        "C": "C",
+        "D": "A"
+      },
+      "input_bytes": 1214
+    },
+    {
+      "model": "dry-model-1",
+      "repeat": 2,
+      "input_id": "catalogue/catalogue-latest/flat_notes",
+      "display_to_canonical": {
+        "A": "B",
+        "B": "C",
+        "C": "D",
+        "D": "A"
+      },
+      "input_bytes": 1313
+    },
+    {
+      "model": "dry-model-1",
+      "repeat": 2,
+      "input_id": "catalogue/catalogue-latest/recent_history",
+      "display_to_canonical": {
+        "A": "B",
+        "B": "C",
+        "C": "D",
+        "D": "A"
+      },
+      "input_bytes": 894
+    },
+    {
+      "model": "dry-model-1",
+      "repeat": 2,
+      "input_id": "catalogue/catalogue-latest/wiki_counterfactual",
+      "display_to_canonical": {
+        "A": "B",
+        "B": "C",
+        "C": "D",
+        "D": "A"
+      },
+      "input_bytes": 1351
+    },
+    {
+      "model": "dry-model-1",
+      "repeat": 2,
+      "input_id": "catalogue/catalogue-latest/wiki",
+      "display_to_canonical": {
+        "A": "B",
+        "B": "C",
+        "C": "D",
+        "D": "A"
+      },
+      "input_bytes": 1351
+    },
+    {
+      "model": "dry-model-1",
+      "repeat": 2,
+      "input_id": "catalogue/catalogue-latest/full_history",
+      "display_to_canonical": {
+        "A": "B",
+        "B": "C",
+        "C": "D",
+        "D": "A"
+      },
+      "input_bytes": 1709
+    },
+    {
+      "model": "dry-model-1",
+      "repeat": 1,
+      "input_id": "catalogue/catalogue-latest/full_history",
+      "display_to_canonical": {
+        "A": "B",
+        "B": "D",
+        "C": "A",
+        "D": "C"
+      },
+      "input_bytes": 1709
+    },
+    {
+      "model": "dry-model-1",
+      "repeat": 1,
+      "input_id": "catalogue/catalogue-latest/flat_notes",
+      "display_to_canonical": {
+        "A": "B",
+        "B": "D",
+        "C": "A",
+        "D": "C"
+      },
+      "input_bytes": 1313
+    },
+    {
+      "model": "dry-model-1",
+      "repeat": 1,
+      "input_id": "catalogue/catalogue-latest/wiki_counterfactual",
+      "display_to_canonical": {
+        "A": "B",
+        "B": "D",
+        "C": "A",
+        "D": "C"
+      },
+      "input_bytes": 1351
+    },
+    {
+      "model": "dry-model-1",
+      "repeat": 1,
+      "input_id": "catalogue/catalogue-latest/recent_history",
+      "display_to_canonical": {
+        "A": "B",
+        "B": "D",
+        "C": "A",
+        "D": "C"
+      },
+      "input_bytes": 894
+    },
+    {
+      "model": "dry-model-1",
+      "repeat": 1,
+      "input_id": "catalogue/catalogue-latest/wiki",
+      "display_to_canonical": {
+        "A": "B",
+        "B": "D",
+        "C": "A",
+        "D": "C"
+      },
+      "input_bytes": 1351
+    },
+    {
+      "model": "dry-model-2",
+      "repeat": 3,
+      "input_id": "catalogue/catalogue-latest/wiki",
+      "display_to_canonical": {
+        "A": "A",
+        "B": "B",
+        "C": "C",
+        "D": "D"
+      },
+      "input_bytes": 1351
+    },
+    {
+      "model": "dry-model-2",
+      "repeat": 3,
+      "input_id": "catalogue/catalogue-latest/full_history",
+      "display_to_canonical": {
+        "A": "A",
+        "B": "B",
+        "C": "C",
+        "D": "D"
+      },
+      "input_bytes": 1709
+    },
+    {
+      "model": "dry-model-2",
+      "repeat": 3,
+      "input_id": "catalogue/catalogue-latest/wiki_counterfactual",
+      "display_to_canonical": {
+        "A": "A",
+        "B": "B",
+        "C": "C",
+        "D": "D"
+      },
+      "input_bytes": 1351
+    },
+    {
+      "model": "dry-model-2",
+      "repeat": 3,
+      "input_id": "catalogue/catalogue-latest/flat_notes",
+      "display_to_canonical": {
+        "A": "A",
+        "B": "B",
+        "C": "C",
+        "D": "D"
+      },
+      "input_bytes": 1313
+    },
+    {
+      "model": "dry-model-2",
+      "repeat": 3,
+      "input_id": "catalogue/catalogue-latest/recent_history",
+      "display_to_canonical": {
+        "A": "A",
+        "B": "B",
+        "C": "C",
+        "D": "D"
+      },
+      "input_bytes": 894
+    },
+    {
+      "model": "dry-model-2",
+      "repeat": 2,
+      "input_id": "oral-archive/oral-resume/full_history",
+      "display_to_canonical": {
+        "A": "B",
+        "B": "D",
+        "C": "C",
+        "D": "A"
+      },
+      "input_bytes": 1573
+    },
+    {
+      "model": "dry-model-2",
+      "repeat": 2,
+      "input_id": "oral-archive/oral-resume/flat_notes",
+      "display_to_canonical": {
+        "A": "B",
+        "B": "D",
+        "C": "C",
+        "D": "A"
+      },
+      "input_bytes": 1612
+    },
+    {
+      "model": "dry-model-2",
+      "repeat": 2,
+      "input_id": "oral-archive/oral-resume/recent_history",
+      "display_to_canonical": {
+        "A": "B",
+        "B": "D",
+        "C": "C",
+        "D": "A"
+      },
+      "input_bytes": 900
+    },
+    {
+      "model": "dry-model-2",
+      "repeat": 2,
+      "input_id": "oral-archive/oral-resume/wiki",
+      "display_to_canonical": {
+        "A": "B",
+        "B": "D",
+        "C": "C",
+        "D": "A"
+      },
+      "input_bytes": 1726
+    },
+    {
+      "model": "dry-model-2",
+      "repeat": 2,
+      "input_id": "oral-archive/oral-resume/wiki_counterfactual",
+      "display_to_canonical": {
+        "A": "B",
+        "B": "D",
+        "C": "C",
+        "D": "A"
+      },
+      "input_bytes": 1726
+    },
+    {
+      "model": "dry-model-2",
+      "repeat": 1,
+      "input_id": "station-count/station-window/recent_history",
+      "display_to_canonical": {
+        "A": "C",
+        "B": "A",
+        "C": "B",
+        "D": "D"
+      },
+      "input_bytes": 1029
+    },
+    {
+      "model": "dry-model-2",
+      "repeat": 1,
+      "input_id": "station-count/station-window/wiki",
+      "display_to_canonical": {
+        "A": "C",
+        "B": "A",
+        "C": "B",
+        "D": "D"
+      },
+      "input_bytes": 1588
+    },
+    {
+      "model": "dry-model-2",
+      "repeat": 1,
+      "input_id": "station-count/station-window/full_history",
+      "display_to_canonical": {
+        "A": "C",
+        "B": "A",
+        "C": "B",
+        "D": "D"
+      },
+      "input_bytes": 1029
+    },
+    {
+      "model": "dry-model-2",
+      "repeat": 1,
+      "input_id": "station-count/station-window/flat_notes",
+      "display_to_canonical": {
+        "A": "C",
+        "B": "A",
+        "C": "B",
+        "D": "D"
+      },
+      "input_bytes": 1517
+    }
+  ],
+  "fixture_sha256": "4630b247046e83e614e89fe73cbeb12d7bd71e2f6bb9cb0c895633e0dd33c378",
+  "planned_requests": 216
+}

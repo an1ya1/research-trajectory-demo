@@ -1,0 +1,33 @@
+{
+  "domain": "research",
+  "last_updated": "2026-11-28T09:00:00+08:00",
+  "active_project": null,
+  "items": [
+    {
+      "id": "res_001",
+      "slot": "experiment_plan",
+      "cardinality": "multi",
+      "title": "方案 A（加权拼接）的五折验证",
+      "content": "方案 A（加权拼接）的五折验证",
+      "status": "ACTIVE",
+      "status_reason": "用户确认当前计划。",
+      "checkpoint": null,
+      "superseded_by": null,
+      "evidence": "方案 A（加权拼接）的五折验证",
+      "updated_at": "2026-11-28T09:00:00+08:00"
+    },
+    {
+      "id": "res_003",
+      "slot": "schedule_commitment",
+      "cardinality": "multi",
+      "title": "下午 13:00 到 15:00 整理消融表格",
+      "content": "下午 13:00 到 15:00 整理消融表格",
+      "status": "ACTIVE",
+      "status_reason": "用户确认当前计划。",
+      "checkpoint": null,
+      "superseded_by": null,
+      "evidence": "下午 13:00 到 15:00 整理消融表格",
+      "updated_at": "2026-11-28T09:00:00+08:00"
+    }
+  ]
+}

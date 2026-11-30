@@ -1,0 +1,80 @@
+{
+  "revision": 2,
+  "turn_id": "day-2",
+  "timestamp": "2026-11-28T10:30:00+08:00",
+  "user_msg": "方案 A 第一折显存溢出，收敛也很慢。我改用方案 B（轻量门控融合），已经在后台跑训练。回来先查训练指标，结果齐了再画对比图，大概 30 分钟。",
+  "assistant_msg": "",
+  "extraction": {
+    "detected_domain": "research",
+    "state_candidates": [
+      {
+        "target_domain": "research",
+        "slot": "experiment_plan",
+        "summary": "方案 A 第一折显存溢出，收敛也很慢。我改用方案 B（轻量门控融合），已经在后台跑训练。回来先查训练指标，结果齐了再画对比图，大概 30 分钟。",
+        "evidence": "方案 A 第一折显存溢出，收敛也很慢。我改用方案 B（轻量门控融合），已经在后台跑训练。回来先查训练指标，结果齐了再画对比图，大概 30 分钟。",
+        "potential_invalidation": true
+      },
+      {
+        "target_domain": "shared_resource",
+        "slot": "compute_constraint",
+        "summary": "已经在后台跑训练",
+        "evidence": "已经在后台跑训练",
+        "potential_invalidation": false
+      }
+    ],
+    "domain_switch": {
+      "occurred": false,
+      "from_domain": null,
+      "to_domain": null
+    }
+  },
+  "decision": {
+    "reasoning": "第一折失败后改用方案 B。旧方案和替代项通过 ID 关联。",
+    "ops": [
+      {
+        "op": "UPDATE_STATUS",
+        "domain": "research",
+        "target_id": "res_001",
+        "fields": {
+          "status": "STALE",
+          "status_reason": "第一折显存溢出且收敛慢，已改用方案 B。",
+          "superseded_by": "res_002"
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "research",
+        "item": {
+          "id": "res_002",
+          "slot": "experiment_plan",
+          "cardinality": "multi",
+          "title": "方案 B（轻量门控融合）",
+          "content": "我改用方案 B（轻量门控融合），已经在后台跑训练。回来先查训练指标，结果齐了再画对比图，大概 30 分钟。",
+          "status": "ACTIVE",
+          "status_reason": "用户确认当前计划。",
+          "checkpoint": {
+            "stopped_at": "方案 B 已在后台启动训练，尚未查看指标。",
+            "next_action": "先查训练指标，结果齐了再画对比图。",
+            "estimated_effort": "约 30 分钟"
+          },
+          "superseded_by": null,
+          "evidence": "我改用方案 B（轻量门控融合），已经在后台跑训练。回来先查训练指标，结果齐了再画对比图，大概 30 分钟。"
+        }
+      },
+      {
+        "op": "UPDATE_SHARED",
+        "single_updates": {},
+        "multi_add": [
+          {
+            "slot": "compute_or_env_constraints",
+            "id": "env_001",
+            "source_domain": "research",
+            "source_item_id": "res_002",
+            "description": "方案 B 训练已在后台启动",
+            "status": "ACTIVE"
+          }
+        ]
+      }
+    ]
+  }
+}

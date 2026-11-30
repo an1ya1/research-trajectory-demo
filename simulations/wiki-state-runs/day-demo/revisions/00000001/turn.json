@@ -1,0 +1,75 @@
+{
+  "revision": 1,
+  "turn_id": "day-1",
+  "timestamp": "2026-11-28T09:00:00+08:00",
+  "user_msg": "今天做论文第三章消融实验。先跑方案 A（加权拼接）的五折验证。原定下午 13:00 到 15:00 整理消融表格。",
+  "assistant_msg": "",
+  "extraction": {
+    "detected_domain": "research",
+    "state_candidates": [
+      {
+        "target_domain": "research",
+        "slot": "experiment_plan",
+        "summary": "方案 A（加权拼接）的五折验证",
+        "evidence": "方案 A（加权拼接）的五折验证",
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "research",
+        "slot": "schedule_commitment",
+        "summary": "下午 13:00 到 15:00 整理消融表格",
+        "evidence": "下午 13:00 到 15:00 整理消融表格",
+        "potential_invalidation": false
+      }
+    ],
+    "domain_switch": {
+      "occurred": false,
+      "from_domain": null,
+      "to_domain": null
+    }
+  },
+  "decision": {
+    "reasoning": "先记录实验，再单独记录整理表格的时间承诺。",
+    "ops": [
+      {
+        "op": "ADD_ITEM",
+        "domain": "research",
+        "item": {
+          "id": "res_001",
+          "slot": "experiment_plan",
+          "cardinality": "multi",
+          "title": "方案 A（加权拼接）的五折验证",
+          "content": "方案 A（加权拼接）的五折验证",
+          "status": "ACTIVE",
+          "status_reason": "用户确认当前计划。",
+          "checkpoint": null,
+          "superseded_by": null,
+          "evidence": "方案 A（加权拼接）的五折验证"
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "research",
+        "item": {
+          "id": "res_003",
+          "slot": "schedule_commitment",
+          "cardinality": "multi",
+          "title": "下午 13:00 到 15:00 整理消融表格",
+          "content": "下午 13:00 到 15:00 整理消融表格",
+          "status": "ACTIVE",
+          "status_reason": "用户确认当前计划。",
+          "checkpoint": null,
+          "superseded_by": null,
+          "evidence": "下午 13:00 到 15:00 整理消融表格"
+        }
+      },
+      {
+        "op": "UPDATE_SHARED",
+        "single_updates": {
+          "current_active_domain": "research"
+        },
+        "multi_add": []
+      }
+    ]
+  }
+}

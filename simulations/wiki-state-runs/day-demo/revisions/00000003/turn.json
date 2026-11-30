@@ -1,0 +1,101 @@
+{
+  "revision": 3,
+  "turn_id": "day-3",
+  "timestamp": "2026-11-28T11:30:00+08:00",
+  "user_msg": "我先暂停科研去处理工作，方案 B 还没查指标。下午 13:00 到 17:00 都得补客户需求文档和接口测试，17:00 前交付。",
+  "assistant_msg": "",
+  "extraction": {
+    "detected_domain": "mixed",
+    "state_candidates": [
+      {
+        "target_domain": "research",
+        "slot": "experiment_plan",
+        "summary": "方案 B 还没查指标",
+        "evidence": "方案 B 还没查指标",
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "deliverable",
+        "summary": "补客户需求文档和接口测试",
+        "evidence": "补客户需求文档和接口测试",
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "shared_resource",
+        "slot": "time_window",
+        "summary": "下午 13:00 到 17:00 都得补客户需求文档和接口测试，17:00 前交付",
+        "evidence": "下午 13:00 到 17:00 都得补客户需求文档和接口测试，17:00 前交付",
+        "potential_invalidation": false
+      }
+    ],
+    "domain_switch": {
+      "occurred": true,
+      "from_domain": "research",
+      "to_domain": "work"
+    }
+  },
+  "decision": {
+    "reasoning": "切换时保留训练恢复点。工作占用的时段覆盖了表格整理窗口。",
+    "ops": [
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_001",
+          "slot": "deliverable",
+          "cardinality": "multi",
+          "title": "补客户需求文档和接口测试",
+          "content": "下午 13:00 到 17:00 都得补客户需求文档和接口测试，17:00 前交付",
+          "status": "ACTIVE",
+          "status_reason": "用户确认当前计划。",
+          "checkpoint": null,
+          "superseded_by": null,
+          "evidence": "下午 13:00 到 17:00 都得补客户需求文档和接口测试，17:00 前交付",
+          "deadline": "2026-11-28T17:00:00+08:00"
+        }
+      },
+      {
+        "op": "UPDATE_SHARED",
+        "single_updates": {
+          "current_active_domain": "work"
+        },
+        "multi_add": [
+          {
+            "slot": "occupied_blocks",
+            "id": "blk_001",
+            "source_domain": "work",
+            "source_item_id": "work_001",
+            "description": "工作占用 13:00–17:00",
+            "status": "ACTIVE"
+          }
+        ]
+      },
+      {
+        "op": "UPDATE_STATUS",
+        "domain": "research",
+        "target_id": "res_002",
+        "fields": {
+          "status": "PAUSED",
+          "status_reason": "切换到工作，暂缓查看指标。",
+          "checkpoint": {
+            "stopped_at": "方案 B 已在后台启动训练，尚未查看指标。",
+            "next_action": "先查训练指标，结果齐了再画对比图。",
+            "estimated_effort": "约 30 分钟"
+          },
+          "evidence": "方案 B 还没查指标"
+        }
+      },
+      {
+        "op": "UPDATE_STATUS",
+        "domain": "research",
+        "target_id": "res_003",
+        "fields": {
+          "status": "IMPACTED",
+          "status_reason": "共享时段 blk_001 记录工作占用 13:00–17:00，原定 13:00–15:00 的整理窗口失效。",
+          "evidence": "下午 13:00 到 17:00"
+        }
+      }
+    ]
+  }
+}

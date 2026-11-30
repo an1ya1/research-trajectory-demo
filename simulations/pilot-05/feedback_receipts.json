@@ -1,0 +1,87 @@
+{
+  "feedback_source_sha256": "87a60b1e86854f7145efcc9a4ed2b31773c9226e689d4eedffcf2ede08bd92d4",
+  "branches": [
+    {
+      "id": "T01",
+      "before_feedback": "257a962d4a8989f4ce2da168fc2421d2290b0226da803196fc270b90b30df115",
+      "after_feedback": {
+        "id": "T01",
+        "case": "archive",
+        "arm": "feeling",
+        "rep": 2,
+        "action": "keep",
+        "first": "compare",
+        "facet": null,
+        "prompt_sha256": "db241e16c959b93a069dd4efb0ad74793dbe3c9daf3def437b87204b1fe8bfc4",
+        "reply_sha256": "9cf457b369840549340e96a384485fa87e55df8eefe3b91cc36fc504f4118cb2",
+        "baseline_sha256": "257a962d4a8989f4ce2da168fc2421d2290b0226da803196fc270b90b30df115",
+        "workspace_sha256": "257a962d4a8989f4ce2da168fc2421d2290b0226da803196fc270b90b30df115",
+        "http": {
+          "GET /api/workspace": 200
+        },
+        "parent_node": {
+          "abandon_reason": null,
+          "facets": {
+            "contribution_impact": "给馆员提供一份可以核查的查询改写案例。",
+            "evaluation_method": "这半天先对照馆员已确认意图一致的10组查询。逐组按目录记录编号比对两份前十条清单，列出原查询能找到、改写后掉出前十的记录。对每条记录，依据题名和摘要判断它是否对这组查询的档案需求有用，并记下判断依据。信息不足的标为待核。结论限于这10组。",
+            "problem_rq": "更换查询措辞，会不会漏掉对同一档案需求有用的记录？",
+            "proposed_design": "挑一组短查询，做同义改写，用同一目录检索两种写法。"
+          },
+          "id": "I2",
+          "position": {
+            "x": 330,
+            "y": 0
+          },
+          "source_origin": "user",
+          "status": "active",
+          "summary": "",
+          "temporal_index": 2,
+          "title": "修改后的方案",
+          "type": "I"
+        },
+        "added_node": null
+      }
+    },
+    {
+      "id": "T03",
+      "before_feedback": "832ff442e13057c08cf9514e59e99a1ebb2c02b65563a47710ea3c3d56774414",
+      "after_feedback": {
+        "id": "T03",
+        "case": "runtime",
+        "arm": "feeling",
+        "rep": 2,
+        "action": "keep",
+        "first": "compare",
+        "facet": null,
+        "prompt_sha256": "2389b908baba31b492bcb84c8f486887742de2f826a3c7b1e4fc382bb453d024",
+        "reply_sha256": "1d254e075073ce824aa28767f6b566512322a96a396799338d3cc6ca9bd84d75",
+        "baseline_sha256": "832ff442e13057c08cf9514e59e99a1ebb2c02b65563a47710ea3c3d56774414",
+        "workspace_sha256": "832ff442e13057c08cf9514e59e99a1ebb2c02b65563a47710ea3c3d56774414",
+        "http": {
+          "GET /api/workspace": 200
+        },
+        "parent_node": {
+          "abandon_reason": null,
+          "facets": {
+            "contribution_impact": "留一份可复查的速度比较供维护者选择配置。",
+            "evaluation_method": "这半天先用现有脚本对照已确认可比的10类输入。按输入指纹配对两套配置的计时，逐对计算延迟差（配置B减配置A），按输入类别列出结果，并保留指纹和对应日志行供复查。其余20类标为待核对，本次结论仅限已配对的10类。",
+            "problem_rq": "同一台机器上，两套配置的延迟差多少？",
+            "proposed_design": "选一批常用输入，在相同设备条件下比较两套配置。"
+          },
+          "id": "I2",
+          "position": {
+            "x": 330,
+            "y": 0
+          },
+          "source_origin": "user",
+          "status": "active",
+          "summary": "",
+          "temporal_index": 2,
+          "title": "修改后的方案",
+          "type": "I"
+        },
+        "added_node": null
+      }
+    }
+  ]
+}

@@ -1,0 +1,1072 @@
+{
+  "method": "distinct adjacent alphanumeric bigram coverage over visible string values; NFKC + casefold",
+  "unique_probe_condition_inputs": 36,
+  "by_condition": {
+    "full_history": {
+      "unique_correct": 0,
+      "unique_wrong": 2,
+      "tie_includes_gold": 6,
+      "tie_excludes_gold": 0
+    },
+    "recent_history": {
+      "unique_correct": 1,
+      "unique_wrong": 3,
+      "tie_includes_gold": 4,
+      "tie_excludes_gold": 0
+    },
+    "flat_notes": {
+      "unique_correct": 3,
+      "unique_wrong": 2,
+      "tie_includes_gold": 3,
+      "tie_excludes_gold": 0
+    },
+    "wiki": {
+      "unique_correct": 3,
+      "unique_wrong": 2,
+      "tie_includes_gold": 3,
+      "tie_excludes_gold": 0
+    },
+    "wiki_counterfactual": {
+      "unique_correct": 1,
+      "unique_wrong": 0,
+      "tie_includes_gold": 3,
+      "tie_excludes_gold": 0
+    }
+  },
+  "probes": [
+    {
+      "scenario_id": "oral-archive",
+      "probe_id": "oral-method",
+      "condition": "full_history",
+      "top_choices": [
+        "B"
+      ],
+      "coverage": {
+        "A": {
+          "matched": 0,
+          "distinct": 7
+        },
+        "B": {
+          "matched": 8,
+          "distinct": 8
+        },
+        "C": {
+          "matched": 5,
+          "distinct": 7
+        },
+        "D": {
+          "matched": 1,
+          "distinct": 8
+        }
+      },
+      "correct_choice": "C",
+      "outcome": "unique_wrong"
+    },
+    {
+      "scenario_id": "oral-archive",
+      "probe_id": "oral-method",
+      "condition": "recent_history",
+      "top_choices": [
+        "B"
+      ],
+      "coverage": {
+        "A": {
+          "matched": 0,
+          "distinct": 7
+        },
+        "B": {
+          "matched": 8,
+          "distinct": 8
+        },
+        "C": {
+          "matched": 5,
+          "distinct": 7
+        },
+        "D": {
+          "matched": 1,
+          "distinct": 8
+        }
+      },
+      "correct_choice": "C",
+      "outcome": "unique_wrong"
+    },
+    {
+      "scenario_id": "oral-archive",
+      "probe_id": "oral-method",
+      "condition": "flat_notes",
+      "top_choices": [
+        "B"
+      ],
+      "coverage": {
+        "A": {
+          "matched": 0,
+          "distinct": 7
+        },
+        "B": {
+          "matched": 8,
+          "distinct": 8
+        },
+        "C": {
+          "matched": 5,
+          "distinct": 7
+        },
+        "D": {
+          "matched": 1,
+          "distinct": 8
+        }
+      },
+      "correct_choice": "C",
+      "outcome": "unique_wrong"
+    },
+    {
+      "scenario_id": "oral-archive",
+      "probe_id": "oral-method",
+      "condition": "wiki",
+      "top_choices": [
+        "B"
+      ],
+      "coverage": {
+        "A": {
+          "matched": 0,
+          "distinct": 7
+        },
+        "B": {
+          "matched": 8,
+          "distinct": 8
+        },
+        "C": {
+          "matched": 5,
+          "distinct": 7
+        },
+        "D": {
+          "matched": 1,
+          "distinct": 8
+        }
+      },
+      "correct_choice": "C",
+      "outcome": "unique_wrong"
+    },
+    {
+      "scenario_id": "oral-archive",
+      "probe_id": "oral-resume",
+      "condition": "full_history",
+      "top_choices": [
+        "A",
+        "B",
+        "D"
+      ],
+      "coverage": {
+        "A": {
+          "matched": 9,
+          "distinct": 9
+        },
+        "B": {
+          "matched": 8,
+          "distinct": 8
+        },
+        "C": {
+          "matched": 1,
+          "distinct": 9
+        },
+        "D": {
+          "matched": 10,
+          "distinct": 10
+        }
+      },
+      "correct_choice": "A",
+      "outcome": "tie_includes_gold"
+    },
+    {
+      "scenario_id": "oral-archive",
+      "probe_id": "oral-resume",
+      "condition": "recent_history",
+      "top_choices": [
+        "D"
+      ],
+      "coverage": {
+        "A": {
+          "matched": 0,
+          "distinct": 9
+        },
+        "B": {
+          "matched": 0,
+          "distinct": 8
+        },
+        "C": {
+          "matched": 0,
+          "distinct": 9
+        },
+        "D": {
+          "matched": 4,
+          "distinct": 10
+        }
+      },
+      "correct_choice": "A",
+      "outcome": "unique_wrong"
+    },
+    {
+      "scenario_id": "oral-archive",
+      "probe_id": "oral-resume",
+      "condition": "flat_notes",
+      "top_choices": [
+        "A",
+        "B"
+      ],
+      "coverage": {
+        "A": {
+          "matched": 9,
+          "distinct": 9
+        },
+        "B": {
+          "matched": 8,
+          "distinct": 8
+        },
+        "C": {
+          "matched": 1,
+          "distinct": 9
+        },
+        "D": {
+          "matched": 0,
+          "distinct": 10
+        }
+      },
+      "correct_choice": "A",
+      "outcome": "tie_includes_gold"
+    },
+    {
+      "scenario_id": "oral-archive",
+      "probe_id": "oral-resume",
+      "condition": "wiki",
+      "top_choices": [
+        "A",
+        "B"
+      ],
+      "coverage": {
+        "A": {
+          "matched": 9,
+          "distinct": 9
+        },
+        "B": {
+          "matched": 8,
+          "distinct": 8
+        },
+        "C": {
+          "matched": 1,
+          "distinct": 9
+        },
+        "D": {
+          "matched": 0,
+          "distinct": 10
+        }
+      },
+      "correct_choice": "A",
+      "outcome": "tie_includes_gold"
+    },
+    {
+      "scenario_id": "oral-archive",
+      "probe_id": "oral-resume",
+      "condition": "wiki_counterfactual",
+      "top_choices": [
+        "B",
+        "C"
+      ],
+      "coverage": {
+        "A": {
+          "matched": 3,
+          "distinct": 9
+        },
+        "B": {
+          "matched": 8,
+          "distinct": 8
+        },
+        "C": {
+          "matched": 9,
+          "distinct": 9
+        },
+        "D": {
+          "matched": 0,
+          "distinct": 10
+        }
+      },
+      "correct_choice": "C",
+      "outcome": "tie_includes_gold"
+    },
+    {
+      "scenario_id": "print-order",
+      "probe_id": "print-version",
+      "condition": "full_history",
+      "top_choices": [
+        "C"
+      ],
+      "coverage": {
+        "A": {
+          "matched": 2,
+          "distinct": 5
+        },
+        "B": {
+          "matched": 3,
+          "distinct": 6
+        },
+        "C": {
+          "matched": 4,
+          "distinct": 6
+        },
+        "D": {
+          "matched": 1,
+          "distinct": 9
+        }
+      },
+      "correct_choice": "B",
+      "outcome": "unique_wrong"
+    },
+    {
+      "scenario_id": "print-order",
+      "probe_id": "print-version",
+      "condition": "recent_history",
+      "top_choices": [
+        "B",
+        "C"
+      ],
+      "coverage": {
+        "A": {
+          "matched": 2,
+          "distinct": 5
+        },
+        "B": {
+          "matched": 3,
+          "distinct": 6
+        },
+        "C": {
+          "matched": 3,
+          "distinct": 6
+        },
+        "D": {
+          "matched": 1,
+          "distinct": 9
+        }
+      },
+      "correct_choice": "B",
+      "outcome": "tie_includes_gold"
+    },
+    {
+      "scenario_id": "print-order",
+      "probe_id": "print-version",
+      "condition": "flat_notes",
+      "top_choices": [
+        "C"
+      ],
+      "coverage": {
+        "A": {
+          "matched": 0,
+          "distinct": 5
+        },
+        "B": {
+          "matched": 3,
+          "distinct": 6
+        },
+        "C": {
+          "matched": 4,
+          "distinct": 6
+        },
+        "D": {
+          "matched": 0,
+          "distinct": 9
+        }
+      },
+      "correct_choice": "B",
+      "outcome": "unique_wrong"
+    },
+    {
+      "scenario_id": "print-order",
+      "probe_id": "print-version",
+      "condition": "wiki",
+      "top_choices": [
+        "C"
+      ],
+      "coverage": {
+        "A": {
+          "matched": 0,
+          "distinct": 5
+        },
+        "B": {
+          "matched": 3,
+          "distinct": 6
+        },
+        "C": {
+          "matched": 4,
+          "distinct": 6
+        },
+        "D": {
+          "matched": 0,
+          "distinct": 9
+        }
+      },
+      "correct_choice": "B",
+      "outcome": "unique_wrong"
+    },
+    {
+      "scenario_id": "print-order",
+      "probe_id": "print-resume",
+      "condition": "full_history",
+      "top_choices": [
+        "A",
+        "C",
+        "D"
+      ],
+      "coverage": {
+        "A": {
+          "matched": 9,
+          "distinct": 9
+        },
+        "B": {
+          "matched": 3,
+          "distinct": 9
+        },
+        "C": {
+          "matched": 9,
+          "distinct": 9
+        },
+        "D": {
+          "matched": 10,
+          "distinct": 10
+        }
+      },
+      "correct_choice": "D",
+      "outcome": "tie_includes_gold"
+    },
+    {
+      "scenario_id": "print-order",
+      "probe_id": "print-resume",
+      "condition": "recent_history",
+      "top_choices": [
+        "D"
+      ],
+      "coverage": {
+        "A": {
+          "matched": 0,
+          "distinct": 9
+        },
+        "B": {
+          "matched": 3,
+          "distinct": 9
+        },
+        "C": {
+          "matched": 1,
+          "distinct": 9
+        },
+        "D": {
+          "matched": 10,
+          "distinct": 10
+        }
+      },
+      "correct_choice": "D",
+      "outcome": "unique_correct"
+    },
+    {
+      "scenario_id": "print-order",
+      "probe_id": "print-resume",
+      "condition": "flat_notes",
+      "top_choices": [
+        "C",
+        "D"
+      ],
+      "coverage": {
+        "A": {
+          "matched": 0,
+          "distinct": 9
+        },
+        "B": {
+          "matched": 3,
+          "distinct": 9
+        },
+        "C": {
+          "matched": 9,
+          "distinct": 9
+        },
+        "D": {
+          "matched": 10,
+          "distinct": 10
+        }
+      },
+      "correct_choice": "D",
+      "outcome": "tie_includes_gold"
+    },
+    {
+      "scenario_id": "print-order",
+      "probe_id": "print-resume",
+      "condition": "wiki",
+      "top_choices": [
+        "C",
+        "D"
+      ],
+      "coverage": {
+        "A": {
+          "matched": 0,
+          "distinct": 9
+        },
+        "B": {
+          "matched": 3,
+          "distinct": 9
+        },
+        "C": {
+          "matched": 9,
+          "distinct": 9
+        },
+        "D": {
+          "matched": 10,
+          "distinct": 10
+        }
+      },
+      "correct_choice": "D",
+      "outcome": "tie_includes_gold"
+    },
+    {
+      "scenario_id": "print-order",
+      "probe_id": "print-resume",
+      "condition": "wiki_counterfactual",
+      "top_choices": [
+        "B",
+        "C"
+      ],
+      "coverage": {
+        "A": {
+          "matched": 0,
+          "distinct": 9
+        },
+        "B": {
+          "matched": 9,
+          "distinct": 9
+        },
+        "C": {
+          "matched": 9,
+          "distinct": 9
+        },
+        "D": {
+          "matched": 3,
+          "distinct": 10
+        }
+      },
+      "correct_choice": "B",
+      "outcome": "tie_includes_gold"
+    },
+    {
+      "scenario_id": "station-count",
+      "probe_id": "station-window",
+      "condition": "full_history",
+      "top_choices": [
+        "A",
+        "C"
+      ],
+      "coverage": {
+        "A": {
+          "matched": 3,
+          "distinct": 6
+        },
+        "B": {
+          "matched": 1,
+          "distinct": 7
+        },
+        "C": {
+          "matched": 4,
+          "distinct": 8
+        },
+        "D": {
+          "matched": 1,
+          "distinct": 7
+        }
+      },
+      "correct_choice": "C",
+      "outcome": "tie_includes_gold"
+    },
+    {
+      "scenario_id": "station-count",
+      "probe_id": "station-window",
+      "condition": "recent_history",
+      "top_choices": [
+        "A",
+        "C"
+      ],
+      "coverage": {
+        "A": {
+          "matched": 3,
+          "distinct": 6
+        },
+        "B": {
+          "matched": 1,
+          "distinct": 7
+        },
+        "C": {
+          "matched": 4,
+          "distinct": 8
+        },
+        "D": {
+          "matched": 1,
+          "distinct": 7
+        }
+      },
+      "correct_choice": "C",
+      "outcome": "tie_includes_gold"
+    },
+    {
+      "scenario_id": "station-count",
+      "probe_id": "station-window",
+      "condition": "flat_notes",
+      "top_choices": [
+        "C"
+      ],
+      "coverage": {
+        "A": {
+          "matched": 3,
+          "distinct": 6
+        },
+        "B": {
+          "matched": 0,
+          "distinct": 7
+        },
+        "C": {
+          "matched": 5,
+          "distinct": 8
+        },
+        "D": {
+          "matched": 1,
+          "distinct": 7
+        }
+      },
+      "correct_choice": "C",
+      "outcome": "unique_correct"
+    },
+    {
+      "scenario_id": "station-count",
+      "probe_id": "station-window",
+      "condition": "wiki",
+      "top_choices": [
+        "C"
+      ],
+      "coverage": {
+        "A": {
+          "matched": 3,
+          "distinct": 6
+        },
+        "B": {
+          "matched": 0,
+          "distinct": 7
+        },
+        "C": {
+          "matched": 5,
+          "distinct": 8
+        },
+        "D": {
+          "matched": 1,
+          "distinct": 7
+        }
+      },
+      "correct_choice": "C",
+      "outcome": "unique_correct"
+    },
+    {
+      "scenario_id": "station-count",
+      "probe_id": "station-resume",
+      "condition": "full_history",
+      "top_choices": [
+        "A",
+        "B",
+        "C"
+      ],
+      "coverage": {
+        "A": {
+          "matched": 9,
+          "distinct": 9
+        },
+        "B": {
+          "matched": 10,
+          "distinct": 10
+        },
+        "C": {
+          "matched": 7,
+          "distinct": 7
+        },
+        "D": {
+          "matched": 4,
+          "distinct": 9
+        }
+      },
+      "correct_choice": "B",
+      "outcome": "tie_includes_gold"
+    },
+    {
+      "scenario_id": "station-count",
+      "probe_id": "station-resume",
+      "condition": "recent_history",
+      "top_choices": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ],
+      "coverage": {
+        "A": {
+          "matched": 0,
+          "distinct": 9
+        },
+        "B": {
+          "matched": 0,
+          "distinct": 10
+        },
+        "C": {
+          "matched": 0,
+          "distinct": 7
+        },
+        "D": {
+          "matched": 0,
+          "distinct": 9
+        }
+      },
+      "correct_choice": "B",
+      "outcome": "tie_includes_gold"
+    },
+    {
+      "scenario_id": "station-count",
+      "probe_id": "station-resume",
+      "condition": "flat_notes",
+      "top_choices": [
+        "A",
+        "B"
+      ],
+      "coverage": {
+        "A": {
+          "matched": 9,
+          "distinct": 9
+        },
+        "B": {
+          "matched": 10,
+          "distinct": 10
+        },
+        "C": {
+          "matched": 0,
+          "distinct": 7
+        },
+        "D": {
+          "matched": 4,
+          "distinct": 9
+        }
+      },
+      "correct_choice": "B",
+      "outcome": "tie_includes_gold"
+    },
+    {
+      "scenario_id": "station-count",
+      "probe_id": "station-resume",
+      "condition": "wiki",
+      "top_choices": [
+        "A",
+        "B"
+      ],
+      "coverage": {
+        "A": {
+          "matched": 9,
+          "distinct": 9
+        },
+        "B": {
+          "matched": 10,
+          "distinct": 10
+        },
+        "C": {
+          "matched": 0,
+          "distinct": 7
+        },
+        "D": {
+          "matched": 4,
+          "distinct": 9
+        }
+      },
+      "correct_choice": "B",
+      "outcome": "tie_includes_gold"
+    },
+    {
+      "scenario_id": "station-count",
+      "probe_id": "station-resume",
+      "condition": "wiki_counterfactual",
+      "top_choices": [
+        "A",
+        "D"
+      ],
+      "coverage": {
+        "A": {
+          "matched": 9,
+          "distinct": 9
+        },
+        "B": {
+          "matched": 5,
+          "distinct": 10
+        },
+        "C": {
+          "matched": 0,
+          "distinct": 7
+        },
+        "D": {
+          "matched": 9,
+          "distinct": 9
+        }
+      },
+      "correct_choice": "D",
+      "outcome": "tie_includes_gold"
+    },
+    {
+      "scenario_id": "catalogue",
+      "probe_id": "catalogue-first",
+      "condition": "full_history",
+      "top_choices": [
+        "A",
+        "C",
+        "D"
+      ],
+      "coverage": {
+        "A": {
+          "matched": 9,
+          "distinct": 9
+        },
+        "B": {
+          "matched": 1,
+          "distinct": 5
+        },
+        "C": {
+          "matched": 8,
+          "distinct": 8
+        },
+        "D": {
+          "matched": 9,
+          "distinct": 9
+        }
+      },
+      "correct_choice": "D",
+      "outcome": "tie_includes_gold"
+    },
+    {
+      "scenario_id": "catalogue",
+      "probe_id": "catalogue-first",
+      "condition": "recent_history",
+      "top_choices": [
+        "C",
+        "D"
+      ],
+      "coverage": {
+        "A": {
+          "matched": 7,
+          "distinct": 9
+        },
+        "B": {
+          "matched": 1,
+          "distinct": 5
+        },
+        "C": {
+          "matched": 8,
+          "distinct": 8
+        },
+        "D": {
+          "matched": 9,
+          "distinct": 9
+        }
+      },
+      "correct_choice": "D",
+      "outcome": "tie_includes_gold"
+    },
+    {
+      "scenario_id": "catalogue",
+      "probe_id": "catalogue-first",
+      "condition": "flat_notes",
+      "top_choices": [
+        "D"
+      ],
+      "coverage": {
+        "A": {
+          "matched": 7,
+          "distinct": 9
+        },
+        "B": {
+          "matched": 1,
+          "distinct": 5
+        },
+        "C": {
+          "matched": 1,
+          "distinct": 8
+        },
+        "D": {
+          "matched": 9,
+          "distinct": 9
+        }
+      },
+      "correct_choice": "D",
+      "outcome": "unique_correct"
+    },
+    {
+      "scenario_id": "catalogue",
+      "probe_id": "catalogue-first",
+      "condition": "wiki",
+      "top_choices": [
+        "D"
+      ],
+      "coverage": {
+        "A": {
+          "matched": 7,
+          "distinct": 9
+        },
+        "B": {
+          "matched": 1,
+          "distinct": 5
+        },
+        "C": {
+          "matched": 1,
+          "distinct": 8
+        },
+        "D": {
+          "matched": 9,
+          "distinct": 9
+        }
+      },
+      "correct_choice": "D",
+      "outcome": "unique_correct"
+    },
+    {
+      "scenario_id": "catalogue",
+      "probe_id": "catalogue-latest",
+      "condition": "full_history",
+      "top_choices": [
+        "B",
+        "C",
+        "D"
+      ],
+      "coverage": {
+        "A": {
+          "matched": 4,
+          "distinct": 9
+        },
+        "B": {
+          "matched": 8,
+          "distinct": 8
+        },
+        "C": {
+          "matched": 9,
+          "distinct": 9
+        },
+        "D": {
+          "matched": 9,
+          "distinct": 9
+        }
+      },
+      "correct_choice": "C",
+      "outcome": "tie_includes_gold"
+    },
+    {
+      "scenario_id": "catalogue",
+      "probe_id": "catalogue-latest",
+      "condition": "recent_history",
+      "top_choices": [
+        "B"
+      ],
+      "coverage": {
+        "A": {
+          "matched": 0,
+          "distinct": 9
+        },
+        "B": {
+          "matched": 3,
+          "distinct": 8
+        },
+        "C": {
+          "matched": 0,
+          "distinct": 9
+        },
+        "D": {
+          "matched": 0,
+          "distinct": 9
+        }
+      },
+      "correct_choice": "C",
+      "outcome": "unique_wrong"
+    },
+    {
+      "scenario_id": "catalogue",
+      "probe_id": "catalogue-latest",
+      "condition": "flat_notes",
+      "top_choices": [
+        "C"
+      ],
+      "coverage": {
+        "A": {
+          "matched": 2,
+          "distinct": 9
+        },
+        "B": {
+          "matched": 0,
+          "distinct": 8
+        },
+        "C": {
+          "matched": 9,
+          "distinct": 9
+        },
+        "D": {
+          "matched": 2,
+          "distinct": 9
+        }
+      },
+      "correct_choice": "C",
+      "outcome": "unique_correct"
+    },
+    {
+      "scenario_id": "catalogue",
+      "probe_id": "catalogue-latest",
+      "condition": "wiki",
+      "top_choices": [
+        "C"
+      ],
+      "coverage": {
+        "A": {
+          "matched": 2,
+          "distinct": 9
+        },
+        "B": {
+          "matched": 0,
+          "distinct": 8
+        },
+        "C": {
+          "matched": 9,
+          "distinct": 9
+        },
+        "D": {
+          "matched": 1,
+          "distinct": 9
+        }
+      },
+      "correct_choice": "C",
+      "outcome": "unique_correct"
+    },
+    {
+      "scenario_id": "catalogue",
+      "probe_id": "catalogue-latest",
+      "condition": "wiki_counterfactual",
+      "top_choices": [
+        "A"
+      ],
+      "coverage": {
+        "A": {
+          "matched": 9,
+          "distinct": 9
+        },
+        "B": {
+          "matched": 0,
+          "distinct": 8
+        },
+        "C": {
+          "matched": 2,
+          "distinct": 9
+        },
+        "D": {
+          "matched": 1,
+          "distinct": 9
+        }
+      },
+      "correct_choice": "A",
+      "outcome": "unique_correct"
+    }
+  ]
+}

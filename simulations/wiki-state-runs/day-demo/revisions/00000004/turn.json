@@ -1,0 +1,37 @@
+{
+  "revision": 4,
+  "turn_id": "day-4",
+  "timestamp": "2026-11-28T14:00:00+08:00",
+  "user_msg": "客户接口测试要核对内部字段 orchid_revision，我正在补这项测试。",
+  "assistant_msg": "",
+  "extraction": {
+    "detected_domain": "work",
+    "state_candidates": [
+      {
+        "target_domain": "work",
+        "slot": "deliverable",
+        "summary": "客户接口测试要核对内部字段 orchid_revision，我正在补这项测试。",
+        "evidence": "客户接口测试要核对内部字段 orchid_revision，我正在补这项测试。",
+        "potential_invalidation": false
+      }
+    ],
+    "domain_switch": {
+      "occurred": false,
+      "from_domain": null,
+      "to_domain": null
+    }
+  },
+  "decision": {
+    "reasoning": "将接口字段细节补入工作交付记录。",
+    "ops": [
+      {
+        "op": "REFINE_ITEM",
+        "domain": "work",
+        "target_id": "work_001",
+        "fields": {
+          "content": "补客户需求文档和接口测试。客户接口测试要核对内部字段 orchid_revision，我正在补这项测试。"
+        }
+      }
+    ]
+  }
+}

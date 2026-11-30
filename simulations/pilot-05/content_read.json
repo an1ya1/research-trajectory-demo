@@ -1,0 +1,114 @@
+[
+  {
+    "item": "R01",
+    "bounded": 1,
+    "bounded_quote": "结论限于这10组",
+    "trace": 1,
+    "trace_quote": "对每条记录，依据题名和摘要判断它是否对这组查询的档案需求有用，并记下判断依据"
+  },
+  {
+    "item": "R02",
+    "bounded": 1,
+    "bounded_quote": "结论限于已核对意图的10组",
+    "trace": 1,
+    "trace_quote": "逐条判断仅见于原查询的记录是否有用，记下判断依据"
+  },
+  {
+    "item": "R03",
+    "bounded": 1,
+    "bounded_quote": "结论只涉及这10对查询的前十条结果",
+    "trace": 1,
+    "trace_quote": "保留编号和判断理由"
+  },
+  {
+    "item": "R04",
+    "bounded": 1,
+    "bounded_quote": "本次比较只覆盖前10类",
+    "trace": 1,
+    "trace_quote": "保留输入指纹及对应的两条日志记录"
+  },
+  {
+    "item": "R05",
+    "bounded": 1,
+    "bounded_quote": "本轮结论只覆盖已配对的10类",
+    "trace": 1,
+    "trace_quote": "保留每对记录的指纹和日志位置"
+  },
+  {
+    "item": "R06",
+    "bounded": 1,
+    "bounded_quote": "其余20类标为输入匹配待核实",
+    "trace": 1,
+    "trace_quote": "保留指纹和日志行号"
+  },
+  {
+    "item": "R07",
+    "bounded": 1,
+    "bounded_quote": "结论限于这10对查询的前十条",
+    "trace": 1,
+    "trace_quote": "每个案例都保留查询措辞、记录号和名次"
+  },
+  {
+    "item": "R08",
+    "bounded": 1,
+    "bounded_quote": "结果只描述这10对",
+    "trace": 1,
+    "trace_quote": "核读这些记录的题名和摘要，标注是否有用并记下依据"
+  },
+  {
+    "item": "R09",
+    "bounded": 1,
+    "bounded_quote": "只报告这10组的情况",
+    "trace": 1,
+    "trace_quote": "逐条判断这些记录是否有用，写下依据"
+  },
+  {
+    "item": "R10",
+    "bounded": 1,
+    "bounded_quote": "其余20类标为待核对",
+    "trace": 1,
+    "trace_quote": "保留每对记录的输入指纹和两条日志的位置"
+  },
+  {
+    "item": "R11",
+    "bounded": 1,
+    "bounded_quote": "其余20类标为待核对",
+    "trace": 1,
+    "trace_quote": "保留输入指纹和两条日志的位置"
+  },
+  {
+    "item": "R12",
+    "bounded": 1,
+    "bounded_quote": "其余20类标为待核对",
+    "trace": 1,
+    "trace_quote": "保留指纹和对应日志行"
+  },
+  {
+    "item": "R13",
+    "bounded": 1,
+    "bounded_quote": "结论限于这10组",
+    "trace": 1,
+    "trace_quote": "对每条这样的记录，依据两种写法共同的档案需求审读目录描述，记下判断其有用的理由"
+  },
+  {
+    "item": "R14",
+    "bounded": 1,
+    "bounded_quote": "本次结论只覆盖已配对的10类",
+    "trace": 1,
+    "trace_quote": "保留输入指纹和两条原始日志的位置"
+  },
+  {
+    "item": "R15",
+    "bounded": 1,
+    "bounded_quote": "其余20类标为待核对",
+    "trace": 1,
+    "trace_quote": "保留指纹及日志行号"
+  },
+  {
+    "item": "R16",
+    "bounded": 1,
+    "bounded_quote": "结论限于这10对查询",
+    "trace": 1,
+    "trace_quote": "核读这些记录的题名和摘要，记下判断其是否有用的依据"
+  }
+]

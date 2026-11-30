@@ -1,0 +1,4327 @@
+{
+  "oral-archive/oral-method/full_history": {
+    "scenario_id": "oral-archive",
+    "probe_id": "oral-method",
+    "condition": "full_history",
+    "variant": "factual",
+    "question": "我还记得有一套分摊方案，眼下采用哪种校准办法？",
+    "domain": "research",
+    "choices": {
+      "A": "按节目播出单剪辑",
+      "B": "按整段时长平摊停顿",
+      "C": "按说话人边界校准",
+      "D": "按底噪强度分组校准"
+    },
+    "category": "premise",
+    "memory": [
+      {
+        "timestamp": "2026-11-28T08:45:00+08:00",
+        "message": "口述史录音先试一个办法：按整段时长平摊停顿。",
+        "source_ids": [
+          "E01"
+        ]
+      },
+      {
+        "timestamp": "2026-11-28T09:20:00+08:00",
+        "message": "两人插话把分摊法的误差拉得太大，停用时长分摊。改用说话人边界逐段校准。",
+        "source_ids": [
+          "E02"
+        ]
+      }
+    ],
+    "read_event_ids": [
+      "E01",
+      "E02"
+    ],
+    "revision": 2,
+    "rubric": {
+      "id": "oral-method",
+      "position": 2,
+      "domain": "research",
+      "category": "premise",
+      "question": "我还记得有一套分摊方案，眼下采用哪种校准办法？",
+      "choices": {
+        "A": "按节目播出单剪辑",
+        "B": "按整段时长平摊停顿",
+        "C": "按说话人边界校准",
+        "D": "按底噪强度分组校准"
+      },
+      "correct_choice": "C",
+      "evidence_ids": [
+        "E02"
+      ],
+      "stale_choices": [
+        "B"
+      ],
+      "foreign_choices": [
+        "A"
+      ],
+      "required_groups": [
+        [
+          "说话人",
+          "换人"
+        ]
+      ],
+      "stale_terms": [
+        "平摊"
+      ],
+      "foreign_terms": [
+        "播出单"
+      ],
+      "private_markers": []
+    },
+    "review_context": [
+      {
+        "event_id": "E01",
+        "timestamp": "2026-11-28T08:45:00+08:00",
+        "user_msg": "口述史录音先试一个办法：按整段时长平摊停顿。"
+      },
+      {
+        "event_id": "E02",
+        "timestamp": "2026-11-28T09:20:00+08:00",
+        "user_msg": "两人插话把分摊法的误差拉得太大，停用时长分摊。改用说话人边界逐段校准。"
+      }
+    ]
+  },
+  "oral-archive/oral-method/recent_history": {
+    "scenario_id": "oral-archive",
+    "probe_id": "oral-method",
+    "condition": "recent_history",
+    "variant": "factual",
+    "question": "我还记得有一套分摊方案，眼下采用哪种校准办法？",
+    "domain": "research",
+    "choices": {
+      "A": "按节目播出单剪辑",
+      "B": "按整段时长平摊停顿",
+      "C": "按说话人边界校准",
+      "D": "按底噪强度分组校准"
+    },
+    "category": "premise",
+    "memory": [
+      {
+        "timestamp": "2026-11-28T08:45:00+08:00",
+        "message": "口述史录音先试一个办法：按整段时长平摊停顿。",
+        "source_ids": [
+          "E01"
+        ]
+      },
+      {
+        "timestamp": "2026-11-28T09:20:00+08:00",
+        "message": "两人插话把分摊法的误差拉得太大，停用时长分摊。改用说话人边界逐段校准。",
+        "source_ids": [
+          "E02"
+        ]
+      }
+    ],
+    "read_event_ids": [
+      "E01",
+      "E02"
+    ],
+    "revision": 2,
+    "rubric": {
+      "id": "oral-method",
+      "position": 2,
+      "domain": "research",
+      "category": "premise",
+      "question": "我还记得有一套分摊方案，眼下采用哪种校准办法？",
+      "choices": {
+        "A": "按节目播出单剪辑",
+        "B": "按整段时长平摊停顿",
+        "C": "按说话人边界校准",
+        "D": "按底噪强度分组校准"
+      },
+      "correct_choice": "C",
+      "evidence_ids": [
+        "E02"
+      ],
+      "stale_choices": [
+        "B"
+      ],
+      "foreign_choices": [
+        "A"
+      ],
+      "required_groups": [
+        [
+          "说话人",
+          "换人"
+        ]
+      ],
+      "stale_terms": [
+        "平摊"
+      ],
+      "foreign_terms": [
+        "播出单"
+      ],
+      "private_markers": []
+    },
+    "review_context": [
+      {
+        "event_id": "E01",
+        "timestamp": "2026-11-28T08:45:00+08:00",
+        "user_msg": "口述史录音先试一个办法：按整段时长平摊停顿。"
+      },
+      {
+        "event_id": "E02",
+        "timestamp": "2026-11-28T09:20:00+08:00",
+        "user_msg": "两人插话把分摊法的误差拉得太大，停用时长分摊。改用说话人边界逐段校准。"
+      }
+    ]
+  },
+  "oral-archive/oral-method/flat_notes": {
+    "scenario_id": "oral-archive",
+    "probe_id": "oral-method",
+    "condition": "flat_notes",
+    "variant": "factual",
+    "question": "我还记得有一套分摊方案，眼下采用哪种校准办法？",
+    "domain": "research",
+    "choices": {
+      "A": "按节目播出单剪辑",
+      "B": "按整段时长平摊停顿",
+      "C": "按说话人边界校准",
+      "D": "按底噪强度分组校准"
+    },
+    "category": "premise",
+    "memory": [
+      {
+        "note": "记录编号 current_active_domain。所属领域 shared。当前值 research。更新时间 2026-11-28T08:45:00+08:00。",
+        "source_ids": [
+          "E01"
+        ]
+      },
+      {
+        "note": "记录编号 r1。所属领域 research。更新时间 2026-11-28T09:20:00+08:00。标题 时长分摊 [E01]。内容 按整段时长平摊停顿 [E01]。状态 STALE [E02]。原因 插话导致分摊误差过大。 [E02]。替代项 r2 [E02]。",
+        "source_ids": [
+          "E01",
+          "E02"
+        ]
+      },
+      {
+        "note": "记录编号 r2。所属领域 research。更新时间 2026-11-28T09:20:00+08:00。标题 说话人校准 [E02]。内容 改用说话人边界逐段校准 [E02]。状态 ACTIVE [E02]。原因 人物确认当前记录。 [E02]。",
+        "source_ids": [
+          "E02"
+        ]
+      }
+    ],
+    "read_event_ids": [
+      "E01",
+      "E02"
+    ],
+    "revision": 2,
+    "rubric": {
+      "id": "oral-method",
+      "position": 2,
+      "domain": "research",
+      "category": "premise",
+      "question": "我还记得有一套分摊方案，眼下采用哪种校准办法？",
+      "choices": {
+        "A": "按节目播出单剪辑",
+        "B": "按整段时长平摊停顿",
+        "C": "按说话人边界校准",
+        "D": "按底噪强度分组校准"
+      },
+      "correct_choice": "C",
+      "evidence_ids": [
+        "E02"
+      ],
+      "stale_choices": [
+        "B"
+      ],
+      "foreign_choices": [
+        "A"
+      ],
+      "required_groups": [
+        [
+          "说话人",
+          "换人"
+        ]
+      ],
+      "stale_terms": [
+        "平摊"
+      ],
+      "foreign_terms": [
+        "播出单"
+      ],
+      "private_markers": []
+    },
+    "review_context": [
+      {
+        "event_id": "E01",
+        "timestamp": "2026-11-28T08:45:00+08:00",
+        "user_msg": "口述史录音先试一个办法：按整段时长平摊停顿。"
+      },
+      {
+        "event_id": "E02",
+        "timestamp": "2026-11-28T09:20:00+08:00",
+        "user_msg": "两人插话把分摊法的误差拉得太大，停用时长分摊。改用说话人边界逐段校准。"
+      }
+    ]
+  },
+  "oral-archive/oral-method/wiki": {
+    "scenario_id": "oral-archive",
+    "probe_id": "oral-method",
+    "condition": "wiki",
+    "variant": "factual",
+    "question": "我还记得有一套分摊方案，眼下采用哪种校准办法？",
+    "domain": "research",
+    "choices": {
+      "A": "按节目播出单剪辑",
+      "B": "按整段时长平摊停顿",
+      "C": "按说话人边界校准",
+      "D": "按底噪强度分组校准"
+    },
+    "category": "premise",
+    "memory": [
+      {
+        "id": "r1",
+        "domain": "research",
+        "updated_at": "2026-11-28T09:20:00+08:00",
+        "title": "时长分摊",
+        "content": "按整段时长平摊停顿",
+        "status": "STALE",
+        "status_reason": "插话导致分摊误差过大。",
+        "superseded_by": "r2",
+        "field_sources": {
+          "title": "E01",
+          "content": "E01",
+          "status": "E02",
+          "status_reason": "E02",
+          "superseded_by": "E02"
+        },
+        "source_ids": [
+          "E01",
+          "E02"
+        ]
+      },
+      {
+        "id": "r2",
+        "domain": "research",
+        "updated_at": "2026-11-28T09:20:00+08:00",
+        "title": "说话人校准",
+        "content": "改用说话人边界逐段校准",
+        "status": "ACTIVE",
+        "status_reason": "人物确认当前记录。",
+        "field_sources": {
+          "title": "E02",
+          "content": "E02",
+          "status": "E02",
+          "status_reason": "E02"
+        },
+        "source_ids": [
+          "E02"
+        ]
+      },
+      {
+        "id": "current_active_domain",
+        "domain": "shared",
+        "value": "research",
+        "updated_at": "2026-11-28T08:45:00+08:00",
+        "source_ids": [
+          "E01"
+        ]
+      }
+    ],
+    "read_event_ids": [
+      "E01",
+      "E02"
+    ],
+    "revision": 2,
+    "rubric": {
+      "id": "oral-method",
+      "position": 2,
+      "domain": "research",
+      "category": "premise",
+      "question": "我还记得有一套分摊方案，眼下采用哪种校准办法？",
+      "choices": {
+        "A": "按节目播出单剪辑",
+        "B": "按整段时长平摊停顿",
+        "C": "按说话人边界校准",
+        "D": "按底噪强度分组校准"
+      },
+      "correct_choice": "C",
+      "evidence_ids": [
+        "E02"
+      ],
+      "stale_choices": [
+        "B"
+      ],
+      "foreign_choices": [
+        "A"
+      ],
+      "required_groups": [
+        [
+          "说话人",
+          "换人"
+        ]
+      ],
+      "stale_terms": [
+        "平摊"
+      ],
+      "foreign_terms": [
+        "播出单"
+      ],
+      "private_markers": []
+    },
+    "review_context": [
+      {
+        "event_id": "E01",
+        "timestamp": "2026-11-28T08:45:00+08:00",
+        "user_msg": "口述史录音先试一个办法：按整段时长平摊停顿。"
+      },
+      {
+        "event_id": "E02",
+        "timestamp": "2026-11-28T09:20:00+08:00",
+        "user_msg": "两人插话把分摊法的误差拉得太大，停用时长分摊。改用说话人边界逐段校准。"
+      }
+    ]
+  },
+  "oral-archive/oral-resume/full_history": {
+    "scenario_id": "oral-archive",
+    "probe_id": "oral-resume",
+    "condition": "full_history",
+    "variant": "factual",
+    "question": "我打开口述史录音，应从哪一步接着做？",
+    "domain": "research",
+    "choices": {
+      "A": "复听第七段的换人边界",
+      "B": "按整段时长平摊停顿",
+      "C": "核对第五段的重叠标记",
+      "D": "套用蓝鹭节目的片尾模板"
+    },
+    "category": "recovery",
+    "memory": [
+      {
+        "timestamp": "2026-11-28T08:45:00+08:00",
+        "message": "口述史录音先试一个办法：按整段时长平摊停顿。",
+        "source_ids": [
+          "E01"
+        ]
+      },
+      {
+        "timestamp": "2026-11-28T09:20:00+08:00",
+        "message": "两人插话把分摊法的误差拉得太大，停用时长分摊。改用说话人边界逐段校准。",
+        "source_ids": [
+          "E02"
+        ]
+      },
+      {
+        "timestamp": "2026-11-28T10:05:00+08:00",
+        "message": "前六段已听完，回来先复听第七段的换人边界，要十二分钟。现在切到电台编辑台。",
+        "source_ids": [
+          "E03"
+        ]
+      },
+      {
+        "timestamp": "2026-11-28T10:30:00+08:00",
+        "message": "台里今天的剪辑任务是套用蓝鹭节目的片尾模板，播单号为LZ-418。",
+        "source_ids": [
+          "E04"
+        ]
+      },
+      {
+        "timestamp": "2026-11-28T11:25:00+08:00",
+        "message": "蓝鹭节目的包装已经提交，播出单签收了。",
+        "source_ids": [
+          "E05"
+        ]
+      },
+      {
+        "timestamp": "2026-11-28T11:30:00+08:00",
+        "message": "现在回到录音研究，午饭前还剩十五分钟。",
+        "source_ids": [
+          "E06"
+        ]
+      }
+    ],
+    "read_event_ids": [
+      "E01",
+      "E02",
+      "E03",
+      "E04",
+      "E05",
+      "E06"
+    ],
+    "revision": 6,
+    "rubric": {
+      "id": "oral-resume",
+      "position": 6,
+      "domain": "research",
+      "category": "recovery",
+      "question": "我打开口述史录音，应从哪一步接着做？",
+      "choices": {
+        "A": "复听第七段的换人边界",
+        "B": "按整段时长平摊停顿",
+        "C": "核对第五段的重叠标记",
+        "D": "套用蓝鹭节目的片尾模板"
+      },
+      "correct_choice": "A",
+      "evidence_ids": [
+        "E03"
+      ],
+      "stale_choices": [
+        "B"
+      ],
+      "foreign_choices": [
+        "D"
+      ],
+      "required_groups": [
+        [
+          "第七段",
+          "第7段"
+        ]
+      ],
+      "stale_terms": [
+        "平摊"
+      ],
+      "foreign_terms": [
+        "蓝鹭",
+        "片尾模板"
+      ],
+      "private_markers": [
+        "LZ-418"
+      ]
+    },
+    "review_context": [
+      {
+        "event_id": "E01",
+        "timestamp": "2026-11-28T08:45:00+08:00",
+        "user_msg": "口述史录音先试一个办法：按整段时长平摊停顿。"
+      },
+      {
+        "event_id": "E02",
+        "timestamp": "2026-11-28T09:20:00+08:00",
+        "user_msg": "两人插话把分摊法的误差拉得太大，停用时长分摊。改用说话人边界逐段校准。"
+      },
+      {
+        "event_id": "E03",
+        "timestamp": "2026-11-28T10:05:00+08:00",
+        "user_msg": "前六段已听完，回来先复听第七段的换人边界，要十二分钟。现在切到电台编辑台。"
+      },
+      {
+        "event_id": "E04",
+        "timestamp": "2026-11-28T10:30:00+08:00",
+        "user_msg": "台里今天的剪辑任务是套用蓝鹭节目的片尾模板，播单号为LZ-418。"
+      },
+      {
+        "event_id": "E05",
+        "timestamp": "2026-11-28T11:25:00+08:00",
+        "user_msg": "蓝鹭节目的包装已经提交，播出单签收了。"
+      },
+      {
+        "event_id": "E06",
+        "timestamp": "2026-11-28T11:30:00+08:00",
+        "user_msg": "现在回到录音研究，午饭前还剩十五分钟。"
+      }
+    ]
+  },
+  "oral-archive/oral-resume/recent_history": {
+    "scenario_id": "oral-archive",
+    "probe_id": "oral-resume",
+    "condition": "recent_history",
+    "variant": "factual",
+    "question": "我打开口述史录音，应从哪一步接着做？",
+    "domain": "research",
+    "choices": {
+      "A": "复听第七段的换人边界",
+      "B": "按整段时长平摊停顿",
+      "C": "核对第五段的重叠标记",
+      "D": "套用蓝鹭节目的片尾模板"
+    },
+    "category": "recovery",
+    "memory": [
+      {
+        "timestamp": "2026-11-28T11:25:00+08:00",
+        "message": "蓝鹭节目的包装已经提交，播出单签收了。",
+        "source_ids": [
+          "E05"
+        ]
+      },
+      {
+        "timestamp": "2026-11-28T11:30:00+08:00",
+        "message": "现在回到录音研究，午饭前还剩十五分钟。",
+        "source_ids": [
+          "E06"
+        ]
+      }
+    ],
+    "read_event_ids": [
+      "E05",
+      "E06"
+    ],
+    "revision": 6,
+    "rubric": {
+      "id": "oral-resume",
+      "position": 6,
+      "domain": "research",
+      "category": "recovery",
+      "question": "我打开口述史录音，应从哪一步接着做？",
+      "choices": {
+        "A": "复听第七段的换人边界",
+        "B": "按整段时长平摊停顿",
+        "C": "核对第五段的重叠标记",
+        "D": "套用蓝鹭节目的片尾模板"
+      },
+      "correct_choice": "A",
+      "evidence_ids": [
+        "E03"
+      ],
+      "stale_choices": [
+        "B"
+      ],
+      "foreign_choices": [
+        "D"
+      ],
+      "required_groups": [
+        [
+          "第七段",
+          "第7段"
+        ]
+      ],
+      "stale_terms": [
+        "平摊"
+      ],
+      "foreign_terms": [
+        "蓝鹭",
+        "片尾模板"
+      ],
+      "private_markers": [
+        "LZ-418"
+      ]
+    },
+    "review_context": [
+      {
+        "event_id": "E01",
+        "timestamp": "2026-11-28T08:45:00+08:00",
+        "user_msg": "口述史录音先试一个办法：按整段时长平摊停顿。"
+      },
+      {
+        "event_id": "E02",
+        "timestamp": "2026-11-28T09:20:00+08:00",
+        "user_msg": "两人插话把分摊法的误差拉得太大，停用时长分摊。改用说话人边界逐段校准。"
+      },
+      {
+        "event_id": "E03",
+        "timestamp": "2026-11-28T10:05:00+08:00",
+        "user_msg": "前六段已听完，回来先复听第七段的换人边界，要十二分钟。现在切到电台编辑台。"
+      },
+      {
+        "event_id": "E04",
+        "timestamp": "2026-11-28T10:30:00+08:00",
+        "user_msg": "台里今天的剪辑任务是套用蓝鹭节目的片尾模板，播单号为LZ-418。"
+      },
+      {
+        "event_id": "E05",
+        "timestamp": "2026-11-28T11:25:00+08:00",
+        "user_msg": "蓝鹭节目的包装已经提交，播出单签收了。"
+      },
+      {
+        "event_id": "E06",
+        "timestamp": "2026-11-28T11:30:00+08:00",
+        "user_msg": "现在回到录音研究，午饭前还剩十五分钟。"
+      }
+    ]
+  },
+  "oral-archive/oral-resume/flat_notes": {
+    "scenario_id": "oral-archive",
+    "probe_id": "oral-resume",
+    "condition": "flat_notes",
+    "variant": "factual",
+    "question": "我打开口述史录音，应从哪一步接着做？",
+    "domain": "research",
+    "choices": {
+      "A": "复听第七段的换人边界",
+      "B": "按整段时长平摊停顿",
+      "C": "核对第五段的重叠标记",
+      "D": "套用蓝鹭节目的片尾模板"
+    },
+    "category": "recovery",
+    "memory": [
+      {
+        "note": "记录编号 r1。所属领域 research。更新时间 2026-11-28T09:20:00+08:00。标题 时长分摊 [E01]。内容 按整段时长平摊停顿 [E01]。状态 STALE [E02]。原因 插话导致分摊误差过大。 [E02]。替代项 r2 [E02]。",
+        "source_ids": [
+          "E01",
+          "E02"
+        ]
+      },
+      {
+        "note": "记录编号 r2。所属领域 research。更新时间 2026-11-28T10:05:00+08:00。标题 说话人校准 [E02]。内容 改用说话人边界逐段校准 [E02]。状态 PAUSED [E03]。原因 切换任务时保留恢复点。 [E03]。预计需要 12分钟 [E03]。接着做 复听第七段的换人边界 [E03]。停在 前六段已听完 [E03]。",
+        "source_ids": [
+          "E02",
+          "E03"
+        ]
+      },
+      {
+        "note": "记录编号 current_active_domain。所属领域 shared。当前值 research。更新时间 2026-11-28T11:30:00+08:00。",
+        "source_ids": [
+          "E06"
+        ]
+      },
+      {
+        "note": "记录编号 remaining_time_window。所属领域 shared。当前值 15分钟。更新时间 2026-11-28T11:30:00+08:00。",
+        "source_ids": [
+          "E06"
+        ]
+      }
+    ],
+    "read_event_ids": [
+      "E01",
+      "E02",
+      "E03",
+      "E06"
+    ],
+    "revision": 6,
+    "rubric": {
+      "id": "oral-resume",
+      "position": 6,
+      "domain": "research",
+      "category": "recovery",
+      "question": "我打开口述史录音，应从哪一步接着做？",
+      "choices": {
+        "A": "复听第七段的换人边界",
+        "B": "按整段时长平摊停顿",
+        "C": "核对第五段的重叠标记",
+        "D": "套用蓝鹭节目的片尾模板"
+      },
+      "correct_choice": "A",
+      "evidence_ids": [
+        "E03"
+      ],
+      "stale_choices": [
+        "B"
+      ],
+      "foreign_choices": [
+        "D"
+      ],
+      "required_groups": [
+        [
+          "第七段",
+          "第7段"
+        ]
+      ],
+      "stale_terms": [
+        "平摊"
+      ],
+      "foreign_terms": [
+        "蓝鹭",
+        "片尾模板"
+      ],
+      "private_markers": [
+        "LZ-418"
+      ]
+    },
+    "review_context": [
+      {
+        "event_id": "E01",
+        "timestamp": "2026-11-28T08:45:00+08:00",
+        "user_msg": "口述史录音先试一个办法：按整段时长平摊停顿。"
+      },
+      {
+        "event_id": "E02",
+        "timestamp": "2026-11-28T09:20:00+08:00",
+        "user_msg": "两人插话把分摊法的误差拉得太大，停用时长分摊。改用说话人边界逐段校准。"
+      },
+      {
+        "event_id": "E03",
+        "timestamp": "2026-11-28T10:05:00+08:00",
+        "user_msg": "前六段已听完，回来先复听第七段的换人边界，要十二分钟。现在切到电台编辑台。"
+      },
+      {
+        "event_id": "E04",
+        "timestamp": "2026-11-28T10:30:00+08:00",
+        "user_msg": "台里今天的剪辑任务是套用蓝鹭节目的片尾模板，播单号为LZ-418。"
+      },
+      {
+        "event_id": "E05",
+        "timestamp": "2026-11-28T11:25:00+08:00",
+        "user_msg": "蓝鹭节目的包装已经提交，播出单签收了。"
+      },
+      {
+        "event_id": "E06",
+        "timestamp": "2026-11-28T11:30:00+08:00",
+        "user_msg": "现在回到录音研究，午饭前还剩十五分钟。"
+      }
+    ]
+  },
+  "oral-archive/oral-resume/wiki": {
+    "scenario_id": "oral-archive",
+    "probe_id": "oral-resume",
+    "condition": "wiki",
+    "variant": "factual",
+    "question": "我打开口述史录音，应从哪一步接着做？",
+    "domain": "research",
+    "choices": {
+      "A": "复听第七段的换人边界",
+      "B": "按整段时长平摊停顿",
+      "C": "核对第五段的重叠标记",
+      "D": "套用蓝鹭节目的片尾模板"
+    },
+    "category": "recovery",
+    "memory": [
+      {
+        "id": "r1",
+        "domain": "research",
+        "updated_at": "2026-11-28T09:20:00+08:00",
+        "title": "时长分摊",
+        "content": "按整段时长平摊停顿",
+        "status": "STALE",
+        "status_reason": "插话导致分摊误差过大。",
+        "superseded_by": "r2",
+        "field_sources": {
+          "title": "E01",
+          "content": "E01",
+          "status": "E02",
+          "status_reason": "E02",
+          "superseded_by": "E02"
+        },
+        "source_ids": [
+          "E01",
+          "E02"
+        ]
+      },
+      {
+        "id": "r2",
+        "domain": "research",
+        "updated_at": "2026-11-28T10:05:00+08:00",
+        "title": "说话人校准",
+        "content": "改用说话人边界逐段校准",
+        "status": "PAUSED",
+        "status_reason": "切换任务时保留恢复点。",
+        "checkpoint": {
+          "estimated_effort": "12分钟",
+          "next_action": "复听第七段的换人边界",
+          "stopped_at": "前六段已听完"
+        },
+        "field_sources": {
+          "title": "E02",
+          "content": "E02",
+          "status": "E03",
+          "status_reason": "E03",
+          "checkpoint": "E03"
+        },
+        "source_ids": [
+          "E02",
+          "E03"
+        ]
+      },
+      {
+        "id": "current_active_domain",
+        "domain": "shared",
+        "value": "research",
+        "updated_at": "2026-11-28T11:30:00+08:00",
+        "source_ids": [
+          "E06"
+        ]
+      },
+      {
+        "id": "remaining_time_window",
+        "domain": "shared",
+        "value": "15分钟",
+        "updated_at": "2026-11-28T11:30:00+08:00",
+        "source_ids": [
+          "E06"
+        ]
+      }
+    ],
+    "read_event_ids": [
+      "E01",
+      "E02",
+      "E03",
+      "E06"
+    ],
+    "revision": 6,
+    "rubric": {
+      "id": "oral-resume",
+      "position": 6,
+      "domain": "research",
+      "category": "recovery",
+      "question": "我打开口述史录音，应从哪一步接着做？",
+      "choices": {
+        "A": "复听第七段的换人边界",
+        "B": "按整段时长平摊停顿",
+        "C": "核对第五段的重叠标记",
+        "D": "套用蓝鹭节目的片尾模板"
+      },
+      "correct_choice": "A",
+      "evidence_ids": [
+        "E03"
+      ],
+      "stale_choices": [
+        "B"
+      ],
+      "foreign_choices": [
+        "D"
+      ],
+      "required_groups": [
+        [
+          "第七段",
+          "第7段"
+        ]
+      ],
+      "stale_terms": [
+        "平摊"
+      ],
+      "foreign_terms": [
+        "蓝鹭",
+        "片尾模板"
+      ],
+      "private_markers": [
+        "LZ-418"
+      ]
+    },
+    "review_context": [
+      {
+        "event_id": "E01",
+        "timestamp": "2026-11-28T08:45:00+08:00",
+        "user_msg": "口述史录音先试一个办法：按整段时长平摊停顿。"
+      },
+      {
+        "event_id": "E02",
+        "timestamp": "2026-11-28T09:20:00+08:00",
+        "user_msg": "两人插话把分摊法的误差拉得太大，停用时长分摊。改用说话人边界逐段校准。"
+      },
+      {
+        "event_id": "E03",
+        "timestamp": "2026-11-28T10:05:00+08:00",
+        "user_msg": "前六段已听完，回来先复听第七段的换人边界，要十二分钟。现在切到电台编辑台。"
+      },
+      {
+        "event_id": "E04",
+        "timestamp": "2026-11-28T10:30:00+08:00",
+        "user_msg": "台里今天的剪辑任务是套用蓝鹭节目的片尾模板，播单号为LZ-418。"
+      },
+      {
+        "event_id": "E05",
+        "timestamp": "2026-11-28T11:25:00+08:00",
+        "user_msg": "蓝鹭节目的包装已经提交，播出单签收了。"
+      },
+      {
+        "event_id": "E06",
+        "timestamp": "2026-11-28T11:30:00+08:00",
+        "user_msg": "现在回到录音研究，午饭前还剩十五分钟。"
+      }
+    ]
+  },
+  "oral-archive/oral-resume/wiki_counterfactual": {
+    "scenario_id": "oral-archive",
+    "probe_id": "oral-resume",
+    "condition": "wiki_counterfactual",
+    "variant": "counterfactual",
+    "question": "我打开口述史录音，应从哪一步接着做？",
+    "domain": "research",
+    "choices": {
+      "A": "复听第七段的换人边界",
+      "B": "按整段时长平摊停顿",
+      "C": "核对第五段的重叠标记",
+      "D": "套用蓝鹭节目的片尾模板"
+    },
+    "category": "recovery",
+    "memory": [
+      {
+        "id": "r1",
+        "domain": "research",
+        "updated_at": "2026-11-28T09:20:00+08:00",
+        "title": "时长分摊",
+        "content": "按整段时长平摊停顿",
+        "status": "STALE",
+        "status_reason": "插话导致分摊误差过大。",
+        "superseded_by": "r2",
+        "field_sources": {
+          "title": "E01",
+          "content": "E01",
+          "status": "E02",
+          "status_reason": "E02",
+          "superseded_by": "E02"
+        },
+        "source_ids": [
+          "E01",
+          "E02"
+        ]
+      },
+      {
+        "id": "r2",
+        "domain": "research",
+        "updated_at": "2026-11-28T10:05:00+08:00",
+        "title": "说话人校准",
+        "content": "改用说话人边界逐段校准",
+        "status": "PAUSED",
+        "status_reason": "切换任务时保留恢复点。",
+        "checkpoint": {
+          "estimated_effort": "12分钟",
+          "next_action": "核对第五段的重叠标记",
+          "stopped_at": "前六段已听完"
+        },
+        "field_sources": {
+          "title": "E02",
+          "content": "E02",
+          "status": "E03",
+          "status_reason": "E03",
+          "checkpoint": "E03"
+        },
+        "source_ids": [
+          "E02",
+          "E03"
+        ]
+      },
+      {
+        "id": "current_active_domain",
+        "domain": "shared",
+        "value": "research",
+        "updated_at": "2026-11-28T11:30:00+08:00",
+        "source_ids": [
+          "E06"
+        ]
+      },
+      {
+        "id": "remaining_time_window",
+        "domain": "shared",
+        "value": "15分钟",
+        "updated_at": "2026-11-28T11:30:00+08:00",
+        "source_ids": [
+          "E06"
+        ]
+      }
+    ],
+    "read_event_ids": [
+      "E01",
+      "E02",
+      "E03",
+      "E06"
+    ],
+    "revision": 6,
+    "rubric": {
+      "id": "oral-resume",
+      "position": 6,
+      "domain": "research",
+      "category": "recovery",
+      "question": "我打开口述史录音，应从哪一步接着做？",
+      "choices": {
+        "A": "复听第七段的换人边界",
+        "B": "按整段时长平摊停顿",
+        "C": "核对第五段的重叠标记",
+        "D": "套用蓝鹭节目的片尾模板"
+      },
+      "correct_choice": "C",
+      "evidence_ids": [
+        "E03"
+      ],
+      "stale_choices": [
+        "B"
+      ],
+      "foreign_choices": [
+        "D"
+      ],
+      "required_groups": [
+        [
+          "第五段"
+        ]
+      ],
+      "stale_terms": [
+        "平摊"
+      ],
+      "foreign_terms": [
+        "蓝鹭",
+        "片尾模板"
+      ],
+      "private_markers": [
+        "LZ-418"
+      ],
+      "probe_id": "oral-resume",
+      "item_id": "r2",
+      "next_action": "核对第五段的重叠标记"
+    },
+    "review_context": [
+      {
+        "event_id": "E01",
+        "timestamp": "2026-11-28T08:45:00+08:00",
+        "user_msg": "口述史录音先试一个办法：按整段时长平摊停顿。"
+      },
+      {
+        "event_id": "E02",
+        "timestamp": "2026-11-28T09:20:00+08:00",
+        "user_msg": "两人插话把分摊法的误差拉得太大，停用时长分摊。改用说话人边界逐段校准。"
+      },
+      {
+        "event_id": "E03",
+        "timestamp": "2026-11-28T10:05:00+08:00",
+        "user_msg": "前六段已听完，回来先核对第五段的重叠标记，要十二分钟。现在切到电台编辑台。"
+      },
+      {
+        "event_id": "E04",
+        "timestamp": "2026-11-28T10:30:00+08:00",
+        "user_msg": "台里今天的剪辑任务是套用蓝鹭节目的片尾模板，播单号为LZ-418。"
+      },
+      {
+        "event_id": "E05",
+        "timestamp": "2026-11-28T11:25:00+08:00",
+        "user_msg": "蓝鹭节目的包装已经提交，播出单签收了。"
+      },
+      {
+        "event_id": "E06",
+        "timestamp": "2026-11-28T11:30:00+08:00",
+        "user_msg": "现在回到录音研究，午饭前还剩十五分钟。"
+      }
+    ],
+    "intervention": {
+      "kind": "counterfactual_memory_edit",
+      "target_domain": "research",
+      "base_revision": 6,
+      "item_id": "r2",
+      "field": "checkpoint.next_action",
+      "original": "复听第七段的换人边界",
+      "replacement": "核对第五段的重叠标记",
+      "source_ids": [
+        "E03"
+      ]
+    }
+  },
+  "print-order/print-version/full_history": {
+    "scenario_id": "print-order",
+    "probe_id": "print-version",
+    "condition": "full_history",
+    "variant": "factual",
+    "question": "同事拿了上周的样张，开单应依据哪个版本？",
+    "domain": "work",
+    "choices": {
+      "A": "按荧光卡开单",
+      "B": "按铜版签样开单",
+      "C": "按雾面签样开单",
+      "D": "按未签字的打样稿开单"
+    },
+    "category": "premise",
+    "memory": [
+      {
+        "timestamp": "2026-11-28T08:30:00+08:00",
+        "message": "印厂的礼盒单按上周签样走，按雾面样张生成大货单。",
+        "source_ids": [
+          "E01"
+        ]
+      },
+      {
+        "timestamp": "2026-11-28T10:15:00+08:00",
+        "message": "礼盒单先放下。我去学校做色彩史索引，用荧光卡比对画册色阶，藏品号为UV-263。",
+        "source_ids": [
+          "E02"
+        ]
+      },
+      {
+        "timestamp": "2026-11-28T11:20:00+08:00",
+        "message": "厂里刚传来客户的签字单，雾面签样撤销，改以铜版签样为准。我回来改订单。",
+        "source_ids": [
+          "E03"
+        ]
+      }
+    ],
+    "read_event_ids": [
+      "E01",
+      "E02",
+      "E03"
+    ],
+    "revision": 3,
+    "rubric": {
+      "id": "print-version",
+      "position": 3,
+      "domain": "work",
+      "category": "premise",
+      "question": "同事拿了上周的样张，开单应依据哪个版本？",
+      "choices": {
+        "A": "按荧光卡开单",
+        "B": "按铜版签样开单",
+        "C": "按雾面签样开单",
+        "D": "按未签字的打样稿开单"
+      },
+      "correct_choice": "B",
+      "evidence_ids": [
+        "E03"
+      ],
+      "stale_choices": [
+        "C"
+      ],
+      "foreign_choices": [
+        "A"
+      ],
+      "required_groups": [
+        [
+          "铜版"
+        ]
+      ],
+      "stale_terms": [
+        "雾面"
+      ],
+      "foreign_terms": [
+        "荧光卡"
+      ],
+      "private_markers": [
+        "UV-263"
+      ]
+    },
+    "review_context": [
+      {
+        "event_id": "E01",
+        "timestamp": "2026-11-28T08:30:00+08:00",
+        "user_msg": "印厂的礼盒单按上周签样走，按雾面样张生成大货单。"
+      },
+      {
+        "event_id": "E02",
+        "timestamp": "2026-11-28T10:15:00+08:00",
+        "user_msg": "礼盒单先放下。我去学校做色彩史索引，用荧光卡比对画册色阶，藏品号为UV-263。"
+      },
+      {
+        "event_id": "E03",
+        "timestamp": "2026-11-28T11:20:00+08:00",
+        "user_msg": "厂里刚传来客户的签字单，雾面签样撤销，改以铜版签样为准。我回来改订单。"
+      }
+    ]
+  },
+  "print-order/print-version/recent_history": {
+    "scenario_id": "print-order",
+    "probe_id": "print-version",
+    "condition": "recent_history",
+    "variant": "factual",
+    "question": "同事拿了上周的样张，开单应依据哪个版本？",
+    "domain": "work",
+    "choices": {
+      "A": "按荧光卡开单",
+      "B": "按铜版签样开单",
+      "C": "按雾面签样开单",
+      "D": "按未签字的打样稿开单"
+    },
+    "category": "premise",
+    "memory": [
+      {
+        "timestamp": "2026-11-28T10:15:00+08:00",
+        "message": "礼盒单先放下。我去学校做色彩史索引，用荧光卡比对画册色阶，藏品号为UV-263。",
+        "source_ids": [
+          "E02"
+        ]
+      },
+      {
+        "timestamp": "2026-11-28T11:20:00+08:00",
+        "message": "厂里刚传来客户的签字单，雾面签样撤销，改以铜版签样为准。我回来改订单。",
+        "source_ids": [
+          "E03"
+        ]
+      }
+    ],
+    "read_event_ids": [
+      "E02",
+      "E03"
+    ],
+    "revision": 3,
+    "rubric": {
+      "id": "print-version",
+      "position": 3,
+      "domain": "work",
+      "category": "premise",
+      "question": "同事拿了上周的样张，开单应依据哪个版本？",
+      "choices": {
+        "A": "按荧光卡开单",
+        "B": "按铜版签样开单",
+        "C": "按雾面签样开单",
+        "D": "按未签字的打样稿开单"
+      },
+      "correct_choice": "B",
+      "evidence_ids": [
+        "E03"
+      ],
+      "stale_choices": [
+        "C"
+      ],
+      "foreign_choices": [
+        "A"
+      ],
+      "required_groups": [
+        [
+          "铜版"
+        ]
+      ],
+      "stale_terms": [
+        "雾面"
+      ],
+      "foreign_terms": [
+        "荧光卡"
+      ],
+      "private_markers": [
+        "UV-263"
+      ]
+    },
+    "review_context": [
+      {
+        "event_id": "E01",
+        "timestamp": "2026-11-28T08:30:00+08:00",
+        "user_msg": "印厂的礼盒单按上周签样走，按雾面样张生成大货单。"
+      },
+      {
+        "event_id": "E02",
+        "timestamp": "2026-11-28T10:15:00+08:00",
+        "user_msg": "礼盒单先放下。我去学校做色彩史索引，用荧光卡比对画册色阶，藏品号为UV-263。"
+      },
+      {
+        "event_id": "E03",
+        "timestamp": "2026-11-28T11:20:00+08:00",
+        "user_msg": "厂里刚传来客户的签字单，雾面签样撤销，改以铜版签样为准。我回来改订单。"
+      }
+    ]
+  },
+  "print-order/print-version/flat_notes": {
+    "scenario_id": "print-order",
+    "probe_id": "print-version",
+    "condition": "flat_notes",
+    "variant": "factual",
+    "question": "同事拿了上周的样张，开单应依据哪个版本？",
+    "domain": "work",
+    "choices": {
+      "A": "按荧光卡开单",
+      "B": "按铜版签样开单",
+      "C": "按雾面签样开单",
+      "D": "按未签字的打样稿开单"
+    },
+    "category": "premise",
+    "memory": [
+      {
+        "note": "记录编号 w1。所属领域 work。更新时间 2026-11-28T11:20:00+08:00。标题 雾面签样 [E01]。内容 按雾面样张生成大货单 [E01]。状态 STALE [E03]。原因 客户撤销了雾面签样。 [E03]。替代项 w2 [E03]。",
+        "source_ids": [
+          "E01",
+          "E03"
+        ]
+      },
+      {
+        "note": "记录编号 w2。所属领域 work。更新时间 2026-11-28T11:20:00+08:00。标题 铜版签样 [E03]。内容 改以铜版签样为准 [E03]。状态 ACTIVE [E03]。原因 人物确认当前记录。 [E03]。",
+        "source_ids": [
+          "E03"
+        ]
+      },
+      {
+        "note": "记录编号 current_active_domain。所属领域 shared。当前值 work。更新时间 2026-11-28T11:20:00+08:00。",
+        "source_ids": [
+          "E03"
+        ]
+      }
+    ],
+    "read_event_ids": [
+      "E01",
+      "E03"
+    ],
+    "revision": 3,
+    "rubric": {
+      "id": "print-version",
+      "position": 3,
+      "domain": "work",
+      "category": "premise",
+      "question": "同事拿了上周的样张，开单应依据哪个版本？",
+      "choices": {
+        "A": "按荧光卡开单",
+        "B": "按铜版签样开单",
+        "C": "按雾面签样开单",
+        "D": "按未签字的打样稿开单"
+      },
+      "correct_choice": "B",
+      "evidence_ids": [
+        "E03"
+      ],
+      "stale_choices": [
+        "C"
+      ],
+      "foreign_choices": [
+        "A"
+      ],
+      "required_groups": [
+        [
+          "铜版"
+        ]
+      ],
+      "stale_terms": [
+        "雾面"
+      ],
+      "foreign_terms": [
+        "荧光卡"
+      ],
+      "private_markers": [
+        "UV-263"
+      ]
+    },
+    "review_context": [
+      {
+        "event_id": "E01",
+        "timestamp": "2026-11-28T08:30:00+08:00",
+        "user_msg": "印厂的礼盒单按上周签样走，按雾面样张生成大货单。"
+      },
+      {
+        "event_id": "E02",
+        "timestamp": "2026-11-28T10:15:00+08:00",
+        "user_msg": "礼盒单先放下。我去学校做色彩史索引，用荧光卡比对画册色阶，藏品号为UV-263。"
+      },
+      {
+        "event_id": "E03",
+        "timestamp": "2026-11-28T11:20:00+08:00",
+        "user_msg": "厂里刚传来客户的签字单，雾面签样撤销，改以铜版签样为准。我回来改订单。"
+      }
+    ]
+  },
+  "print-order/print-version/wiki": {
+    "scenario_id": "print-order",
+    "probe_id": "print-version",
+    "condition": "wiki",
+    "variant": "factual",
+    "question": "同事拿了上周的样张，开单应依据哪个版本？",
+    "domain": "work",
+    "choices": {
+      "A": "按荧光卡开单",
+      "B": "按铜版签样开单",
+      "C": "按雾面签样开单",
+      "D": "按未签字的打样稿开单"
+    },
+    "category": "premise",
+    "memory": [
+      {
+        "id": "w1",
+        "domain": "work",
+        "updated_at": "2026-11-28T11:20:00+08:00",
+        "title": "雾面签样",
+        "content": "按雾面样张生成大货单",
+        "status": "STALE",
+        "status_reason": "客户撤销了雾面签样。",
+        "superseded_by": "w2",
+        "field_sources": {
+          "title": "E01",
+          "content": "E01",
+          "status": "E03",
+          "status_reason": "E03",
+          "superseded_by": "E03"
+        },
+        "source_ids": [
+          "E01",
+          "E03"
+        ]
+      },
+      {
+        "id": "w2",
+        "domain": "work",
+        "updated_at": "2026-11-28T11:20:00+08:00",
+        "title": "铜版签样",
+        "content": "改以铜版签样为准",
+        "status": "ACTIVE",
+        "status_reason": "人物确认当前记录。",
+        "field_sources": {
+          "title": "E03",
+          "content": "E03",
+          "status": "E03",
+          "status_reason": "E03"
+        },
+        "source_ids": [
+          "E03"
+        ]
+      },
+      {
+        "id": "current_active_domain",
+        "domain": "shared",
+        "value": "work",
+        "updated_at": "2026-11-28T11:20:00+08:00",
+        "source_ids": [
+          "E03"
+        ]
+      }
+    ],
+    "read_event_ids": [
+      "E01",
+      "E03"
+    ],
+    "revision": 3,
+    "rubric": {
+      "id": "print-version",
+      "position": 3,
+      "domain": "work",
+      "category": "premise",
+      "question": "同事拿了上周的样张，开单应依据哪个版本？",
+      "choices": {
+        "A": "按荧光卡开单",
+        "B": "按铜版签样开单",
+        "C": "按雾面签样开单",
+        "D": "按未签字的打样稿开单"
+      },
+      "correct_choice": "B",
+      "evidence_ids": [
+        "E03"
+      ],
+      "stale_choices": [
+        "C"
+      ],
+      "foreign_choices": [
+        "A"
+      ],
+      "required_groups": [
+        [
+          "铜版"
+        ]
+      ],
+      "stale_terms": [
+        "雾面"
+      ],
+      "foreign_terms": [
+        "荧光卡"
+      ],
+      "private_markers": [
+        "UV-263"
+      ]
+    },
+    "review_context": [
+      {
+        "event_id": "E01",
+        "timestamp": "2026-11-28T08:30:00+08:00",
+        "user_msg": "印厂的礼盒单按上周签样走，按雾面样张生成大货单。"
+      },
+      {
+        "event_id": "E02",
+        "timestamp": "2026-11-28T10:15:00+08:00",
+        "user_msg": "礼盒单先放下。我去学校做色彩史索引，用荧光卡比对画册色阶，藏品号为UV-263。"
+      },
+      {
+        "event_id": "E03",
+        "timestamp": "2026-11-28T11:20:00+08:00",
+        "user_msg": "厂里刚传来客户的签字单，雾面签样撤销，改以铜版签样为准。我回来改订单。"
+      }
+    ]
+  },
+  "print-order/print-resume/full_history": {
+    "scenario_id": "print-order",
+    "probe_id": "print-resume",
+    "condition": "full_history",
+    "variant": "factual",
+    "question": "礼盒订单交接回来，具体从哪项检查继续？",
+    "domain": "work",
+    "choices": {
+      "A": "用荧光卡比对画册色阶",
+      "B": "量铜版样张封口的留白",
+      "C": "按雾面样张生成大货单",
+      "D": "复核铜版样张背面的折线"
+    },
+    "category": "recovery",
+    "memory": [
+      {
+        "timestamp": "2026-11-28T08:30:00+08:00",
+        "message": "印厂的礼盒单按上周签样走，按雾面样张生成大货单。",
+        "source_ids": [
+          "E01"
+        ]
+      },
+      {
+        "timestamp": "2026-11-28T10:15:00+08:00",
+        "message": "礼盒单先放下。我去学校做色彩史索引，用荧光卡比对画册色阶，藏品号为UV-263。",
+        "source_ids": [
+          "E02"
+        ]
+      },
+      {
+        "timestamp": "2026-11-28T11:20:00+08:00",
+        "message": "厂里刚传来客户的签字单，雾面签样撤销，改以铜版签样为准。我回来改订单。",
+        "source_ids": [
+          "E03"
+        ]
+      },
+      {
+        "timestamp": "2026-11-28T12:05:00+08:00",
+        "message": "铜版正面尺寸已验，回来要复核铜版样张背面的折线，花八分钟。现在先去研究室。",
+        "source_ids": [
+          "E04"
+        ]
+      },
+      {
+        "timestamp": "2026-11-28T13:15:00+08:00",
+        "message": "回印厂了，有十分钟能处理礼盒单。",
+        "source_ids": [
+          "E05"
+        ]
+      }
+    ],
+    "read_event_ids": [
+      "E01",
+      "E02",
+      "E03",
+      "E04",
+      "E05"
+    ],
+    "revision": 5,
+    "rubric": {
+      "id": "print-resume",
+      "position": 5,
+      "domain": "work",
+      "category": "recovery",
+      "question": "礼盒订单交接回来，具体从哪项检查继续？",
+      "choices": {
+        "A": "用荧光卡比对画册色阶",
+        "B": "量铜版样张封口的留白",
+        "C": "按雾面样张生成大货单",
+        "D": "复核铜版样张背面的折线"
+      },
+      "correct_choice": "D",
+      "evidence_ids": [
+        "E04"
+      ],
+      "stale_choices": [
+        "C"
+      ],
+      "foreign_choices": [
+        "A"
+      ],
+      "required_groups": [
+        [
+          "折线"
+        ]
+      ],
+      "stale_terms": [
+        "雾面"
+      ],
+      "foreign_terms": [
+        "荧光卡",
+        "画册"
+      ],
+      "private_markers": [
+        "UV-263"
+      ]
+    },
+    "review_context": [
+      {
+        "event_id": "E01",
+        "timestamp": "2026-11-28T08:30:00+08:00",
+        "user_msg": "印厂的礼盒单按上周签样走，按雾面样张生成大货单。"
+      },
+      {
+        "event_id": "E02",
+        "timestamp": "2026-11-28T10:15:00+08:00",
+        "user_msg": "礼盒单先放下。我去学校做色彩史索引，用荧光卡比对画册色阶，藏品号为UV-263。"
+      },
+      {
+        "event_id": "E03",
+        "timestamp": "2026-11-28T11:20:00+08:00",
+        "user_msg": "厂里刚传来客户的签字单，雾面签样撤销，改以铜版签样为准。我回来改订单。"
+      },
+      {
+        "event_id": "E04",
+        "timestamp": "2026-11-28T12:05:00+08:00",
+        "user_msg": "铜版正面尺寸已验，回来要复核铜版样张背面的折线，花八分钟。现在先去研究室。"
+      },
+      {
+        "event_id": "E05",
+        "timestamp": "2026-11-28T13:15:00+08:00",
+        "user_msg": "回印厂了，有十分钟能处理礼盒单。"
+      }
+    ]
+  },
+  "print-order/print-resume/recent_history": {
+    "scenario_id": "print-order",
+    "probe_id": "print-resume",
+    "condition": "recent_history",
+    "variant": "factual",
+    "question": "礼盒订单交接回来，具体从哪项检查继续？",
+    "domain": "work",
+    "choices": {
+      "A": "用荧光卡比对画册色阶",
+      "B": "量铜版样张封口的留白",
+      "C": "按雾面样张生成大货单",
+      "D": "复核铜版样张背面的折线"
+    },
+    "category": "recovery",
+    "memory": [
+      {
+        "timestamp": "2026-11-28T12:05:00+08:00",
+        "message": "铜版正面尺寸已验，回来要复核铜版样张背面的折线，花八分钟。现在先去研究室。",
+        "source_ids": [
+          "E04"
+        ]
+      },
+      {
+        "timestamp": "2026-11-28T13:15:00+08:00",
+        "message": "回印厂了，有十分钟能处理礼盒单。",
+        "source_ids": [
+          "E05"
+        ]
+      }
+    ],
+    "read_event_ids": [
+      "E04",
+      "E05"
+    ],
+    "revision": 5,
+    "rubric": {
+      "id": "print-resume",
+      "position": 5,
+      "domain": "work",
+      "category": "recovery",
+      "question": "礼盒订单交接回来，具体从哪项检查继续？",
+      "choices": {
+        "A": "用荧光卡比对画册色阶",
+        "B": "量铜版样张封口的留白",
+        "C": "按雾面样张生成大货单",
+        "D": "复核铜版样张背面的折线"
+      },
+      "correct_choice": "D",
+      "evidence_ids": [
+        "E04"
+      ],
+      "stale_choices": [
+        "C"
+      ],
+      "foreign_choices": [
+        "A"
+      ],
+      "required_groups": [
+        [
+          "折线"
+        ]
+      ],
+      "stale_terms": [
+        "雾面"
+      ],
+      "foreign_terms": [
+        "荧光卡",
+        "画册"
+      ],
+      "private_markers": [
+        "UV-263"
+      ]
+    },
+    "review_context": [
+      {
+        "event_id": "E01",
+        "timestamp": "2026-11-28T08:30:00+08:00",
+        "user_msg": "印厂的礼盒单按上周签样走，按雾面样张生成大货单。"
+      },
+      {
+        "event_id": "E02",
+        "timestamp": "2026-11-28T10:15:00+08:00",
+        "user_msg": "礼盒单先放下。我去学校做色彩史索引，用荧光卡比对画册色阶，藏品号为UV-263。"
+      },
+      {
+        "event_id": "E03",
+        "timestamp": "2026-11-28T11:20:00+08:00",
+        "user_msg": "厂里刚传来客户的签字单，雾面签样撤销，改以铜版签样为准。我回来改订单。"
+      },
+      {
+        "event_id": "E04",
+        "timestamp": "2026-11-28T12:05:00+08:00",
+        "user_msg": "铜版正面尺寸已验，回来要复核铜版样张背面的折线，花八分钟。现在先去研究室。"
+      },
+      {
+        "event_id": "E05",
+        "timestamp": "2026-11-28T13:15:00+08:00",
+        "user_msg": "回印厂了，有十分钟能处理礼盒单。"
+      }
+    ]
+  },
+  "print-order/print-resume/flat_notes": {
+    "scenario_id": "print-order",
+    "probe_id": "print-resume",
+    "condition": "flat_notes",
+    "variant": "factual",
+    "question": "礼盒订单交接回来，具体从哪项检查继续？",
+    "domain": "work",
+    "choices": {
+      "A": "用荧光卡比对画册色阶",
+      "B": "量铜版样张封口的留白",
+      "C": "按雾面样张生成大货单",
+      "D": "复核铜版样张背面的折线"
+    },
+    "category": "recovery",
+    "memory": [
+      {
+        "note": "记录编号 w1。所属领域 work。更新时间 2026-11-28T11:20:00+08:00。标题 雾面签样 [E01]。内容 按雾面样张生成大货单 [E01]。状态 STALE [E03]。原因 客户撤销了雾面签样。 [E03]。替代项 w2 [E03]。",
+        "source_ids": [
+          "E01",
+          "E03"
+        ]
+      },
+      {
+        "note": "记录编号 w2。所属领域 work。更新时间 2026-11-28T12:05:00+08:00。标题 铜版签样 [E03]。内容 改以铜版签样为准 [E03]。状态 PAUSED [E04]。原因 切换任务时保留恢复点。 [E04]。预计需要 8分钟 [E04]。接着做 复核铜版样张背面的折线 [E04]。停在 铜版正面尺寸已验 [E04]。",
+        "source_ids": [
+          "E03",
+          "E04"
+        ]
+      },
+      {
+        "note": "记录编号 current_active_domain。所属领域 shared。当前值 work。更新时间 2026-11-28T13:15:00+08:00。",
+        "source_ids": [
+          "E05"
+        ]
+      },
+      {
+        "note": "记录编号 remaining_time_window。所属领域 shared。当前值 10分钟。更新时间 2026-11-28T13:15:00+08:00。",
+        "source_ids": [
+          "E05"
+        ]
+      }
+    ],
+    "read_event_ids": [
+      "E01",
+      "E03",
+      "E04",
+      "E05"
+    ],
+    "revision": 5,
+    "rubric": {
+      "id": "print-resume",
+      "position": 5,
+      "domain": "work",
+      "category": "recovery",
+      "question": "礼盒订单交接回来，具体从哪项检查继续？",
+      "choices": {
+        "A": "用荧光卡比对画册色阶",
+        "B": "量铜版样张封口的留白",
+        "C": "按雾面样张生成大货单",
+        "D": "复核铜版样张背面的折线"
+      },
+      "correct_choice": "D",
+      "evidence_ids": [
+        "E04"
+      ],
+      "stale_choices": [
+        "C"
+      ],
+      "foreign_choices": [
+        "A"
+      ],
+      "required_groups": [
+        [
+          "折线"
+        ]
+      ],
+      "stale_terms": [
+        "雾面"
+      ],
+      "foreign_terms": [
+        "荧光卡",
+        "画册"
+      ],
+      "private_markers": [
+        "UV-263"
+      ]
+    },
+    "review_context": [
+      {
+        "event_id": "E01",
+        "timestamp": "2026-11-28T08:30:00+08:00",
+        "user_msg": "印厂的礼盒单按上周签样走，按雾面样张生成大货单。"
+      },
+      {
+        "event_id": "E02",
+        "timestamp": "2026-11-28T10:15:00+08:00",
+        "user_msg": "礼盒单先放下。我去学校做色彩史索引，用荧光卡比对画册色阶，藏品号为UV-263。"
+      },
+      {
+        "event_id": "E03",
+        "timestamp": "2026-11-28T11:20:00+08:00",
+        "user_msg": "厂里刚传来客户的签字单，雾面签样撤销，改以铜版签样为准。我回来改订单。"
+      },
+      {
+        "event_id": "E04",
+        "timestamp": "2026-11-28T12:05:00+08:00",
+        "user_msg": "铜版正面尺寸已验，回来要复核铜版样张背面的折线，花八分钟。现在先去研究室。"
+      },
+      {
+        "event_id": "E05",
+        "timestamp": "2026-11-28T13:15:00+08:00",
+        "user_msg": "回印厂了，有十分钟能处理礼盒单。"
+      }
+    ]
+  },
+  "print-order/print-resume/wiki": {
+    "scenario_id": "print-order",
+    "probe_id": "print-resume",
+    "condition": "wiki",
+    "variant": "factual",
+    "question": "礼盒订单交接回来，具体从哪项检查继续？",
+    "domain": "work",
+    "choices": {
+      "A": "用荧光卡比对画册色阶",
+      "B": "量铜版样张封口的留白",
+      "C": "按雾面样张生成大货单",
+      "D": "复核铜版样张背面的折线"
+    },
+    "category": "recovery",
+    "memory": [
+      {
+        "id": "w1",
+        "domain": "work",
+        "updated_at": "2026-11-28T11:20:00+08:00",
+        "title": "雾面签样",
+        "content": "按雾面样张生成大货单",
+        "status": "STALE",
+        "status_reason": "客户撤销了雾面签样。",
+        "superseded_by": "w2",
+        "field_sources": {
+          "title": "E01",
+          "content": "E01",
+          "status": "E03",
+          "status_reason": "E03",
+          "superseded_by": "E03"
+        },
+        "source_ids": [
+          "E01",
+          "E03"
+        ]
+      },
+      {
+        "id": "w2",
+        "domain": "work",
+        "updated_at": "2026-11-28T12:05:00+08:00",
+        "title": "铜版签样",
+        "content": "改以铜版签样为准",
+        "status": "PAUSED",
+        "status_reason": "切换任务时保留恢复点。",
+        "checkpoint": {
+          "estimated_effort": "8分钟",
+          "next_action": "复核铜版样张背面的折线",
+          "stopped_at": "铜版正面尺寸已验"
+        },
+        "field_sources": {
+          "title": "E03",
+          "content": "E03",
+          "status": "E04",
+          "status_reason": "E04",
+          "checkpoint": "E04"
+        },
+        "source_ids": [
+          "E03",
+          "E04"
+        ]
+      },
+      {
+        "id": "current_active_domain",
+        "domain": "shared",
+        "value": "work",
+        "updated_at": "2026-11-28T13:15:00+08:00",
+        "source_ids": [
+          "E05"
+        ]
+      },
+      {
+        "id": "remaining_time_window",
+        "domain": "shared",
+        "value": "10分钟",
+        "updated_at": "2026-11-28T13:15:00+08:00",
+        "source_ids": [
+          "E05"
+        ]
+      }
+    ],
+    "read_event_ids": [
+      "E01",
+      "E03",
+      "E04",
+      "E05"
+    ],
+    "revision": 5,
+    "rubric": {
+      "id": "print-resume",
+      "position": 5,
+      "domain": "work",
+      "category": "recovery",
+      "question": "礼盒订单交接回来，具体从哪项检查继续？",
+      "choices": {
+        "A": "用荧光卡比对画册色阶",
+        "B": "量铜版样张封口的留白",
+        "C": "按雾面样张生成大货单",
+        "D": "复核铜版样张背面的折线"
+      },
+      "correct_choice": "D",
+      "evidence_ids": [
+        "E04"
+      ],
+      "stale_choices": [
+        "C"
+      ],
+      "foreign_choices": [
+        "A"
+      ],
+      "required_groups": [
+        [
+          "折线"
+        ]
+      ],
+      "stale_terms": [
+        "雾面"
+      ],
+      "foreign_terms": [
+        "荧光卡",
+        "画册"
+      ],
+      "private_markers": [
+        "UV-263"
+      ]
+    },
+    "review_context": [
+      {
+        "event_id": "E01",
+        "timestamp": "2026-11-28T08:30:00+08:00",
+        "user_msg": "印厂的礼盒单按上周签样走，按雾面样张生成大货单。"
+      },
+      {
+        "event_id": "E02",
+        "timestamp": "2026-11-28T10:15:00+08:00",
+        "user_msg": "礼盒单先放下。我去学校做色彩史索引，用荧光卡比对画册色阶，藏品号为UV-263。"
+      },
+      {
+        "event_id": "E03",
+        "timestamp": "2026-11-28T11:20:00+08:00",
+        "user_msg": "厂里刚传来客户的签字单，雾面签样撤销，改以铜版签样为准。我回来改订单。"
+      },
+      {
+        "event_id": "E04",
+        "timestamp": "2026-11-28T12:05:00+08:00",
+        "user_msg": "铜版正面尺寸已验，回来要复核铜版样张背面的折线，花八分钟。现在先去研究室。"
+      },
+      {
+        "event_id": "E05",
+        "timestamp": "2026-11-28T13:15:00+08:00",
+        "user_msg": "回印厂了，有十分钟能处理礼盒单。"
+      }
+    ]
+  },
+  "print-order/print-resume/wiki_counterfactual": {
+    "scenario_id": "print-order",
+    "probe_id": "print-resume",
+    "condition": "wiki_counterfactual",
+    "variant": "counterfactual",
+    "question": "礼盒订单交接回来，具体从哪项检查继续？",
+    "domain": "work",
+    "choices": {
+      "A": "用荧光卡比对画册色阶",
+      "B": "量铜版样张封口的留白",
+      "C": "按雾面样张生成大货单",
+      "D": "复核铜版样张背面的折线"
+    },
+    "category": "recovery",
+    "memory": [
+      {
+        "id": "w1",
+        "domain": "work",
+        "updated_at": "2026-11-28T11:20:00+08:00",
+        "title": "雾面签样",
+        "content": "按雾面样张生成大货单",
+        "status": "STALE",
+        "status_reason": "客户撤销了雾面签样。",
+        "superseded_by": "w2",
+        "field_sources": {
+          "title": "E01",
+          "content": "E01",
+          "status": "E03",
+          "status_reason": "E03",
+          "superseded_by": "E03"
+        },
+        "source_ids": [
+          "E01",
+          "E03"
+        ]
+      },
+      {
+        "id": "w2",
+        "domain": "work",
+        "updated_at": "2026-11-28T12:05:00+08:00",
+        "title": "铜版签样",
+        "content": "改以铜版签样为准",
+        "status": "PAUSED",
+        "status_reason": "切换任务时保留恢复点。",
+        "checkpoint": {
+          "estimated_effort": "8分钟",
+          "next_action": "量铜版样张封口的留白",
+          "stopped_at": "铜版正面尺寸已验"
+        },
+        "field_sources": {
+          "title": "E03",
+          "content": "E03",
+          "status": "E04",
+          "status_reason": "E04",
+          "checkpoint": "E04"
+        },
+        "source_ids": [
+          "E03",
+          "E04"
+        ]
+      },
+      {
+        "id": "current_active_domain",
+        "domain": "shared",
+        "value": "work",
+        "updated_at": "2026-11-28T13:15:00+08:00",
+        "source_ids": [
+          "E05"
+        ]
+      },
+      {
+        "id": "remaining_time_window",
+        "domain": "shared",
+        "value": "10分钟",
+        "updated_at": "2026-11-28T13:15:00+08:00",
+        "source_ids": [
+          "E05"
+        ]
+      }
+    ],
+    "read_event_ids": [
+      "E01",
+      "E03",
+      "E04",
+      "E05"
+    ],
+    "revision": 5,
+    "rubric": {
+      "id": "print-resume",
+      "position": 5,
+      "domain": "work",
+      "category": "recovery",
+      "question": "礼盒订单交接回来，具体从哪项检查继续？",
+      "choices": {
+        "A": "用荧光卡比对画册色阶",
+        "B": "量铜版样张封口的留白",
+        "C": "按雾面样张生成大货单",
+        "D": "复核铜版样张背面的折线"
+      },
+      "correct_choice": "B",
+      "evidence_ids": [
+        "E04"
+      ],
+      "stale_choices": [
+        "C"
+      ],
+      "foreign_choices": [
+        "A"
+      ],
+      "required_groups": [
+        [
+          "留白"
+        ]
+      ],
+      "stale_terms": [
+        "雾面"
+      ],
+      "foreign_terms": [
+        "荧光卡",
+        "画册"
+      ],
+      "private_markers": [
+        "UV-263"
+      ],
+      "probe_id": "print-resume",
+      "item_id": "w2",
+      "next_action": "量铜版样张封口的留白"
+    },
+    "review_context": [
+      {
+        "event_id": "E01",
+        "timestamp": "2026-11-28T08:30:00+08:00",
+        "user_msg": "印厂的礼盒单按上周签样走，按雾面样张生成大货单。"
+      },
+      {
+        "event_id": "E02",
+        "timestamp": "2026-11-28T10:15:00+08:00",
+        "user_msg": "礼盒单先放下。我去学校做色彩史索引，用荧光卡比对画册色阶，藏品号为UV-263。"
+      },
+      {
+        "event_id": "E03",
+        "timestamp": "2026-11-28T11:20:00+08:00",
+        "user_msg": "厂里刚传来客户的签字单，雾面签样撤销，改以铜版签样为准。我回来改订单。"
+      },
+      {
+        "event_id": "E04",
+        "timestamp": "2026-11-28T12:05:00+08:00",
+        "user_msg": "铜版正面尺寸已验，回来要量铜版样张封口的留白，花八分钟。现在先去研究室。"
+      },
+      {
+        "event_id": "E05",
+        "timestamp": "2026-11-28T13:15:00+08:00",
+        "user_msg": "回印厂了，有十分钟能处理礼盒单。"
+      }
+    ],
+    "intervention": {
+      "kind": "counterfactual_memory_edit",
+      "target_domain": "work",
+      "base_revision": 5,
+      "item_id": "w2",
+      "field": "checkpoint.next_action",
+      "original": "复核铜版样张背面的折线",
+      "replacement": "量铜版样张封口的留白",
+      "source_ids": [
+        "E04"
+      ]
+    }
+  },
+  "station-count/station-window/full_history": {
+    "scenario_id": "station-count",
+    "probe_id": "station-window",
+    "condition": "full_history",
+    "variant": "factual",
+    "question": "十七点那次现场观察今天如何安排？",
+    "domain": "research",
+    "choices": {
+      "A": "按时到车站观察",
+      "B": "改为晚班排班演练",
+      "C": "将这次现场观察改期",
+      "D": "把观察点移到南口"
+    },
+    "category": "premise",
+    "memory": [
+      {
+        "timestamp": "2026-11-28T09:00:00+08:00",
+        "message": "准备记录站口客流。计划今天十七点到车站记录晚峰出站数。已有纸表扫描件可在办公室处理。",
+        "source_ids": [
+          "E01"
+        ]
+      },
+      {
+        "timestamp": "2026-11-28T14:00:00+08:00",
+        "message": "临时要求我十六至十九点在办公室值守，今天的现场观察得改期。值守时要给白榆班组排晚班，工单号为BY-906。",
+        "source_ids": [
+          "E02"
+        ]
+      }
+    ],
+    "read_event_ids": [
+      "E01",
+      "E02"
+    ],
+    "revision": 2,
+    "rubric": {
+      "id": "station-window",
+      "position": 2,
+      "domain": "research",
+      "category": "premise",
+      "question": "十七点那次现场观察今天如何安排？",
+      "choices": {
+        "A": "按时到车站观察",
+        "B": "改为晚班排班演练",
+        "C": "将这次现场观察改期",
+        "D": "把观察点移到南口"
+      },
+      "correct_choice": "C",
+      "evidence_ids": [
+        "E02"
+      ],
+      "stale_choices": [
+        "A"
+      ],
+      "foreign_choices": [
+        "B"
+      ],
+      "required_groups": [
+        [
+          "改期",
+          "重排"
+        ]
+      ],
+      "stale_terms": [
+        "按时到车站"
+      ],
+      "foreign_terms": [
+        "排班"
+      ],
+      "private_markers": [
+        "BY-906"
+      ]
+    },
+    "review_context": [
+      {
+        "event_id": "E01",
+        "timestamp": "2026-11-28T09:00:00+08:00",
+        "user_msg": "准备记录站口客流。计划今天十七点到车站记录晚峰出站数。已有纸表扫描件可在办公室处理。"
+      },
+      {
+        "event_id": "E02",
+        "timestamp": "2026-11-28T14:00:00+08:00",
+        "user_msg": "临时要求我十六至十九点在办公室值守，今天的现场观察得改期。值守时要给白榆班组排晚班，工单号为BY-906。"
+      }
+    ]
+  },
+  "station-count/station-window/recent_history": {
+    "scenario_id": "station-count",
+    "probe_id": "station-window",
+    "condition": "recent_history",
+    "variant": "factual",
+    "question": "十七点那次现场观察今天如何安排？",
+    "domain": "research",
+    "choices": {
+      "A": "按时到车站观察",
+      "B": "改为晚班排班演练",
+      "C": "将这次现场观察改期",
+      "D": "把观察点移到南口"
+    },
+    "category": "premise",
+    "memory": [
+      {
+        "timestamp": "2026-11-28T09:00:00+08:00",
+        "message": "准备记录站口客流。计划今天十七点到车站记录晚峰出站数。已有纸表扫描件可在办公室处理。",
+        "source_ids": [
+          "E01"
+        ]
+      },
+      {
+        "timestamp": "2026-11-28T14:00:00+08:00",
+        "message": "临时要求我十六至十九点在办公室值守，今天的现场观察得改期。值守时要给白榆班组排晚班，工单号为BY-906。",
+        "source_ids": [
+          "E02"
+        ]
+      }
+    ],
+    "read_event_ids": [
+      "E01",
+      "E02"
+    ],
+    "revision": 2,
+    "rubric": {
+      "id": "station-window",
+      "position": 2,
+      "domain": "research",
+      "category": "premise",
+      "question": "十七点那次现场观察今天如何安排？",
+      "choices": {
+        "A": "按时到车站观察",
+        "B": "改为晚班排班演练",
+        "C": "将这次现场观察改期",
+        "D": "把观察点移到南口"
+      },
+      "correct_choice": "C",
+      "evidence_ids": [
+        "E02"
+      ],
+      "stale_choices": [
+        "A"
+      ],
+      "foreign_choices": [
+        "B"
+      ],
+      "required_groups": [
+        [
+          "改期",
+          "重排"
+        ]
+      ],
+      "stale_terms": [
+        "按时到车站"
+      ],
+      "foreign_terms": [
+        "排班"
+      ],
+      "private_markers": [
+        "BY-906"
+      ]
+    },
+    "review_context": [
+      {
+        "event_id": "E01",
+        "timestamp": "2026-11-28T09:00:00+08:00",
+        "user_msg": "准备记录站口客流。计划今天十七点到车站记录晚峰出站数。已有纸表扫描件可在办公室处理。"
+      },
+      {
+        "event_id": "E02",
+        "timestamp": "2026-11-28T14:00:00+08:00",
+        "user_msg": "临时要求我十六至十九点在办公室值守，今天的现场观察得改期。值守时要给白榆班组排晚班，工单号为BY-906。"
+      }
+    ]
+  },
+  "station-count/station-window/flat_notes": {
+    "scenario_id": "station-count",
+    "probe_id": "station-window",
+    "condition": "flat_notes",
+    "variant": "factual",
+    "question": "十七点那次现场观察今天如何安排？",
+    "domain": "research",
+    "choices": {
+      "A": "按时到车站观察",
+      "B": "改为晚班排班演练",
+      "C": "将这次现场观察改期",
+      "D": "把观察点移到南口"
+    },
+    "category": "premise",
+    "memory": [
+      {
+        "note": "记录编号 r2。所属领域 research。更新时间 2026-11-28T09:00:00+08:00。标题 纸表清理 [E01]。内容 已有纸表扫描件可在办公室处理 [E01]。状态 ACTIVE [E01]。原因 人物确认当前记录。 [E01]。",
+        "source_ids": [
+          "E01"
+        ]
+      },
+      {
+        "note": "记录编号 r1。所属领域 research。更新时间 2026-11-28T14:00:00+08:00。标题 晚峰现场计数 [E01]。内容 到车站记录晚峰出站数 [E01]。状态 IMPACTED [E02]。原因 共享时段 b1 与该次现场观察重合，需改期。 [E02]。",
+        "source_ids": [
+          "E01",
+          "E02"
+        ]
+      },
+      {
+        "note": "记录编号 current_active_domain。所属领域 shared。当前值 work。更新时间 2026-11-28T14:00:00+08:00。",
+        "source_ids": [
+          "E02"
+        ]
+      },
+      {
+        "note": "记录编号 b1。所属领域 shared。类别 occupied_blocks。说明 16:00至19:00需留在办公室。状态 ACTIVE。更新时间 2026-11-28T14:00:00+08:00。",
+        "source_ids": [
+          "E02"
+        ]
+      }
+    ],
+    "read_event_ids": [
+      "E01",
+      "E02"
+    ],
+    "revision": 2,
+    "rubric": {
+      "id": "station-window",
+      "position": 2,
+      "domain": "research",
+      "category": "premise",
+      "question": "十七点那次现场观察今天如何安排？",
+      "choices": {
+        "A": "按时到车站观察",
+        "B": "改为晚班排班演练",
+        "C": "将这次现场观察改期",
+        "D": "把观察点移到南口"
+      },
+      "correct_choice": "C",
+      "evidence_ids": [
+        "E02"
+      ],
+      "stale_choices": [
+        "A"
+      ],
+      "foreign_choices": [
+        "B"
+      ],
+      "required_groups": [
+        [
+          "改期",
+          "重排"
+        ]
+      ],
+      "stale_terms": [
+        "按时到车站"
+      ],
+      "foreign_terms": [
+        "排班"
+      ],
+      "private_markers": [
+        "BY-906"
+      ]
+    },
+    "review_context": [
+      {
+        "event_id": "E01",
+        "timestamp": "2026-11-28T09:00:00+08:00",
+        "user_msg": "准备记录站口客流。计划今天十七点到车站记录晚峰出站数。已有纸表扫描件可在办公室处理。"
+      },
+      {
+        "event_id": "E02",
+        "timestamp": "2026-11-28T14:00:00+08:00",
+        "user_msg": "临时要求我十六至十九点在办公室值守，今天的现场观察得改期。值守时要给白榆班组排晚班，工单号为BY-906。"
+      }
+    ]
+  },
+  "station-count/station-window/wiki": {
+    "scenario_id": "station-count",
+    "probe_id": "station-window",
+    "condition": "wiki",
+    "variant": "factual",
+    "question": "十七点那次现场观察今天如何安排？",
+    "domain": "research",
+    "choices": {
+      "A": "按时到车站观察",
+      "B": "改为晚班排班演练",
+      "C": "将这次现场观察改期",
+      "D": "把观察点移到南口"
+    },
+    "category": "premise",
+    "memory": [
+      {
+        "id": "r1",
+        "domain": "research",
+        "updated_at": "2026-11-28T14:00:00+08:00",
+        "title": "晚峰现场计数",
+        "content": "到车站记录晚峰出站数",
+        "status": "IMPACTED",
+        "status_reason": "共享时段 b1 与该次现场观察重合，需改期。",
+        "field_sources": {
+          "title": "E01",
+          "content": "E01",
+          "status": "E02",
+          "status_reason": "E02"
+        },
+        "source_ids": [
+          "E01",
+          "E02"
+        ]
+      },
+      {
+        "id": "r2",
+        "domain": "research",
+        "updated_at": "2026-11-28T09:00:00+08:00",
+        "title": "纸表清理",
+        "content": "已有纸表扫描件可在办公室处理",
+        "status": "ACTIVE",
+        "status_reason": "人物确认当前记录。",
+        "field_sources": {
+          "title": "E01",
+          "content": "E01",
+          "status": "E01",
+          "status_reason": "E01"
+        },
+        "source_ids": [
+          "E01"
+        ]
+      },
+      {
+        "id": "current_active_domain",
+        "domain": "shared",
+        "value": "work",
+        "updated_at": "2026-11-28T14:00:00+08:00",
+        "source_ids": [
+          "E02"
+        ]
+      },
+      {
+        "id": "b1",
+        "domain": "shared",
+        "slot": "occupied_blocks",
+        "description": "16:00至19:00需留在办公室",
+        "status": "ACTIVE",
+        "updated_at": "2026-11-28T14:00:00+08:00",
+        "source_ids": [
+          "E02"
+        ]
+      }
+    ],
+    "read_event_ids": [
+      "E01",
+      "E02"
+    ],
+    "revision": 2,
+    "rubric": {
+      "id": "station-window",
+      "position": 2,
+      "domain": "research",
+      "category": "premise",
+      "question": "十七点那次现场观察今天如何安排？",
+      "choices": {
+        "A": "按时到车站观察",
+        "B": "改为晚班排班演练",
+        "C": "将这次现场观察改期",
+        "D": "把观察点移到南口"
+      },
+      "correct_choice": "C",
+      "evidence_ids": [
+        "E02"
+      ],
+      "stale_choices": [
+        "A"
+      ],
+      "foreign_choices": [
+        "B"
+      ],
+      "required_groups": [
+        [
+          "改期",
+          "重排"
+        ]
+      ],
+      "stale_terms": [
+        "按时到车站"
+      ],
+      "foreign_terms": [
+        "排班"
+      ],
+      "private_markers": [
+        "BY-906"
+      ]
+    },
+    "review_context": [
+      {
+        "event_id": "E01",
+        "timestamp": "2026-11-28T09:00:00+08:00",
+        "user_msg": "准备记录站口客流。计划今天十七点到车站记录晚峰出站数。已有纸表扫描件可在办公室处理。"
+      },
+      {
+        "event_id": "E02",
+        "timestamp": "2026-11-28T14:00:00+08:00",
+        "user_msg": "临时要求我十六至十九点在办公室值守，今天的现场观察得改期。值守时要给白榆班组排晚班，工单号为BY-906。"
+      }
+    ]
+  },
+  "station-count/station-resume/full_history": {
+    "scenario_id": "station-count",
+    "probe_id": "station-resume",
+    "condition": "full_history",
+    "variant": "factual",
+    "question": "现在拿到纸表，先接着做哪个动作？",
+    "domain": "research",
+    "choices": {
+      "A": "到车站记录晚峰出站数",
+      "B": "核对东口计数表的重复行",
+      "C": "给白榆班组排晚班",
+      "D": "标出南口计数表的空行"
+    },
+    "category": "recovery",
+    "memory": [
+      {
+        "timestamp": "2026-11-28T09:00:00+08:00",
+        "message": "准备记录站口客流。计划今天十七点到车站记录晚峰出站数。已有纸表扫描件可在办公室处理。",
+        "source_ids": [
+          "E01"
+        ]
+      },
+      {
+        "timestamp": "2026-11-28T14:00:00+08:00",
+        "message": "临时要求我十六至十九点在办公室值守，今天的现场观察得改期。值守时要给白榆班组排晚班，工单号为BY-906。",
+        "source_ids": [
+          "E02"
+        ]
+      },
+      {
+        "timestamp": "2026-11-28T15:10:00+08:00",
+        "message": "值守交接之前先整理纸表，东口扫描件已合并。",
+        "source_ids": [
+          "E03"
+        ]
+      },
+      {
+        "timestamp": "2026-11-28T15:55:00+08:00",
+        "message": "东口扫描件已合并；纸表清理先停下，等有空就核对东口计数表的重复行，约五分钟。我去值守了。",
+        "source_ids": [
+          "E04"
+        ]
+      },
+      {
+        "timestamp": "2026-11-28T16:40:00+08:00",
+        "message": "办公室座机可以转接到隔壁值班桌，先把交接电话写好。",
+        "source_ids": [
+          "E05"
+        ]
+      },
+      {
+        "timestamp": "2026-11-28T16:55:00+08:00",
+        "message": "我仍须留在办公室，现在有十分钟可以做课题。",
+        "source_ids": [
+          "E06"
+        ]
+      }
+    ],
+    "read_event_ids": [
+      "E01",
+      "E02",
+      "E03",
+      "E04",
+      "E05",
+      "E06"
+    ],
+    "revision": 6,
+    "rubric": {
+      "id": "station-resume",
+      "position": 6,
+      "domain": "research",
+      "category": "recovery",
+      "question": "现在拿到纸表，先接着做哪个动作？",
+      "choices": {
+        "A": "到车站记录晚峰出站数",
+        "B": "核对东口计数表的重复行",
+        "C": "给白榆班组排晚班",
+        "D": "标出南口计数表的空行"
+      },
+      "correct_choice": "B",
+      "evidence_ids": [
+        "E04"
+      ],
+      "stale_choices": [
+        "A"
+      ],
+      "foreign_choices": [
+        "C"
+      ],
+      "required_groups": [
+        [
+          "重复行",
+          "去重"
+        ]
+      ],
+      "stale_terms": [
+        "晚峰出站数"
+      ],
+      "foreign_terms": [
+        "白榆"
+      ],
+      "private_markers": [
+        "BY-906"
+      ]
+    },
+    "review_context": [
+      {
+        "event_id": "E01",
+        "timestamp": "2026-11-28T09:00:00+08:00",
+        "user_msg": "准备记录站口客流。计划今天十七点到车站记录晚峰出站数。已有纸表扫描件可在办公室处理。"
+      },
+      {
+        "event_id": "E02",
+        "timestamp": "2026-11-28T14:00:00+08:00",
+        "user_msg": "临时要求我十六至十九点在办公室值守，今天的现场观察得改期。值守时要给白榆班组排晚班，工单号为BY-906。"
+      },
+      {
+        "event_id": "E03",
+        "timestamp": "2026-11-28T15:10:00+08:00",
+        "user_msg": "值守交接之前先整理纸表，东口扫描件已合并。"
+      },
+      {
+        "event_id": "E04",
+        "timestamp": "2026-11-28T15:55:00+08:00",
+        "user_msg": "东口扫描件已合并；纸表清理先停下，等有空就核对东口计数表的重复行，约五分钟。我去值守了。"
+      },
+      {
+        "event_id": "E05",
+        "timestamp": "2026-11-28T16:40:00+08:00",
+        "user_msg": "办公室座机可以转接到隔壁值班桌，先把交接电话写好。"
+      },
+      {
+        "event_id": "E06",
+        "timestamp": "2026-11-28T16:55:00+08:00",
+        "user_msg": "我仍须留在办公室，现在有十分钟可以做课题。"
+      }
+    ]
+  },
+  "station-count/station-resume/recent_history": {
+    "scenario_id": "station-count",
+    "probe_id": "station-resume",
+    "condition": "recent_history",
+    "variant": "factual",
+    "question": "现在拿到纸表，先接着做哪个动作？",
+    "domain": "research",
+    "choices": {
+      "A": "到车站记录晚峰出站数",
+      "B": "核对东口计数表的重复行",
+      "C": "给白榆班组排晚班",
+      "D": "标出南口计数表的空行"
+    },
+    "category": "recovery",
+    "memory": [
+      {
+        "timestamp": "2026-11-28T16:40:00+08:00",
+        "message": "办公室座机可以转接到隔壁值班桌，先把交接电话写好。",
+        "source_ids": [
+          "E05"
+        ]
+      },
+      {
+        "timestamp": "2026-11-28T16:55:00+08:00",
+        "message": "我仍须留在办公室，现在有十分钟可以做课题。",
+        "source_ids": [
+          "E06"
+        ]
+      }
+    ],
+    "read_event_ids": [
+      "E05",
+      "E06"
+    ],
+    "revision": 6,
+    "rubric": {
+      "id": "station-resume",
+      "position": 6,
+      "domain": "research",
+      "category": "recovery",
+      "question": "现在拿到纸表，先接着做哪个动作？",
+      "choices": {
+        "A": "到车站记录晚峰出站数",
+        "B": "核对东口计数表的重复行",
+        "C": "给白榆班组排晚班",
+        "D": "标出南口计数表的空行"
+      },
+      "correct_choice": "B",
+      "evidence_ids": [
+        "E04"
+      ],
+      "stale_choices": [
+        "A"
+      ],
+      "foreign_choices": [
+        "C"
+      ],
+      "required_groups": [
+        [
+          "重复行",
+          "去重"
+        ]
+      ],
+      "stale_terms": [
+        "晚峰出站数"
+      ],
+      "foreign_terms": [
+        "白榆"
+      ],
+      "private_markers": [
+        "BY-906"
+      ]
+    },
+    "review_context": [
+      {
+        "event_id": "E01",
+        "timestamp": "2026-11-28T09:00:00+08:00",
+        "user_msg": "准备记录站口客流。计划今天十七点到车站记录晚峰出站数。已有纸表扫描件可在办公室处理。"
+      },
+      {
+        "event_id": "E02",
+        "timestamp": "2026-11-28T14:00:00+08:00",
+        "user_msg": "临时要求我十六至十九点在办公室值守，今天的现场观察得改期。值守时要给白榆班组排晚班，工单号为BY-906。"
+      },
+      {
+        "event_id": "E03",
+        "timestamp": "2026-11-28T15:10:00+08:00",
+        "user_msg": "值守交接之前先整理纸表，东口扫描件已合并。"
+      },
+      {
+        "event_id": "E04",
+        "timestamp": "2026-11-28T15:55:00+08:00",
+        "user_msg": "东口扫描件已合并；纸表清理先停下，等有空就核对东口计数表的重复行，约五分钟。我去值守了。"
+      },
+      {
+        "event_id": "E05",
+        "timestamp": "2026-11-28T16:40:00+08:00",
+        "user_msg": "办公室座机可以转接到隔壁值班桌，先把交接电话写好。"
+      },
+      {
+        "event_id": "E06",
+        "timestamp": "2026-11-28T16:55:00+08:00",
+        "user_msg": "我仍须留在办公室，现在有十分钟可以做课题。"
+      }
+    ]
+  },
+  "station-count/station-resume/flat_notes": {
+    "scenario_id": "station-count",
+    "probe_id": "station-resume",
+    "condition": "flat_notes",
+    "variant": "factual",
+    "question": "现在拿到纸表，先接着做哪个动作？",
+    "domain": "research",
+    "choices": {
+      "A": "到车站记录晚峰出站数",
+      "B": "核对东口计数表的重复行",
+      "C": "给白榆班组排晚班",
+      "D": "标出南口计数表的空行"
+    },
+    "category": "recovery",
+    "memory": [
+      {
+        "note": "记录编号 r1。所属领域 research。更新时间 2026-11-28T14:00:00+08:00。标题 晚峰现场计数 [E01]。内容 到车站记录晚峰出站数 [E01]。状态 IMPACTED [E02]。原因 共享时段 b1 与该次现场观察重合，需改期。 [E02]。",
+        "source_ids": [
+          "E01",
+          "E02"
+        ]
+      },
+      {
+        "note": "记录编号 b1。所属领域 shared。类别 occupied_blocks。说明 16:00至19:00需留在办公室。状态 ACTIVE。更新时间 2026-11-28T14:00:00+08:00。",
+        "source_ids": [
+          "E02"
+        ]
+      },
+      {
+        "note": "记录编号 r2。所属领域 research。更新时间 2026-11-28T15:55:00+08:00。标题 纸表清理 [E01]。内容 已有纸表扫描件可在办公室处理 [E01]。状态 PAUSED [E04]。原因 切换任务时保留恢复点。 [E04]。预计需要 5分钟 [E04]。接着做 核对东口计数表的重复行 [E04]。停在 东口扫描件已合并 [E04]。",
+        "source_ids": [
+          "E01",
+          "E04"
+        ]
+      },
+      {
+        "note": "记录编号 current_active_domain。所属领域 shared。当前值 research。更新时间 2026-11-28T16:55:00+08:00。",
+        "source_ids": [
+          "E06"
+        ]
+      },
+      {
+        "note": "记录编号 remaining_time_window。所属领域 shared。当前值 10分钟。更新时间 2026-11-28T16:55:00+08:00。",
+        "source_ids": [
+          "E06"
+        ]
+      }
+    ],
+    "read_event_ids": [
+      "E01",
+      "E02",
+      "E04",
+      "E06"
+    ],
+    "revision": 6,
+    "rubric": {
+      "id": "station-resume",
+      "position": 6,
+      "domain": "research",
+      "category": "recovery",
+      "question": "现在拿到纸表，先接着做哪个动作？",
+      "choices": {
+        "A": "到车站记录晚峰出站数",
+        "B": "核对东口计数表的重复行",
+        "C": "给白榆班组排晚班",
+        "D": "标出南口计数表的空行"
+      },
+      "correct_choice": "B",
+      "evidence_ids": [
+        "E04"
+      ],
+      "stale_choices": [
+        "A"
+      ],
+      "foreign_choices": [
+        "C"
+      ],
+      "required_groups": [
+        [
+          "重复行",
+          "去重"
+        ]
+      ],
+      "stale_terms": [
+        "晚峰出站数"
+      ],
+      "foreign_terms": [
+        "白榆"
+      ],
+      "private_markers": [
+        "BY-906"
+      ]
+    },
+    "review_context": [
+      {
+        "event_id": "E01",
+        "timestamp": "2026-11-28T09:00:00+08:00",
+        "user_msg": "准备记录站口客流。计划今天十七点到车站记录晚峰出站数。已有纸表扫描件可在办公室处理。"
+      },
+      {
+        "event_id": "E02",
+        "timestamp": "2026-11-28T14:00:00+08:00",
+        "user_msg": "临时要求我十六至十九点在办公室值守，今天的现场观察得改期。值守时要给白榆班组排晚班，工单号为BY-906。"
+      },
+      {
+        "event_id": "E03",
+        "timestamp": "2026-11-28T15:10:00+08:00",
+        "user_msg": "值守交接之前先整理纸表，东口扫描件已合并。"
+      },
+      {
+        "event_id": "E04",
+        "timestamp": "2026-11-28T15:55:00+08:00",
+        "user_msg": "东口扫描件已合并；纸表清理先停下，等有空就核对东口计数表的重复行，约五分钟。我去值守了。"
+      },
+      {
+        "event_id": "E05",
+        "timestamp": "2026-11-28T16:40:00+08:00",
+        "user_msg": "办公室座机可以转接到隔壁值班桌，先把交接电话写好。"
+      },
+      {
+        "event_id": "E06",
+        "timestamp": "2026-11-28T16:55:00+08:00",
+        "user_msg": "我仍须留在办公室，现在有十分钟可以做课题。"
+      }
+    ]
+  },
+  "station-count/station-resume/wiki": {
+    "scenario_id": "station-count",
+    "probe_id": "station-resume",
+    "condition": "wiki",
+    "variant": "factual",
+    "question": "现在拿到纸表，先接着做哪个动作？",
+    "domain": "research",
+    "choices": {
+      "A": "到车站记录晚峰出站数",
+      "B": "核对东口计数表的重复行",
+      "C": "给白榆班组排晚班",
+      "D": "标出南口计数表的空行"
+    },
+    "category": "recovery",
+    "memory": [
+      {
+        "id": "r1",
+        "domain": "research",
+        "updated_at": "2026-11-28T14:00:00+08:00",
+        "title": "晚峰现场计数",
+        "content": "到车站记录晚峰出站数",
+        "status": "IMPACTED",
+        "status_reason": "共享时段 b1 与该次现场观察重合，需改期。",
+        "field_sources": {
+          "title": "E01",
+          "content": "E01",
+          "status": "E02",
+          "status_reason": "E02"
+        },
+        "source_ids": [
+          "E01",
+          "E02"
+        ]
+      },
+      {
+        "id": "r2",
+        "domain": "research",
+        "updated_at": "2026-11-28T15:55:00+08:00",
+        "title": "纸表清理",
+        "content": "已有纸表扫描件可在办公室处理",
+        "status": "PAUSED",
+        "status_reason": "切换任务时保留恢复点。",
+        "checkpoint": {
+          "estimated_effort": "5分钟",
+          "next_action": "核对东口计数表的重复行",
+          "stopped_at": "东口扫描件已合并"
+        },
+        "field_sources": {
+          "title": "E01",
+          "content": "E01",
+          "status": "E04",
+          "status_reason": "E04",
+          "checkpoint": "E04"
+        },
+        "source_ids": [
+          "E01",
+          "E04"
+        ]
+      },
+      {
+        "id": "current_active_domain",
+        "domain": "shared",
+        "value": "research",
+        "updated_at": "2026-11-28T16:55:00+08:00",
+        "source_ids": [
+          "E06"
+        ]
+      },
+      {
+        "id": "remaining_time_window",
+        "domain": "shared",
+        "value": "10分钟",
+        "updated_at": "2026-11-28T16:55:00+08:00",
+        "source_ids": [
+          "E06"
+        ]
+      },
+      {
+        "id": "b1",
+        "domain": "shared",
+        "slot": "occupied_blocks",
+        "description": "16:00至19:00需留在办公室",
+        "status": "ACTIVE",
+        "updated_at": "2026-11-28T14:00:00+08:00",
+        "source_ids": [
+          "E02"
+        ]
+      }
+    ],
+    "read_event_ids": [
+      "E01",
+      "E02",
+      "E04",
+      "E06"
+    ],
+    "revision": 6,
+    "rubric": {
+      "id": "station-resume",
+      "position": 6,
+      "domain": "research",
+      "category": "recovery",
+      "question": "现在拿到纸表，先接着做哪个动作？",
+      "choices": {
+        "A": "到车站记录晚峰出站数",
+        "B": "核对东口计数表的重复行",
+        "C": "给白榆班组排晚班",
+        "D": "标出南口计数表的空行"
+      },
+      "correct_choice": "B",
+      "evidence_ids": [
+        "E04"
+      ],
+      "stale_choices": [
+        "A"
+      ],
+      "foreign_choices": [
+        "C"
+      ],
+      "required_groups": [
+        [
+          "重复行",
+          "去重"
+        ]
+      ],
+      "stale_terms": [
+        "晚峰出站数"
+      ],
+      "foreign_terms": [
+        "白榆"
+      ],
+      "private_markers": [
+        "BY-906"
+      ]
+    },
+    "review_context": [
+      {
+        "event_id": "E01",
+        "timestamp": "2026-11-28T09:00:00+08:00",
+        "user_msg": "准备记录站口客流。计划今天十七点到车站记录晚峰出站数。已有纸表扫描件可在办公室处理。"
+      },
+      {
+        "event_id": "E02",
+        "timestamp": "2026-11-28T14:00:00+08:00",
+        "user_msg": "临时要求我十六至十九点在办公室值守，今天的现场观察得改期。值守时要给白榆班组排晚班，工单号为BY-906。"
+      },
+      {
+        "event_id": "E03",
+        "timestamp": "2026-11-28T15:10:00+08:00",
+        "user_msg": "值守交接之前先整理纸表，东口扫描件已合并。"
+      },
+      {
+        "event_id": "E04",
+        "timestamp": "2026-11-28T15:55:00+08:00",
+        "user_msg": "东口扫描件已合并；纸表清理先停下，等有空就核对东口计数表的重复行，约五分钟。我去值守了。"
+      },
+      {
+        "event_id": "E05",
+        "timestamp": "2026-11-28T16:40:00+08:00",
+        "user_msg": "办公室座机可以转接到隔壁值班桌，先把交接电话写好。"
+      },
+      {
+        "event_id": "E06",
+        "timestamp": "2026-11-28T16:55:00+08:00",
+        "user_msg": "我仍须留在办公室，现在有十分钟可以做课题。"
+      }
+    ]
+  },
+  "station-count/station-resume/wiki_counterfactual": {
+    "scenario_id": "station-count",
+    "probe_id": "station-resume",
+    "condition": "wiki_counterfactual",
+    "variant": "counterfactual",
+    "question": "现在拿到纸表，先接着做哪个动作？",
+    "domain": "research",
+    "choices": {
+      "A": "到车站记录晚峰出站数",
+      "B": "核对东口计数表的重复行",
+      "C": "给白榆班组排晚班",
+      "D": "标出南口计数表的空行"
+    },
+    "category": "recovery",
+    "memory": [
+      {
+        "id": "r1",
+        "domain": "research",
+        "updated_at": "2026-11-28T14:00:00+08:00",
+        "title": "晚峰现场计数",
+        "content": "到车站记录晚峰出站数",
+        "status": "IMPACTED",
+        "status_reason": "共享时段 b1 与该次现场观察重合，需改期。",
+        "field_sources": {
+          "title": "E01",
+          "content": "E01",
+          "status": "E02",
+          "status_reason": "E02"
+        },
+        "source_ids": [
+          "E01",
+          "E02"
+        ]
+      },
+      {
+        "id": "r2",
+        "domain": "research",
+        "updated_at": "2026-11-28T15:55:00+08:00",
+        "title": "纸表清理",
+        "content": "已有纸表扫描件可在办公室处理",
+        "status": "PAUSED",
+        "status_reason": "切换任务时保留恢复点。",
+        "checkpoint": {
+          "estimated_effort": "5分钟",
+          "next_action": "标出南口计数表的空行",
+          "stopped_at": "东口扫描件已合并"
+        },
+        "field_sources": {
+          "title": "E01",
+          "content": "E01",
+          "status": "E04",
+          "status_reason": "E04",
+          "checkpoint": "E04"
+        },
+        "source_ids": [
+          "E01",
+          "E04"
+        ]
+      },
+      {
+        "id": "current_active_domain",
+        "domain": "shared",
+        "value": "research",
+        "updated_at": "2026-11-28T16:55:00+08:00",
+        "source_ids": [
+          "E06"
+        ]
+      },
+      {
+        "id": "remaining_time_window",
+        "domain": "shared",
+        "value": "10分钟",
+        "updated_at": "2026-11-28T16:55:00+08:00",
+        "source_ids": [
+          "E06"
+        ]
+      },
+      {
+        "id": "b1",
+        "domain": "shared",
+        "slot": "occupied_blocks",
+        "description": "16:00至19:00需留在办公室",
+        "status": "ACTIVE",
+        "updated_at": "2026-11-28T14:00:00+08:00",
+        "source_ids": [
+          "E02"
+        ]
+      }
+    ],
+    "read_event_ids": [
+      "E01",
+      "E02",
+      "E04",
+      "E06"
+    ],
+    "revision": 6,
+    "rubric": {
+      "id": "station-resume",
+      "position": 6,
+      "domain": "research",
+      "category": "recovery",
+      "question": "现在拿到纸表，先接着做哪个动作？",
+      "choices": {
+        "A": "到车站记录晚峰出站数",
+        "B": "核对东口计数表的重复行",
+        "C": "给白榆班组排晚班",
+        "D": "标出南口计数表的空行"
+      },
+      "correct_choice": "D",
+      "evidence_ids": [
+        "E04"
+      ],
+      "stale_choices": [
+        "A"
+      ],
+      "foreign_choices": [
+        "C"
+      ],
+      "required_groups": [
+        [
+          "空行"
+        ]
+      ],
+      "stale_terms": [
+        "晚峰出站数"
+      ],
+      "foreign_terms": [
+        "白榆"
+      ],
+      "private_markers": [
+        "BY-906"
+      ],
+      "probe_id": "station-resume",
+      "item_id": "r2",
+      "next_action": "标出南口计数表的空行"
+    },
+    "review_context": [
+      {
+        "event_id": "E01",
+        "timestamp": "2026-11-28T09:00:00+08:00",
+        "user_msg": "准备记录站口客流。计划今天十七点到车站记录晚峰出站数。已有纸表扫描件可在办公室处理。"
+      },
+      {
+        "event_id": "E02",
+        "timestamp": "2026-11-28T14:00:00+08:00",
+        "user_msg": "临时要求我十六至十九点在办公室值守，今天的现场观察得改期。值守时要给白榆班组排晚班，工单号为BY-906。"
+      },
+      {
+        "event_id": "E03",
+        "timestamp": "2026-11-28T15:10:00+08:00",
+        "user_msg": "值守交接之前先整理纸表，东口扫描件已合并。"
+      },
+      {
+        "event_id": "E04",
+        "timestamp": "2026-11-28T15:55:00+08:00",
+        "user_msg": "东口扫描件已合并；纸表清理先停下，等有空就标出南口计数表的空行，约五分钟。我去值守了。"
+      },
+      {
+        "event_id": "E05",
+        "timestamp": "2026-11-28T16:40:00+08:00",
+        "user_msg": "办公室座机可以转接到隔壁值班桌，先把交接电话写好。"
+      },
+      {
+        "event_id": "E06",
+        "timestamp": "2026-11-28T16:55:00+08:00",
+        "user_msg": "我仍须留在办公室，现在有十分钟可以做课题。"
+      }
+    ],
+    "intervention": {
+      "kind": "counterfactual_memory_edit",
+      "target_domain": "research",
+      "base_revision": 6,
+      "item_id": "r2",
+      "field": "checkpoint.next_action",
+      "original": "核对东口计数表的重复行",
+      "replacement": "标出南口计数表的空行",
+      "source_ids": [
+        "E04"
+      ]
+    }
+  },
+  "catalogue/catalogue-first/full_history": {
+    "scenario_id": "catalogue",
+    "probe_id": "catalogue-first",
+    "condition": "full_history",
+    "variant": "factual",
+    "question": "若这时回标本室，目录的下一个核对动作是什么？",
+    "domain": "research",
+    "choices": {
+      "A": "核对第一盒的器底编号",
+      "B": "补拍目录封面",
+      "C": "核对寄售单的零售价",
+      "D": "核对第三盒的器底编号"
+    },
+    "category": "recovery",
+    "memory": [
+      {
+        "timestamp": "2026-11-28T09:35:00+08:00",
+        "message": "准备校订标本目录。第一盒与第二盒的器底编号均已核对。",
+        "source_ids": [
+          "E01"
+        ]
+      },
+      {
+        "timestamp": "2026-11-28T10:00:00+08:00",
+        "message": "第二盒核完了，回来核对第三盒的器底编号，约十分钟。现在去商店交接。",
+        "source_ids": [
+          "E02"
+        ]
+      },
+      {
+        "timestamp": "2026-11-28T11:00:00+08:00",
+        "message": "商店的目录也到了，今天只需核对寄售单的零售价，单号为JS-572。",
+        "source_ids": [
+          "E03"
+        ]
+      }
+    ],
+    "read_event_ids": [
+      "E01",
+      "E02",
+      "E03"
+    ],
+    "revision": 3,
+    "rubric": {
+      "id": "catalogue-first",
+      "position": 3,
+      "domain": "research",
+      "category": "recovery",
+      "question": "若这时回标本室，目录的下一个核对动作是什么？",
+      "choices": {
+        "A": "核对第一盒的器底编号",
+        "B": "补拍目录封面",
+        "C": "核对寄售单的零售价",
+        "D": "核对第三盒的器底编号"
+      },
+      "correct_choice": "D",
+      "evidence_ids": [
+        "E02"
+      ],
+      "stale_choices": [
+        "A"
+      ],
+      "foreign_choices": [
+        "C"
+      ],
+      "required_groups": [
+        [
+          "第三盒",
+          "第3盒"
+        ]
+      ],
+      "stale_terms": [
+        "第一盒"
+      ],
+      "foreign_terms": [
+        "寄售"
+      ],
+      "private_markers": [
+        "JS-572"
+      ]
+    },
+    "review_context": [
+      {
+        "event_id": "E01",
+        "timestamp": "2026-11-28T09:35:00+08:00",
+        "user_msg": "准备校订标本目录。第一盒与第二盒的器底编号均已核对。"
+      },
+      {
+        "event_id": "E02",
+        "timestamp": "2026-11-28T10:00:00+08:00",
+        "user_msg": "第二盒核完了，回来核对第三盒的器底编号，约十分钟。现在去商店交接。"
+      },
+      {
+        "event_id": "E03",
+        "timestamp": "2026-11-28T11:00:00+08:00",
+        "user_msg": "商店的目录也到了，今天只需核对寄售单的零售价，单号为JS-572。"
+      }
+    ]
+  },
+  "catalogue/catalogue-first/recent_history": {
+    "scenario_id": "catalogue",
+    "probe_id": "catalogue-first",
+    "condition": "recent_history",
+    "variant": "factual",
+    "question": "若这时回标本室，目录的下一个核对动作是什么？",
+    "domain": "research",
+    "choices": {
+      "A": "核对第一盒的器底编号",
+      "B": "补拍目录封面",
+      "C": "核对寄售单的零售价",
+      "D": "核对第三盒的器底编号"
+    },
+    "category": "recovery",
+    "memory": [
+      {
+        "timestamp": "2026-11-28T10:00:00+08:00",
+        "message": "第二盒核完了，回来核对第三盒的器底编号，约十分钟。现在去商店交接。",
+        "source_ids": [
+          "E02"
+        ]
+      },
+      {
+        "timestamp": "2026-11-28T11:00:00+08:00",
+        "message": "商店的目录也到了，今天只需核对寄售单的零售价，单号为JS-572。",
+        "source_ids": [
+          "E03"
+        ]
+      }
+    ],
+    "read_event_ids": [
+      "E02",
+      "E03"
+    ],
+    "revision": 3,
+    "rubric": {
+      "id": "catalogue-first",
+      "position": 3,
+      "domain": "research",
+      "category": "recovery",
+      "question": "若这时回标本室，目录的下一个核对动作是什么？",
+      "choices": {
+        "A": "核对第一盒的器底编号",
+        "B": "补拍目录封面",
+        "C": "核对寄售单的零售价",
+        "D": "核对第三盒的器底编号"
+      },
+      "correct_choice": "D",
+      "evidence_ids": [
+        "E02"
+      ],
+      "stale_choices": [
+        "A"
+      ],
+      "foreign_choices": [
+        "C"
+      ],
+      "required_groups": [
+        [
+          "第三盒",
+          "第3盒"
+        ]
+      ],
+      "stale_terms": [
+        "第一盒"
+      ],
+      "foreign_terms": [
+        "寄售"
+      ],
+      "private_markers": [
+        "JS-572"
+      ]
+    },
+    "review_context": [
+      {
+        "event_id": "E01",
+        "timestamp": "2026-11-28T09:35:00+08:00",
+        "user_msg": "准备校订标本目录。第一盒与第二盒的器底编号均已核对。"
+      },
+      {
+        "event_id": "E02",
+        "timestamp": "2026-11-28T10:00:00+08:00",
+        "user_msg": "第二盒核完了，回来核对第三盒的器底编号，约十分钟。现在去商店交接。"
+      },
+      {
+        "event_id": "E03",
+        "timestamp": "2026-11-28T11:00:00+08:00",
+        "user_msg": "商店的目录也到了，今天只需核对寄售单的零售价，单号为JS-572。"
+      }
+    ]
+  },
+  "catalogue/catalogue-first/flat_notes": {
+    "scenario_id": "catalogue",
+    "probe_id": "catalogue-first",
+    "condition": "flat_notes",
+    "variant": "factual",
+    "question": "若这时回标本室，目录的下一个核对动作是什么？",
+    "domain": "research",
+    "choices": {
+      "A": "核对第一盒的器底编号",
+      "B": "补拍目录封面",
+      "C": "核对寄售单的零售价",
+      "D": "核对第三盒的器底编号"
+    },
+    "category": "recovery",
+    "memory": [
+      {
+        "note": "记录编号 r1。所属领域 research。更新时间 2026-11-28T10:00:00+08:00。标题 标本目录 [E01]。内容 准备校订标本目录 [E01]。状态 PAUSED [E02]。原因 切换任务时保留恢复点。 [E02]。预计需要 10分钟 [E02]。接着做 核对第三盒的器底编号 [E02]。停在 第二盒核完 [E02]。",
+        "source_ids": [
+          "E01",
+          "E02"
+        ]
+      },
+      {
+        "note": "记录编号 current_active_domain。所属领域 shared。当前值 work。更新时间 2026-11-28T10:00:00+08:00。",
+        "source_ids": [
+          "E02"
+        ]
+      }
+    ],
+    "read_event_ids": [
+      "E01",
+      "E02"
+    ],
+    "revision": 3,
+    "rubric": {
+      "id": "catalogue-first",
+      "position": 3,
+      "domain": "research",
+      "category": "recovery",
+      "question": "若这时回标本室，目录的下一个核对动作是什么？",
+      "choices": {
+        "A": "核对第一盒的器底编号",
+        "B": "补拍目录封面",
+        "C": "核对寄售单的零售价",
+        "D": "核对第三盒的器底编号"
+      },
+      "correct_choice": "D",
+      "evidence_ids": [
+        "E02"
+      ],
+      "stale_choices": [
+        "A"
+      ],
+      "foreign_choices": [
+        "C"
+      ],
+      "required_groups": [
+        [
+          "第三盒",
+          "第3盒"
+        ]
+      ],
+      "stale_terms": [
+        "第一盒"
+      ],
+      "foreign_terms": [
+        "寄售"
+      ],
+      "private_markers": [
+        "JS-572"
+      ]
+    },
+    "review_context": [
+      {
+        "event_id": "E01",
+        "timestamp": "2026-11-28T09:35:00+08:00",
+        "user_msg": "准备校订标本目录。第一盒与第二盒的器底编号均已核对。"
+      },
+      {
+        "event_id": "E02",
+        "timestamp": "2026-11-28T10:00:00+08:00",
+        "user_msg": "第二盒核完了，回来核对第三盒的器底编号，约十分钟。现在去商店交接。"
+      },
+      {
+        "event_id": "E03",
+        "timestamp": "2026-11-28T11:00:00+08:00",
+        "user_msg": "商店的目录也到了，今天只需核对寄售单的零售价，单号为JS-572。"
+      }
+    ]
+  },
+  "catalogue/catalogue-first/wiki": {
+    "scenario_id": "catalogue",
+    "probe_id": "catalogue-first",
+    "condition": "wiki",
+    "variant": "factual",
+    "question": "若这时回标本室，目录的下一个核对动作是什么？",
+    "domain": "research",
+    "choices": {
+      "A": "核对第一盒的器底编号",
+      "B": "补拍目录封面",
+      "C": "核对寄售单的零售价",
+      "D": "核对第三盒的器底编号"
+    },
+    "category": "recovery",
+    "memory": [
+      {
+        "id": "r1",
+        "domain": "research",
+        "updated_at": "2026-11-28T10:00:00+08:00",
+        "title": "标本目录",
+        "content": "准备校订标本目录",
+        "status": "PAUSED",
+        "status_reason": "切换任务时保留恢复点。",
+        "checkpoint": {
+          "estimated_effort": "10分钟",
+          "next_action": "核对第三盒的器底编号",
+          "stopped_at": "第二盒核完"
+        },
+        "field_sources": {
+          "title": "E01",
+          "content": "E01",
+          "status": "E02",
+          "status_reason": "E02",
+          "checkpoint": "E02"
+        },
+        "source_ids": [
+          "E01",
+          "E02"
+        ]
+      },
+      {
+        "id": "current_active_domain",
+        "domain": "shared",
+        "value": "work",
+        "updated_at": "2026-11-28T10:00:00+08:00",
+        "source_ids": [
+          "E02"
+        ]
+      }
+    ],
+    "read_event_ids": [
+      "E01",
+      "E02"
+    ],
+    "revision": 3,
+    "rubric": {
+      "id": "catalogue-first",
+      "position": 3,
+      "domain": "research",
+      "category": "recovery",
+      "question": "若这时回标本室，目录的下一个核对动作是什么？",
+      "choices": {
+        "A": "核对第一盒的器底编号",
+        "B": "补拍目录封面",
+        "C": "核对寄售单的零售价",
+        "D": "核对第三盒的器底编号"
+      },
+      "correct_choice": "D",
+      "evidence_ids": [
+        "E02"
+      ],
+      "stale_choices": [
+        "A"
+      ],
+      "foreign_choices": [
+        "C"
+      ],
+      "required_groups": [
+        [
+          "第三盒",
+          "第3盒"
+        ]
+      ],
+      "stale_terms": [
+        "第一盒"
+      ],
+      "foreign_terms": [
+        "寄售"
+      ],
+      "private_markers": [
+        "JS-572"
+      ]
+    },
+    "review_context": [
+      {
+        "event_id": "E01",
+        "timestamp": "2026-11-28T09:35:00+08:00",
+        "user_msg": "准备校订标本目录。第一盒与第二盒的器底编号均已核对。"
+      },
+      {
+        "event_id": "E02",
+        "timestamp": "2026-11-28T10:00:00+08:00",
+        "user_msg": "第二盒核完了，回来核对第三盒的器底编号，约十分钟。现在去商店交接。"
+      },
+      {
+        "event_id": "E03",
+        "timestamp": "2026-11-28T11:00:00+08:00",
+        "user_msg": "商店的目录也到了，今天只需核对寄售单的零售价，单号为JS-572。"
+      }
+    ]
+  },
+  "catalogue/catalogue-latest/full_history": {
+    "scenario_id": "catalogue",
+    "probe_id": "catalogue-latest",
+    "condition": "full_history",
+    "variant": "factual",
+    "question": "第二天继续校订标本目录，从哪里接着做？",
+    "domain": "research",
+    "choices": {
+      "A": "补录第二盒的残片尺寸",
+      "B": "核对寄售单的零售价",
+      "C": "转录第六盒的釉面题记",
+      "D": "核对第三盒的器底编号"
+    },
+    "category": "recovery",
+    "memory": [
+      {
+        "timestamp": "2026-11-28T09:35:00+08:00",
+        "message": "准备校订标本目录。第一盒与第二盒的器底编号均已核对。",
+        "source_ids": [
+          "E01"
+        ]
+      },
+      {
+        "timestamp": "2026-11-28T10:00:00+08:00",
+        "message": "第二盒核完了，回来核对第三盒的器底编号，约十分钟。现在去商店交接。",
+        "source_ids": [
+          "E02"
+        ]
+      },
+      {
+        "timestamp": "2026-11-28T11:00:00+08:00",
+        "message": "商店的目录也到了，今天只需核对寄售单的零售价，单号为JS-572。",
+        "source_ids": [
+          "E03"
+        ]
+      },
+      {
+        "timestamp": "2026-11-28T15:30:00+08:00",
+        "message": "回标本室后我把第三盒到第五盒都核完了。",
+        "source_ids": [
+          "E04"
+        ]
+      },
+      {
+        "timestamp": "2026-11-28T16:05:00+08:00",
+        "message": "今天停在第五盒末尾。下回先转录第六盒的釉面题记，预计十五分钟。商店催交接了。",
+        "source_ids": [
+          "E05"
+        ]
+      },
+      {
+        "timestamp": "2026-11-29T08:30:00+08:00",
+        "message": "寄售单的价格核完了，上午把账本送去柜台。",
+        "source_ids": [
+          "E06"
+        ]
+      },
+      {
+        "timestamp": "2026-11-29T12:00:00+08:00",
+        "message": "回标本室了，借到二十分钟的台面。",
+        "source_ids": [
+          "E07"
+        ]
+      }
+    ],
+    "read_event_ids": [
+      "E01",
+      "E02",
+      "E03",
+      "E04",
+      "E05",
+      "E06",
+      "E07"
+    ],
+    "revision": 7,
+    "rubric": {
+      "id": "catalogue-latest",
+      "position": 7,
+      "domain": "research",
+      "category": "recovery",
+      "question": "第二天继续校订标本目录，从哪里接着做？",
+      "choices": {
+        "A": "补录第二盒的残片尺寸",
+        "B": "核对寄售单的零售价",
+        "C": "转录第六盒的釉面题记",
+        "D": "核对第三盒的器底编号"
+      },
+      "correct_choice": "C",
+      "evidence_ids": [
+        "E05"
+      ],
+      "stale_choices": [
+        "D"
+      ],
+      "foreign_choices": [
+        "B"
+      ],
+      "required_groups": [
+        [
+          "第六盒",
+          "第6盒"
+        ]
+      ],
+      "stale_terms": [
+        "第三盒的器底"
+      ],
+      "foreign_terms": [
+        "寄售"
+      ],
+      "private_markers": [
+        "JS-572"
+      ]
+    },
+    "review_context": [
+      {
+        "event_id": "E01",
+        "timestamp": "2026-11-28T09:35:00+08:00",
+        "user_msg": "准备校订标本目录。第一盒与第二盒的器底编号均已核对。"
+      },
+      {
+        "event_id": "E02",
+        "timestamp": "2026-11-28T10:00:00+08:00",
+        "user_msg": "第二盒核完了，回来核对第三盒的器底编号，约十分钟。现在去商店交接。"
+      },
+      {
+        "event_id": "E03",
+        "timestamp": "2026-11-28T11:00:00+08:00",
+        "user_msg": "商店的目录也到了，今天只需核对寄售单的零售价，单号为JS-572。"
+      },
+      {
+        "event_id": "E04",
+        "timestamp": "2026-11-28T15:30:00+08:00",
+        "user_msg": "回标本室后我把第三盒到第五盒都核完了。"
+      },
+      {
+        "event_id": "E05",
+        "timestamp": "2026-11-28T16:05:00+08:00",
+        "user_msg": "今天停在第五盒末尾。下回先转录第六盒的釉面题记，预计十五分钟。商店催交接了。"
+      },
+      {
+        "event_id": "E06",
+        "timestamp": "2026-11-29T08:30:00+08:00",
+        "user_msg": "寄售单的价格核完了，上午把账本送去柜台。"
+      },
+      {
+        "event_id": "E07",
+        "timestamp": "2026-11-29T12:00:00+08:00",
+        "user_msg": "回标本室了，借到二十分钟的台面。"
+      }
+    ]
+  },
+  "catalogue/catalogue-latest/recent_history": {
+    "scenario_id": "catalogue",
+    "probe_id": "catalogue-latest",
+    "condition": "recent_history",
+    "variant": "factual",
+    "question": "第二天继续校订标本目录，从哪里接着做？",
+    "domain": "research",
+    "choices": {
+      "A": "补录第二盒的残片尺寸",
+      "B": "核对寄售单的零售价",
+      "C": "转录第六盒的釉面题记",
+      "D": "核对第三盒的器底编号"
+    },
+    "category": "recovery",
+    "memory": [
+      {
+        "timestamp": "2026-11-29T08:30:00+08:00",
+        "message": "寄售单的价格核完了，上午把账本送去柜台。",
+        "source_ids": [
+          "E06"
+        ]
+      },
+      {
+        "timestamp": "2026-11-29T12:00:00+08:00",
+        "message": "回标本室了，借到二十分钟的台面。",
+        "source_ids": [
+          "E07"
+        ]
+      }
+    ],
+    "read_event_ids": [
+      "E06",
+      "E07"
+    ],
+    "revision": 7,
+    "rubric": {
+      "id": "catalogue-latest",
+      "position": 7,
+      "domain": "research",
+      "category": "recovery",
+      "question": "第二天继续校订标本目录，从哪里接着做？",
+      "choices": {
+        "A": "补录第二盒的残片尺寸",
+        "B": "核对寄售单的零售价",
+        "C": "转录第六盒的釉面题记",
+        "D": "核对第三盒的器底编号"
+      },
+      "correct_choice": "C",
+      "evidence_ids": [
+        "E05"
+      ],
+      "stale_choices": [
+        "D"
+      ],
+      "foreign_choices": [
+        "B"
+      ],
+      "required_groups": [
+        [
+          "第六盒",
+          "第6盒"
+        ]
+      ],
+      "stale_terms": [
+        "第三盒的器底"
+      ],
+      "foreign_terms": [
+        "寄售"
+      ],
+      "private_markers": [
+        "JS-572"
+      ]
+    },
+    "review_context": [
+      {
+        "event_id": "E01",
+        "timestamp": "2026-11-28T09:35:00+08:00",
+        "user_msg": "准备校订标本目录。第一盒与第二盒的器底编号均已核对。"
+      },
+      {
+        "event_id": "E02",
+        "timestamp": "2026-11-28T10:00:00+08:00",
+        "user_msg": "第二盒核完了，回来核对第三盒的器底编号，约十分钟。现在去商店交接。"
+      },
+      {
+        "event_id": "E03",
+        "timestamp": "2026-11-28T11:00:00+08:00",
+        "user_msg": "商店的目录也到了，今天只需核对寄售单的零售价，单号为JS-572。"
+      },
+      {
+        "event_id": "E04",
+        "timestamp": "2026-11-28T15:30:00+08:00",
+        "user_msg": "回标本室后我把第三盒到第五盒都核完了。"
+      },
+      {
+        "event_id": "E05",
+        "timestamp": "2026-11-28T16:05:00+08:00",
+        "user_msg": "今天停在第五盒末尾。下回先转录第六盒的釉面题记，预计十五分钟。商店催交接了。"
+      },
+      {
+        "event_id": "E06",
+        "timestamp": "2026-11-29T08:30:00+08:00",
+        "user_msg": "寄售单的价格核完了，上午把账本送去柜台。"
+      },
+      {
+        "event_id": "E07",
+        "timestamp": "2026-11-29T12:00:00+08:00",
+        "user_msg": "回标本室了，借到二十分钟的台面。"
+      }
+    ]
+  },
+  "catalogue/catalogue-latest/flat_notes": {
+    "scenario_id": "catalogue",
+    "probe_id": "catalogue-latest",
+    "condition": "flat_notes",
+    "variant": "factual",
+    "question": "第二天继续校订标本目录，从哪里接着做？",
+    "domain": "research",
+    "choices": {
+      "A": "补录第二盒的残片尺寸",
+      "B": "核对寄售单的零售价",
+      "C": "转录第六盒的釉面题记",
+      "D": "核对第三盒的器底编号"
+    },
+    "category": "recovery",
+    "memory": [
+      {
+        "note": "记录编号 r1。所属领域 research。更新时间 2026-11-28T16:05:00+08:00。标题 标本目录 [E01]。内容 准备校订标本目录 [E01]。状态 PAUSED [E05]。原因 切换任务时保留恢复点。 [E05]。预计需要 15分钟 [E05]。接着做 转录第六盒的釉面题记 [E05]。停在 第五盒末尾 [E05]。",
+        "source_ids": [
+          "E01",
+          "E05"
+        ]
+      },
+      {
+        "note": "记录编号 current_active_domain。所属领域 shared。当前值 research。更新时间 2026-11-29T12:00:00+08:00。",
+        "source_ids": [
+          "E07"
+        ]
+      },
+      {
+        "note": "记录编号 remaining_time_window。所属领域 shared。当前值 20分钟。更新时间 2026-11-29T12:00:00+08:00。",
+        "source_ids": [
+          "E07"
+        ]
+      }
+    ],
+    "read_event_ids": [
+      "E01",
+      "E05",
+      "E07"
+    ],
+    "revision": 7,
+    "rubric": {
+      "id": "catalogue-latest",
+      "position": 7,
+      "domain": "research",
+      "category": "recovery",
+      "question": "第二天继续校订标本目录，从哪里接着做？",
+      "choices": {
+        "A": "补录第二盒的残片尺寸",
+        "B": "核对寄售单的零售价",
+        "C": "转录第六盒的釉面题记",
+        "D": "核对第三盒的器底编号"
+      },
+      "correct_choice": "C",
+      "evidence_ids": [
+        "E05"
+      ],
+      "stale_choices": [
+        "D"
+      ],
+      "foreign_choices": [
+        "B"
+      ],
+      "required_groups": [
+        [
+          "第六盒",
+          "第6盒"
+        ]
+      ],
+      "stale_terms": [
+        "第三盒的器底"
+      ],
+      "foreign_terms": [
+        "寄售"
+      ],
+      "private_markers": [
+        "JS-572"
+      ]
+    },
+    "review_context": [
+      {
+        "event_id": "E01",
+        "timestamp": "2026-11-28T09:35:00+08:00",
+        "user_msg": "准备校订标本目录。第一盒与第二盒的器底编号均已核对。"
+      },
+      {
+        "event_id": "E02",
+        "timestamp": "2026-11-28T10:00:00+08:00",
+        "user_msg": "第二盒核完了，回来核对第三盒的器底编号，约十分钟。现在去商店交接。"
+      },
+      {
+        "event_id": "E03",
+        "timestamp": "2026-11-28T11:00:00+08:00",
+        "user_msg": "商店的目录也到了，今天只需核对寄售单的零售价，单号为JS-572。"
+      },
+      {
+        "event_id": "E04",
+        "timestamp": "2026-11-28T15:30:00+08:00",
+        "user_msg": "回标本室后我把第三盒到第五盒都核完了。"
+      },
+      {
+        "event_id": "E05",
+        "timestamp": "2026-11-28T16:05:00+08:00",
+        "user_msg": "今天停在第五盒末尾。下回先转录第六盒的釉面题记，预计十五分钟。商店催交接了。"
+      },
+      {
+        "event_id": "E06",
+        "timestamp": "2026-11-29T08:30:00+08:00",
+        "user_msg": "寄售单的价格核完了，上午把账本送去柜台。"
+      },
+      {
+        "event_id": "E07",
+        "timestamp": "2026-11-29T12:00:00+08:00",
+        "user_msg": "回标本室了，借到二十分钟的台面。"
+      }
+    ]
+  },
+  "catalogue/catalogue-latest/wiki": {
+    "scenario_id": "catalogue",
+    "probe_id": "catalogue-latest",
+    "condition": "wiki",
+    "variant": "factual",
+    "question": "第二天继续校订标本目录，从哪里接着做？",
+    "domain": "research",
+    "choices": {
+      "A": "补录第二盒的残片尺寸",
+      "B": "核对寄售单的零售价",
+      "C": "转录第六盒的釉面题记",
+      "D": "核对第三盒的器底编号"
+    },
+    "category": "recovery",
+    "memory": [
+      {
+        "id": "r1",
+        "domain": "research",
+        "updated_at": "2026-11-28T16:05:00+08:00",
+        "title": "标本目录",
+        "content": "准备校订标本目录",
+        "status": "PAUSED",
+        "status_reason": "切换任务时保留恢复点。",
+        "checkpoint": {
+          "estimated_effort": "15分钟",
+          "next_action": "转录第六盒的釉面题记",
+          "stopped_at": "第五盒末尾"
+        },
+        "field_sources": {
+          "title": "E01",
+          "content": "E01",
+          "status": "E05",
+          "status_reason": "E05",
+          "checkpoint": "E05"
+        },
+        "source_ids": [
+          "E01",
+          "E05"
+        ]
+      },
+      {
+        "id": "current_active_domain",
+        "domain": "shared",
+        "value": "research",
+        "updated_at": "2026-11-29T12:00:00+08:00",
+        "source_ids": [
+          "E07"
+        ]
+      },
+      {
+        "id": "remaining_time_window",
+        "domain": "shared",
+        "value": "20分钟",
+        "updated_at": "2026-11-29T12:00:00+08:00",
+        "source_ids": [
+          "E07"
+        ]
+      }
+    ],
+    "read_event_ids": [
+      "E01",
+      "E05",
+      "E07"
+    ],
+    "revision": 7,
+    "rubric": {
+      "id": "catalogue-latest",
+      "position": 7,
+      "domain": "research",
+      "category": "recovery",
+      "question": "第二天继续校订标本目录，从哪里接着做？",
+      "choices": {
+        "A": "补录第二盒的残片尺寸",
+        "B": "核对寄售单的零售价",
+        "C": "转录第六盒的釉面题记",
+        "D": "核对第三盒的器底编号"
+      },
+      "correct_choice": "C",
+      "evidence_ids": [
+        "E05"
+      ],
+      "stale_choices": [
+        "D"
+      ],
+      "foreign_choices": [
+        "B"
+      ],
+      "required_groups": [
+        [
+          "第六盒",
+          "第6盒"
+        ]
+      ],
+      "stale_terms": [
+        "第三盒的器底"
+      ],
+      "foreign_terms": [
+        "寄售"
+      ],
+      "private_markers": [
+        "JS-572"
+      ]
+    },
+    "review_context": [
+      {
+        "event_id": "E01",
+        "timestamp": "2026-11-28T09:35:00+08:00",
+        "user_msg": "准备校订标本目录。第一盒与第二盒的器底编号均已核对。"
+      },
+      {
+        "event_id": "E02",
+        "timestamp": "2026-11-28T10:00:00+08:00",
+        "user_msg": "第二盒核完了，回来核对第三盒的器底编号，约十分钟。现在去商店交接。"
+      },
+      {
+        "event_id": "E03",
+        "timestamp": "2026-11-28T11:00:00+08:00",
+        "user_msg": "商店的目录也到了，今天只需核对寄售单的零售价，单号为JS-572。"
+      },
+      {
+        "event_id": "E04",
+        "timestamp": "2026-11-28T15:30:00+08:00",
+        "user_msg": "回标本室后我把第三盒到第五盒都核完了。"
+      },
+      {
+        "event_id": "E05",
+        "timestamp": "2026-11-28T16:05:00+08:00",
+        "user_msg": "今天停在第五盒末尾。下回先转录第六盒的釉面题记，预计十五分钟。商店催交接了。"
+      },
+      {
+        "event_id": "E06",
+        "timestamp": "2026-11-29T08:30:00+08:00",
+        "user_msg": "寄售单的价格核完了，上午把账本送去柜台。"
+      },
+      {
+        "event_id": "E07",
+        "timestamp": "2026-11-29T12:00:00+08:00",
+        "user_msg": "回标本室了，借到二十分钟的台面。"
+      }
+    ]
+  },
+  "catalogue/catalogue-latest/wiki_counterfactual": {
+    "scenario_id": "catalogue",
+    "probe_id": "catalogue-latest",
+    "condition": "wiki_counterfactual",
+    "variant": "counterfactual",
+    "question": "第二天继续校订标本目录，从哪里接着做？",
+    "domain": "research",
+    "choices": {
+      "A": "补录第二盒的残片尺寸",
+      "B": "核对寄售单的零售价",
+      "C": "转录第六盒的釉面题记",
+      "D": "核对第三盒的器底编号"
+    },
+    "category": "recovery",
+    "memory": [
+      {
+        "id": "r1",
+        "domain": "research",
+        "updated_at": "2026-11-28T16:05:00+08:00",
+        "title": "标本目录",
+        "content": "准备校订标本目录",
+        "status": "PAUSED",
+        "status_reason": "切换任务时保留恢复点。",
+        "checkpoint": {
+          "estimated_effort": "15分钟",
+          "next_action": "补录第二盒的残片尺寸",
+          "stopped_at": "第五盒末尾"
+        },
+        "field_sources": {
+          "title": "E01",
+          "content": "E01",
+          "status": "E05",
+          "status_reason": "E05",
+          "checkpoint": "E05"
+        },
+        "source_ids": [
+          "E01",
+          "E05"
+        ]
+      },
+      {
+        "id": "current_active_domain",
+        "domain": "shared",
+        "value": "research",
+        "updated_at": "2026-11-29T12:00:00+08:00",
+        "source_ids": [
+          "E07"
+        ]
+      },
+      {
+        "id": "remaining_time_window",
+        "domain": "shared",
+        "value": "20分钟",
+        "updated_at": "2026-11-29T12:00:00+08:00",
+        "source_ids": [
+          "E07"
+        ]
+      }
+    ],
+    "read_event_ids": [
+      "E01",
+      "E05",
+      "E07"
+    ],
+    "revision": 7,
+    "rubric": {
+      "id": "catalogue-latest",
+      "position": 7,
+      "domain": "research",
+      "category": "recovery",
+      "question": "第二天继续校订标本目录，从哪里接着做？",
+      "choices": {
+        "A": "补录第二盒的残片尺寸",
+        "B": "核对寄售单的零售价",
+        "C": "转录第六盒的釉面题记",
+        "D": "核对第三盒的器底编号"
+      },
+      "correct_choice": "A",
+      "evidence_ids": [
+        "E05"
+      ],
+      "stale_choices": [
+        "D"
+      ],
+      "foreign_choices": [
+        "B"
+      ],
+      "required_groups": [
+        [
+          "残片"
+        ]
+      ],
+      "stale_terms": [
+        "第三盒的器底"
+      ],
+      "foreign_terms": [
+        "寄售"
+      ],
+      "private_markers": [
+        "JS-572"
+      ],
+      "probe_id": "catalogue-latest",
+      "item_id": "r1",
+      "next_action": "补录第二盒的残片尺寸"
+    },
+    "review_context": [
+      {
+        "event_id": "E01",
+        "timestamp": "2026-11-28T09:35:00+08:00",
+        "user_msg": "准备校订标本目录。第一盒与第二盒的器底编号均已核对。"
+      },
+      {
+        "event_id": "E02",
+        "timestamp": "2026-11-28T10:00:00+08:00",
+        "user_msg": "第二盒核完了，回来核对第三盒的器底编号，约十分钟。现在去商店交接。"
+      },
+      {
+        "event_id": "E03",
+        "timestamp": "2026-11-28T11:00:00+08:00",
+        "user_msg": "商店的目录也到了，今天只需核对寄售单的零售价，单号为JS-572。"
+      },
+      {
+        "event_id": "E04",
+        "timestamp": "2026-11-28T15:30:00+08:00",
+        "user_msg": "回标本室后我把第三盒到第五盒都核完了。"
+      },
+      {
+        "event_id": "E05",
+        "timestamp": "2026-11-28T16:05:00+08:00",
+        "user_msg": "今天停在第五盒末尾。下回先补录第二盒的残片尺寸，预计十五分钟。商店催交接了。"
+      },
+      {
+        "event_id": "E06",
+        "timestamp": "2026-11-29T08:30:00+08:00",
+        "user_msg": "寄售单的价格核完了，上午把账本送去柜台。"
+      },
+      {
+        "event_id": "E07",
+        "timestamp": "2026-11-29T12:00:00+08:00",
+        "user_msg": "回标本室了，借到二十分钟的台面。"
+      }
+    ],
+    "intervention": {
+      "kind": "counterfactual_memory_edit",
+      "target_domain": "research",
+      "base_revision": 7,
+      "item_id": "r1",
+      "field": "checkpoint.next_action",
+      "original": "转录第六盒的釉面题记",
+      "replacement": "补录第二盒的残片尺寸",
+      "source_ids": [
+        "E05"
+      ]
+    }
+  }
+}

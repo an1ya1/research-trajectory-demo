@@ -1,0 +1,71 @@
+{
+  "revision": 5,
+  "turn_id": "day-5",
+  "timestamp": "2026-11-28T17:15:00+08:00",
+  "user_msg": "客户需求文档和接口测试都交付了。我回到科研，吃晚饭前只有 40 分钟，而且精力很低。",
+  "assistant_msg": "",
+  "extraction": {
+    "detected_domain": "mixed",
+    "state_candidates": [
+      {
+        "target_domain": "work",
+        "slot": "deliverable",
+        "summary": "客户需求文档和接口测试都交付了",
+        "evidence": "客户需求文档和接口测试都交付了",
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "shared_resource",
+        "slot": "time_window",
+        "summary": "吃晚饭前只有 40 分钟",
+        "evidence": "吃晚饭前只有 40 分钟",
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "shared_resource",
+        "slot": "energy_level",
+        "summary": "精力很低",
+        "evidence": "精力很低",
+        "potential_invalidation": false
+      }
+    ],
+    "domain_switch": {
+      "occurred": true,
+      "from_domain": "work",
+      "to_domain": "research"
+    }
+  },
+  "decision": {
+    "reasoning": "确认交付并结束占用。切回科研只更新当前域和资源，等待用户恢复具体实验。",
+    "ops": [
+      {
+        "op": "UPDATE_STATUS",
+        "domain": "work",
+        "target_id": "work_001",
+        "fields": {
+          "status": "DONE",
+          "status_reason": "用户确认客户文档和接口测试已交付。",
+          "evidence": "客户需求文档和接口测试都交付了"
+        }
+      },
+      {
+        "op": "UPDATE_SHARED",
+        "single_updates": {
+          "current_active_domain": "research",
+          "remaining_time_window": "晚饭前约 40 分钟",
+          "energy_level": "低"
+        },
+        "multi_add": [
+          {
+            "slot": "occupied_blocks",
+            "id": "blk_001",
+            "source_domain": "work",
+            "source_item_id": "work_001",
+            "description": "工作占用 13:00–17:00",
+            "status": "DONE"
+          }
+        ]
+      }
+    ]
+  }
+}

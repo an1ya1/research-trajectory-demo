@@ -1,0 +1,20 @@
+{
+  "domain": "work",
+  "last_updated": "2026-11-28T17:15:00+08:00",
+  "items": [
+    {
+      "id": "work_001",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "补客户需求文档和接口测试",
+      "content": "补客户需求文档和接口测试。客户接口测试要核对内部字段 orchid_revision，我正在补这项测试。",
+      "status": "DONE",
+      "status_reason": "用户确认客户文档和接口测试已交付。",
+      "checkpoint": null,
+      "superseded_by": null,
+      "evidence": "客户需求文档和接口测试都交付了",
+      "deadline": "2026-11-28T17:00:00+08:00",
+      "updated_at": "2026-11-28T17:15:00+08:00"
+    }
+  ]
+}
