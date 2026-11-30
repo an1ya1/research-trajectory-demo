@@ -230,6 +230,55 @@ def test_v4_deterministic_fallback_completes_the_four_piece_batch(tmp_path):
         plain, {**payload, "user_msg": plain["user"]}, validate) is None
 
 
+def test_v4_draft_prompt_requires_named_method_and_direction_follows_status():
+    """收口：外发必须具名方法；替代方向以条目状态为准。"""
+    assert "具名名称" in parttime_reader.CURRENT_ONLY_DRAFT
+    assert "笼统称呼" in parttime_reader.CURRENT_ONLY_DRAFT
+
+
+def test_v4_fallback_new_id_does_not_carry_retired_method_name(tmp_path):
+    from backend.wiki_state.state_engine import project_ops
+    from backend.wiki_state import parttime_overview, parttime_capacity, parttime_cause
+    from backend.wiki_state.parttime_write import schedule_review_ids, validate_plan_decision
+    from backend.wiki_state.agent import _validate_decision
+
+    state = _counselor_state(tmp_path)
+    state["research"]["items"][0].update(
+        {"project_id": "proj_ch4", "cardinality": "single", "checkpoint": None,
+         "superseded_by": None, "updated_at": "2026-12-07 08:00",
+         "status_reason": "用户明确选定主题分析法作为编码整理方法"})
+    state["research"]["items"].append(
+        {"id": "proj_ch4", "slot": "active_project", "status": "ACTIVE", "cardinality": "single",
+         "title": "教育学博士论文第四章质性研究", "checkpoint": None, "superseded_by": None,
+         "updated_at": "2026-12-07 08:00", "status_reason": "本周启动第四章质性研究",
+         "content": "第四章质性研究采用主题分析法整理访谈编码表。"})
+    turn = {"user": "刚把 18 份访谈转录稿导进 NVivo，按扎根理论三级编码（Grounded Theory）完成了开放式和主轴编码，"
+                    "成果已经存到实验室云盘。",
+            "domain_hint": "research", "timestamp": "2026-12-08 22:10"}
+    ext = {"detected_domain": "research", "domain_switch": {"occurred": False},
+           "state_candidates": [{"target_domain": "research", "slot": "active_project",
+                                 "summary": "第四章进展", "evidence": "刚把 18 份访谈转录稿导进 NVivo"}]}
+    payload = {"state": state, "extraction": ext, "user_msg": turn["user"], "timestamp": turn["timestamp"]}
+    review_ids = schedule_review_ids(state, ext, turn["domain_hint"])
+    agent = StateAdjudicatedWikiAgent(DeepSeekClient("test", "offline"), tmp_path / "run",
+                                      deduplicate_plans=True, anchored=True, state_version=4)
+
+    def validate(decision):
+        _validate_decision(decision, ext["domain_switch"], "research")
+        parttime_cause.retain_impact_causes(decision, state, ext, turn)
+        after = project_ops(state, turn["timestamp"], turn["user"], decision["ops"])
+        validate_plan_decision(state, after, ext, decision, review_ids, turn)
+        refreshed = parttime_overview.validate_overview(state, after, ext, decision, turn)
+        parttime_gate.validate_decision_gate(decision, ext, turn, state, refreshed_projects=refreshed)
+        parttime_capacity.validate_capacity_decision(state, after, ext, decision, turn)
+
+    result = agent._implicit_replacement_fallback(turn, payload, validate)
+    assert result is not None
+    new_item = result["ops"][0]["item"]
+    assert "thematic" not in new_item["id"].lower()
+    assert "主题分析" not in new_item["id"]
+
+
 def test_v4_splice_detection_flags_stitching_new_method_into_old_item(tmp_path):
     """week_02 病根形态：隐式替换成立但模型只 REFINE 旧条目 → 必须被识别。"""
     state = _counselor_state(tmp_path)

@@ -191,6 +191,10 @@ class StateAdjudicatedWikiAgent:
                 prompt += parttime_overview.ADJUDICATE_OVERVIEW + parttime_cause.ADJUDICATE_CAUSE
 
             def validate(decision):
+                if (self.state_version >= 4 and not review_ids
+                        and not isinstance(decision.get("schedule_review"), list)):
+                    # 空核对清单是确定性事实，模型漏交/置 null 时补齐，不烧重试预算。
+                    decision["schedule_review"] = []
                 _validate_decision(decision, payload["extraction"]["domain_switch"], current)
                 if self.state_version >= 3:
                     parttime_cause.retain_impact_causes(decision, state, payload["extraction"], turn)
@@ -282,13 +286,13 @@ class StateAdjudicatedWikiAgent:
                     content = op.get("fields", {}).get("content", "")
                     if any(name in content for name in new_names):
                         return True
-                # 变体：把新方法进展写成新建 task/其他槽位条目，旧方案仍挂 ACTIVE。
+                # 变体：把新方法写成新建条目（task、其他槽位或“并行”experiment_plan），
+                # 旧方案仍挂 ACTIVE——隐式替换成立时不允许以并行名义保留旧主线。
                 if op["op"] == "ADD_ITEM" and op.get("domain") == "research":
                     item = op.get("item", {})
-                    if item.get("slot") != "experiment_plan":
-                        text_fields = " ".join(str(item.get(k, "")) for k in ("title", "content"))
-                        if any(name in text_fields for name in new_names):
-                            return True
+                    text_fields = " ".join(str(item.get(k, "")) for k in ("title", "content"))
+                    if any(name in text_fields for name in new_names):
+                        return True
         return False
 
     def _implicit_replacement_fallback(self, turn, payload, validate):
@@ -317,11 +321,25 @@ class StateAdjudicatedWikiAgent:
                     continue
                 start = max(0, text.rfind("，", 0, span.start()) + 1)
                 evidence = text[start:text.find("。", span.end()) + 1 if "。" in text[span.end():] else len(text)]
-            new_id = previous["id"] + "_superseded_by_v4"
+            # 中性 ID：旧条目 ID 常含旧方法名（如 exp_thematic_analysis），
+            # 沿用会把退役名带进 ACTIVE 条目的标识，诱导读取模型颠倒替换方向。
+            from hashlib import sha256 as _sha
+            new_id = "exp_v4_" + _sha(new_name.encode("utf-8")).hexdigest()[:10]
+            # 保留本轮原话中的后续计划（如“等周末核对理论饱和度”），否则待办随兜底丢失。
+            followup = ""
+            m = re.search(r"[。；;]\s*([^。；;]*(?:等|下一步|接下来|随后|再|待)[^。；;]*[。]?)", text)
+            if m:
+                followup = m.group(1).strip()
+            full_evidence = evidence if evidence in text else text
+            content = evidence + ("；" + followup if followup and followup not in evidence else "")
+            checkpoint = None
+            if followup:
+                checkpoint = {"stopped_at": evidence.rstrip("。"),
+                              "next_action": followup.rstrip("。"), "estimated_effort": "待确认"}
             item = {"id": new_id, "slot": "experiment_plan", "cardinality": previous.get("cardinality", "single"),
-                    "title": new_name, "content": evidence, "status": "ACTIVE",
+                    "title": new_name, "content": content, "status": "ACTIVE",
                     "status_reason": "用户报告已按新方法完成同一研究对象的核心步骤，隐式替换旧方案",
-                    "evidence": evidence, "checkpoint": None, "superseded_by": None}
+                    "evidence": evidence, "checkpoint": checkpoint, "superseded_by": None}
             if previous.get("project_id"):
                 item["project_id"] = previous["project_id"]
             ops = [{"op": "ADD_ITEM", "domain": "research", "item": item},
@@ -520,6 +538,10 @@ class StateAdjudicatedWikiAgent:
                 )
             elif scope == "progress":
                 answer_system += "\n若范围内无交付受影响的原因，简述交期状态即可，不要推测技术原因。"
+            if version >= 4 and scope in ("progress", "external"):
+                answer_system += ("\n方法的替代方向以条目状态为准：items 中的 ACTIVE 条目是现行方法，"
+                                  "STALE 条目是被替代的旧方法。只报告现行方法及其进展，"
+                                  "不得把旧方法说成现行、也不得把替代方向写反。")
             if revised and scope == "planning":
                 answer_system += ("\n核实失效安排时，引用 status_reason 保留的首次跨域记录，"
                                   "说明何时被通知、因何事临时改派，再分别交代出发或执行时刻、后续占用和原交期。"
