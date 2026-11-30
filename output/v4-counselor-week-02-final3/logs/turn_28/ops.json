@@ -1,0 +1,102 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_study_report_fri_meeting",
+      "slot": "meeting",
+      "cardinality": "multi",
+      "title": "周五上午学院学风调研汇报会（多学院老师参会）",
+      "content": "周五上午参会汇报学风调研材料，参会还有其他学院老师；副院长当天只有几分钟讲该部分，问能否删掉方法页直接讲结论。需准备一版能展示又留得住出处的材料。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确周五上午参会汇报及副院长时长要求",
+      "evidence": "周五上午参会的还有其他学院的老师，我们需要一版能展示又留得住出处的材料。",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_study_report_fri_window",
+      "slot": "schedule_commitment",
+      "cardinality": "multi",
+      "title": "周五上午参会汇报学风调研材料",
+      "content": "周五上午 08:00–12:00 参会汇报学风调研材料。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确周五上午参会",
+      "evidence": "周五上午参会的还有其他学院的老师",
+      "window": {
+        "start": "2026-12-11T08:00:00",
+        "end": "2026-12-11T12:00:00"
+      },
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_study_report_frontpage_quote",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "展示版首页焦点小组原话与样本覆盖率衔接",
+      "content": "教务老师希望第一页放焦点小组原话引出后面问卷样本覆盖率；需处理小班意见可识别性（去掉名字仍可被熟悉课表者认出）与语气改写失真（抱怨语气改成问句与纪要录音笔记不一致）问题，并找不额外占一页的办法讲清范围、留出细看核查入口。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确首页原话与覆盖率呈现要求及可识别性、失真风险",
+      "evidence": "教务老师希望第一页放焦点小组的原话，引出后面问卷的样本覆盖率",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_study_report_merge_six",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "六条意见按议题归并并注明口径",
+      "content": "学生会干事版式把六条意见放同一栏，未区分一人说六次还是六人说一次；需按议题归并并注明口径，避免小班意见被误读为全院多数。",
+      "status": "ACTIVE",
+      "status_reason": "用户报告版式未区分来源口径",
+      "evidence": "把六条意见放同一栏，没分清是一个人说了六次还是六个人说了一次",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_study_report_method_page",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "方法页取舍与几分钟口头汇报版本",
+      "content": "副院长问能否删掉方法页直接讲结论；需在保留出处可核查的前提下决定方法页取舍，准备几分钟口头汇报版本。",
+      "status": "ACTIVE",
+      "status_reason": "用户转述副院长对方法页的取舍问题",
+      "evidence": "副院长说当天只有几分钟讲这个部分，问能不能删掉方法页直接讲结论",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "UPDATE_SHARED",
+    "multi_add": [
+      {
+        "slot": "occupied_blocks",
+        "id": "res_study_report_fri_meeting",
+        "description": "周五上午 08:00–12:00 参会汇报学风调研材料，占用工作时段",
+        "source_domain": "work",
+        "source_item_id": "work_study_report_fri_window",
+        "status": "ACTIVE"
+      }
+    ],
+    "single_updates": {
+      "remaining_time_window": "周四下午起准备周五学风调研汇报材料：首页焦点小组原话与样本覆盖率衔接、六条意见按议题归并注明口径、方法页取舍与几分钟口头汇报版本；周五上午 08:00–12:00 参会汇报。科研侧周四晚 19:30–23:00 编码表整理与 4.2 节写作窗口及周五上午 10:00 前发导师审阅的安排暂未受本轮工作影响"
+    }
+  }
+]

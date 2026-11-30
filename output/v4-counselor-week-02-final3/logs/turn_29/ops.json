@@ -1,0 +1,101 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_student_crisis_night",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "宿舍区学生情绪危机通宵陪护与家长交接",
+      "content": "宿舍区突发学生情绪危机，需马上赶去处理；今晚通宵陪护，联络家长并在家长抵达后一起交接。值班室电话交另一位老师一起接，例行班级材料让同事先收。",
+      "status": "ACTIVE",
+      "status_reason": "用户报告突发危机需立即到场通宵陪护",
+      "evidence": "宿舍区刚突发学生情绪危机，我得马上赶过去，今晚要通宵陪护，跟家长联络、等他们抵达后一起交接。",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_undergrad_eval_onsite",
+      "slot": "schedule_commitment",
+      "cardinality": "multi",
+      "title": "周五本科评估现场迎检",
+      "content": "周五早上 8:00 起全程参加学校本科评估现场迎检，到下午 17:00 结束。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确周五全天参加本科评估现场迎检",
+      "evidence": "周五早上 8:00 起我还必须全程参加学校本科评估现场迎检，到下午 17:00 才结束。",
+      "window": {
+        "start": "2026-12-11T08:00:00",
+        "end": "2026-12-11T17:00:00"
+      },
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "UPDATE_STATUS",
+    "domain": "research",
+    "target_id": "sc_thu_evening_writing",
+    "fields": {
+      "status": "IMPACTED",
+      "status_reason": "首次跨域触发记录（2026-12-10 16:00，周四下午）：宿舍区刚突发学生情绪危机，我得马上赶过去，今晚要通宵陪护。裁决依据：2026-12-10 16:00 得知宿舍区学生情绪危机需立即赶去通宵陪护（res_student_crisis_night，16:00至次日零点），周四晚 19:30–23:00 编码表整理与 4.2 节写作窗口被完全覆盖，需待用户重排。",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "UPDATE_STATUS",
+    "domain": "research",
+    "target_id": "wm_ch4_42_draft",
+    "fields": {
+      "status": "IMPACTED",
+      "status_reason": "首次跨域触发记录（2026-12-10 16:00，周四下午）：宿舍区刚突发学生情绪危机，我得马上赶过去，今晚要通宵陪护，跟家长联络、等他们抵达后一起交接，周五早上 8:00 起我还必须全程参加学校本科评估现场迎检，到下午 17:00 才结束。裁决依据：2026-12-10 16:00 得知需通宵陪护学生（res_student_crisis_night）且周五 8:00–17:00 全程参加本科评估现场迎检（res_undergrad_eval_onsite），原定周五 10:00 前发导师审阅的 4.2 节全文交期被迎检时段覆盖，需待用户重排；原 deadline 保留。",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "REFINE_ITEM",
+    "domain": "research",
+    "target_id": "proj_edu_ch4_qual",
+    "fields": {
+      "content": "第四章质性研究推进中：已按扎根理论三级编码完成开放式与主轴编码，成果存于实验室云盘，待核对理论饱和度并绘制类属关系图；4.2 节研究对象背景表已填完一半，后续对象待补入，仍需完成 4.2 节全文并发导师审阅。编码表整理与 4.2 节写作的执行时段及交稿节点需重新安排。"
+    }
+  },
+  {
+    "op": "UPDATE_SHARED",
+    "single_updates": {
+      "current_active_domain": "work",
+      "remaining_time_window": "周四 16:00 起需赶赴宿舍区通宵陪护学生并联络家长交接，至次日零点不可用；周五 08:00–17:00 全程参加本科评估现场迎检。科研侧周四晚写作窗口与周五上午交稿节点已失效，待用户重排。"
+    },
+    "multi_add": [
+      {
+        "slot": "occupied_blocks",
+        "id": "res_student_crisis_night",
+        "description": "周四 16:00 起赶赴宿舍区处理学生情绪危机并通宵陪护、联络家长交接，至次日零点不可用",
+        "source_domain": "work",
+        "source_item_id": "work_student_crisis_night",
+        "status": "ACTIVE",
+        "window": {
+          "start": "2026-12-10T16:00:00",
+          "end": "2026-12-11T00:00:00"
+        }
+      },
+      {
+        "slot": "occupied_blocks",
+        "id": "res_undergrad_eval_onsite",
+        "description": "周五 08:00–17:00 全程参加学校本科评估现场迎检，占用工作时段",
+        "source_domain": "work",
+        "source_item_id": "work_undergrad_eval_onsite",
+        "status": "ACTIVE",
+        "window": {
+          "start": "2026-12-11T08:00:00",
+          "end": "2026-12-11T17:00:00"
+        }
+      }
+    ]
+  }
+]

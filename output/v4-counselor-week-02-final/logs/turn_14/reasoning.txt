@@ -1,0 +1,1 @@
+本轮 extraction 未输出 research.experiment_plan 候选，缺少同一实验实现的替换证据，故不将 exp_thematic_analysis 标 STALE，保留原方案状态。用户报告已按扎根理论完成 18 份访谈的开放式与主轴编码，作为并行实验方案新增并挂到 proj_qual_ch4；周末核对饱和度与画类属关系图无具体日期时间，仅作独立 task 与 checkpoint，不建 schedule_commitment。领域切回 research，更新 current_active_domain。原周四晚写作窗口与 4.2 节交稿节点无新工作占用证据，保持 ACTIVE。父卡总览需标出在用方案名称。

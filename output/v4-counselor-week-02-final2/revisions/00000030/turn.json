@@ -1,0 +1,21 @@
+{
+  "revision": 30,
+  "turn_id": "30",
+  "timestamp": "2026-12-10 20:12",
+  "user_msg": "白天的团建发票补件已由经办老师签收，学生问明天还用不用带复印件到办公室，我转给财务统一答复了。",
+  "assistant_msg": "那就在活动记录上留好签收时间和负责答复的岗位，学生可以按同一条回复查询。",
+  "extraction": {
+    "type": "json_object",
+    "detected_domain": "work",
+    "domain_switch": {
+      "occurred": false,
+      "from_domain": null,
+      "to_domain": null
+    },
+    "state_candidates": []
+  },
+  "decision": {
+    "ops": [],
+    "reasoning": "本轮没有状态变化。"
+  }
+}

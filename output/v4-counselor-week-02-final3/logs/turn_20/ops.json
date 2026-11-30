@@ -1,0 +1,82 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_study_metric_incomparable",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "问卷时长与焦点小组复习印象不可比说明",
+      "content": "教务同事提议把问卷‘每周自主学习时长’与焦点小组‘最近印象最深的一次复习’合成一个平均数以便汇报图简洁；两道问题时间窗完全不同（一为考前两天，一为大作业赶工那一周），需在汇报中直观说明技术上不可比。",
+      "status": "ACTIVE",
+      "status_reason": "用户报告协调会提议合并两类不可比数据并询问如何直观说明",
+      "evidence": "教务同事想把问卷里‘每周自主学习时长’和焦点小组里‘最近印象最深的一次复习’合成一个平均数",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_study_coverage_channel",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "样本覆盖率按渠道分年级专业展示",
+      "content": "高年级反馈多来自保研宣讲群，大一大二按行政班发链接；样本覆盖率不能只看提交总量，需分渠道展示年级与专业覆盖。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确覆盖率不能只看提交总量",
+      "evidence": "样本覆盖率不能只看提交总量",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_study_slide_layout",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "学院汇报草稿排版过一遍",
+      "content": "幻灯片同学已把两张图贴进学院汇报草稿，今天还需过一次排版。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确今天需完成汇报草稿排版",
+      "evidence": "做幻灯片的同学已经把两张图贴进学院汇报草稿，今天还得过一次排版",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_study_seat_booking_caveat",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "自习座位预约总量解释边界",
+      "content": "汇报组想用自习座位预约总量解释问卷学习时长变化；平台只统计需预约的两个房间、不记录到场，本周一个房间停用检修，趋势图易误导读者以为所有学习时长都发生在那里。需将预约数字单列为场地运行情况并注明覆盖范围与检修日期。",
+      "status": "ACTIVE",
+      "status_reason": "用户报告预约数据覆盖与检修限制，需避免误导",
+      "evidence": "平台只统计了需要预约的两个房间，还不记录预约后有没有到场；这周恰好有一个房间停用检修",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "UPDATE_SHARED",
+    "single_updates": {
+      "remaining_time_window": "周三下午协调会后：需完成汇报草稿排版、说明问卷与焦点小组数据不可比、分渠道展示样本覆盖、单列自习座位预约数据并注明覆盖范围与检修日期，周五前完成学院汇报材料"
+    },
+    "multi_add": [
+      {
+        "slot": "occupied_blocks",
+        "id": "res_study_coord_meeting",
+        "description": "周三下午学风调研协调会后需处理数据不可比说明、样本覆盖分渠道展示、汇报草稿排版及预约数据解释边界，占用本周工作时段",
+        "source_domain": "work",
+        "source_item_id": "work_study_metric_incomparable",
+        "status": "ACTIVE"
+      }
+    ]
+  }
+]

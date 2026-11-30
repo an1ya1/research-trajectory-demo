@@ -1,0 +1,48 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "research",
+    "item": {
+      "id": "exp_v4_89c1d9c0b1",
+      "slot": "experiment_plan",
+      "cardinality": "multi",
+      "title": "扎根理论三级编码",
+      "content": "按扎根理论三级编码（Grounded Theory）完成了开放式和主轴编码，成果已经存到实验室云盘。；等周末回来统一核对理论饱和度，再把类属关系图画出来。",
+      "status": "ACTIVE",
+      "status_reason": "用户报告已按新方法完成同一研究对象的核心步骤，隐式替换旧方案",
+      "evidence": "按扎根理论三级编码（Grounded Theory）完成了开放式和主轴编码，成果已经存到实验室云盘。",
+      "checkpoint": {
+        "stopped_at": "按扎根理论三级编码（Grounded Theory）完成了开放式和主轴编码，成果已经存到实验室云盘",
+        "next_action": "等周末回来统一核对理论饱和度，再把类属关系图画出来",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null,
+      "project_id": "proj_edu_ch4_qual"
+    }
+  },
+  {
+    "op": "UPDATE_STATUS",
+    "domain": "research",
+    "target_id": "exp_thematic_analysis",
+    "fields": {
+      "status": "STALE",
+      "status_reason": "已被 扎根理论三级编码 隐式替换",
+      "checkpoint": null,
+      "superseded_by": "exp_v4_89c1d9c0b1"
+    }
+  },
+  {
+    "op": "REFINE_ITEM",
+    "domain": "research",
+    "target_id": "proj_edu_ch4_qual",
+    "fields": {
+      "content": "第四章质性研究推进中：采用扎根理论三级编码（Thematic Analysis）整理访谈编码表，周四晚完成编码表与 4.2 节全文，周五上午 10:00 前发导师审阅；当前先核对录音匿名编号。"
+    }
+  },
+  {
+    "op": "UPDATE_SHARED",
+    "single_updates": {
+      "current_active_domain": "research"
+    }
+  }
+]

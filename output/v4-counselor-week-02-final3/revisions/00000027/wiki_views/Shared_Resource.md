@@ -1,0 +1,26 @@
+# Shared Resource
+
+最后更新：2026-12-10 13:05
+
+## 当前资源
+
+- `current_active_domain`：work
+- `remaining_time_window`：周四上午前需用已有导出表完成满意度分母拆分（原本该答/不在范围）、满意度旧与终两列核对及绕开跳转异常标注，尽量不重发问卷；科研侧周四晚 19:30–23:00 编码表整理与 4.2 节写作窗口及周五上午 10:00 前发导师审阅的安排暂未受本轮工作影响
+
+## occupied_blocks
+
+- **ACTIVE** `res_orient_notice_tomorrow` 明日需向全班发出到场可用的通知，占用明日通知发送时段（来源：`work_orient_notice_deliverable`）
+- **ACTIVE** `res_room_negotiation_pm` 今日下午两边老师均有空，用于自习室时段协商，占用下午协商时段（来源：`work_room_slot_conflict`）
+- **ACTIVE** `res_donation_ledger_pm` 今日下午用于班费与代收款分账调整及班级汇总去重核查，占用下午账务处理时段（来源：`work_donation_ledger_fix`）
+- **ACTIVE** `res_study_survey_week` 本周临时增加本科生学风调研：问卷口径核对、今日试发两个班后核对重复提交与草稿覆盖、分别统计覆盖率与有效率、周五提交学院汇报材料，占用本周工作时段（来源：`work_study_survey_align`）
+- **ACTIVE** `res_study_focus_group_week` 本周学风焦点小组第一场已完成，需进行两栏编码整理并周五提交一页汇报材料，占用本周工作时段（来源：`work_study_focus_group_report_onepager`）
+- **ACTIVE** `res_club_photo_deadline` 明日中午前需完成社团年度风采项目作品提交，占用明日中午前交稿时段（来源：`work_club_photo_submit`）
+- **ACTIVE** `res_study_coord_meeting` 周三下午学风调研协调会后需处理数据不可比说明、样本覆盖分渠道展示、汇报草稿排版及预约数据解释边界，占用本周工作时段（来源：`work_study_metric_incomparable`）
+- **ACTIVE** `res_study_skip_logic` 需用已有导出表拆分满意度分母口径、核对满意度旧/终两列并标注绕开跳转异常，占用本周工作时段（来源：`work_study_skip_logic_denominator`）
+- **ACTIVE** `res_study_focus_group2_review` 周四上午复核第二组学生焦点访谈记录并做编码整理，占用工作时段（来源：`work_study_focus_group2_review`）
+- **ACTIVE** `res_study_intern_coverage` 周四上午处理实习生归类与覆盖不足说明：整理发放渠道与答卷样本分开的报告说明、确认补发取决于实习单位、拟增公开自愿入口并提醒不重复提交，占用工作时段（来源：`work_study_intern_coverage_note`）
+- **ACTIVE** `res_scholarship_review` 周四上午起处理奖学金院赛实践加分复核：设计受理方式、核查备份修订、回应申请人疑问并告知进度反馈渠道，占用本周工作时段（来源：`work_scholarship_review_intake`）
+- **ACTIVE** `res_meal_receipt_reconcile` 周四中午起处理团建参访餐费票据逐笔对账：核对总餐单与签收表人数差异、订金与尾款票据关系及垫款分摊口径，占用工作时段（来源：`work_meal_receipt_reconcile`）
+
+## compute_or_env_constraints
+

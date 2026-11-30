@@ -1,0 +1,86 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_learning_skip_denominator",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "晚自习预约跳题者不计入满意度分母",
+      "content": "问卷中“这学期有没有用过晚自习预约”选没用过即跳过评价页；学院导出表把被跳过者一并算进满意度分母，导致汇报材料写成多半学生不满意。需用已有导出表区分应答题者与不在题目范围内者（另一校区无预约入口、只在白天进自习室无此需求），并向办公室说明口径。",
+      "status": "ACTIVE",
+      "status_reason": "用户报告学院分母口径错误并要求用已有表区分情况",
+      "evidence": "把所有被跳过的人也算进分母",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_learning_column_merge",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "满意度旧与满意度终两列合并核对",
+      "content": "后台一键导出的原始表变量名改过一次，存在“满意度旧”和“满意度终”两列，需核对并合并，避免统计时取错列。",
+      "status": "ACTIVE",
+      "status_reason": "用户报告导出表存在两列同名不同版本字段",
+      "evidence": "有两列分别叫满意度旧和满意度终",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_learning_skip_anomaly_note",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "试填期绕开跳转异常答卷单独说明",
+      "content": "试填期间有人绕开跳转在手机上直接翻到评价页，答案看起来有值却不一定用过预约；需把这类异常答卷单独说明，不看到有数字就算有效。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确要把异常答卷单独说明而非计为有效",
+      "evidence": "我打算把这种异常单独说明，而不是看到有数字就算有效",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_learning_resend_window",
+      "slot": "schedule_commitment",
+      "cardinality": "multi",
+      "title": "周四上午重发问卷（倾向避免）",
+      "content": "周四上午若重新收一次问卷，会让同一个班收到第三个链接；用户倾向尽量用已有表区分情况，避免重发。",
+      "status": "ACTIVE",
+      "status_reason": "用户提及周四上午重发窗口但倾向不重发",
+      "evidence": "周四上午再重新收一次问卷会让同一个班收到第三个链接",
+      "checkpoint": null,
+      "superseded_by": null,
+      "window": {
+        "start": "2026-12-10T08:00:00",
+        "end": "2026-12-10T12:00:00"
+      }
+    }
+  },
+  {
+    "op": "UPDATE_SHARED",
+    "single_updates": {
+      "current_active_domain": "work"
+    },
+    "multi_add": [
+      {
+        "slot": "occupied_blocks",
+        "id": "block_learning_resend_1210",
+        "description": "工作占用：周四上午重发学风问卷窗口（用户倾向避免，尽量用已有表区分）",
+        "source_domain": "work",
+        "source_item_id": "work_learning_resend_window",
+        "status": "ACTIVE"
+      }
+    ]
+  }
+]

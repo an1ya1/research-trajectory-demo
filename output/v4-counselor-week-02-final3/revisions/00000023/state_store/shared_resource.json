@@ -1,0 +1,83 @@
+{
+  "domain": "shared_resource",
+  "last_updated": "2026-12-10 08:05",
+  "single_slots": {
+    "current_active_domain": {
+      "value": "work",
+      "updated_at": "2026-12-10 08:05"
+    },
+    "remaining_time_window": {
+      "value": "周四上午前需用已有导出表完成满意度分母拆分（原本该答/不在范围）、满意度旧与终两列核对及绕开跳转异常标注，尽量不重发问卷；科研侧周四晚 19:30–23:00 编码表整理与 4.2 节写作窗口及周五上午 10:00 前发导师审阅的安排暂未受本轮工作影响",
+      "updated_at": "2026-12-10 08:05"
+    }
+  },
+  "multi_slots": {
+    "occupied_blocks": [
+      {
+        "id": "res_orient_notice_tomorrow",
+        "status": "ACTIVE",
+        "description": "明日需向全班发出到场可用的通知，占用明日通知发送时段",
+        "source_domain": "work",
+        "source_item_id": "work_orient_notice_deliverable",
+        "updated_at": "2026-12-08 09:12"
+      },
+      {
+        "id": "res_room_negotiation_pm",
+        "status": "ACTIVE",
+        "description": "今日下午两边老师均有空，用于自习室时段协商，占用下午协商时段",
+        "source_domain": "work",
+        "source_item_id": "work_room_slot_conflict",
+        "updated_at": "2026-12-08 15:12"
+      },
+      {
+        "id": "res_donation_ledger_pm",
+        "status": "ACTIVE",
+        "description": "今日下午用于班费与代收款分账调整及班级汇总去重核查，占用下午账务处理时段",
+        "source_domain": "work",
+        "source_item_id": "work_donation_ledger_fix",
+        "updated_at": "2026-12-08 16:50"
+      },
+      {
+        "id": "res_study_survey_week",
+        "status": "ACTIVE",
+        "description": "本周临时增加本科生学风调研：问卷口径核对、今日试发两个班后核对重复提交与草稿覆盖、分别统计覆盖率与有效率、周五提交学院汇报材料，占用本周工作时段",
+        "source_domain": "work",
+        "source_item_id": "work_study_survey_align",
+        "updated_at": "2026-12-09 10:46"
+      },
+      {
+        "id": "res_study_focus_group_week",
+        "status": "ACTIVE",
+        "description": "本周学风焦点小组第一场已完成，需进行两栏编码整理并周五提交一页汇报材料，占用本周工作时段",
+        "source_domain": "work",
+        "source_item_id": "work_study_focus_group_report_onepager",
+        "updated_at": "2026-12-09 12:25"
+      },
+      {
+        "id": "res_club_photo_deadline",
+        "status": "ACTIVE",
+        "description": "明日中午前需完成社团年度风采项目作品提交，占用明日中午前交稿时段",
+        "source_domain": "work",
+        "source_item_id": "work_club_photo_submit",
+        "updated_at": "2026-12-09 14:10"
+      },
+      {
+        "id": "res_study_coord_meeting",
+        "status": "ACTIVE",
+        "description": "周三下午学风调研协调会后需处理数据不可比说明、样本覆盖分渠道展示、汇报草稿排版及预约数据解释边界，占用本周工作时段",
+        "source_domain": "work",
+        "source_item_id": "work_study_metric_incomparable",
+        "updated_at": "2026-12-09 15:28"
+      },
+      {
+        "id": "res_study_skip_logic",
+        "status": "ACTIVE",
+        "description": "需用已有导出表拆分满意度分母口径、核对满意度旧/终两列并标注绕开跳转异常，占用本周工作时段",
+        "source_domain": "work",
+        "source_item_id": "work_study_skip_logic_denominator",
+        "updated_at": "2026-12-10 08:05"
+      }
+    ],
+    "compute_or_env_constraints": []
+  }
+}

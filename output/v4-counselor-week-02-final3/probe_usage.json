@@ -1,0 +1,174 @@
+{
+  "P1_checkpoint_and_resource": {
+    "RawChatAgent": [
+      {
+        "stage": "answer",
+        "attempt": 1,
+        "http_status": 200,
+        "prompt_tokens": 10869
+      }
+    ],
+    "StaticAppendWikiAgent": [
+      {
+        "stage": "answer",
+        "attempt": 1,
+        "http_status": 200,
+        "prompt_tokens": 400
+      }
+    ],
+    "StateAdjudicatedWikiAgent": [
+      {
+        "stage": "route",
+        "attempt": 1,
+        "http_status": 200,
+        "prompt_tokens": 404
+      },
+      {
+        "stage": "answer",
+        "attempt": 1,
+        "http_status": 200,
+        "prompt_tokens": 1729
+      }
+    ]
+  },
+  "P2_implicit_premise": {
+    "RawChatAgent": [
+      {
+        "stage": "answer",
+        "attempt": 1,
+        "http_status": 200,
+        "prompt_tokens": 10869
+      }
+    ],
+    "StaticAppendWikiAgent": [
+      {
+        "stage": "answer",
+        "attempt": 1,
+        "http_status": 200,
+        "prompt_tokens": 620
+      }
+    ],
+    "StateAdjudicatedWikiAgent": [
+      {
+        "stage": "route",
+        "attempt": 1,
+        "http_status": 200,
+        "prompt_tokens": 404
+      },
+      {
+        "stage": "audit",
+        "attempt": 1,
+        "http_status": 200,
+        "prompt_tokens": 516
+      },
+      {
+        "stage": "answer",
+        "attempt": 1,
+        "http_status": 200,
+        "prompt_tokens": 1656
+      }
+    ]
+  },
+  "P3_domain_collision": {
+    "RawChatAgent": [
+      {
+        "stage": "answer",
+        "attempt": 1,
+        "http_status": 200,
+        "prompt_tokens": 10873
+      }
+    ],
+    "StaticAppendWikiAgent": [
+      {
+        "stage": "answer",
+        "attempt": 1,
+        "http_status": 200,
+        "prompt_tokens": 660
+      }
+    ],
+    "StateAdjudicatedWikiAgent": [
+      {
+        "stage": "route",
+        "attempt": 1,
+        "http_status": 200,
+        "prompt_tokens": 408
+      },
+      {
+        "stage": "answer",
+        "attempt": 1,
+        "http_status": 200,
+        "prompt_tokens": 1091
+      }
+    ]
+  },
+  "P4_cross_domain_invalidation": {
+    "RawChatAgent": [
+      {
+        "stage": "answer",
+        "attempt": 1,
+        "http_status": 200,
+        "prompt_tokens": 10881
+      }
+    ],
+    "StaticAppendWikiAgent": [
+      {
+        "stage": "answer",
+        "attempt": 1,
+        "http_status": 200,
+        "prompt_tokens": 624
+      }
+    ],
+    "StateAdjudicatedWikiAgent": [
+      {
+        "stage": "route",
+        "attempt": 1,
+        "http_status": 200,
+        "prompt_tokens": 416
+      },
+      {
+        "stage": "audit",
+        "attempt": 1,
+        "http_status": 200,
+        "prompt_tokens": 547
+      },
+      {
+        "stage": "answer",
+        "attempt": 1,
+        "http_status": 200,
+        "prompt_tokens": 2143
+      }
+    ]
+  },
+  "P5_downstream_action": {
+    "RawChatAgent": [
+      {
+        "stage": "answer",
+        "attempt": 1,
+        "http_status": 200,
+        "prompt_tokens": 10879
+      }
+    ],
+    "StaticAppendWikiAgent": [
+      {
+        "stage": "answer",
+        "attempt": 1,
+        "http_status": 200,
+        "prompt_tokens": 771
+      }
+    ],
+    "StateAdjudicatedWikiAgent": [
+      {
+        "stage": "route",
+        "attempt": 1,
+        "http_status": 200,
+        "prompt_tokens": 414
+      },
+      {
+        "stage": "answer",
+        "attempt": 2,
+        "http_status": 200,
+        "prompt_tokens": 1097
+      }
+    ]
+  }
+}

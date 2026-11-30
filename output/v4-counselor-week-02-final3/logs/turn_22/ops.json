@@ -1,0 +1,31 @@
+[
+  {
+    "op": "REFINE_ITEM",
+    "domain": "research",
+    "target_id": "wm_ch4_42_draft",
+    "fields": {
+      "content": "第四章 4.2 节研究对象背景表已填完一半，后续研究对象尚未补入；仍需完成 4.2 节全文并在周五上午 10:00 前发导师审阅。",
+      "checkpoint": {
+        "stopped_at": "4.2 节研究对象背景表已填完一半",
+        "next_action": "接着补后面的研究对象",
+        "estimated_effort": "待确认"
+      },
+      "evidence": "论文 4.2 节研究对象背景表刚填完一半，后面的对象还没补进去。"
+    }
+  },
+  {
+    "op": "REFINE_ITEM",
+    "domain": "research",
+    "target_id": "proj_edu_ch4_qual",
+    "fields": {
+      "content": "第四章质性研究推进中：已按扎根理论三级编码完成开放式与主轴编码，成果存于实验室云盘，待周末核对理论饱和度并绘制类属关系图；4.2 节研究对象背景表已填完一半，后续对象待补入，仍需完成 4.2 节全文并按原定交期发导师审阅。"
+    }
+  },
+  {
+    "op": "UPDATE_SHARED",
+    "single_updates": {
+      "current_active_domain": "research",
+      "remaining_time_window": "周三晚 22:35 起可继续补 4.2 节研究对象背景表后续对象；周四晚 19:30–23:00 为编码表整理与 4.2 节写作窗口，周五上午 10:00 前需发导师审阅"
+    }
+  }
+]

@@ -1,0 +1,48 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_club_photo_submit",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "社团年度风采项目作品明日中午前提交",
+      "content": "宣传部催明天中午前交作品；需在尊重参与者选择的前提下给出按时完成办法，区分现场照片、参与证明与公开展示用途，不简单全部打码。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确宣传部催明天中午前交作品",
+      "evidence": "宣传部催明天中午前交作品，我要给社团一条能按时完成又尊重参与者选择的办法",
+      "deadline": "2026-12-10T12:00:00",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_club_photo_consent",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "按公开渠道范围重新核对参与者授权",
+      "content": "原同意范围为班级内部展示，本次公众号允许转发到校外，使用范围已变化；临时参加者未答应上学院公众号，班群转发不等于授权；需按新范围重新核对授权，并处理可识别信息（宿舍门牌、学生证挂绳、印姓名队服）与调暗底图仍需核对的问题。",
+      "status": "ACTIVE",
+      "status_reason": "用户报告使用范围变化且临时参加者未授权",
+      "evidence": "原来同意的是在班级内部展示，这次公众号允许转发到校外，使用范围已经变了",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "UPDATE_SHARED",
+    "multi_add": [
+      {
+        "slot": "occupied_blocks",
+        "id": "res_club_photo_deadline",
+        "description": "明日中午前需完成社团年度风采项目作品提交，占用明日中午前交稿时段",
+        "source_domain": "work",
+        "source_item_id": "work_club_photo_submit",
+        "status": "ACTIVE"
+      }
+    ]
+  }
+]

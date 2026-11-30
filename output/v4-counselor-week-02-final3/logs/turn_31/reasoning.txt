@@ -1,0 +1,1 @@
+本轮用户报告已安顿家长在值班室、手机热点不稳、精力疲惫，仅打算先看一眼论文。这是对既有通宵陪护占用（res_student_crisis_night）的现场状态更新，不产生新的跨域失效：科研侧周四晚写作窗口与周五交稿节点已在 16:00 批次标为 IMPACTED，无需重复变更。按规则刷新共享单值：remaining_time_window 写明当前时刻/地点、连接条件、剩余碎片与精力、次日赴现场时间及预计占用；energy_level 记录疲惫；compute_or_env_constraints 新增手机热点不稳的网络约束，来源为工作条目 work_student_crisis_night。current_active_domain 仍为 work，不切换。schedule_review_ids 为空，schedule_review 返回空数组。

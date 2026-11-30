@@ -1,0 +1,67 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_donation_ledger_fix",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "班费与代收款分账及重复登记核查安排",
+      "content": "班费与代收款挤在同一本账，一笔转出同时带两种性质费用，财务核查时无法区分。需给班委一份今天可动手调整的安排：将班费与代收款分账登记，核查班级汇总是否重复登记（班费账本备注与学校指定通道捐赠两条来源），不要求提供个人明细，仅按汇总口径核对。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确需给班委今天可动手的账务调整安排",
+      "evidence": "我得给班委一个能今天动手调整的安排",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_donation_report_deliverable",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "向院里提交活动组织情况与款项流向说明",
+      "content": "院里只需活动的组织情况和款项流向，不提交个人明细；说明捐款已到项目方，班级汇总按去重口径核对，不列姓名与数额。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确院里需求范围",
+      "evidence": "院里只需要活动的组织情况和款项流向，不要求把个人明细交上去",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_donation_voluntary_boundary",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "向同学说明自愿捐助边界",
+      "content": "向同学说明自愿捐助的边界：不列爱心墙姓名数额、不按宿舍比较参与率、不做班级排名指标；尊重仅留昵称、不愿提供家庭常用账户名的同学。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确想把自愿边界告诉同学且老师担心排名化",
+      "evidence": "也想把自愿的边界告诉同学",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "UPDATE_SHARED",
+    "single_updates": {
+      "current_active_domain": "work",
+      "remaining_time_window": "今日下午用于班费与代收款分账调整及汇总去重核查，随后向院里提交组织情况与款项流向说明"
+    },
+    "multi_add": [
+      {
+        "slot": "occupied_blocks",
+        "id": "res_donation_ledger_pm",
+        "description": "今日下午用于班费与代收款分账调整及班级汇总去重核查，占用下午账务处理时段",
+        "source_domain": "work",
+        "source_item_id": "work_donation_ledger_fix",
+        "status": "ACTIVE"
+      }
+    ]
+  }
+]

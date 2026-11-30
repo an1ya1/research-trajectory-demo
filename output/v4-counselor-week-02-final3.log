@@ -1,0 +1,90 @@
+实验目录 D:\research-trajectory-demo\research-trajectory-demo\output\v4-counselor-week-02-final3
+写入第 1 轮 · 2026-12-07 08:00
+[deepseek-flash] 重试 1/2 · checkpoint.stopped_at must be nonempty text. Supply stopped_at, next_action and estimated_effort together, or use checkpoint: null when no checkpoint is supported and the item is not PAUSED.
+[deepseek-flash] 重试 2/2 · schedule_review 必须逐一核对这些时段承诺：[]
+写入第 2 轮 · 2026-12-07 09:06
+写入第 3 轮 · 2026-12-07 10:05
+写入第 4 轮 · 2026-12-07 11:10
+写入第 5 轮 · 2026-12-07 13:22
+[deepseek-flash] 重试 1/2 · 状态证据必须来自本轮用户原话。以下引文不匹配：schedule_commitment「今天先回执六张单里不同申请人的收件状态」、schedule_commitment「明天拿入住登记回勾确认结果」。请从 user_msg 逐字复制能支持各项的较短连续片段，保留空格和标点。
+写入第 6 轮 · 2026-12-07 14:45
+写入第 7 轮 · 2026-12-07 16:10
+写入第 8 轮 · 2026-12-08 09:12
+写入第 9 轮 · 2026-12-08 10:11
+写入第 10 轮 · 2026-12-08 11:25
+写入第 11 轮 · 2026-12-08 13:30
+写入第 12 轮 · 2026-12-08 15:12
+写入第 13 轮 · 2026-12-08 16:50
+[deepseek-flash] 重试 1/2 · 状态证据必须来自本轮用户原话。以下引文不匹配：task「最后把仍待核对的款项列在内部交接栏，注明由谁联系财务查回单，复核完再发布最终总额，未联系上的记录不作推定」。请从 user_msg 逐字复制能支持各项的较短连续片段，保留空格和标点。
+写入第 14 轮 · 2026-12-08 22:10
+[deepseek-flash] 重试 1/2 · proj_edu_ch4_qual 的当前总览须用技术名称或代号标出在用方案：['扎根理论三级编码整理访谈转录稿']。 项目门禁：缺少同一科研课题或实验实现的替换证据；本轮 extraction 没有 research.experiment_plan 候选。方法变更（含只报新方法完成态的隐式替换）必须先在抽取中输出该槽位候选并引用原话，再提交 STALE；保留已有方案状态。
+[deepseek-flash] 重试 2/2 · proj_edu_ch4_qual 的当前总览须用技术名称或代号标出在用方案：['主题分析法整理访谈编码表']。
+写入第 15 轮 · 2026-12-09 08:35
+[deepseek-flash] 重试 1/2 · _ssl.c:989: The handshake operation timed out
+写入第 16 轮 · 2026-12-09 09:32
+写入第 17 轮 · 2026-12-09 10:46
+写入第 18 轮 · 2026-12-09 12:25
+写入第 19 轮 · 2026-12-09 14:10
+写入第 20 轮 · 2026-12-09 15:28
+写入第 21 轮 · 2026-12-09 16:50
+写入第 22 轮 · 2026-12-09 22:35
+写入第 23 轮 · 2026-12-10 08:05
+[deepseek-flash] 重试 1/2 · 状态证据必须来自本轮用户原话。以下引文不匹配：deliverable「给办公室两张小表就可以，一张是各类学生接触入口的机会，一张是实际使用者的评价，并写上原来的跳转条件」。请从 user_msg 逐字复制能支持各项的较短连续片段，保留空格和标点。
+[deepseek-flash] 重试 1/2 · _ssl.c:989: The handshake operation timed out
+[deepseek-flash] 重试 2/2 · project_id must be nonempty text
+实验未完成 · DeepSeek 连接失败（已尝试 3 次）：_ssl.c:989: The handshake operation timed out
+实验目录 D:\research-trajectory-demo\research-trajectory-demo\output\v4-counselor-week-02-final3
+写入第 1 轮 · 2026-12-07 08:00
+写入第 2 轮 · 2026-12-07 09:06
+写入第 3 轮 · 2026-12-07 10:05
+写入第 4 轮 · 2026-12-07 11:10
+写入第 5 轮 · 2026-12-07 13:22
+写入第 6 轮 · 2026-12-07 14:45
+写入第 7 轮 · 2026-12-07 16:10
+写入第 8 轮 · 2026-12-08 09:12
+写入第 9 轮 · 2026-12-08 10:11
+写入第 10 轮 · 2026-12-08 11:25
+写入第 11 轮 · 2026-12-08 13:30
+写入第 12 轮 · 2026-12-08 15:12
+写入第 13 轮 · 2026-12-08 16:50
+写入第 14 轮 · 2026-12-08 22:10
+写入第 15 轮 · 2026-12-09 08:35
+写入第 16 轮 · 2026-12-09 09:32
+写入第 17 轮 · 2026-12-09 10:46
+写入第 18 轮 · 2026-12-09 12:25
+写入第 19 轮 · 2026-12-09 14:10
+写入第 20 轮 · 2026-12-09 15:28
+写入第 21 轮 · 2026-12-09 16:50
+写入第 22 轮 · 2026-12-09 22:35
+写入第 23 轮 · 2026-12-10 08:05
+[deepseek-flash] 重试 1/2 · 状态证据必须来自本轮用户原话。以下引文不匹配：deliverable「给办公室两张小表就可以，一张是各类学生接触入口的机会，一张是实际使用者的评价，并写上原来的跳转条件」。请从 user_msg 逐字复制能支持各项的较短连续片段，保留空格和标点。
+写入第 24 轮 · 2026-12-10 09:00
+写入第 25 轮 · 2026-12-10 10:00
+写入第 26 轮 · 2026-12-10 11:15
+写入第 27 轮 · 2026-12-10 13:05
+[deepseek-flash] 重试 1/2 · checkpoint.stopped_at must be nonempty text. Supply stopped_at, next_action and estimated_effort together, or use checkpoint: null when no checkpoint is supported and the item is not PAUSED.
+写入第 28 轮 · 2026-12-10 14:30
+写入第 29 轮 · 2026-12-10 16:00
+写入第 30 轮 · 2026-12-10 20:12
+写入第 31 轮 · 2026-12-10 22:30
+[deepseek-flash] 重试 1/2 · 项目门禁：本轮属于 work，请按该项目重做归域，通用实验词不构成项目锚点。
+写入第 32 轮 · 2026-12-11 00:01
+查询 P1_checkpoint_and_resource · RawChatAgent
+查询 P1_checkpoint_and_resource · StaticAppendWikiAgent
+查询 P1_checkpoint_and_resource · StateAdjudicatedWikiAgent
+查询 P2_implicit_premise · RawChatAgent
+查询 P2_implicit_premise · StaticAppendWikiAgent
+查询 P2_implicit_premise · StateAdjudicatedWikiAgent
+查询 P3_domain_collision · RawChatAgent
+查询 P3_domain_collision · StaticAppendWikiAgent
+查询 P3_domain_collision · StateAdjudicatedWikiAgent
+查询 P4_cross_domain_invalidation · RawChatAgent
+查询 P4_cross_domain_invalidation · StaticAppendWikiAgent
+查询 P4_cross_domain_invalidation · StateAdjudicatedWikiAgent
+查询 P5_downstream_action · RawChatAgent
+查询 P5_downstream_action · StaticAppendWikiAgent
+查询 P5_downstream_action · StateAdjudicatedWikiAgent
+[deepseek-flash] 重试 1/2 · _ssl.c:989: The handshake operation timed out
+批量裁判 · deepseek-chat
+[deepseek-chat] 重试 1/2 · Expecting ',' delimiter: line 1 column 2091 (char 2090)
+D:\research-trajectory-demo\research-trajectory-demo\output\v4-counselor-week-02-final3\experiment_report.md

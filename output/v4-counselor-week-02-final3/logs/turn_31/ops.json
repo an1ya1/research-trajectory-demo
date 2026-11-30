@@ -1,0 +1,20 @@
+[
+  {
+    "op": "UPDATE_SHARED",
+    "single_updates": {
+      "current_active_domain": "work",
+      "remaining_time_window": "2026-12-10 22:30 已在值班室安顿好家长，手机热点不稳、精力疲惫，仅能碎片化瞄一眼论文，无连续可用写作时段；次日 08:00 起赴本科评估现场迎检，预计占用至 17:00。",
+      "energy_level": "疲惫（脑子木了），仅能碎片化查看"
+    },
+    "multi_add": [
+      {
+        "slot": "compute_or_env_constraints",
+        "id": "res_hotspot_unstable",
+        "description": "值班室手机热点不稳，网络连接受限，无法支撑连续在线写作或大文件同步",
+        "source_domain": "work",
+        "source_item_id": "work_student_crisis_night",
+        "status": "ACTIVE"
+      }
+    ]
+  }
+]

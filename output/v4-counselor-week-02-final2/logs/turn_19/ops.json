@@ -1,0 +1,84 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_club_photo_submission",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "年度风采项目照片作品提交",
+      "content": "社团用暑假活动照片申报院里年度风采项目，宣传部催明天中午前交作品；需在尊重临时参加者选择的前提下按时完成。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确宣传部催明天中午前交作品",
+      "evidence": "宣传部催明天中午前交作品",
+      "checkpoint": null,
+      "superseded_by": null,
+      "deadline": "2026-12-10T12:00:00"
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_club_photo_window",
+      "slot": "schedule_commitment",
+      "cardinality": "multi",
+      "title": "明天中午前完成照片作品提交",
+      "content": "今天下午至明天中午前完成照片筛选、核对与提交。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确明天中午前交作品",
+      "evidence": "宣传部催明天中午前交作品",
+      "checkpoint": null,
+      "superseded_by": null,
+      "window": {
+        "start": "2026-12-09T14:10:00",
+        "end": "2026-12-10T12:00:00"
+      }
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_club_photo_usage_scope",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "照片用途区分与使用范围变化核对",
+      "content": "需区分现场照片、参与证明与公开展示三类用途；原同意范围为班级内部展示，本次公众号允许转发到校外，使用范围已变化，需重新核对参与者授权。",
+      "status": "ACTIVE",
+      "status_reason": "用户指出使用范围已从班级内部展示变为公众号可转发校外",
+      "evidence": "原来同意的是在班级内部展示，这次公众号允许转发到校外，使用范围已经变了",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_club_photo_identify_risk",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "可识别信息与打码/调暗核对",
+      "content": "部分照片可看清宿舍门牌和学生证挂绳，但全部打码会使活动内容不可辨；大合照调暗作底图仍需核对，因有人穿印有姓名的队服，脸不清楚也可从队服认出。",
+      "status": "ACTIVE",
+      "status_reason": "用户指出调暗底图仍可从队服识别身份，需核对",
+      "evidence": "把大合照调暗当作底图是否就不用再核对",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "UPDATE_SHARED",
+    "multi_add": [
+      {
+        "slot": "occupied_blocks",
+        "id": "block_club_photo_1209",
+        "description": "工作占用：今天下午至明天中午前完成社团年度风采项目照片作品提交",
+        "source_domain": "work",
+        "source_item_id": "work_club_photo_window",
+        "status": "ACTIVE"
+      }
+    ]
+  }
+]

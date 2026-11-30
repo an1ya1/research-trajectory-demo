@@ -1,0 +1,79 @@
+{
+  "domain_profile": {
+    "project": "公司后端服务、推荐召回及客户生产运维",
+    "anchors": [
+      "后端服务",
+      "推荐召回",
+      "商户",
+      "租户",
+      "缓存",
+      "网关",
+      "QPS",
+      "P99",
+      "产品",
+      "运维",
+      "封板",
+      "客户",
+      "驻场",
+      "值班",
+      "机房",
+      "线上流量"
+    ]
+  },
+  "domain": "work",
+  "last_updated": "2026-12-07 09:06",
+  "items": [
+    {
+      "id": "work_aid_version_check",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "助学金申请表版本核对与待核字段",
+      "content": "老表家庭年度支出合一格、新表基本生活与临时性支出分开，系统汇总表只看第二列致四名老表同学被误显示无临时困难；已叫停班委标注“材料不全”，改为在收件表为这四份开待核字段，注明待核的是支出项目拆分而非缺申请；纸质原件已装袋交走，以签收清单和电子版核对；一份今日补交新版需沿用旧编号接回原记录。",
+      "status": "ACTIVE",
+      "status_reason": "用户报告版本差异与误判并明确处理方向",
+      "evidence": "系统导出的汇总表却只看第二列，结果四个用老表的同学都被显示成没有临时困难",
+      "checkpoint": null,
+      "superseded_by": null,
+      "updated_at": "2026-12-07 09:06"
+    },
+    {
+      "id": "work_aid_receipt_note",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "今日可用的收件备注",
+      "content": "编写今天就能用的收件备注，让接下一班的人看到备注就知道该跟谁确认；只带材料编号的待办清单，每编号旁只写需补问项目，不提前下困难程度结论。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确要求产出今日可用的收件备注",
+      "evidence": "能不能帮我想一份今天就能用的收件备注，让接下一班的人看到备注就知道该跟谁确认？",
+      "checkpoint": null,
+      "superseded_by": null,
+      "updated_at": "2026-12-07 09:06"
+    },
+    {
+      "id": "work_aid_count_report",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "报名人数统计与版本核对份数说明",
+      "content": "办公室要的是报名人数而非个人困难程度结论；按不同申请人去重统计已收人数，附实际收到申请数与正在版本核对的份数；下午把外地实习、暂时不能返校的同学纳入收件统计。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确办公室需求与下午纳入范围",
+      "evidence": "办公室现在要的是报名人数，不是给每个人的困难程度提前下结论。",
+      "checkpoint": null,
+      "superseded_by": null,
+      "updated_at": "2026-12-07 09:06"
+    },
+    {
+      "id": "work_aid_receipt_channel",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "电子回执直达学生与群内通报口径",
+      "content": "家长询问电子回执是否转班长保存；明确班长只负责提醒截止时间、不保存回执，避免整页材料贴工作群；经办老师与学生有单独收件入口，回执直接让学生知道自己材料是否到手，群里只通报还有几份需要留意。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确回执渠道与群内通报口径",
+      "evidence": "现在经办老师和学生之间有单独的收件入口，我希望回执能直接让学生知道自己材料是不是已经到手，群里只通报还有几份需要留意。",
+      "checkpoint": null,
+      "superseded_by": null,
+      "updated_at": "2026-12-07 09:06"
+    }
+  ]
+}

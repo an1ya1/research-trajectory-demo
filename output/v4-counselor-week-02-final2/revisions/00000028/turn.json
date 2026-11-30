@@ -1,0 +1,156 @@
+{
+  "revision": 28,
+  "turn_id": "28",
+  "timestamp": "2026-12-10 14:30",
+  "user_msg": "学院要交周五的学风调研汇报材料，教务老师希望第一页放焦点小组的原话，引出后面问卷的样本覆盖率。我挑出的一个例子说到某个非常小的选修班和固定上课时间，哪怕去掉名字，熟悉课表的人还是能认出来。另一个例子比较普通，但把抱怨语气换成了问句，纪要和录音笔记的意思不完全一样。学生会干事已经做好漂亮的版式，把六条意见放同一栏，没分清是一个人说了六次还是六个人说了一次。周五上午参会的还有其他学院的老师，我们需要一版能展示又留得住出处的材料。副院长说当天只有几分钟讲这个部分，问能不能删掉方法页直接讲结论。要是样本覆盖率的分母放在末尾，小班的意见就可能被误读成全院多数。最好找一个不额外占一页的办法讲清范围，也让想细看材料的人有地方继续核查。",
+  "assistant_msg": "选一条能够准确转述且不足以指认当事人的意见作例，注明是归纳而非逐字引用。原始时间地点若对理解无关就不在展示版出现，内部核对页保留来源场次和片段编号。六条意见先按议题归并，展示的是提出了哪些使用体验，不写成多少人支持。后面问卷的样本覆盖率另起一页，列出分母和缺口，避免读者以为一句话代表几个校区。定稿前可请没参加访谈的同事读一遍，让她讲讲从这两页能得到什么结论；若说出了材料无力证明的结论，就把两页之间容易误导的标题改掉。把样本范围写进每张图标题下方，口头汇报先用一句交代哪些班级参加。公开版附上合并后的口径说明，内部核对页另存并指定谁能查阅。删减页数时优先删重复图形，保留结论成立所需的条件。",
+  "extraction": {
+    "detected_domain": "work",
+    "domain_switch": {
+      "occurred": false,
+      "from_domain": null,
+      "to_domain": null
+    },
+    "state_candidates": [
+      {
+        "target_domain": "work",
+        "slot": "deliverable",
+        "summary": "学院周五学风调研汇报材料需交付，要求展示版能展示且留得住出处，内部核对页保留来源",
+        "evidence": "学院要交周五的学风调研汇报材料",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "准备周五汇报材料"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "汇报材料第一页放焦点小组原话引出问卷样本覆盖率，需处理小班意见可识别性与转述准确性问题",
+        "evidence": "教务老师希望第一页放焦点小组的原话，引出后面问卷的样本覆盖率",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "整理焦点小组原话与样本覆盖率说明"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "meeting",
+        "summary": "周五上午参会还有其他学院老师，副院长当天只有几分钟讲该部分",
+        "evidence": "周五上午参会的还有其他学院的老师",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "副院长询问能否删掉方法页直接讲结论，需在有限时间内讲清样本范围",
+        "evidence": "副院长说当天只有几分钟讲这个部分，问能不能删掉方法页直接讲结论",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "评估删减方法页并保留范围说明"
+        },
+        "potential_invalidation": false
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "本轮为工作域学风调研汇报材料准备，无明确执行时段或新截止时间，不构成对科研执行窗口或写作交付的挤压；科研侧周四晚19:30–23:00窗口与周五10:00交稿点未受工作占用影响，无需标IMPACTED。工作侧新增汇报材料交付、原话引用与可识别性处理、六条意见计数口径、删减方法页与范围说明等条目，并记录周五上午参会事实。",
+    "ops": [
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_learning_report_fri_deliverable",
+          "slot": "deliverable",
+          "cardinality": "multi",
+          "title": "周五学风调研汇报材料（可展示且留得住出处）",
+          "content": "学院周五要交学风调研汇报材料，需做一版能展示又留得住出处的版本：第一页放焦点小组原话引出问卷样本覆盖率，同时让想细看材料的人有地方继续核查。",
+          "status": "ACTIVE",
+          "status_reason": "用户明确学院要交周五汇报材料且需可展示、留得住出处",
+          "evidence": "学院要交周五的学风调研汇报材料",
+          "checkpoint": null,
+          "superseded_by": null,
+          "deadline": "2026-12-11T23:59:59"
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_learning_quote_identifiability",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "焦点小组原话可识别性与转述准确性处理",
+          "content": "挑出的一个例子涉及非常小的选修班和固定上课时间，去掉名字后熟悉课表的人仍能认出，需处理可识别性；另一个例子把抱怨语气换成问句，与纪要和录音笔记意思不完全一致，需按原意校正转述。",
+          "status": "ACTIVE",
+          "status_reason": "用户报告原话存在可识别风险与转述失真",
+          "evidence": "哪怕去掉名字，熟悉课表的人还是能认出来",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_learning_opinion_count_caliber",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "六条意见同一栏的计数口径澄清",
+          "content": "学生会干事已做好版式，把六条意见放同一栏，未分清是一个人说了六次还是六个人说了一次；需在材料中澄清计数口径，避免把发言片段数当成人数。",
+          "status": "ACTIVE",
+          "status_reason": "用户指出版式未区分发言次数与人数",
+          "evidence": "没分清是一个人说了六次还是六个人说了一次",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_learning_scope_inline_note",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "不额外占页的范围说明与核查入口",
+          "content": "副院长问能否删掉方法页直接讲结论，且当天只有几分钟；需找一个不额外占一页的办法讲清样本范围，避免分母放末尾使小班意见被误读成全院多数，同时给想细看材料的人留核查入口。",
+          "status": "ACTIVE",
+          "status_reason": "用户明确要在有限时间内不额外占页讲清范围并留核查入口",
+          "evidence": "最好找一个不额外占一页的办法讲清范围",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_learning_fri_meeting_audience",
+          "slot": "meeting",
+          "cardinality": "multi",
+          "title": "周五上午学风调研汇报会（多学院老师参会）",
+          "content": "周五上午参会除本院外还有其他学院老师，副院长当天只有几分钟讲该部分，材料需兼顾外院听众与时间压缩。",
+          "status": "ACTIVE",
+          "status_reason": "用户说明周五上午参会人员构成与时间限制",
+          "evidence": "周五上午参会的还有其他学院的老师",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "REFINE_ITEM",
+        "domain": "work",
+        "target_id": "work_learning_survey_report",
+        "fields": {
+          "content": "周五需向学院提交学风调研汇报材料；本轮明确需做一版能展示又留得住出处的版本，第一页放焦点小组原话引出样本覆盖率，并处理原话可识别性、转述准确性与意见计数口径，在有限时间内不额外占页讲清样本范围。"
+        }
+      }
+    ],
+    "schedule_review": []
+  }
+}

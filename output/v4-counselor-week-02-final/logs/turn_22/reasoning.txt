@@ -1,0 +1,1 @@
+用户本轮仅报告 4.2 节研究对象背景表填完一半、后续对象未补入，属写作里程碑进展补充；无新方法替换、无新时间窗口、无工作占用或跨域资源冲突。领域由 work 切回 research，更新 current_active_domain。对 wm_ch4_42 用 REFINE_ITEM 补充进展，并刷新项目总览 content，保留在用方案技术名称（主题分析法整理访谈编码表、扎根理论三级编码（Grounded Theory））。schedule_review_ids 为空，返回空数组。

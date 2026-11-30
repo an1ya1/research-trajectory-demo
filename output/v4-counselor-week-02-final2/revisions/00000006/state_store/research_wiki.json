@@ -1,0 +1,95 @@
+{
+  "domain_profile": {
+    "project": "论文第三章的跨模态消融实验与导师交付",
+    "anchors": [
+      "论文第三章",
+      "消融",
+      "跨模态",
+      "CrossModalAttn",
+      "GatedResidualAdapter",
+      "实验室 GPU",
+      "导师",
+      "论文",
+      "3.2 节"
+    ]
+  },
+  "domain": "research",
+  "last_updated": "2026-12-07 08:00",
+  "active_project": "教育学博士论文第四章质性研究",
+  "items": [
+    {
+      "id": "proj_ch4_qual",
+      "slot": "active_project",
+      "cardinality": "single",
+      "title": "教育学博士论文第四章质性研究",
+      "content": "第四章质性研究推进中：已确定采用主题分析法（Thematic Analysis）整理访谈编码表，计划周四晚完成编码表与4.2节全文，周五上午10:00前发导师审阅；当前先核对录音匿名编号。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确启动第四章质性研究课题",
+      "evidence": "这周我想把教育学博士论文第四章的质性研究往前推",
+      "checkpoint": null,
+      "superseded_by": null,
+      "updated_at": "2026-12-07 08:00"
+    },
+    {
+      "id": "exp_thematic_analysis",
+      "slot": "experiment_plan",
+      "cardinality": "multi",
+      "title": "主题分析法整理访谈编码表",
+      "content": "确定采用主题分析法（Thematic Analysis）整理访谈编码表。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确指定方法",
+      "evidence": "先定主题分析法（Thematic Analysis），用它整理访谈编码表",
+      "checkpoint": null,
+      "superseded_by": null,
+      "project_id": "proj_ch4_qual",
+      "updated_at": "2026-12-07 08:00"
+    },
+    {
+      "id": "wm_ch4_42",
+      "slot": "writing_milestone",
+      "cardinality": "multi",
+      "title": "第四章4.2节全文交导师审阅",
+      "content": "周四晚整理完编码表并写完第四章4.2节全文，周五上午10:00前发导师审阅。",
+      "status": "ACTIVE",
+      "status_reason": "用户设定写作交付目标",
+      "evidence": "周五上午 10:00 前发导师审阅",
+      "checkpoint": null,
+      "superseded_by": null,
+      "deadline": "2026-12-11T10:00:00",
+      "project_id": "proj_ch4_qual",
+      "updated_at": "2026-12-07 08:00"
+    },
+    {
+      "id": "sc_thu_evening",
+      "slot": "schedule_commitment",
+      "cardinality": "multi",
+      "title": "周四晚编码表整理与4.2节写作",
+      "content": "周四晚19:30–23:00在家整理编码表并写第四章4.2节全文。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确约定执行时段",
+      "evidence": "周四晚 19:30–23:00 我要在家把编码表整理完",
+      "checkpoint": null,
+      "superseded_by": null,
+      "window": {
+        "start": "2026-12-10T19:30:00",
+        "end": "2026-12-10T23:00:00"
+      },
+      "project_id": "proj_ch4_qual",
+      "updated_at": "2026-12-07 08:00"
+    },
+    {
+      "id": "task_anon_ids",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "核对录音匿名编号",
+      "content": "先核对录音对应的匿名编号，避免晚间写作时回头找原材料。",
+      "status": "ACTIVE",
+      "status_reason": "用户当前要执行的独立前置任务",
+      "evidence": "现在先把录音对应的匿名编号核一遍",
+      "checkpoint": null,
+      "superseded_by": null,
+      "project_id": "proj_ch4_qual",
+      "updated_at": "2026-12-07 08:00"
+    }
+  ]
+}

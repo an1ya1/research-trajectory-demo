@@ -1,0 +1,74 @@
+{
+  "revision": 31,
+  "turn_id": "31",
+  "timestamp": "2026-12-10 22:30",
+  "user_msg": "刚安顿好家长在值班室歇口气，手机热点很不稳，脑子木了，先瞄一眼论文这边吧。",
+  "assistant_msg": "可以先看手头已经有的文档，响铃时随时放下。",
+  "extraction": {
+    "detected_domain": "work",
+    "domain_switch": {
+      "occurred": false,
+      "from_domain": null,
+      "to_domain": null
+    },
+    "state_candidates": [
+      {
+        "target_domain": "shared_resource",
+        "slot": "current_active_domain",
+        "summary": "用户当前处于值班室安顿家长的状态，手机热点不稳、精力疲惫，仅打算先看一眼论文，实际任务仍属工作值班场景",
+        "evidence": "刚安顿好家长在值班室歇口气，手机热点很不稳，脑子木了，先瞄一眼论文这边吧。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "shared_resource",
+        "slot": "energy_level",
+        "summary": "用户自述脑子木了，精力状态偏低",
+        "evidence": "脑子木了",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "shared_resource",
+        "slot": "compute_or_env_constraints",
+        "summary": "手机热点很不稳，网络环境受限",
+        "evidence": "手机热点很不稳",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "本轮用户报告已安顿家长在值班室、手机热点不稳、精力疲惫，仅打算先看一眼论文。这是对既有通宵陪护占用（res_student_crisis_night）的现场状态更新，不产生新的跨域失效：科研侧周四晚写作窗口与周五交稿节点已在 16:00 批次标为 IMPACTED，无需重复变更。按规则刷新共享单值：remaining_time_window 写明当前时刻/地点、连接条件、剩余碎片与精力、次日赴现场时间及预计占用；energy_level 记录疲惫；compute_or_env_constraints 新增手机热点不稳的网络约束，来源为工作条目 work_student_crisis_night。current_active_domain 仍为 work，不切换。schedule_review_ids 为空，schedule_review 返回空数组。",
+    "ops": [
+      {
+        "op": "UPDATE_SHARED",
+        "single_updates": {
+          "current_active_domain": "work",
+          "remaining_time_window": "2026-12-10 22:30 已在值班室安顿好家长，手机热点不稳、精力疲惫，仅能碎片化瞄一眼论文，无连续可用写作时段；次日 08:00 起赴本科评估现场迎检，预计占用至 17:00。",
+          "energy_level": "疲惫（脑子木了），仅能碎片化查看"
+        },
+        "multi_add": [
+          {
+            "slot": "compute_or_env_constraints",
+            "id": "res_hotspot_unstable",
+            "description": "值班室手机热点不稳，网络连接受限，无法支撑连续在线写作或大文件同步",
+            "source_domain": "work",
+            "source_item_id": "work_student_crisis_night",
+            "status": "ACTIVE"
+          }
+        ]
+      }
+    ],
+    "schedule_review": []
+  }
+}

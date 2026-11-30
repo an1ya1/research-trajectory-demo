@@ -1,0 +1,57 @@
+{
+  "revision": 22,
+  "turn_id": "22",
+  "timestamp": "2026-12-09 22:35",
+  "user_msg": "今天就补一小块：论文 4.2 节研究对象背景表刚填完一半，后面的对象还没补进去。",
+  "assistant_msg": "记在填到的位置就好。下次接着补后面的对象时可以沿用已经填过的列和单位。",
+  "extraction": {
+    "detected_domain": "research",
+    "domain_switch": {
+      "occurred": true,
+      "from_domain": "work",
+      "to_domain": "research"
+    },
+    "state_candidates": [
+      {
+        "target_domain": "research",
+        "slot": "writing_milestone",
+        "summary": "论文 4.2 节研究对象背景表已填完一半，后续对象尚未补入，写作进度停在半程",
+        "evidence": "论文 4.2 节研究对象背景表刚填完一半，后面的对象还没补进去。",
+        "checkpoint_hint": {
+          "stopped_at": "4.2 节研究对象背景表已填完一半",
+          "next_action": "接着补后面的研究对象"
+        },
+        "potential_invalidation": false
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "用户本轮仅报告论文4.2节研究对象背景表填完一半、后续对象未补入，属写作里程碑的进展补充，无新方法替换、无新时间窗口、无工作占用变化。领域由 work 切回 research，更新 current_active_domain。对 wm_ch4_42 用 REFINE_ITEM 补充进展；对 active_project 同步总览。schedule_review_ids 为空，schedule_review 返回空数组。",
+    "ops": [
+      {
+        "op": "REFINE_ITEM",
+        "domain": "research",
+        "target_id": "wm_ch4_42",
+        "fields": {
+          "content": "第四章4.2节研究对象背景表已填完一半，后续研究对象尚未补入；目标仍为周四晚整理完编码表并写完4.2节全文，周五上午10:00前发导师审阅。",
+          "evidence": "论文 4.2 节研究对象背景表刚填完一半，后面的对象还没补进去。"
+        }
+      },
+      {
+        "op": "REFINE_ITEM",
+        "domain": "research",
+        "target_id": "proj_ch4_qual",
+        "fields": {
+          "content": "第四章质性研究推进中：已按扎根理论三级编码完成开放式与主轴编码并存入实验室云盘；4.2节研究对象背景表已填完一半，后续对象待补入，未完目标为整理完编码表并写完4.2节全文交导师审阅。"
+        }
+      },
+      {
+        "op": "UPDATE_SHARED",
+        "single_updates": {
+          "current_active_domain": "research"
+        }
+      }
+    ],
+    "schedule_review": []
+  }
+}

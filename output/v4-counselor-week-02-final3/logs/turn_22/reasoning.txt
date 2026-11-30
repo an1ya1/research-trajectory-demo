@@ -1,0 +1,1 @@
+用户本轮仅报告论文 4.2 节研究对象背景表填完一半、后续对象未补入，属写作里程碑的进展补充，无新方法替换、无新时间窗口、无工作占用冲突。领域由 work 切回 research，更新 current_active_domain。对 wm_ch4_42_draft 用 REFINE_ITEM 补充 content 与 checkpoint；对 active_project 同步总览。schedule_review_ids 为空，schedule_review 返回空数组。

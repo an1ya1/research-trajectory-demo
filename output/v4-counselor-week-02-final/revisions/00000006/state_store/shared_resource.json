@@ -1,0 +1,23 @@
+{
+  "domain": "shared_resource",
+  "last_updated": "2026-12-07 10:05",
+  "single_slots": {
+    "current_active_domain": {
+      "value": "work",
+      "updated_at": "2026-12-07 09:06"
+    }
+  },
+  "multi_slots": {
+    "occupied_blocks": [
+      {
+        "id": "occ_work_report_1207",
+        "status": "ACTIVE",
+        "description": "工作占用：2026-12-07 10:05–12:00 完成各班参与情况上报",
+        "source_domain": "work",
+        "source_item_id": "work_report_window",
+        "updated_at": "2026-12-07 10:05"
+      }
+    ],
+    "compute_or_env_constraints": []
+  }
+}

@@ -1,0 +1,42 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_survey_incomparable_merge",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "说明问卷时长与焦点小组复习片段不可合成平均数",
+      "content": "教务同事提议把问卷“每周自主学习时长”与焦点小组“最近印象最深的一次复习”合成一个平均数用于汇报图；两者时间窗不同（一为考前两天、一为大作业赶工周），需向汇报组直观说明技术上不可比，并说明样本覆盖率不能只看提交总量（高年级多来自保研宣讲群、大一大二按行政班发链接）。",
+      "status": "ACTIVE",
+      "status_reason": "协调会上教务同事提出合并两类材料，用户需说明不可比之处",
+      "evidence": "教务同事想把问卷里‘每周自主学习时长’和焦点小组里‘最近印象最深的一次复习’合成一个平均数",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_survey_booking_proxy",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "说明自习座位预约总量不能解释学习时长变化",
+      "content": "汇报组想用自习座位预约总量解释问卷学习时长变化；平台只统计两个需预约房间、不记录是否到场，且本周有一个房间停用检修，趋势图易让读者误以为全部学习时长都发生在那里。需将预约数字单列为场地运行情况并注明覆盖范围与检修日期。",
+      "status": "ACTIVE",
+      "status_reason": "汇报组提出以预约总量解释学习时长，用户指出口径缺陷",
+      "evidence": "汇报组又想拿自习座位的预约总量解释问卷里学习时长的变化",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "REFINE_ITEM",
+    "domain": "work",
+    "target_id": "work_survey_report_deliverable",
+    "fields": {
+      "content": "周五学院汇报材料：草稿已贴入两张图，今天还需过一次排版；需在材料中直观说明问卷时长与焦点小组复习片段不可合成平均数，并将自习座位预约数字单列为场地运行情况、注明覆盖范围与检修日期。"
+    }
+  }
+]

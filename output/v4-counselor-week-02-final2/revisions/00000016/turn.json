@@ -1,0 +1,77 @@
+{
+  "revision": 16,
+  "turn_id": "16",
+  "timestamp": "2026-12-09 09:32",
+  "user_msg": "准备为这次学风调研开一场学生焦点小组访谈，学院希望了解为什么有的共学空间总是订不到，有的开放了一学期却空着。学生干部推荐了成绩最好的五个人，觉得开起会来比较顺畅；学习委员又提醒经常用小教室的可能是比赛队，未必能代表平时只想课后复习的同学。有的班把报名表直接发给任课老师挑，我担心同学把发言当成考核。访谈整理还要做编码，我现在更想先把邀请说明写明白，让愿意来的人清楚说什么、能不能退出以及记录会怎么被用。班长推荐的学生大多能参加晚间活动，勤工助学有晚班的人和需要跨校区通勤的人刚好在名单外。如果我们只把通知发到干部群，这两个群体以后即使愿意也不知道怎么报名。我希望汇报时说得清楚到底接触到了谁。",
+  "assistant_msg": "先按与空间的接触情况列出要听到的声音，经常预约、尝试后放弃、很少听说该空间的同学都可覆盖，不按成绩评优。邀请函用一个具体问题说明讨论范围，告知座谈时长、记录方式、用途以及不参加也没有后果。报名信息由指定老师接收，任课老师只协助转达，不代学生确认。记录用临时编号区分发言，编码先写大家实际遇到的情境，例如不知道哪里预约和看见空位却不能进，不给发言者贴学习态度标签。将缺席的群体和报名来源一并交给学院，让周五汇报材料说明样本覆盖率的边界，而不是把小会说成全院一致意见。可让不方便同场参加的人选一个短时段或提供书面意见，两种渠道分开说明。汇报中标出哪些经历尚未听到，之后再安排补充邀约；已受邀却没有回复的人只保留邀请状态，不替他们猜理由。",
+  "extraction": {
+    "detected_domain": "work",
+    "domain_switch": {
+      "occurred": false,
+      "from_domain": null,
+      "to_domain": null
+    },
+    "state_candidates": [
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "准备为学风调研开学生焦点小组访谈，需先写清邀请说明（讨论范围、退出方式、记录用途），并关注干部群通知覆盖不到的勤工助学晚班与跨校区通勤群体",
+        "evidence": "准备为这次学风调研开一场学生焦点小组访谈",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "写清邀请说明，明确讨论范围、能否退出及记录用途"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "deliverable",
+        "summary": "周五汇报材料需说明样本覆盖边界，标出尚未听到的经历，不把小会结论说成全院一致意见",
+        "evidence": "我希望汇报时说得清楚到底接触到了谁。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "整理汇报材料中的样本覆盖说明"
+        },
+        "potential_invalidation": false
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "本轮为工作域学风调研焦点小组筹备：需新增邀请说明任务与汇报样本覆盖说明交付；无明确执行时段或截止时间，不新增占用块，不涉及科研条目，schedule_review 为空。",
+    "ops": [
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_learning_focus_group_invite",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "学风调研焦点小组邀请说明",
+          "content": "为学风调研焦点小组写清邀请说明：明确讨论范围、能否退出及记录用途；不通过任课老师挑人，避免同学把发言当考核；通知不只发干部群，需覆盖勤工助学晚班与跨校区通勤群体，让愿意来的人知道如何报名。",
+          "status": "ACTIVE",
+          "status_reason": "用户明确要先写明白邀请说明并覆盖干部群通知不到的群体",
+          "evidence": "我现在更想先把邀请说明写明白，让愿意来的人清楚说什么、能不能退出以及记录会怎么被用。",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_learning_focus_group_coverage",
+          "slot": "deliverable",
+          "cardinality": "multi",
+          "title": "汇报中的样本覆盖边界说明",
+          "content": "周五汇报材料需说明样本覆盖边界，标出尚未听到的经历（如勤工助学晚班、跨校区通勤、比赛队与普通复习同学），不把小会结论说成全院一致意见。",
+          "status": "ACTIVE",
+          "status_reason": "用户希望汇报时说得清楚到底接触到了谁",
+          "evidence": "我希望汇报时说得清楚到底接触到了谁。",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      }
+    ],
+    "schedule_review": []
+  }
+}

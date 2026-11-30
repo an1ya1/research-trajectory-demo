@@ -1,0 +1,95 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_study_focus_group2_review",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "复核第二组学生焦点访谈记录",
+      "content": "院里要求复核昨晚第二组学生焦点访谈，围绕图书馆晚上保留座位问题做编码整理，防止附和声被记成多人表态。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确院里要求复核第二组焦点访谈",
+      "evidence": "院里叫我复核昨晚第二组学生焦点访谈",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_study_focus_group2_coding",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "焦点访谈编码整理办法：保留原意并防附和变多票",
+      "content": "设计编码整理办法，引用时保留学生原意，区分直接经历与转述，防止听起来大声的人被记成六票；现有材料只有谈话顺序稿，无逐人举手结果与投票。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确询问编码整理办法",
+      "evidence": "有没有一种做编码整理的办法，能让引用时保留学生的意思，同时防止听起来大声的人变成六票？",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_study_focus_group2_consent_fix",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "修正“全组同意”表述为现场有附和声",
+      "content": "速记同学写的“全组同意”不能作为逐一表态依据，应记为现场有附和声，不替整组签字；沉默者可能是在听也可能有别的体验。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确当时未逐一表态",
+      "evidence": "负责速记的同学听见多人在附和，就在旁边写了全组同意",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_study_focus_group2_top3",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "学风调研汇报中抱怨最多的三件事及口径说明",
+      "content": "教务负责老师希望在学风调研汇报中给出学生抱怨最多的三件事，需说明点数口径是场次还是发言片段，不写成全院学生偏好名次。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确教务负责老师的需求",
+      "evidence": "教务负责老师希望能在学风调研汇报里给出学生抱怨最多的三件事",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_study_focus_group2_scope",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "补充时段观察建议避免直接推广到所有宿舍",
+      "content": "学院老师若只看到“全组同意”可能决定所有宿舍调整借座办法；需先观察究竟发生在哪几个时段，避免直接推广。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确担心直接推广到所有宿舍",
+      "evidence": "学院老师若只看到这一句，很可能决定所有宿舍都要调整借座办法，而不是先看看究竟发生在哪几个时段",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "UPDATE_SHARED",
+    "multi_add": [
+      {
+        "slot": "occupied_blocks",
+        "id": "res_study_focus_group2_review",
+        "description": "周四上午复核第二组学生焦点访谈记录并做编码整理，占用工作时段",
+        "source_domain": "work",
+        "source_item_id": "work_study_focus_group2_review",
+        "status": "ACTIVE"
+      }
+    ]
+  }
+]

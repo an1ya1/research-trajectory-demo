@@ -1,0 +1,72 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_aid_version_check",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "助学金申请表版本核对与待核登记",
+      "content": "周末收回的申请表存在老表（家庭年度支出合并一格）与新表（基本生活支出与临时性支出分开）两种版本；系统汇总表只看第二列，四名用老表的同学被误显示为无临时困难。已叫停班委在名单旁标注“材料不全”，改为在收件表中为这四份登记旧版已收并开待核字段，注明待核的是支出项目拆分而非缺申请。纸质原件已装袋交走，只能依据签收清单和电子版核对。",
+      "status": "ACTIVE",
+      "status_reason": "用户报告版本差异导致误判并要求先不动名单标注",
+      "evidence": "班委准备在名单旁写一句材料不全，我叫他们先别动。",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_aid_receipt_note",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "今日可用的收件备注",
+      "content": "编写一份今天就能用的收件备注，让接下一班的人看到备注就知道该跟谁确认；备注只带材料编号的待办清单，每个编号旁只写需补问的项目。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确要求产出今日可用的收件备注",
+      "evidence": "能不能帮我想一份今天就能用的收件备注，让接下一班的人看到备注就知道该跟谁确认？",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_aid_headcount",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "报名人数统计与版本核对份数说明",
+      "content": "办公室当前要的是报名人数而非逐人困难程度结论；按不同申请人去重统计已收人数，并附一行实际收到申请数与正在做版本核对的份数。下午需把外地实习、暂时不能返校的同学纳入统计。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确办公室要报名人数并需下午补入外地实习同学",
+      "evidence": "办公室现在要的是报名人数，不是给每个人的困难程度提前下结论。",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_aid_receipt_flow",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "电子回执与旧编号接回处理",
+      "content": "家长询问电子回执是否转班长保存；明确班长只负责提醒截止时间、不保存回执，避免整页材料贴到工作群。通过经办老师与学生之间的单独收件入口向学生发回执，让学生知道自己材料是否已到手，群里只通报还有几份需要留意。今天补交的一份新版需沿用同一收件编号接回原记录，旧文件留在原记录内标明使用截止日期。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确回执渠道与旧编号接回要求",
+      "evidence": "现在经办老师和学生之间有单独的收件入口，我希望回执能直接让学生知道自己材料是不是已经到手，群里只通报还有几份需要留意。",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "UPDATE_SHARED",
+    "single_updates": {
+      "current_active_domain": "work"
+    }
+  }
+]

@@ -1,0 +1,155 @@
+{
+  "revision": 25,
+  "turn_id": "25",
+  "timestamp": "2026-12-10 10:00",
+  "user_msg": "有个班今天才发现学风问卷把实习生分在‘其他’里面，学院想知道样本覆盖率低是不是因为同学不愿意配合。实际上前天的班会在线下教室发二维码，几个在外实习的同学根本没参加；昨天转发给实习群的链接又和线下同一个，同学只要点开两次并不会说明是哪次邀请来的。我们目前能数的是班级总人数、到场签收班会通知的人数和问卷里自选的身份。办公室担心报告写‘覆盖不足’会被看成学生不认真，让我给一个站得住又不会怪到学生头上的说明。我给实习联络员打了个电话，她说班级群里确实转过问卷，但有些人只在项目组群收工作通知。能不能再发一遍取决于实习单位，不宜用私人号码逐个催。我们如果增加一个公开自愿填写的入口，还要提醒已经参加的人不用重复提交。",
+  "assistant_msg": "可以把发放过程和答卷样本分开报告。先列哪些渠道确实发过邀请，哪些渠道的触达人数未知；答卷仅按填写时自报身份汇总，不能推断某份来自哪张码。实习生实际能否在班会现场接触到问卷，和愿不愿意回答是两件事。建议在汇报附注中说目前对校外实习群体掌握不完整，后续由实习联络员给大家一次自愿补充机会。不要用催答次数当作样本质量。如果管理方想比较实习生和住校生，先保证两边收到的题目与说明相同，再考虑两边能不能直接并在一起解读。在补充邀请里写明原问卷标题和结束时间，让已答者自行识别。把二次邀请的时间区间记录下来，报告说明补发后获得的样本仍是自愿样本，不把渠道可见范围自动当成实际阅读人数。",
+  "extraction": {
+    "detected_domain": "work",
+    "domain_switch": {
+      "occurred": false,
+      "from_domain": null,
+      "to_domain": null
+    },
+    "state_candidates": [
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "发现学风问卷把实习生归入“其他”，需给出不归责学生的覆盖不足说明",
+        "evidence": "有个班今天才发现学风问卷把实习生分在‘其他’里面，学院想知道样本覆盖率低是不是因为同学不愿意配合",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "整理发放渠道与答卷样本分开的报告说明"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "确认线下班会二维码与实习群转发链接相同，无法区分邀请来源；可统计班级总人数、到场签收人数和自报身份",
+        "evidence": "昨天转发给实习群的链接又和线下同一个，同学只要点开两次并不会说明是哪次邀请来的",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "实习联络员确认班级群转过问卷，部分人只在项目组群收工作通知；补发取决于实习单位，不宜私人号码逐个催",
+        "evidence": "能不能再发一遍取决于实习单位，不宜用私人号码逐个催",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "与实习单位确认是否可再发一次自愿补充邀请"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "deliverable",
+        "summary": "报告需说明覆盖不足不归责学生，并附注校外实习群体掌握不完整、后续自愿补充",
+        "evidence": "让我给一个站得住又不会怪到学生头上的说明",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "撰写报告说明及附注"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "拟增加公开自愿填写入口，并提醒已参加者不用重复提交",
+        "evidence": "我们如果增加一个公开自愿填写的入口，还要提醒已经参加的人不用重复提交",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "本轮为工作域学风问卷覆盖不足说明与补发渠道事项，无明确执行时段或截止时间，不构成对科研执行窗口或写作交期的资源挤压；科研侧周四晚写作窗口与周五上午交稿安排仍成立。新增工作条目：覆盖不足说明任务与交付、渠道来源不可区分、补发取决于实习单位、公开自愿入口提醒；共享资源补充本周学风调研占用。",
+    "ops": [
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_study_intern_coverage_note",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "实习生归入“其他”致覆盖不足的说明口径",
+          "content": "有班今天才发现学风问卷把实习生分在“其他”里；学院想知道覆盖率低是否因同学不愿配合。实际前天的班会在线下教室发二维码，几个在外实习同学未参加；昨天转发实习群的链接与线下同一个，点开两次无法区分邀请来源。目前可数的是班级总人数、到场签收班会通知人数和问卷自选身份。需给出站得住又不归责学生的覆盖不足说明。",
+          "status": "ACTIVE",
+          "status_reason": "用户报告实习生归类问题并明确需要不归责学生的说明",
+          "evidence": "有个班今天才发现学风问卷把实习生分在‘其他’里面，学院想知道样本覆盖率低是不是因为同学不愿意配合",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_study_intern_coverage_deliverable",
+          "slot": "deliverable",
+          "cardinality": "multi",
+          "title": "覆盖不足不归责学生的报告说明",
+          "content": "撰写报告说明：覆盖不足源于发放渠道与到场情况，不归责学生；附注校外实习群体掌握不完整、后续自愿补充。",
+          "status": "ACTIVE",
+          "status_reason": "用户明确要求给出不怪学生的说明",
+          "evidence": "让我给一个站得住又不会怪到学生头上的说明",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_study_intern_channel_limit",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "邀请来源不可区分与补发取决于实习单位",
+          "content": "线下班会二维码与实习群转发链接相同，无法区分邀请来源；实习联络员确认班级群转过问卷，但部分人只在项目组群收工作通知。能否再发一遍取决于实习单位，不宜用私人号码逐个催。",
+          "status": "ACTIVE",
+          "status_reason": "用户报告渠道不可区分及补发受限",
+          "evidence": "能不能再发一遍取决于实习单位，不宜用私人号码逐个催",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_study_public_entry_reminder",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "公开自愿填写入口与不重复提交提醒",
+          "content": "拟增加公开自愿填写入口，并提醒已参加者不用重复提交。",
+          "status": "ACTIVE",
+          "status_reason": "用户明确拟增加公开入口并提醒不重复提交",
+          "evidence": "我们如果增加一个公开自愿填写的入口，还要提醒已经参加的人不用重复提交",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "UPDATE_SHARED",
+        "multi_add": [
+          {
+            "slot": "occupied_blocks",
+            "id": "res_study_intern_coverage",
+            "description": "周四上午处理实习生归类与覆盖不足说明：整理发放渠道与答卷样本分开的报告说明、确认补发取决于实习单位、拟增公开自愿入口并提醒不重复提交，占用工作时段",
+            "source_domain": "work",
+            "source_item_id": "work_study_intern_coverage_note",
+            "status": "ACTIVE"
+          }
+        ]
+      }
+    ],
+    "schedule_review": []
+  }
+}

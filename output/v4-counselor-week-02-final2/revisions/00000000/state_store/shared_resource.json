@@ -1,0 +1,9 @@
+{
+  "domain": "shared_resource",
+  "last_updated": null,
+  "single_slots": {},
+  "multi_slots": {
+    "occupied_blocks": [],
+    "compute_or_env_constraints": []
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "domain_profile": {
+    "project": "公司后端服务、推荐召回及客户生产运维",
+    "anchors": [
+      "后端服务",
+      "推荐召回",
+      "商户",
+      "租户",
+      "缓存",
+      "网关",
+      "QPS",
+      "P99",
+      "产品",
+      "运维",
+      "封板",
+      "客户",
+      "驻场",
+      "值班",
+      "机房",
+      "线上流量"
+    ]
+  },
+  "domain": "work",
+  "last_updated": "2026-12-07 10:05",
+  "items": [
+    {
+      "id": "work_aid_version_check",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "助学金申请表版本核对与待核字段",
+      "content": "老表家庭年度支出合一格、新表基本生活与临时性支出分开，系统汇总表只看第二列致四名老表同学被误显示无临时困难；已叫停班委标注“材料不全”，改为在收件表为这四份开待核字段，注明待核的是支出项目拆分而非缺申请；纸质原件已装袋交走，以签收清单和电子版核对；一份今日补交新版需沿用旧编号接回原记录。",
+      "status": "ACTIVE",
+      "status_reason": "用户报告版本差异与误判并明确处理方向",
+      "evidence": "系统导出的汇总表却只看第二列，结果四个用老表的同学都被显示成没有临时困难",
+      "checkpoint": null,
+      "superseded_by": null,
+      "updated_at": "2026-12-07 09:06"
+    },
+    {
+      "id": "work_aid_receipt_note",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "今日可用的收件备注",
+      "content": "编写今天就能用的收件备注，让接下一班的人看到备注就知道该跟谁确认；只带材料编号的待办清单，每编号旁只写需补问项目，不提前下困难程度结论。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确要求产出今日可用的收件备注",
+      "evidence": "能不能帮我想一份今天就能用的收件备注，让接下一班的人看到备注就知道该跟谁确认？",
+      "checkpoint": null,
+      "superseded_by": null,
+      "updated_at": "2026-12-07 09:06"
+    },
+    {
+      "id": "work_aid_count_report",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "报名人数统计与版本核对份数说明",
+      "content": "办公室要的是报名人数而非个人困难程度结论；按不同申请人去重统计已收人数，附实际收到申请数与正在版本核对的份数；下午把外地实习、暂时不能返校的同学纳入收件统计。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确办公室需求与下午纳入范围",
+      "evidence": "办公室现在要的是报名人数，不是给每个人的困难程度提前下结论。",
+      "checkpoint": null,
+      "superseded_by": null,
+      "updated_at": "2026-12-07 09:06"
+    },
+    {
+      "id": "work_aid_receipt_channel",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "电子回执直达学生与群内通报口径",
+      "content": "家长询问电子回执是否转班长保存；明确班长只负责提醒截止时间、不保存回执，避免整页材料贴工作群；经办老师与学生有单独收件入口，回执直接让学生知道自己材料是否到手，群里只通报还有几份需要留意。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确回执渠道与群内通报口径",
+      "evidence": "现在经办老师和学生之间有单独的收件入口，我希望回执能直接让学生知道自己材料是不是已经到手，群里只通报还有几份需要留意。",
+      "checkpoint": null,
+      "superseded_by": null,
+      "updated_at": "2026-12-07 09:06"
+    },
+    {
+      "id": "work_vol_report_noon",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "中午前上报各班志愿服务参与情况",
+      "content": "老师要求今天中午前先报各班参与情况；正式认定待主办方核对，本次仅作摸底，不视为正式分数。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确老师要求中午前上报",
+      "evidence": "老师让我今天中午前先报各班参与情况，正式认定要等主办方核对。",
+      "checkpoint": null,
+      "superseded_by": null,
+      "deadline": "2026-12-07T12:00:00",
+      "updated_at": "2026-12-07 10:05"
+    },
+    {
+      "id": "work_vol_record_hold",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "收住可核对记录并明确摸底非正式分数",
+      "content": "区分活动负责人签名清单与报名页面截屏；报名与签到不重复加分，同一场证书不重复计入；改期项目按实际到场人数记录；向班级说明本次摸底非正式分数。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确要求收住可核对记录且避免误认为正式分数",
+      "evidence": "怎样把能核对的记录先收住，又不让班级把今天这次摸底看成正式分数？",
+      "checkpoint": null,
+      "superseded_by": null,
+      "updated_at": "2026-12-07 10:05"
+    },
+    {
+      "id": "work_vol_weekend_correction",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "周末比赛志愿岗分时段证明更正",
+      "content": "周末比赛志愿岗分上午、下午两场，中午换人；负责老师只出一张整天证明。按上午、下午分别记录实际参与时段，请老师核对一次后发可追溯更正，避免学生逐个找老师盖章。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确要求老师核一次后发可追溯更正",
+      "evidence": "我想让老师核一次后发一份可追溯的更正，不想每个学生都得单独跑去找老师盖章。",
+      "checkpoint": null,
+      "superseded_by": null,
+      "updated_at": "2026-12-07 10:05"
+    },
+    {
+      "id": "work_vol_external_members",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "外院成员认定边界",
+      "content": "名单混入外院一起参加的成员，无资格替外院确认；外院成员只计入活动总人数，盖章与认定回各自学院。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确外院成员认定边界",
+      "evidence": "名单里还混进了外院一起参加的成员，我们没有资格替外院确认。",
+      "checkpoint": null,
+      "superseded_by": null,
+      "updated_at": "2026-12-07 10:05"
+    }
+  ]
+}

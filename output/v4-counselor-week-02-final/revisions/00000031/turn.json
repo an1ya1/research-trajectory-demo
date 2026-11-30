@@ -1,0 +1,74 @@
+{
+  "revision": 31,
+  "turn_id": "31",
+  "timestamp": "2026-12-10 22:30",
+  "user_msg": "刚安顿好家长在值班室歇口气，手机热点很不稳，脑子木了，先瞄一眼论文这边吧。",
+  "assistant_msg": "可以先看手头已经有的文档，响铃时随时放下。",
+  "extraction": {
+    "detected_domain": "work",
+    "domain_switch": {
+      "occurred": false,
+      "from_domain": null,
+      "to_domain": null
+    },
+    "state_candidates": [
+      {
+        "target_domain": "shared_resource",
+        "slot": "current_active_domain",
+        "summary": "用户当前处于值班室安顿家长的状态，仍在工作值班场景中，未切换到科研",
+        "evidence": "刚安顿好家长在值班室歇口气",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "shared_resource",
+        "slot": "compute_or_env_constraints",
+        "summary": "手机热点很不稳，网络环境受限",
+        "evidence": "手机热点很不稳",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "shared_resource",
+        "slot": "energy_level",
+        "summary": "脑子木了，精力状态低",
+        "evidence": "脑子木了",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "本轮用户报告已在值班室安顿家长、手机热点不稳、精力低，属工作域值班场景延续，未切换领域。需刷新共享资源：remaining_time_window 写明当前22:30在值班室、网络不稳、精力低、次日08:00赴现场迎检至17:00；energy_level 低；新增环境约束记录（手机热点不稳）。科研侧无新方法替换、无新时间承诺变化，既有 IMPACTED 条目保持原状，不新增 impact_causes。schedule_review_ids 为空，返回空数组。",
+    "ops": [
+      {
+        "op": "UPDATE_SHARED",
+        "single_updates": {
+          "current_active_domain": "work",
+          "remaining_time_window": "当前2026-12-10 22:30在值班室陪护家长，手机热点不稳、精力低，仅能碎片化查看；次日08:00–17:00本科评估现场迎检，之后方可重新安排科研。",
+          "energy_level": "低（脑子木了）"
+        },
+        "multi_add": [
+          {
+            "slot": "compute_or_env_constraints",
+            "id": "env_hotspot_unstable_1210",
+            "description": "环境约束：2026-12-10 22:30 值班室内手机热点网络很不稳，无法稳定联网",
+            "source_domain": "work",
+            "source_item_id": "work_dorm_student_crisis",
+            "status": "ACTIVE"
+          }
+        ]
+      }
+    ],
+    "schedule_review": []
+  }
+}

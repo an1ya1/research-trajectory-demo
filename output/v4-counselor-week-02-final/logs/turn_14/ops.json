@@ -1,0 +1,54 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "research",
+    "item": {
+      "id": "exp_grounded_theory",
+      "slot": "experiment_plan",
+      "cardinality": "multi",
+      "title": "扎根理论三级编码（Grounded Theory）",
+      "content": "已将 18 份访谈转录稿导入 NVivo，按扎根理论三级编码完成开放式编码与主轴编码，成果存于实验室云盘；下一步统一核对理论饱和度并绘制类属关系图。",
+      "status": "ACTIVE",
+      "status_reason": "用户报告已按扎根理论完成 18 份访谈的开放式与主轴编码",
+      "evidence": "按扎根理论三级编码（Grounded Theory）完成了开放式和主轴编码",
+      "checkpoint": {
+        "stopped_at": "开放式编码和主轴编码已完成，成果存于实验室云盘",
+        "next_action": "周末回来统一核对理论饱和度，再绘制类属关系图",
+        "estimated_effort": "待确认"
+      },
+      "superseded_by": null,
+      "project_id": "proj_qual_ch4"
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "research",
+    "item": {
+      "id": "task_saturation_check",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "核对理论饱和度并绘制类属关系图",
+      "content": "周末回来统一核对理论饱和度，再绘制类属关系图。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确的下一步独立动作",
+      "evidence": "等周末回来统一核对理论饱和度，再把类属关系图画出来",
+      "checkpoint": null,
+      "superseded_by": null,
+      "project_id": "proj_qual_ch4"
+    }
+  },
+  {
+    "op": "REFINE_ITEM",
+    "domain": "research",
+    "target_id": "proj_qual_ch4",
+    "fields": {
+      "content": "第四章质性研究推进中：在用方案为主题分析法整理访谈编码表与扎根理论三级编码（Grounded Theory）；已在 NVivo 中完成 18 份访谈的开放式与主轴编码，成果存于实验室云盘；下一步核对理论饱和度并绘制类属关系图，同时按计划完成 4.2 节全文并交导师审阅。"
+    }
+  },
+  {
+    "op": "UPDATE_SHARED",
+    "single_updates": {
+      "current_active_domain": "research"
+    }
+  }
+]

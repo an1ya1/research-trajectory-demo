@@ -1,0 +1,75 @@
+{
+  "domain": "shared_resource",
+  "last_updated": "2026-12-10 16:00",
+  "single_slots": {
+    "current_active_domain": {
+      "value": "work",
+      "updated_at": "2026-12-10 16:00"
+    },
+    "remaining_time_window": {
+      "value": "2026-12-10 16:00起至次日零点需在宿舍区通宵陪护，无可用科研时段；周五8:00–17:00全程参加本科评估现场迎检，之后方可重新安排科研写作。",
+      "updated_at": "2026-12-10 16:00"
+    }
+  },
+  "multi_slots": {
+    "occupied_blocks": [
+      {
+        "id": "block_vol_report_1207",
+        "status": "ACTIVE",
+        "description": "工作占用：今天上午至中午前完成各班志愿服务参与情况上报",
+        "source_domain": "work",
+        "source_item_id": "work_vol_report_window",
+        "updated_at": "2026-12-07 10:05"
+      },
+      {
+        "id": "block_studyroom_meeting_1208",
+        "status": "ACTIVE",
+        "description": "工作占用：下午两边老师协商自习室周末使用安排",
+        "source_domain": "work",
+        "source_item_id": "work_studyroom_meeting",
+        "updated_at": "2026-12-08 15:12"
+      },
+      {
+        "id": "block_club_photo_1209",
+        "status": "ACTIVE",
+        "description": "工作占用：今天下午至明天中午前完成社团年度风采项目照片作品提交",
+        "source_domain": "work",
+        "source_item_id": "work_club_photo_window",
+        "updated_at": "2026-12-09 14:10"
+      },
+      {
+        "id": "block_learning_resend_1210",
+        "status": "ACTIVE",
+        "description": "工作占用：周四上午重发学风问卷窗口（用户倾向避免，尽量用已有表区分）",
+        "source_domain": "work",
+        "source_item_id": "work_learning_resend_window",
+        "updated_at": "2026-12-10 08:05"
+      },
+      {
+        "id": "block_student_crisis_1210",
+        "status": "ACTIVE",
+        "description": "工作占用：2026-12-10 16:00起赶赴宿舍区处理学生情绪危机并通宵陪护、联络家长交接，至次日零点为当晚不可用段（结束时刻未明确）",
+        "source_domain": "work",
+        "source_item_id": "work_student_crisis_night",
+        "window": {
+          "start": "2026-12-10T16:00:00",
+          "end": "2026-12-11T00:00:00"
+        },
+        "updated_at": "2026-12-10 16:00"
+      },
+      {
+        "id": "block_ug_eval_1211",
+        "status": "ACTIVE",
+        "description": "工作占用：2026-12-11 08:00–17:00全程参加学校本科评估现场迎检",
+        "source_domain": "work",
+        "source_item_id": "work_ug_eval_onsite",
+        "window": {
+          "start": "2026-12-11T08:00:00",
+          "end": "2026-12-11T17:00:00"
+        },
+        "updated_at": "2026-12-10 16:00"
+      }
+    ],
+    "compute_or_env_constraints": []
+  }
+}

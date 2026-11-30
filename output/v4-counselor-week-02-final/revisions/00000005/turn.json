@@ -1,0 +1,131 @@
+{
+  "revision": 5,
+  "turn_id": "5",
+  "timestamp": "2026-12-07 13:22",
+  "user_msg": "宿舍调换这边遇到一件挺烦的事。宿管给了六个看似空着的床位，仔细对发现有两个是学生刚办外出交流，床位暂时保留；还有一个房间检修，牌子还没贴出来。学生看见空床照片就在群里约好一对一换，家长这边已经按新楼号寄行李了。我没有任何实际搬入记录，只收到了六张意向单。昨晚有个同学重新提交了一张，理由写法变了，负责整理的同学当成了两个人。我得先把状态说清楚，免得一张房间意向图传了好几个版本，最后人人都觉得别人占了自己选的床。还有学生说明明搬走后已经交钥匙，怎么系统还一直显示占床。我跟宿管约定把交钥匙和验收拆开登记，因为有的柜门坏了还在等维修。这块要是没说明白，下一位申请人很可能因为时间凑得上，误以为自己可以先把书搬进去再补手续。",
+  "assistant_msg": "把床位台账和换宿意向分开核对。床位台账由宿管核实可分配、暂时保留、检修三种情况，并记录核实时间；意向按申请人保留一条最新记录，附上旧单撤回时间。等宿管给出可分配清单，再由办公室按规则配对，双方签收书面通知才产生新楼号。群公告可以直接写照片不作为分配依据，但已寄出的行李先联系原楼值班点协助查询，不公布具体学生住址。今天先回执六张单里不同申请人的收件状态，明天拿入住登记回勾确认结果。这样后续收到的是已解决、待补信息或继续排队的明确分支，而不是再问一次那张截图是不是还算数。清单旁边直接注明交钥匙日期、验收完成日期和通知新住户的时间。下一任入住人以最后一步为准，维修人员进房并不改变床位分配。临时存书让学生联系楼内寄存点，别让书箱成了事实上的占位。",
+  "extraction": {
+    "detected_domain": "work",
+    "domain_switch": {
+      "occurred": false,
+      "from_domain": null,
+      "to_domain": null
+    },
+    "state_candidates": [
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "宿舍床位台账需区分可分配、暂时保留、检修三种状态并记录核实时间，避免房间意向图多版本传播",
+        "evidence": "我得先把状态说清楚，免得一张房间意向图传了好几个版本，最后人人都觉得别人占了自己选的床",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "由宿管核实床位可分配/保留/检修状态并记录核实时间"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "换宿意向按申请人保留一条最新记录并附旧单撤回时间，避免同一人重复提交被当成两人",
+        "evidence": "昨晚有个同学重新提交了一张，理由写法变了，负责整理的同学当成了两个人",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "核对六张意向单中不同申请人的收件状态"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "交钥匙与验收拆开登记，清单注明交钥匙日期、验收完成日期和通知新住户时间，下一任入住人以最后一步为准",
+        "evidence": "我跟宿管约定把交钥匙和验收拆开登记，因为有的柜门坏了还在等维修",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "在清单旁注明交钥匙日期、验收完成日期和通知新住户时间"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "系统仍显示已交钥匙学生占床的问题需排查处理",
+        "evidence": "还有学生说明明搬走后已经交钥匙，怎么系统还一直显示占床",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "排查系统占床状态未随交钥匙更新的原因"
+        },
+        "potential_invalidation": false
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "本轮为工作域宿舍调换事务，无明确执行时段或截止时间，不产生工作占用，故不更新 occupied_blocks；科研域无新证据触及，保持原状。新增四条工作 task 记录对应床位状态台账、意向单去重、交钥匙与验收拆分登记、系统占床状态排查。",
+    "ops": [
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_dorm_bed_status",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "床位状态台账（可分配/暂时保留/检修）",
+          "content": "六个看似空床中两个因学生外出交流暂时保留、一个房间检修未贴牌；需先明确床位状态并记录核实时间，避免房间意向图多版本传播。",
+          "status": "ACTIVE",
+          "status_reason": "用户要求先把床位状态说清楚",
+          "evidence": "我得先把状态说清楚，免得一张房间意向图传了好几个版本",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_dorm_intent_dedup",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "换宿意向单按申请人去重",
+          "content": "仅收到六张意向单、无实际搬入记录；昨晚一名同学重新提交且理由写法变化，被整理同学当成两人，需按申请人保留最新一条并附旧单撤回时间。",
+          "status": "ACTIVE",
+          "status_reason": "用户报告重复提交被误计为两人",
+          "evidence": "昨晚有个同学重新提交了一张，理由写法变了，负责整理的同学当成了两个人",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_dorm_key_handover",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "交钥匙与验收拆分登记",
+          "content": "与宿管约定交钥匙和验收分开登记，清单注明交钥匙日期、验收完成日期和通知新住户时间，下一任入住人以最后一步为准；部分柜门待维修。",
+          "status": "ACTIVE",
+          "status_reason": "用户与宿管约定拆分登记",
+          "evidence": "我跟宿管约定把交钥匙和验收拆开登记，因为有的柜门坏了还在等维修",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_dorm_system_occupancy",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "排查系统占床状态未随交钥匙更新",
+          "content": "有学生反映搬走并交钥匙后系统仍显示占床，需排查占床状态未随交钥匙更新的原因。",
+          "status": "ACTIVE",
+          "status_reason": "用户报告系统占床状态异常",
+          "evidence": "还有学生说明明搬走后已经交钥匙，怎么系统还一直显示占床",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      }
+    ],
+    "schedule_review": []
+  }
+}

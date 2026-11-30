@@ -1,0 +1,1 @@
+本轮为工作域班费/捐款账务事项，无科研执行窗口或写作交付受影响，schedule_review_ids 为空。新增工作条目：班费与代收款拆分调整安排（task）、给班委的自愿边界通知（deliverable）、公开口径与匿名处理（task）、待核对款项与重复登记复核（task）。共享资源无新增占用时段，仅维持 current_active_domain=work。

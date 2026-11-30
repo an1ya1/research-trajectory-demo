@@ -1,0 +1,31 @@
+{
+  "domain": "shared_resource",
+  "last_updated": "2026-12-09 08:35",
+  "single_slots": {
+    "current_active_domain": {
+      "value": "work",
+      "updated_at": "2026-12-09 08:35"
+    }
+  },
+  "multi_slots": {
+    "occupied_blocks": [
+      {
+        "id": "block_vol_report_1207",
+        "status": "ACTIVE",
+        "description": "工作占用：今天上午至中午前完成各班志愿服务参与情况上报",
+        "source_domain": "work",
+        "source_item_id": "work_vol_report_window",
+        "updated_at": "2026-12-07 10:05"
+      },
+      {
+        "id": "block_studyroom_meeting_1208",
+        "status": "ACTIVE",
+        "description": "工作占用：下午两边老师协商自习室周末使用安排",
+        "source_domain": "work",
+        "source_item_id": "work_studyroom_meeting",
+        "updated_at": "2026-12-08 15:12"
+      }
+    ],
+    "compute_or_env_constraints": []
+  }
+}

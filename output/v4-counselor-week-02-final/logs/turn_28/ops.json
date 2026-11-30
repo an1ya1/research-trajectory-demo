@@ -1,0 +1,116 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_survey_report_fri_deliverable",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "周五学风调研汇报材料（可展示且留出处）",
+      "content": "周五学院学风调研汇报材料：第一页放焦点小组原话引出问卷样本覆盖率；需一版能展示又留得住出处的材料，展示版可展示、内部核对页保留来源；样本覆盖率分母不能只放末尾，需找不额外占一页的办法讲清范围，并给想细看的人留核查入口。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确周五要交学风调研汇报材料且需可展示留出处",
+      "evidence": "学院要交周五的学风调研汇报材料",
+      "checkpoint": null,
+      "superseded_by": null,
+      "deadline": "2026-12-11T23:59:59"
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_report_first_page_quote",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "首页焦点小组原话选取与可识别性处理",
+      "content": "教务老师希望第一页放焦点小组原话引出问卷样本覆盖率；一个例子涉及非常小的选修班和固定上课时间，去掉名字仍可被熟悉课表的人认出，需处理可识别性；另一个例子把抱怨语气改成问句，与纪要和录音笔记意思不完全一致，需还原原意。",
+      "status": "ACTIVE",
+      "status_reason": "用户指出首页原话存在可识别性与转述失真问题",
+      "evidence": "教务老师希望第一页放焦点小组的原话，引出后面问卷的样本覆盖率",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_report_six_opinions_merge",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "六条意见按议题归并并区分人次",
+      "content": "学生会干事版式把六条意见放同一栏，未分清一人说六次还是六人说一次；需按议题归并并区分人次，避免被误读为人数支持。",
+      "status": "ACTIVE",
+      "status_reason": "用户指出六条意见未区分人次",
+      "evidence": "把六条意见放同一栏，没分清是一个人说了六次还是六个人说了一次",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_report_scope_onepage",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "不额外占页讲清样本覆盖范围",
+      "content": "样本覆盖率分母若放末尾，小班意见可能被误读为全院多数；需找不额外占一页的办法讲清范围，并给想细看材料的人留继续核查的入口。",
+      "status": "ACTIVE",
+      "status_reason": "用户要求不额外占页讲清范围并留核查入口",
+      "evidence": "最好找一个不额外占一页的办法讲清范围，也让想细看材料的人有地方继续核查",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_report_fri_meeting",
+      "slot": "meeting",
+      "cardinality": "multi",
+      "title": "周五上午学风调研汇报会（多学院参会）",
+      "content": "周五上午参会还有其他学院老师；副院长当天只有几分钟讲该部分，问能否删掉方法页直接讲结论，需准备几分钟口头汇报版本。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确周五上午参会且副院长仅几分钟讲该部分",
+      "evidence": "周五上午参会的还有其他学院的老师",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_report_fri_meeting_window",
+      "slot": "schedule_commitment",
+      "cardinality": "multi",
+      "title": "周五上午参会汇报学风调研材料",
+      "content": "周五上午参会汇报学风调研材料，其他学院老师在场，副院长仅几分钟讲该部分。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确周五上午参会汇报",
+      "evidence": "周五上午参会的还有其他学院的老师",
+      "checkpoint": null,
+      "superseded_by": null,
+      "window": {
+        "start": "2026-12-11T00:00:00",
+        "end": "2026-12-11T12:00:00"
+      }
+    }
+  },
+  {
+    "op": "UPDATE_SHARED",
+    "multi_add": [
+      {
+        "slot": "occupied_blocks",
+        "id": "occ_work_report_meeting_1211",
+        "description": "工作占用：2026-12-11 上午参会汇报学风调研材料，其他学院老师在场，副院长仅几分钟讲该部分",
+        "source_domain": "work",
+        "source_item_id": "work_report_fri_meeting_window",
+        "status": "ACTIVE"
+      }
+    ]
+  }
+]

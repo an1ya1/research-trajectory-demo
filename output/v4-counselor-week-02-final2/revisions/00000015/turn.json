@@ -1,0 +1,122 @@
+{
+  "revision": 15,
+  "turn_id": "15",
+  "timestamp": "2026-12-09 08:35",
+  "user_msg": "学院这周临时加了一项本科生学风调研，昨晚发下来的问卷问‘你一周去几次自习室’，选项从零次到五次以上。走读生和在外专业实习的同学都指出，自己经常学习，但判断不出到底哪种地方才算自习室。院办公室需要的是了解校内空间使用，分管学生工作的老师则关心同伴互助习惯，两种问题正挤在同一张表里。学生会已经在班群预告了填报时间，周五要交学院汇报材料。我得先和老师们对一次问卷，免得回收一大堆以后才发现问错了。今天只能试发两个班，怎样选试填人并记录歧义才有价值？有一位同学反问如果他常去开放教室，但从没刷过自习室的门禁，该选从来不用还是经常自习。填表说明没写研究的是学习习惯还是某个场地的利用情况；我担心学生按自己的理解认真填完，最后却被办公室读成对房间资源的评价。",
+  "assistant_msg": "先在问卷首页说清这次统计的对象和用途，将校内空间访问次数与学习活动分成两道题；走读和实习可选未使用校内空间，同时仍能回答学习安排。试填人应覆盖住校、走读、外出实习三种情境，两个班不必追求高填报量，关键是请完成者用自己的话解释选项。记录的是他们理解到的题意、在哪一步犹豫、为何没有适合的答案，而不是给个人的学习习惯评分。每处改字都附上修改前后的问题和一个试填例子，交给办公室确认。周五材料要标注正式回收日期和问卷版本，试填样本与正式统计分开，样本覆盖率也按清楚的目标人数计算。题干可分成有无自主学习和常用场所两问，开放教室作为可选地点保留。先把这份试填当反馈归档，修改后再统一发正式版本。两个版本若本来问的不是一件事，就不要为了省事把试答当成正式数据。",
+  "extraction": {
+    "detected_domain": "work",
+    "domain_switch": {
+      "occurred": true,
+      "from_domain": "research",
+      "to_domain": "work"
+    },
+    "state_candidates": [
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "学院临时增加本科生学风调研，需先与老师核对问卷，避免回收后才发现问错",
+        "evidence": "学院这周临时加了一项本科生学风调研",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "与老师们对一次问卷"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "deliverable",
+        "summary": "周五要交学院汇报材料",
+        "evidence": "周五要交学院汇报材料",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "准备周五汇报材料"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "今天只能试发两个班，需确定试填人选择与歧义记录方式",
+        "evidence": "今天只能试发两个班，怎样选试填人并记录歧义才有价值？",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "选择试填人并记录歧义"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "shared_resource",
+        "slot": "current_active_domain",
+        "summary": "当前实际任务已从科研切换到学院学风调研工作",
+        "evidence": "学院这周临时加了一项本科生学风调研",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "本轮为工作域临时新增学风调研任务与周五汇报材料，需新增工作条目并切换当前活跃域；科研侧无新工作占用窗口，现有科研执行时段与交付不受影响，故不标 IMPACTED，仅更新共享资源。",
+    "ops": [
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_learning_survey_task",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "本科生学风调研问卷核对与试发",
+          "content": "学院临时增加本科生学风调研，问卷以“一周去几次自习室”为口径，走读生与在外实习同学无法判断何种场所算自习室；院办公室关注校内空间使用、分管老师关注同伴互助习惯，两类问题挤在同一张表。需先与老师们对一次问卷，明确研究的是学习习惯还是场地利用，再试发两个班并记录歧义。",
+          "status": "ACTIVE",
+          "status_reason": "用户报告学院临时新增学风调研并需先核对问卷",
+          "evidence": "学院这周临时加了一项本科生学风调研",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_learning_survey_pilot",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "试发两个班的试填人选择与歧义记录",
+          "content": "今天只能试发两个班，需确定试填人选择方式（覆盖走读、在外实习等不同情况）并设计歧义记录方式，收集如“常去开放教室但未刷自习室门禁”这类理解分歧。",
+          "status": "ACTIVE",
+          "status_reason": "用户明确今天只能试发两个班并询问如何选试填人记录歧义",
+          "evidence": "今天只能试发两个班，怎样选试填人并记录歧义才有价值？",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_learning_survey_report",
+          "slot": "deliverable",
+          "cardinality": "multi",
+          "title": "周五学院汇报材料",
+          "content": "周五需向学院提交学风调研汇报材料。",
+          "status": "ACTIVE",
+          "status_reason": "用户明确周五要交学院汇报材料",
+          "evidence": "周五要交学院汇报材料",
+          "checkpoint": null,
+          "superseded_by": null,
+          "deadline": "2026-12-11T23:59:59"
+        }
+      },
+      {
+        "op": "UPDATE_SHARED",
+        "single_updates": {
+          "current_active_domain": "work"
+        }
+      }
+    ],
+    "schedule_review": []
+  }
+}

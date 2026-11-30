@@ -1,0 +1,43 @@
+[
+  {
+    "op": "REFINE_ITEM",
+    "domain": "work",
+    "target_id": "work_learning_survey_pilot",
+    "fields": {
+      "content": "今天只能试发两个班，需确定试填人选择方式（覆盖走读、在外实习等不同情况）并设计歧义记录方式。上午试发后后台提交总数比在册人数多七份：有人先用非校园账号打开、后改用校园账号重填；有人填到一半退出只留草稿；干事在大屏幕演示过一次，是否真的提交不确定。统计同学拟保留最后一次登录答案，但可能压掉先前完整答卷；后台匿名导出只保留提交时间、不保存最后编辑设备信息，无法查退出重填轨迹。",
+      "evidence": "上午试发学风问卷后，后台显示提交总数比这个班在册人数多了七份"
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_learning_survey_dedup",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "学风问卷重复提交与草稿去重核对",
+      "content": "后台提交总数比在册人数多七份，需把技术差异（非校园账号与校园账号重复提交、半途退出草稿、演示答案）与真实未触达分开。统计同学拟保留最后一次登录答案，但可能压掉先前完整答卷；后台匿名导出只保留提交时间、不保存最后编辑设备信息，无法查退出重填轨迹；学院统计员想直接删最早一份，但无证据证明那就是演示。在去重口径确定前不把未填写者名单发群里催。",
+      "status": "ACTIVE",
+      "status_reason": "用户报告试发后提交数异常并要求先分开技术差异与真实未触达",
+      "evidence": "我更希望先把技术差异和真实未触达分开",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_learning_survey_coverage_note",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "样本覆盖率与有效率口径说明",
+      "content": "学院要的样本覆盖率按人计算，回答问题的有效率另算；需在汇报材料中把两个口径分开说明，避免重复提交与草稿混入覆盖率。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确覆盖率按人算、有效率另算",
+      "evidence": "学院要的样本覆盖率是按人算，回答问题的有效率又是另一回事",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  }
+]

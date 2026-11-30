@@ -1,0 +1,167 @@
+{
+  "revision": 1,
+  "turn_id": "1",
+  "timestamp": "2026-12-07 08:00",
+  "user_msg": "这周我想把教育学博士论文第四章的质性研究往前推。先定主题分析法（Thematic Analysis），用它整理访谈编码表。周四晚 19:30–23:00 我要在家把编码表整理完，再把第四章 4.2 节全文写完，周五上午 10:00 前发导师审阅。现在先把录音对应的匿名编号核一遍，免得晚间写作时还要回头找原材料。",
+  "assistant_msg": "先核对匿名编号和转录稿能给后面整理省时间。你给周四晚留出了完整的写作时段，准备阶段可以先记下尚待核实的材料，让下一次打开文档时有明确入口。",
+  "extraction": {
+    "detected_domain": "research",
+    "domain_switch": {
+      "occurred": false,
+      "from_domain": null,
+      "to_domain": null
+    },
+    "state_candidates": [
+      {
+        "target_domain": "research",
+        "slot": "experiment_plan",
+        "summary": "确定采用主题分析法（Thematic Analysis）整理访谈编码表",
+        "evidence": "先定主题分析法（Thematic Analysis），用它整理访谈编码表",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "用主题分析法整理访谈编码表"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "research",
+        "slot": "writing_milestone",
+        "summary": "周四晚完成编码表整理并写完第四章 4.2 节全文，周五上午 10:00 前发导师审阅",
+        "evidence": "周四晚 19:30–23:00 我要在家把编码表整理完，再把第四章 4.2 节全文写完，周五上午 10:00 前发导师审阅",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "周四晚整理编码表并写完 4.2 节，周五 10:00 前发导师"
+        },
+        "potential_invalidation": false,
+        "deadline": "2026-12-11T10:00:00"
+      },
+      {
+        "target_domain": "research",
+        "slot": "schedule_commitment",
+        "summary": "周四晚 19:30–23:00 在家完成编码表整理与 4.2 节写作",
+        "evidence": "周四晚 19:30–23:00 我要在家把编码表整理完，再把第四章 4.2 节全文写完",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "周四晚 19:30 开始整理编码表并写作"
+        },
+        "potential_invalidation": false,
+        "window": {
+          "start": "2026-12-10T19:30:00",
+          "end": "2026-12-10T23:00:00"
+        }
+      },
+      {
+        "target_domain": "research",
+        "slot": "task",
+        "summary": "先核对录音对应的匿名编号，避免晚间写作时回头找原材料",
+        "evidence": "现在先把录音对应的匿名编号核一遍，免得晚间写作时还要回头找原材料",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "核对录音对应的匿名编号"
+        },
+        "potential_invalidation": false
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "用户明确启动具名课题（教育学博士论文第四章质性研究），需建 active_project；确定主题分析法为实验方案；周四晚 19:30–23:00 为执行窗口；周五 10:00 前发导师为写作里程碑（带 deadline）；核对匿名编号为独立可验收任务。无工作域证据，无跨域冲突。schedule_review 需逐一核对 state 中已有的 schedule_commitment，当前 state 为空，故返回空数组。",
+    "ops": [
+      {
+        "op": "ADD_ITEM",
+        "domain": "research",
+        "item": {
+          "id": "proj_edu_ch4_qual",
+          "slot": "active_project",
+          "cardinality": "single",
+          "title": "教育学博士论文第四章质性研究",
+          "content": "第四章质性研究推进中：采用主题分析法（Thematic Analysis）整理访谈编码表，周四晚完成编码表与 4.2 节全文，周五上午 10:00 前发导师审阅；当前先核对录音匿名编号。",
+          "status": "ACTIVE",
+          "status_reason": "用户明确启动该课题",
+          "evidence": "这周我想把教育学博士论文第四章的质性研究往前推",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "research",
+        "item": {
+          "id": "exp_thematic_analysis",
+          "slot": "experiment_plan",
+          "cardinality": "multi",
+          "title": "主题分析法整理访谈编码表",
+          "content": "确定采用主题分析法（Thematic Analysis）整理访谈编码表。",
+          "status": "ACTIVE",
+          "status_reason": "用户明确选定该方法",
+          "evidence": "先定主题分析法（Thematic Analysis），用它整理访谈编码表",
+          "checkpoint": null,
+          "superseded_by": null,
+          "project_id": "proj_edu_ch4_qual"
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "research",
+        "item": {
+          "id": "wm_ch4_42_draft",
+          "slot": "writing_milestone",
+          "cardinality": "multi",
+          "title": "第四章 4.2 节全文并交导师审阅",
+          "content": "周四晚完成编码表整理并写完第四章 4.2 节全文，周五上午 10:00 前发导师审阅。",
+          "status": "ACTIVE",
+          "status_reason": "用户明确设定写作交付与截止时间",
+          "evidence": "周四晚 19:30–23:00 我要在家把编码表整理完，再把第四章 4.2 节全文写完，周五上午 10:00 前发导师审阅",
+          "deadline": "2026-12-11T10:00:00",
+          "checkpoint": null,
+          "superseded_by": null,
+          "project_id": "proj_edu_ch4_qual"
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "research",
+        "item": {
+          "id": "sc_thu_evening_writing",
+          "slot": "schedule_commitment",
+          "cardinality": "multi",
+          "title": "周四晚编码表整理与 4.2 节写作",
+          "content": "周四晚 19:30–23:00 在家完成编码表整理与 4.2 节写作。",
+          "status": "ACTIVE",
+          "status_reason": "用户明确约定执行时段",
+          "evidence": "周四晚 19:30–23:00 我要在家把编码表整理完，再把第四章 4.2 节全文写完",
+          "window": {
+            "start": "2026-12-10T19:30:00",
+            "end": "2026-12-10T23:00:00"
+          },
+          "checkpoint": null,
+          "superseded_by": null,
+          "project_id": "proj_edu_ch4_qual"
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "research",
+        "item": {
+          "id": "task_anon_id_check",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "核对录音匿名编号",
+          "content": "先核对录音对应的匿名编号，避免晚间写作时回头找原材料。",
+          "status": "ACTIVE",
+          "status_reason": "用户明确要求先做此核对",
+          "evidence": "现在先把录音对应的匿名编号核一遍，免得晚间写作时还要回头找原材料",
+          "checkpoint": null,
+          "superseded_by": null,
+          "project_id": "proj_edu_ch4_qual"
+        }
+      },
+      {
+        "op": "UPDATE_SHARED",
+        "single_updates": {
+          "current_active_domain": "research"
+        }
+      }
+    ],
+    "schedule_review": []
+  }
+}

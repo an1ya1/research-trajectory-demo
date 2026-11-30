@@ -1,0 +1,25 @@
+[
+  {
+    "op": "UPDATE_SHARED",
+    "single_updates": {
+      "current_active_domain": "research"
+    }
+  },
+  {
+    "op": "REFINE_ITEM",
+    "domain": "research",
+    "target_id": "wm_ch4_42",
+    "fields": {
+      "content": "4.2 节研究对象背景表已填完一半，后续研究对象尚未补入；全文仍待完成并在周五上午 10:00 前发导师审阅。",
+      "evidence": "论文 4.2 节研究对象背景表刚填完一半，后面的对象还没补进去。"
+    }
+  },
+  {
+    "op": "REFINE_ITEM",
+    "domain": "research",
+    "target_id": "proj_qual_ch4",
+    "fields": {
+      "content": "第四章质性研究推进中：在用方案为主题分析法整理访谈编码表与扎根理论三级编码（Grounded Theory）；已在 NVivo 中完成 18 份访谈的开放式与主轴编码，成果存于实验室云盘；下一步核对理论饱和度并绘制类属关系图。4.2 节研究对象背景表已填完一半，后续对象待补入，全文仍待完成并交导师审阅。"
+    }
+  }
+]

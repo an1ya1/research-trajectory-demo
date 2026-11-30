@@ -1,0 +1,43 @@
+{
+  "domain": "shared_resource",
+  "last_updated": "2026-12-08 22:10",
+  "single_slots": {
+    "current_active_domain": {
+      "value": "research",
+      "updated_at": "2026-12-08 22:10"
+    },
+    "remaining_time_window": {
+      "value": "今日下午用于班费与代收款分账调整及汇总去重核查，随后向院里提交组织情况与款项流向说明",
+      "updated_at": "2026-12-08 16:50"
+    }
+  },
+  "multi_slots": {
+    "occupied_blocks": [
+      {
+        "id": "res_orient_notice_tomorrow",
+        "status": "ACTIVE",
+        "description": "明日需向全班发出到场可用的通知，占用明日通知发送时段",
+        "source_domain": "work",
+        "source_item_id": "work_orient_notice_deliverable",
+        "updated_at": "2026-12-08 09:12"
+      },
+      {
+        "id": "res_room_negotiation_pm",
+        "status": "ACTIVE",
+        "description": "今日下午两边老师均有空，用于自习室时段协商，占用下午协商时段",
+        "source_domain": "work",
+        "source_item_id": "work_room_slot_conflict",
+        "updated_at": "2026-12-08 15:12"
+      },
+      {
+        "id": "res_donation_ledger_pm",
+        "status": "ACTIVE",
+        "description": "今日下午用于班费与代收款分账调整及班级汇总去重核查，占用下午账务处理时段",
+        "source_domain": "work",
+        "source_item_id": "work_donation_ledger_fix",
+        "updated_at": "2026-12-08 16:50"
+      }
+    ],
+    "compute_or_env_constraints": []
+  }
+}

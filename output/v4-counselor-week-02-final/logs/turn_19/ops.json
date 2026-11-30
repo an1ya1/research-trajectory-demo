@@ -1,0 +1,35 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_annual_showcase_deliverable",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "年度风采项目作品提交",
+      "content": "宣传部催明天中午前交作品，需给社团一条能按时完成又尊重参与者选择的办法：区分现场照片、参与证明与公开展示三种用途，按公开渠道范围重新核对临时参加者授权，处理可识别信息（宿舍门牌、学生证挂绳、印姓名队服）而不简单全部打码。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确宣传部催明天中午前交作品",
+      "evidence": "宣传部催明天中午前交作品，我要给社团一条能按时完成又尊重参与者选择的办法",
+      "checkpoint": null,
+      "superseded_by": null,
+      "deadline": "2026-12-10T12:00:00"
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_showcase_scope_recheck",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "按公开渠道范围重新核对参与者授权",
+      "content": "原同意范围为班级内部展示，本次公众号允许转发到校外，使用范围已变化；班群互相转发不等于同意公开，需按新范围重新确认临时参加者授权，并区分现场照片、参与证明与公开展示用途；答复排版学生：调暗大合照作底图仍需核对，因队服印有姓名可识别。",
+      "status": "ACTIVE",
+      "status_reason": "用户指出使用范围已变化需重新核对授权",
+      "evidence": "原来同意的是在班级内部展示，这次公众号允许转发到校外，使用范围已经变了",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  }
+]

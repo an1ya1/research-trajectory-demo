@@ -1,0 +1,47 @@
+{
+  "domain": "shared_resource",
+  "last_updated": "2026-12-10 14:30",
+  "single_slots": {
+    "current_active_domain": {
+      "value": "work",
+      "updated_at": "2026-12-10 09:00"
+    }
+  },
+  "multi_slots": {
+    "occupied_blocks": [
+      {
+        "id": "occ_work_report_1207",
+        "status": "ACTIVE",
+        "description": "工作占用：2026-12-07 10:05–12:00 完成各班参与情况上报",
+        "source_domain": "work",
+        "source_item_id": "work_report_window",
+        "updated_at": "2026-12-07 10:05"
+      },
+      {
+        "id": "occ_work_accessible_room_1208",
+        "status": "ACTIVE",
+        "description": "工作占用：2026-12-08 上午起现场走查无障碍教室路线、核实门禁与桌子可挪动性，并尽早确认教室",
+        "source_domain": "work",
+        "source_item_id": "work_accessible_route_walkthrough",
+        "updated_at": "2026-12-08 09:12"
+      },
+      {
+        "id": "occ_work_studyroom_meeting_1208",
+        "status": "ACTIVE",
+        "description": "工作占用：2026-12-08 下午两边老师有空，进行自习室撞期协商会议",
+        "source_domain": "work",
+        "source_item_id": "work_studyroom_meeting",
+        "updated_at": "2026-12-08 15:12"
+      },
+      {
+        "id": "occ_work_report_meeting_1211",
+        "status": "ACTIVE",
+        "description": "工作占用：2026-12-11 上午参会汇报学风调研材料，其他学院老师在场，副院长仅几分钟讲该部分",
+        "source_domain": "work",
+        "source_item_id": "work_report_fri_meeting_window",
+        "updated_at": "2026-12-10 14:30"
+      }
+    ],
+    "compute_or_env_constraints": []
+  }
+}

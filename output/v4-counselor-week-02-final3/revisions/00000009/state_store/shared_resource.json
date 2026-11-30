@@ -1,0 +1,27 @@
+{
+  "domain": "shared_resource",
+  "last_updated": "2026-12-08 10:11",
+  "single_slots": {
+    "current_active_domain": {
+      "value": "work",
+      "updated_at": "2026-12-08 10:11"
+    },
+    "remaining_time_window": {
+      "value": "今日上午整理团建意见：校友改线上、器材报价、预算版本、人数调整、施工路线与海报底图待逐项给出可照着改的建议",
+      "updated_at": "2026-12-08 10:11"
+    }
+  },
+  "multi_slots": {
+    "occupied_blocks": [
+      {
+        "id": "res_orient_notice_tomorrow",
+        "status": "ACTIVE",
+        "description": "明日需向全班发出到场可用的通知，占用明日通知发送时段",
+        "source_domain": "work",
+        "source_item_id": "work_orient_notice_deliverable",
+        "updated_at": "2026-12-08 09:12"
+      }
+    ],
+    "compute_or_env_constraints": []
+  }
+}

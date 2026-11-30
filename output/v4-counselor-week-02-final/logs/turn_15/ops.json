@@ -1,0 +1,57 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_learning_survey",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "本科生学风调研问卷核对",
+      "content": "学院本周临时增加本科生学风调研，问卷问“一周去几次自习室”（零次到五次以上），走读生与在外实习同学无法判断哪些场所算自习室；院办公室关注校内空间使用、分管老师关注同伴互助习惯，两类问题挤在同一张表；填表说明未写清研究学习习惯还是场地利用。需先与老师们对一次问卷，避免回收后才发现问错。",
+      "status": "ACTIVE",
+      "status_reason": "用户报告学院临时增加学风调研并需先核对问卷",
+      "evidence": "我得先和老师们对一次问卷，免得回收一大堆以后才发现问错了",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_survey_pilot_two_classes",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "试发两个班并记录歧义",
+      "content": "今天只能试发两个班，需确定试填人选择方式并记录歧义（如常去开放教室但未刷自习室门禁该选哪项），以验证问卷口径。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确今天只能试发两个班并询问试填人与歧义记录方式",
+      "evidence": "今天只能试发两个班，怎样选试填人并记录歧义才有价值？",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_survey_report_deliverable",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "周五学院汇报材料",
+      "content": "周五需向学院提交学风调研汇报材料。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确周五要交学院汇报材料",
+      "evidence": "周五要交学院汇报材料",
+      "checkpoint": null,
+      "superseded_by": null,
+      "deadline": "2026-12-11T23:59:59"
+    }
+  },
+  {
+    "op": "UPDATE_SHARED",
+    "single_updates": {
+      "current_active_domain": "work"
+    }
+  }
+]

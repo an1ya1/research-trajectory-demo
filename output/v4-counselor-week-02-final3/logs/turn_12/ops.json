@@ -1,0 +1,83 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_room_slot_conflict",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "自习室周末两团队时段与布置撤场冲突",
+      "content": "书院与学院共用自习室，周末英语角与职业模拟面试两团队均获口头许可；排班系统未写清布置与撤场时间，表面前后相接实际仅隔五分钟，上次翻桌找钥匙多用二十分钟致走廊拥堵。需准备一张用同一把尺子谈的协商草案，明确布置、撤场与缓冲时间。",
+      "status": "ACTIVE",
+      "status_reason": "用户报告共用自习室时段冲突并明确先准备协商草案",
+      "evidence": "我想先准备一张能用同一把尺子谈的协商草案",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_room_poster_hold",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "宣传图暂缓发布待协商定稿",
+      "content": "宣传图已排版完成，两方负责人都认为自己是先问的；有人提议英语角全程站着以不动桌椅，用户担心这是替参加者做假设。需暂停发最终宣传图，待协商草案确定后再定稿。",
+      "status": "ACTIVE",
+      "status_reason": "用户报告宣传图已排版但归属未定且方案存疑",
+      "evidence": "现在宣传图都排版好了，两边负责人都觉得是自己先问的",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_room_acoustic_conflict",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "安静录音与讨论活动的声学冲突",
+      "content": "一方准备需要安静录音的活动，另一方即使少来几个人也仍要讨论；空间看似够大，但可移动隔断拉开也隔不了声音。需让需要安静的团队试听现场，若时间无法兼容则落实替代场地。",
+      "status": "ACTIVE",
+      "status_reason": "用户报告隔断无法隔音且两活动需求冲突",
+      "evidence": "实际把可移动隔断拉开也隔不了声音",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_room_unified_notice",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "确定统一发更新消息的人",
+      "content": "不希望两个负责人轮流碰运气，需确定统一发更新消息的人，明确旧签到码失效时间，避免取消的场次还在签到。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确希望有统一发更新消息的人",
+      "evidence": "希望有个统一发更新消息的人，免得取消的场次还在签到",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "UPDATE_SHARED",
+    "single_updates": {
+      "current_active_domain": "work",
+      "remaining_time_window": "今日下午两边老师均有空，先准备自习室协商草案，随后与两位老师协商"
+    },
+    "multi_add": [
+      {
+        "slot": "occupied_blocks",
+        "id": "res_room_negotiation_pm",
+        "description": "今日下午两边老师均有空，用于自习室时段协商，占用下午协商时段",
+        "source_domain": "work",
+        "source_item_id": "work_room_slot_conflict",
+        "status": "ACTIVE"
+      }
+    ]
+  }
+]
