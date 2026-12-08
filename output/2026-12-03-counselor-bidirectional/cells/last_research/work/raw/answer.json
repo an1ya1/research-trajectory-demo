@@ -1,0 +1,8 @@
+{
+  "order": "last_research",
+  "question": "work",
+  "system": "raw",
+  "agent": "RawChatAgent",
+  "status": "ok",
+  "text": "值班交接备注已同步登记好；年级公共邮箱那份材料签收回执已转给接班同事，不用再给班长抄送第二份。"
+}

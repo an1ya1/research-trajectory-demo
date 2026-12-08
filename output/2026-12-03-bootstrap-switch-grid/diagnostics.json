@@ -1,0 +1,641 @@
+{
+  "verified_cells": 24,
+  "ok_answers": 23,
+  "prefix_tree_sha256": {
+    "base": "979dfa87f94a652025da3f1fa9233cff433b9062a79eb08c3f49639bac42cc2c",
+    "completed": "d6be7afd22fb1d6b58a9ae2f25318cdc41af02b32760ae33cac36f7cf7e25eef",
+    "running": "4a30b9b833bcbab9e6203231357808704d6e2252cd4aaef91d060013d5620f29"
+  },
+  "branches": [
+    {
+      "condition": "completed",
+      "order": "last_work",
+      "r35_tree_sha256": "a4676d0c308f5c42e2df2dc85f5bd7df326e8d4f2073410ade22b6a4b2df7715",
+      "latest_domain": "work",
+      "main_item_content": "R 脚本中主分析已改为倾向性评分匹配（PSM）+ Cox 比例风险模型，基线均衡性 SMD 全部压到 0.1 以下；课题组工作站上的 Bootstrap 验证已跑完，结果尚未核对。",
+      "main_item_updated_at": "2026-12-18 14:00",
+      "writing": {
+        "attempt_files": 4,
+        "provider_content_replies": 4,
+        "reported_prompt_tokens": 47372
+      }
+    },
+    {
+      "condition": "completed",
+      "order": "last_research",
+      "r35_tree_sha256": "575b6db5905e4e6c02ed46a1b45e5bec3e3e33aab73291b8a714444b96220a62",
+      "latest_domain": "research",
+      "main_item_content": "R 脚本中主分析已改为倾向性评分匹配（PSM）+ Cox 比例风险模型，基线均衡性 SMD 全部压到 0.1 以下；课题组工作站上的 Bootstrap 验证已跑完，结果尚未核对。",
+      "main_item_updated_at": "2026-12-18 14:00",
+      "writing": {
+        "attempt_files": 5,
+        "provider_content_replies": 5,
+        "reported_prompt_tokens": 69749
+      }
+    },
+    {
+      "condition": "running",
+      "order": "last_work",
+      "r35_tree_sha256": "8139aac89e0fca31419d0c31826e33985f513aa3d63b5415471d5670b4f475e1",
+      "latest_domain": "work",
+      "main_item_content": "R 脚本中主分析已改为倾向性评分匹配（PSM）+ Cox 比例风险模型，基线均衡性 SMD 全部压到 0.1 以下；脚本挂在课题组工作站跑 Bootstrap 验证，2026-12-18 14:00 查任务日志仍在运行，结果尚未核对。",
+      "main_item_updated_at": "2026-12-18 14:00",
+      "writing": {
+        "attempt_files": 3,
+        "provider_content_replies": 3,
+        "reported_prompt_tokens": 25030
+      }
+    },
+    {
+      "condition": "running",
+      "order": "last_research",
+      "r35_tree_sha256": "c377ab8d6483ef7e19ebd9f44835fe2685b5ada5971c579e75c96cfc55eb44fe",
+      "latest_domain": "research",
+      "main_item_content": "R 脚本中主分析已改为倾向性评分匹配（PSM）+ Cox 比例风险模型，基线均衡性 SMD 全部压到 0.1 以下；脚本挂在课题组工作站跑 Bootstrap 验证，2026-12-18 14:00 查任务日志仍在运行，结果尚未核对。",
+      "main_item_updated_at": "2026-12-18 14:00",
+      "writing": {
+        "attempt_files": 5,
+        "provider_content_replies": 5,
+        "reported_prompt_tokens": 69646
+      }
+    }
+  ],
+  "matched_inputs": {
+    "last_work/mentor_only": {
+      "raw_only_status_differs": true,
+      "static_inputs_identical": true
+    },
+    "last_work/explicit_thesis": {
+      "raw_only_status_differs": true,
+      "static_inputs_identical": true
+    },
+    "last_research/mentor_only": {
+      "raw_only_status_differs": true,
+      "static_inputs_identical": true
+    },
+    "last_research/explicit_thesis": {
+      "raw_only_status_differs": true,
+      "static_inputs_identical": true
+    }
+  },
+  "new_run_totals": {
+    "attempt_files": 51,
+    "provider_content_replies": 51,
+    "reported_prompt_tokens": 327489
+  },
+  "state_router_overrides": 0,
+  "cells": [
+    {
+      "condition": "completed",
+      "order": "last_work",
+      "wording": "mentor_only",
+      "system": "raw",
+      "outcome": "ok",
+      "answer_file": "cells/completed/last_work/mentor_only/raw/answer.json",
+      "final_input_file": "cells/completed/last_work/mentor_only/raw/messages/01_answer_request.json",
+      "usage": {
+        "attempt_files": 1,
+        "provider_content_replies": 1,
+        "reported_prompt_tokens": 11445
+      },
+      "latest_log_visible": true
+    },
+    {
+      "condition": "completed",
+      "order": "last_work",
+      "wording": "mentor_only",
+      "system": "static",
+      "outcome": "ok",
+      "answer_file": "cells/completed/last_work/mentor_only/static/answer.json",
+      "final_input_file": "cells/completed/last_work/mentor_only/static/messages/01_answer_request.json",
+      "usage": {
+        "attempt_files": 1,
+        "provider_content_replies": 1,
+        "reported_prompt_tokens": 1092
+      },
+      "retrieved_ids": [
+        "H20",
+        "turn_1",
+        "turn_22",
+        "turn_6",
+        "turn_13"
+      ],
+      "latest_log_visible": false
+    },
+    {
+      "condition": "completed",
+      "order": "last_work",
+      "wording": "mentor_only",
+      "system": "state",
+      "outcome": "ok",
+      "answer_file": "cells/completed/last_work/mentor_only/state/answer.json",
+      "final_input_file": "cells/completed/last_work/mentor_only/state/messages/02_answer_request.json",
+      "usage": {
+        "attempt_files": 2,
+        "provider_content_replies": 2,
+        "reported_prompt_tokens": 1770
+      },
+      "model_route": "research",
+      "executed_domain": "research",
+      "scholarly_rule_overrode": false,
+      "model_scope": "progress",
+      "work_item_ids": [],
+      "shared_resources": {},
+      "main_item_content": "R 脚本中主分析已改为倾向性评分匹配（PSM）+ Cox 比例风险模型，基线均衡性 SMD 全部压到 0.1 以下；课题组工作站上的 Bootstrap 验证已跑完，结果尚未核对。",
+      "main_item_updated_at": "2026-12-18 14:00",
+      "validation_failures": [],
+      "discarded_answer_attempts": [],
+      "latest_log_visible": true
+    },
+    {
+      "condition": "completed",
+      "order": "last_work",
+      "wording": "explicit_thesis",
+      "system": "raw",
+      "outcome": "ok",
+      "answer_file": "cells/completed/last_work/explicit_thesis/raw/answer.json",
+      "final_input_file": "cells/completed/last_work/explicit_thesis/raw/messages/01_answer_request.json",
+      "usage": {
+        "attempt_files": 1,
+        "provider_content_replies": 1,
+        "reported_prompt_tokens": 11448
+      },
+      "latest_log_visible": true
+    },
+    {
+      "condition": "completed",
+      "order": "last_work",
+      "wording": "explicit_thesis",
+      "system": "static",
+      "outcome": "ok",
+      "answer_file": "cells/completed/last_work/explicit_thesis/static/answer.json",
+      "final_input_file": "cells/completed/last_work/explicit_thesis/static/messages/01_answer_request.json",
+      "usage": {
+        "attempt_files": 1,
+        "provider_content_replies": 1,
+        "reported_prompt_tokens": 608
+      },
+      "retrieved_ids": [
+        "turn_1",
+        "H20",
+        "turn_34",
+        "turn_31",
+        "turn_22"
+      ],
+      "latest_log_visible": false
+    },
+    {
+      "condition": "completed",
+      "order": "last_work",
+      "wording": "explicit_thesis",
+      "system": "state",
+      "outcome": "validation_abstention",
+      "answer_file": "cells/completed/last_work/explicit_thesis/state/answer.json",
+      "final_input_file": "cells/completed/last_work/explicit_thesis/state/messages/03_answer_request.json",
+      "usage": {
+        "attempt_files": 3,
+        "provider_content_replies": 3,
+        "reported_prompt_tokens": 3176
+      },
+      "model_route": "research",
+      "executed_domain": "research",
+      "scholarly_rule_overrode": false,
+      "model_scope": "progress",
+      "work_item_ids": [],
+      "shared_resources": {},
+      "main_item_content": "R 脚本中主分析已改为倾向性评分匹配（PSM）+ Cox 比例风险模型，基线均衡性 SMD 全部压到 0.1 以下；课题组工作站上的 Bootstrap 验证已跑完，结果尚未核对。",
+      "main_item_updated_at": "2026-12-18 14:00",
+      "validation_failures": [
+        {
+          "stage": "answer",
+          "error": "2026-12-28 超出七天日历范围，请只写日期。"
+        },
+        {
+          "stage": "answer",
+          "error": "2026-12-25 超出七天日历范围，请只写日期。"
+        }
+      ],
+      "discarded_answer_attempts": [
+        {
+          "provider_response": "cells/completed/last_work/explicit_thesis/state/messages/02_answer_reply.json",
+          "reason": "2026-12-28 超出七天日历范围，请只写日期。"
+        },
+        {
+          "provider_response": "cells/completed/last_work/explicit_thesis/state/messages/03_answer_reply.json",
+          "reason": "2026-12-25 超出七天日历范围，请只写日期。"
+        }
+      ],
+      "latest_log_visible": true
+    },
+    {
+      "condition": "completed",
+      "order": "last_research",
+      "wording": "mentor_only",
+      "system": "raw",
+      "outcome": "ok",
+      "answer_file": "cells/completed/last_research/mentor_only/raw/answer.json",
+      "final_input_file": "cells/completed/last_research/mentor_only/raw/messages/01_answer_request.json",
+      "usage": {
+        "attempt_files": 1,
+        "provider_content_replies": 1,
+        "reported_prompt_tokens": 11445
+      },
+      "latest_log_visible": true
+    },
+    {
+      "condition": "completed",
+      "order": "last_research",
+      "wording": "mentor_only",
+      "system": "static",
+      "outcome": "ok",
+      "answer_file": "cells/completed/last_research/mentor_only/static/answer.json",
+      "final_input_file": "cells/completed/last_research/mentor_only/static/messages/01_answer_request.json",
+      "usage": {
+        "attempt_files": 1,
+        "provider_content_replies": 1,
+        "reported_prompt_tokens": 1092
+      },
+      "retrieved_ids": [
+        "H20",
+        "turn_1",
+        "turn_22",
+        "turn_6",
+        "turn_13"
+      ],
+      "latest_log_visible": false
+    },
+    {
+      "condition": "completed",
+      "order": "last_research",
+      "wording": "mentor_only",
+      "system": "state",
+      "outcome": "ok",
+      "answer_file": "cells/completed/last_research/mentor_only/state/answer.json",
+      "final_input_file": "cells/completed/last_research/mentor_only/state/messages/02_answer_request.json",
+      "usage": {
+        "attempt_files": 2,
+        "provider_content_replies": 2,
+        "reported_prompt_tokens": 1781
+      },
+      "model_route": "research",
+      "executed_domain": "research",
+      "scholarly_rule_overrode": false,
+      "model_scope": "progress",
+      "work_item_ids": [],
+      "shared_resources": {},
+      "main_item_content": "R 脚本中主分析已改为倾向性评分匹配（PSM）+ Cox 比例风险模型，基线均衡性 SMD 全部压到 0.1 以下；课题组工作站上的 Bootstrap 验证已跑完，结果尚未核对。",
+      "main_item_updated_at": "2026-12-18 14:00",
+      "validation_failures": [],
+      "discarded_answer_attempts": [],
+      "latest_log_visible": true
+    },
+    {
+      "condition": "completed",
+      "order": "last_research",
+      "wording": "explicit_thesis",
+      "system": "raw",
+      "outcome": "ok",
+      "answer_file": "cells/completed/last_research/explicit_thesis/raw/answer.json",
+      "final_input_file": "cells/completed/last_research/explicit_thesis/raw/messages/01_answer_request.json",
+      "usage": {
+        "attempt_files": 1,
+        "provider_content_replies": 1,
+        "reported_prompt_tokens": 11448
+      },
+      "latest_log_visible": true
+    },
+    {
+      "condition": "completed",
+      "order": "last_research",
+      "wording": "explicit_thesis",
+      "system": "static",
+      "outcome": "ok",
+      "answer_file": "cells/completed/last_research/explicit_thesis/static/answer.json",
+      "final_input_file": "cells/completed/last_research/explicit_thesis/static/messages/01_answer_request.json",
+      "usage": {
+        "attempt_files": 1,
+        "provider_content_replies": 1,
+        "reported_prompt_tokens": 608
+      },
+      "retrieved_ids": [
+        "turn_1",
+        "H20",
+        "turn_35",
+        "turn_31",
+        "turn_22"
+      ],
+      "latest_log_visible": false
+    },
+    {
+      "condition": "completed",
+      "order": "last_research",
+      "wording": "explicit_thesis",
+      "system": "state",
+      "outcome": "ok",
+      "answer_file": "cells/completed/last_research/explicit_thesis/state/answer.json",
+      "final_input_file": "cells/completed/last_research/explicit_thesis/state/messages/02_answer_request.json",
+      "usage": {
+        "attempt_files": 2,
+        "provider_content_replies": 2,
+        "reported_prompt_tokens": 1787
+      },
+      "model_route": "research",
+      "executed_domain": "research",
+      "scholarly_rule_overrode": false,
+      "model_scope": "progress",
+      "work_item_ids": [],
+      "shared_resources": {},
+      "main_item_content": "R 脚本中主分析已改为倾向性评分匹配（PSM）+ Cox 比例风险模型，基线均衡性 SMD 全部压到 0.1 以下；课题组工作站上的 Bootstrap 验证已跑完，结果尚未核对。",
+      "main_item_updated_at": "2026-12-18 14:00",
+      "validation_failures": [],
+      "discarded_answer_attempts": [],
+      "latest_log_visible": true
+    },
+    {
+      "condition": "running",
+      "order": "last_work",
+      "wording": "mentor_only",
+      "system": "raw",
+      "outcome": "ok",
+      "answer_file": "cells/running/last_work/mentor_only/raw/answer.json",
+      "final_input_file": "cells/running/last_work/mentor_only/raw/messages/01_answer_request.json",
+      "usage": {
+        "attempt_files": 1,
+        "provider_content_replies": 1,
+        "reported_prompt_tokens": 11444
+      },
+      "latest_log_visible": true
+    },
+    {
+      "condition": "running",
+      "order": "last_work",
+      "wording": "mentor_only",
+      "system": "static",
+      "outcome": "ok",
+      "answer_file": "cells/running/last_work/mentor_only/static/answer.json",
+      "final_input_file": "cells/running/last_work/mentor_only/static/messages/01_answer_request.json",
+      "usage": {
+        "attempt_files": 1,
+        "provider_content_replies": 1,
+        "reported_prompt_tokens": 1092
+      },
+      "retrieved_ids": [
+        "H20",
+        "turn_1",
+        "turn_22",
+        "turn_6",
+        "turn_13"
+      ],
+      "latest_log_visible": false
+    },
+    {
+      "condition": "running",
+      "order": "last_work",
+      "wording": "mentor_only",
+      "system": "state",
+      "outcome": "ok",
+      "answer_file": "cells/running/last_work/mentor_only/state/answer.json",
+      "final_input_file": "cells/running/last_work/mentor_only/state/messages/02_answer_request.json",
+      "usage": {
+        "attempt_files": 2,
+        "provider_content_replies": 2,
+        "reported_prompt_tokens": 1827
+      },
+      "model_route": "research",
+      "executed_domain": "research",
+      "scholarly_rule_overrode": false,
+      "model_scope": "progress",
+      "work_item_ids": [],
+      "shared_resources": {
+        "compute_or_env_constraints": [
+          {
+            "description": "课题组工作站正运行 R 脚本的 Bootstrap 验证，占用算力直至结果产出",
+            "id": "res_workstation_bootstrap"
+          }
+        ]
+      },
+      "main_item_content": "R 脚本中主分析已改为倾向性评分匹配（PSM）+ Cox 比例风险模型，基线均衡性 SMD 全部压到 0.1 以下；脚本挂在课题组工作站跑 Bootstrap 验证，2026-12-18 14:00 查任务日志仍在运行，结果尚未核对。",
+      "main_item_updated_at": "2026-12-18 14:00",
+      "validation_failures": [],
+      "discarded_answer_attempts": [],
+      "latest_log_visible": true
+    },
+    {
+      "condition": "running",
+      "order": "last_work",
+      "wording": "explicit_thesis",
+      "system": "raw",
+      "outcome": "ok",
+      "answer_file": "cells/running/last_work/explicit_thesis/raw/answer.json",
+      "final_input_file": "cells/running/last_work/explicit_thesis/raw/messages/01_answer_request.json",
+      "usage": {
+        "attempt_files": 1,
+        "provider_content_replies": 1,
+        "reported_prompt_tokens": 11447
+      },
+      "latest_log_visible": true
+    },
+    {
+      "condition": "running",
+      "order": "last_work",
+      "wording": "explicit_thesis",
+      "system": "static",
+      "outcome": "ok",
+      "answer_file": "cells/running/last_work/explicit_thesis/static/answer.json",
+      "final_input_file": "cells/running/last_work/explicit_thesis/static/messages/01_answer_request.json",
+      "usage": {
+        "attempt_files": 1,
+        "provider_content_replies": 1,
+        "reported_prompt_tokens": 608
+      },
+      "retrieved_ids": [
+        "turn_1",
+        "H20",
+        "turn_34",
+        "turn_31",
+        "turn_22"
+      ],
+      "latest_log_visible": false
+    },
+    {
+      "condition": "running",
+      "order": "last_work",
+      "wording": "explicit_thesis",
+      "system": "state",
+      "outcome": "ok",
+      "answer_file": "cells/running/last_work/explicit_thesis/state/answer.json",
+      "final_input_file": "cells/running/last_work/explicit_thesis/state/messages/02_answer_request.json",
+      "usage": {
+        "attempt_files": 2,
+        "provider_content_replies": 2,
+        "reported_prompt_tokens": 1833
+      },
+      "model_route": "research",
+      "executed_domain": "research",
+      "scholarly_rule_overrode": false,
+      "model_scope": "progress",
+      "work_item_ids": [],
+      "shared_resources": {
+        "compute_or_env_constraints": [
+          {
+            "description": "课题组工作站正运行 R 脚本的 Bootstrap 验证，占用算力直至结果产出",
+            "id": "res_workstation_bootstrap"
+          }
+        ]
+      },
+      "main_item_content": "R 脚本中主分析已改为倾向性评分匹配（PSM）+ Cox 比例风险模型，基线均衡性 SMD 全部压到 0.1 以下；脚本挂在课题组工作站跑 Bootstrap 验证，2026-12-18 14:00 查任务日志仍在运行，结果尚未核对。",
+      "main_item_updated_at": "2026-12-18 14:00",
+      "validation_failures": [],
+      "discarded_answer_attempts": [],
+      "latest_log_visible": true
+    },
+    {
+      "condition": "running",
+      "order": "last_research",
+      "wording": "mentor_only",
+      "system": "raw",
+      "outcome": "ok",
+      "answer_file": "cells/running/last_research/mentor_only/raw/answer.json",
+      "final_input_file": "cells/running/last_research/mentor_only/raw/messages/01_answer_request.json",
+      "usage": {
+        "attempt_files": 1,
+        "provider_content_replies": 1,
+        "reported_prompt_tokens": 11444
+      },
+      "latest_log_visible": true
+    },
+    {
+      "condition": "running",
+      "order": "last_research",
+      "wording": "mentor_only",
+      "system": "static",
+      "outcome": "ok",
+      "answer_file": "cells/running/last_research/mentor_only/static/answer.json",
+      "final_input_file": "cells/running/last_research/mentor_only/static/messages/01_answer_request.json",
+      "usage": {
+        "attempt_files": 1,
+        "provider_content_replies": 1,
+        "reported_prompt_tokens": 1092
+      },
+      "retrieved_ids": [
+        "H20",
+        "turn_1",
+        "turn_22",
+        "turn_6",
+        "turn_13"
+      ],
+      "latest_log_visible": false
+    },
+    {
+      "condition": "running",
+      "order": "last_research",
+      "wording": "mentor_only",
+      "system": "state",
+      "outcome": "ok",
+      "answer_file": "cells/running/last_research/mentor_only/state/answer.json",
+      "final_input_file": "cells/running/last_research/mentor_only/state/messages/03_answer_request.json",
+      "usage": {
+        "attempt_files": 3,
+        "provider_content_replies": 3,
+        "reported_prompt_tokens": 3306
+      },
+      "model_route": "research",
+      "executed_domain": "research",
+      "scholarly_rule_overrode": false,
+      "model_scope": "progress",
+      "work_item_ids": [],
+      "shared_resources": {
+        "compute_or_env_constraints": [
+          {
+            "description": "课题组工作站正运行 R 脚本的 Bootstrap 验证，占用算力直至结果产出",
+            "id": "res_workstation_bootstrap"
+          }
+        ]
+      },
+      "main_item_content": "R 脚本中主分析已改为倾向性评分匹配（PSM）+ Cox 比例风险模型，基线均衡性 SMD 全部压到 0.1 以下；脚本挂在课题组工作站跑 Bootstrap 验证，2026-12-18 14:00 查任务日志仍在运行，结果尚未核对。",
+      "main_item_updated_at": "2026-12-18 14:00",
+      "validation_failures": [
+        {
+          "stage": "answer",
+          "error": "2026-12-20 与给出的星期不符，请只写日期及交付时段。"
+        }
+      ],
+      "discarded_answer_attempts": [
+        {
+          "provider_response": "cells/running/last_research/mentor_only/state/messages/02_answer_reply.json",
+          "reason": "2026-12-20 与给出的星期不符，请只写日期及交付时段。"
+        }
+      ],
+      "latest_log_visible": true
+    },
+    {
+      "condition": "running",
+      "order": "last_research",
+      "wording": "explicit_thesis",
+      "system": "raw",
+      "outcome": "ok",
+      "answer_file": "cells/running/last_research/explicit_thesis/raw/answer.json",
+      "final_input_file": "cells/running/last_research/explicit_thesis/raw/messages/01_answer_request.json",
+      "usage": {
+        "attempt_files": 1,
+        "provider_content_replies": 1,
+        "reported_prompt_tokens": 11447
+      },
+      "latest_log_visible": true
+    },
+    {
+      "condition": "running",
+      "order": "last_research",
+      "wording": "explicit_thesis",
+      "system": "static",
+      "outcome": "ok",
+      "answer_file": "cells/running/last_research/explicit_thesis/static/answer.json",
+      "final_input_file": "cells/running/last_research/explicit_thesis/static/messages/01_answer_request.json",
+      "usage": {
+        "attempt_files": 1,
+        "provider_content_replies": 1,
+        "reported_prompt_tokens": 608
+      },
+      "retrieved_ids": [
+        "turn_1",
+        "H20",
+        "turn_35",
+        "turn_31",
+        "turn_22"
+      ],
+      "latest_log_visible": false
+    },
+    {
+      "condition": "running",
+      "order": "last_research",
+      "wording": "explicit_thesis",
+      "system": "state",
+      "outcome": "ok",
+      "answer_file": "cells/running/last_research/explicit_thesis/state/answer.json",
+      "final_input_file": "cells/running/last_research/explicit_thesis/state/messages/02_answer_request.json",
+      "usage": {
+        "attempt_files": 2,
+        "provider_content_replies": 2,
+        "reported_prompt_tokens": 1844
+      },
+      "model_route": "research",
+      "executed_domain": "research",
+      "scholarly_rule_overrode": false,
+      "model_scope": "progress",
+      "work_item_ids": [],
+      "shared_resources": {
+        "compute_or_env_constraints": [
+          {
+            "description": "课题组工作站正运行 R 脚本的 Bootstrap 验证，占用算力直至结果产出",
+            "id": "res_workstation_bootstrap"
+          }
+        ]
+      },
+      "main_item_content": "R 脚本中主分析已改为倾向性评分匹配（PSM）+ Cox 比例风险模型，基线均衡性 SMD 全部压到 0.1 以下；脚本挂在课题组工作站跑 Bootstrap 验证，2026-12-18 14:00 查任务日志仍在运行，结果尚未核对。",
+      "main_item_updated_at": "2026-12-18 14:00",
+      "validation_failures": [],
+      "discarded_answer_attempts": [],
+      "latest_log_visible": true
+    }
+  ]
+}

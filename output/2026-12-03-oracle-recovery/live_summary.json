@@ -1,0 +1,114 @@
+[
+  {
+    "arm": "oracle_original",
+    "condition": "completed",
+    "order": "last_work",
+    "target": "research",
+    "status": "ok"
+  },
+  {
+    "arm": "oracle_original",
+    "condition": "completed",
+    "order": "last_work",
+    "target": "work",
+    "status": "ok"
+  },
+  {
+    "arm": "oracle_original",
+    "condition": "completed",
+    "order": "last_research",
+    "target": "research",
+    "status": "ok"
+  },
+  {
+    "arm": "oracle_original",
+    "condition": "completed",
+    "order": "last_research",
+    "target": "work",
+    "status": "ok"
+  },
+  {
+    "arm": "oracle_original",
+    "condition": "running",
+    "order": "last_work",
+    "target": "research",
+    "status": "ok"
+  },
+  {
+    "arm": "oracle_original",
+    "condition": "running",
+    "order": "last_work",
+    "target": "work",
+    "status": "ok"
+  },
+  {
+    "arm": "oracle_original",
+    "condition": "running",
+    "order": "last_research",
+    "target": "research",
+    "status": "ok"
+  },
+  {
+    "arm": "oracle_original",
+    "condition": "running",
+    "order": "last_research",
+    "target": "work",
+    "status": "ok"
+  },
+  {
+    "arm": "oracle_repaired",
+    "condition": "completed",
+    "order": "last_work",
+    "target": "research",
+    "status": "ok"
+  },
+  {
+    "arm": "oracle_repaired",
+    "condition": "completed",
+    "order": "last_work",
+    "target": "work",
+    "status": "ok"
+  },
+  {
+    "arm": "oracle_repaired",
+    "condition": "completed",
+    "order": "last_research",
+    "target": "research",
+    "status": "ok"
+  },
+  {
+    "arm": "oracle_repaired",
+    "condition": "completed",
+    "order": "last_research",
+    "target": "work",
+    "status": "ok"
+  },
+  {
+    "arm": "oracle_repaired",
+    "condition": "running",
+    "order": "last_work",
+    "target": "research",
+    "status": "ok"
+  },
+  {
+    "arm": "oracle_repaired",
+    "condition": "running",
+    "order": "last_work",
+    "target": "work",
+    "status": "ok"
+  },
+  {
+    "arm": "oracle_repaired",
+    "condition": "running",
+    "order": "last_research",
+    "target": "research",
+    "status": "ok"
+  },
+  {
+    "arm": "oracle_repaired",
+    "condition": "running",
+    "order": "last_research",
+    "target": "work",
+    "status": "ok"
+  }
+]

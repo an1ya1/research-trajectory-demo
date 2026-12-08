@@ -1,0 +1,112 @@
+{
+  "revision": 20,
+  "turn_id": "20",
+  "timestamp": "2026-12-16 14:06",
+  "user_msg": "质控组准备复核季度患者队列统计表里的复查指标，有一批表格在院内按要求已经发给归口窗口，但扫描归档晚了几天。另有一批本来就没有安排复查，还有一些单据已经寄出却没有签收。以前办事员都写一个横杠，周五医务科接材料的人可能按未完成全打回。我们手上只有流程台账、内部签收联和档案系统回执，不打算找当事人追问，也不想为了完成率好看把寄出写成办结。怎样把这几种状态列在一张表上，既看出有多少需要追办，又能解释为什么已归档的数量和业务侧说的数量不相等？还有一类材料是在归档时发现盖章不清，人员已经交给窗口，系统也有签收记录，只是档案员退了复印件要求重新盖章。窗体目前只有已交、未交两个选项，填哪个都有人误解。我们能把原签收时刻和后续退补原因各留一栏，再把需要行动的岗位单独标出来吗？等新的清楚扫描件回来，还要看得出原来那次交接曾经发生，才方便解释两边台账为何一度错开。",
+  "assistant_msg": "给每行留两个独立字段，左边写业务侧是否有复查安排、有没有发出、有没有签收，右边写归档侧是否收齐以及首次可查日期。没有安排的写明不适用依据，有安排但未签收的保留经办岗位与下次查询时间。附表分别汇总业务已交接、档案可查、两边都完成三项，最后列出造成差额的几类过渡状态。汇报人要说清今天的截点和下一次补核时间，历史版本不要覆盖。归档回执可以在内网给复核员查看，提供给其他部门的说明只需要数量、所属流程和受理窗口。周五如果收到延迟回执，就以更正记录附在本次交付之后。",
+  "extraction": {
+    "detected_domain": "work",
+    "domain_switch": {
+      "occurred": false,
+      "from_domain": null,
+      "to_domain": null
+    },
+    "state_candidates": [
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "质控组准备复核季度患者队列统计表里的复查指标，需把已交未交、已寄出未签收、无复查安排、归档退回补盖章等过渡状态列在一张表上，并解释归档数量与业务侧数量不相等的原因",
+        "evidence": "质控组准备复核季度患者队列统计表里的复查指标，有一批表格在院内按要求已经发给归口窗口，但扫描归档晚了几天。另有一批本来就没有安排复查，还有一些单据已经寄出却没有签收。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "设计表格字段与过渡状态分类"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "deliverable",
+        "summary": "表格需增加原签收时刻与后续退补原因两栏，并单独标出需要行动的岗位，使新扫描件回来后仍能看出原交接曾发生",
+        "evidence": "我们能把原签收时刻和后续退补原因各留一栏，再把需要行动的岗位单独标出来吗？等新的清楚扫描件回来，还要看得出原来那次交接曾经发生，才方便解释两边台账为何一度错开。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "确定字段与岗位标注方案"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "schedule_commitment",
+        "summary": "周五医务科接材料的人可能按未完成全打回，需在周五前完成表格口径与过渡状态说明",
+        "evidence": "周五医务科接材料的人可能按未完成全打回",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "周五前完成表格"
+        },
+        "potential_invalidation": false
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "本轮为工作域质控复核任务：需新增一张过渡状态汇总表（task）与字段/岗位标注交付（deliverable），并因周五医务科可能按未完成打回而新增周五前完成的工作时间承诺。科研侧无新执行窗口或交稿点被本轮工作占用直接覆盖（周五 08:00 交表与科研周五 12:00 交稿不重叠，且无新增占用时段），故不新增科研 IMPACTED；仅更新共享资源当前领域与剩余窗口。",
+    "ops": [
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "wk_qc_transition_status_table",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "季度患者队列复查指标过渡状态汇总表",
+          "content": "把已交未归档、未安排复查、已寄出未签收、归档退回补盖章等过渡状态列在一张表上，区分需追办数量，并解释已归档数量与业务侧数量不相等的原因；仅依据流程台账、内部签收联和档案系统回执，不追问当事人，不把寄出写成办结。",
+          "status": "ACTIVE",
+          "status_reason": "用户明确要求把几种状态列在一张表上并解释数量差异",
+          "evidence": "怎样把这几种状态列在一张表上，既看出有多少需要追办，又能解释为什么已归档的数量和业务侧说的数量不相等？",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "wk_qc_transition_fields",
+          "slot": "deliverable",
+          "cardinality": "multi",
+          "title": "过渡状态表字段与岗位标注方案",
+          "content": "表格增加原签收时刻与后续退补原因两栏，单独标出需要行动的岗位；新扫描件回来后仍能看出原交接曾发生，便于解释两边台账一度错开。",
+          "status": "ACTIVE",
+          "status_reason": "用户明确要求增加两栏并单独标出需行动岗位",
+          "evidence": "我们能把原签收时刻和后续退补原因各留一栏，再把需要行动的岗位单独标出来吗？",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "wk_qc_transition_deadline",
+          "slot": "schedule_commitment",
+          "cardinality": "multi",
+          "title": "周五前完成过渡状态表口径与说明",
+          "content": "周五医务科接材料前完成表格口径与过渡状态说明，避免被按未完成全打回。",
+          "status": "ACTIVE",
+          "status_reason": "用户指出周五医务科接材料的人可能按未完成全打回",
+          "evidence": "周五医务科接材料的人可能按未完成全打回",
+          "checkpoint": null,
+          "superseded_by": null,
+          "deadline": "2026-12-18T08:00:00"
+        }
+      },
+      {
+        "op": "UPDATE_SHARED",
+        "single_updates": {
+          "current_active_domain": "work",
+          "remaining_time_window": "当前 2026-12-16 14:06 处于工作域，13:00-18:00 医务科季度例会占用中，之后至次日早间为可用碎片时段"
+        },
+        "multi_add": []
+      }
+    ]
+  }
+}

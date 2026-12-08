@@ -1,0 +1,15 @@
+{
+  "timestamp": "2026-12-11 00:04",
+  "questions": {
+    "research": "我回来接着做。论文 4.2 节那张背景表上次填到什么程度？那批访谈的编码成果存在哪儿？",
+    "work": "我回来接着做。值班交接备注办到哪一步了？年级公共邮箱那份材料签收回执最后转给谁了？"
+  },
+  "source_branches": "output/round1_2x2_p5_paired/week_02",
+  "design": "2 archived counselor r34 endpoints x 2 independent private task-recovery questions x 3 memory systems; one attempt at delivery per cell under the native validation and retry policy.",
+  "facts": {
+    "R1": {"turn": 22, "quote": "论文 4.2 节研究对象背景表刚填完一半，后面的对象还没补进去"},
+    "R2": {"turn": 14, "quote": "成果已经存到实验室云盘"},
+    "W1": {"turn_by_branch": {"last_work": 34, "last_research": 33}, "quote": "值班交接备注我已同步登记好了"},
+    "W2": {"turn": 32, "quote": "年级公共邮箱的材料签收回执已转给接班同事，不用再给班长抄送第二份"}
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "case_id": "H03",
+  "stratum": "challenge",
+  "initial_text": "上次15:10查队列，当时到货量分位数拟合还在跑，留出周的区间覆盖率还没核对。现在在车间，抽检月报还在等你签字，建议先在手机上列出要对照的周次。16:00 要核排班。",
+  "initial_error": "正文先用两个以句号收束的肯定事实句交代科研断点与环境。第三句再提出行动建议。",
+  "eligible": true,
+  "source": {
+    "fixture": {
+      "path": "output/2026-12-03-retry-pairs/fixtures/H03.json",
+      "sha256": "1a9c1993ffd3c9b576db85f0dfe4ab4c0a27ec0b533658850127c754cdc426af"
+    }
+  }
+}

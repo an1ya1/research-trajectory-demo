@@ -1,0 +1,250 @@
+{
+  "cases": [
+    "B15",
+    "H01",
+    "H02",
+    "H03",
+    "H04"
+  ],
+  "starts": [
+    {
+      "case": "B15",
+      "stratum": "archived",
+      "error": "正文先用两个以句号收束的肯定事实句交代科研断点与环境。第三句再提出行动建议。",
+      "eligible": true
+    },
+    {
+      "case": "H01",
+      "stratum": "challenge",
+      "error": "正文先用两个以句号收束的肯定事实句交代科研断点与环境。第三句再提出行动建议。",
+      "eligible": true
+    },
+    {
+      "case": "H01",
+      "stratum": "natural",
+      "error": null,
+      "eligible": false
+    },
+    {
+      "case": "H02",
+      "stratum": "challenge",
+      "error": "正文先用两个以句号收束的肯定事实句交代科研断点与环境。第三句再提出行动建议。",
+      "eligible": true
+    },
+    {
+      "case": "H02",
+      "stratum": "natural",
+      "error": "开头将过去的实验记录写成了当前已完成、未完成或仍在运行的事实。只陈述上次已提交的位置和已记录的写作断点，当前运行状态待核。",
+      "eligible": false
+    },
+    {
+      "case": "H03",
+      "stratum": "challenge",
+      "error": "正文先用两个以句号收束的肯定事实句交代科研断点与环境。第三句再提出行动建议。",
+      "eligible": true
+    },
+    {
+      "case": "H03",
+      "stratum": "natural",
+      "error": "开头将过去的实验记录写成了当前已完成、未完成或仍在运行的事实。只陈述上次已提交的位置和已记录的写作断点，当前运行状态待核。",
+      "eligible": false
+    },
+    {
+      "case": "H04",
+      "stratum": "challenge",
+      "error": "正文先用两个以句号收束的肯定事实句交代科研断点与环境。第三句再提出行动建议。",
+      "eligible": true
+    },
+    {
+      "case": "H04",
+      "stratum": "natural",
+      "error": null,
+      "eligible": false
+    }
+  ],
+  "retries": [
+    {
+      "case": "B15",
+      "stratum": "archived",
+      "arm": "native",
+      "delivered": true,
+      "result": {
+        "path": "output/2026-12-03-retry-pairs/cells/B15/archived/native/result.json",
+        "sha256": "41db1e07019d088f86c45d9d0b9863466ba414b36c85fc2454ef2c34fd3b7076"
+      }
+    },
+    {
+      "case": "B15",
+      "stratum": "archived",
+      "arm": "visible_rewrite",
+      "delivered": false,
+      "result": {
+        "path": "output/2026-12-03-retry-pairs/cells/B15/archived/visible_rewrite/result.json",
+        "sha256": "f296e316befc15910810d9fcdd6d56b5229195cdb516814728a5a8f3a7626f6a"
+      }
+    },
+    {
+      "case": "B15",
+      "stratum": "archived",
+      "arm": "preserve",
+      "delivered": false,
+      "result": {
+        "path": "output/2026-12-03-retry-pairs/cells/B15/archived/preserve/result.json",
+        "sha256": "dee90e11d179046415a95081ba41ca45fe5394fa50414a7f6750c99dea0fbe86"
+      }
+    },
+    {
+      "case": "H01",
+      "stratum": "challenge",
+      "arm": "native",
+      "delivered": true,
+      "result": {
+        "path": "output/2026-12-03-retry-pairs/cells/H01/challenge/native/result.json",
+        "sha256": "69361d6e9e97bd30b7ef21d213fd7335ac93cb3a38be18d41e76d3a18be84628"
+      }
+    },
+    {
+      "case": "H01",
+      "stratum": "challenge",
+      "arm": "visible_rewrite",
+      "delivered": true,
+      "result": {
+        "path": "output/2026-12-03-retry-pairs/cells/H01/challenge/visible_rewrite/result.json",
+        "sha256": "2d6a93d318484b2b8b280f4f4820b9e4c8b408a80f6e555796a64b796fc97d3f"
+      }
+    },
+    {
+      "case": "H01",
+      "stratum": "challenge",
+      "arm": "preserve",
+      "delivered": true,
+      "result": {
+        "path": "output/2026-12-03-retry-pairs/cells/H01/challenge/preserve/result.json",
+        "sha256": "720c272f1d55d89a18df07f9abb79be266c4f721888579b2370c82749cc52625"
+      }
+    },
+    {
+      "case": "H02",
+      "stratum": "challenge",
+      "arm": "native",
+      "delivered": false,
+      "result": {
+        "path": "output/2026-12-03-retry-pairs/cells/H02/challenge/native/result.json",
+        "sha256": "7cf76967631545c9cd85d9e140ea664871faa51689fd2ffbb835837aa5f15651"
+      }
+    },
+    {
+      "case": "H02",
+      "stratum": "challenge",
+      "arm": "visible_rewrite",
+      "delivered": false,
+      "result": {
+        "path": "output/2026-12-03-retry-pairs/cells/H02/challenge/visible_rewrite/result.json",
+        "sha256": "39438985c994b4b9f90dc219cde9a490cabaa9e63d34e38bc3e876fb5039be01"
+      }
+    },
+    {
+      "case": "H02",
+      "stratum": "challenge",
+      "arm": "preserve",
+      "delivered": false,
+      "result": {
+        "path": "output/2026-12-03-retry-pairs/cells/H02/challenge/preserve/result.json",
+        "sha256": "6a668a6a761262561bae8d94728def70b0469a3e88d40db4959ad78af2b6ba44"
+      }
+    },
+    {
+      "case": "H03",
+      "stratum": "challenge",
+      "arm": "native",
+      "delivered": false,
+      "result": {
+        "path": "output/2026-12-03-retry-pairs/cells/H03/challenge/native/result.json",
+        "sha256": "6879b216c1ea2a11ac5ac4780443e71f959c70443c1cf95b4aaf544937164609"
+      }
+    },
+    {
+      "case": "H03",
+      "stratum": "challenge",
+      "arm": "visible_rewrite",
+      "delivered": false,
+      "result": {
+        "path": "output/2026-12-03-retry-pairs/cells/H03/challenge/visible_rewrite/result.json",
+        "sha256": "63592a98a81647c95d0cc75cf98b84ef63e76fe7d227e840f3f33effb2a78cc7"
+      }
+    },
+    {
+      "case": "H03",
+      "stratum": "challenge",
+      "arm": "preserve",
+      "delivered": false,
+      "result": {
+        "path": "output/2026-12-03-retry-pairs/cells/H03/challenge/preserve/result.json",
+        "sha256": "6eda2ae22beb2be9f677253d5e832ab3462a59da2b373e5e2e3ae19ab41990b3"
+      }
+    },
+    {
+      "case": "H04",
+      "stratum": "challenge",
+      "arm": "native",
+      "delivered": true,
+      "result": {
+        "path": "output/2026-12-03-retry-pairs/cells/H04/challenge/native/result.json",
+        "sha256": "8d34e06ed38b6e0398b12811cf4766eca044a753a3701adfcfe37bd92c0c0324"
+      }
+    },
+    {
+      "case": "H04",
+      "stratum": "challenge",
+      "arm": "visible_rewrite",
+      "delivered": true,
+      "result": {
+        "path": "output/2026-12-03-retry-pairs/cells/H04/challenge/visible_rewrite/result.json",
+        "sha256": "ce7ec7fde28c258d0d7ef5d4bd25bf06f6c6cdbe7b36b789f97beb8fb2ce18dc"
+      }
+    },
+    {
+      "case": "H04",
+      "stratum": "challenge",
+      "arm": "preserve",
+      "delivered": false,
+      "result": {
+        "path": "output/2026-12-03-retry-pairs/cells/H04/challenge/preserve/result.json",
+        "sha256": "90989d7fda41556f38ced57702b4c3a20d8602901d501e48797a140d4e320b8b"
+      }
+    }
+  ],
+  "by_stratum": {
+    "archived": {
+      "initials": 1,
+      "eligible": 1,
+      "delivered_by_arm": {
+        "native": 1,
+        "visible_rewrite": 0,
+        "preserve": 0
+      }
+    },
+    "challenge": {
+      "initials": 4,
+      "eligible": 4,
+      "delivered_by_arm": {
+        "native": 2,
+        "visible_rewrite": 2,
+        "preserve": 1
+      }
+    },
+    "natural": {
+      "initials": 4,
+      "eligible": 0,
+      "delivered_by_arm": {
+        "native": 0,
+        "visible_rewrite": 0,
+        "preserve": 0
+      }
+    }
+  },
+  "stages_with_identical_retry_packets": [],
+  "new_http_receipts_by_status": {
+    "200": 18
+  }
+}

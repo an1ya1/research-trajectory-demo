@@ -1,0 +1,67 @@
+{
+  "revision": 34,
+  "turn_id": "34",
+  "timestamp": "2026-12-18 14:10",
+  "user_msg": "先切回工作，科室交接单里同一条回执重复登记了，我刚把重复项合并，原始记录保留在质控夹里。",
+  "assistant_msg": "收到。",
+  "extraction": {
+    "detected_domain": "work",
+    "domain_switch": {
+      "occurred": true,
+      "from_domain": "research",
+      "to_domain": "work"
+    },
+    "state_candidates": [
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "科室交接单中同一条回执重复登记，已合并重复项，原始记录保留在质控夹",
+        "evidence": "科室交接单里同一条回执重复登记了，我刚把重复项合并，原始记录保留在质控夹里。",
+        "checkpoint_hint": {
+          "stopped_at": "重复回执已合并",
+          "next_action": null
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "shared_resource",
+        "slot": "current_active_domain",
+        "summary": "用户明确切回工作领域",
+        "evidence": "先切回工作",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "用户明确切回工作域，需更新 current_active_domain 为 work。工作证据为科室交接单重复回执已合并、原始记录保留在质控夹，属新的独立工作事项，新增 work/task 条目。科研侧无新方法替换、无新时间占用，schedule_review_ids 为空，不触发科研条目状态变更；急诊值班与补病历占用已在案，无需重复记录。",
+    "ops": [
+      {
+        "op": "UPDATE_SHARED",
+        "single_updates": {
+          "current_active_domain": "work"
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "wk_handover_dup_receipt_merge",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "科室交接单重复回执合并",
+          "content": "科室交接单中同一条回执重复登记，已合并重复项，原始记录保留在质控夹。",
+          "status": "ACTIVE",
+          "status_reason": "用户报告已合并交接单中的重复回执并保留原始记录",
+          "evidence": "科室交接单里同一条回执重复登记了，我刚把重复项合并，原始记录保留在质控夹里。",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      }
+    ],
+    "schedule_review": []
+  }
+}

@@ -1,0 +1,9 @@
+{
+  "status_condition": "running",
+  "order": "last_research",
+  "wording": "explicit_thesis",
+  "system": "static",
+  "agent": "StaticAppendWikiAgent",
+  "status": "ok",
+  "text": "根据记录，给导师发微信可以这样说：\n\n导师您好，向您同步本周博士论文相关进度和交付安排：\n\n1. 本周主要处理 SCI 论文大修（Revision），主分析采用多元 Logistic 回归。\n2. 周四晚 19:00–22:30 跑完敏感性分析并写完 Response Letter。\n3. 周五中午 12:00 前把整套返修稿提交期刊系统。\n4. 回复信会逐条对应审稿意见，相关表格和正文改动都标出页码。\n5. 返修文件夹里的草稿已确认保存好。\n\n发送前建议核对修订痕迹版、清洁版和补充表的版本日期，并可附一份简短目录，列明已修改段落、尚待核实的数值和计划提交的文件。"
+}

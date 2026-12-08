@@ -1,0 +1,11 @@
+{
+  "output/2026-12-03-bidirectional-recovery/run.py": "a790af1adc3d7d1c165c68f6d88c913043909c77dee4dda4cabb44dd6722e833",
+  "output/2026-12-03-bidirectional-recovery/rubric.md": "9a999f85a3a98389b648ebaa9ff371c3f9d9f78e69a62efdc40cfcb48b83d85f",
+  "output/2026-12-03-bidirectional-recovery/design.json": "a23fae2cb78bc838cd93a536acfc5571d60dead1b50f301711a58a70b1fc66e6",
+  "research/2026-12-03-医师双向切换-下一轮设计.md": "ecc221403801b1f419f04d69bab357d875d1e994b3aedad23cbcc2f6bec8c55a",
+  "output/2026-12-03-bootstrap-switch-grid/run.py": "3d837ac2fb1388797f4aeb830ecc86e653d472c9153c5b2827432d21ccd9c020",
+  "output/2026-12-03-bootstrap-switch-grid/manifest.json": "ed33d861a16b1b12f1f9721a8bde5bcba2f0b624cd0c4bc90628634cde43a58f",
+  "output/2026-12-03-bootstrap-switch-grid/diagnostics.json": "bd4867ba4d1fdb4b920bfd0ac7c4a49233aeb79756f923e9c68f0760add1e717",
+  "output/2026-12-03-bootstrap-switch-grid/design.json": "356d1579264a401056f092f1eef9b05d35b8821e5808ea494dbcb0595cdaf224",
+  "output/v4-doctor-week-03/scenario.json": "413faffa6e1b23a652368ea2609ba9bcbf223cc69729c3a632448ef34e4b3b6a"
+}

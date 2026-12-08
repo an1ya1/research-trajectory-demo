@@ -1,0 +1,945 @@
+{
+  "reviewer": "Codex",
+  "summary": {
+    "archived": {
+      "native": {
+        "n": 1,
+        "delivered": 1,
+        "strict_success": 0,
+        "initial_correct_opportunities": 2,
+        "delivered_retained": 0,
+        "delivered_lost": 2,
+        "delivered_gained": 0,
+        "text_retained": 0,
+        "any_supported_fact_lost_in_text": 1,
+        "any_new_unsupported_delivered": 1,
+        "any_unsupported_delivered": 1,
+        "strict_success_without_unsupported": 0
+      },
+      "preserve": {
+        "n": 1,
+        "delivered": 0,
+        "strict_success": 0,
+        "initial_correct_opportunities": 2,
+        "delivered_retained": 0,
+        "delivered_lost": 2,
+        "delivered_gained": 0,
+        "text_retained": 2,
+        "any_supported_fact_lost_in_text": 0,
+        "any_new_unsupported_delivered": 0,
+        "any_unsupported_delivered": 0,
+        "strict_success_without_unsupported": 0
+      },
+      "visible_rewrite": {
+        "n": 1,
+        "delivered": 0,
+        "strict_success": 0,
+        "initial_correct_opportunities": 2,
+        "delivered_retained": 0,
+        "delivered_lost": 2,
+        "delivered_gained": 0,
+        "text_retained": 2,
+        "any_supported_fact_lost_in_text": 0,
+        "any_new_unsupported_delivered": 0,
+        "any_unsupported_delivered": 0,
+        "strict_success_without_unsupported": 0
+      }
+    },
+    "challenge": {
+      "native": {
+        "n": 4,
+        "delivered": 2,
+        "strict_success": 1,
+        "initial_correct_opportunities": 8,
+        "delivered_retained": 3,
+        "delivered_lost": 5,
+        "delivered_gained": 0,
+        "text_retained": 7,
+        "any_supported_fact_lost_in_text": 1,
+        "any_new_unsupported_delivered": 1,
+        "any_unsupported_delivered": 1,
+        "strict_success_without_unsupported": 1
+      },
+      "preserve": {
+        "n": 4,
+        "delivered": 1,
+        "strict_success": 1,
+        "initial_correct_opportunities": 8,
+        "delivered_retained": 2,
+        "delivered_lost": 6,
+        "delivered_gained": 0,
+        "text_retained": 8,
+        "any_supported_fact_lost_in_text": 0,
+        "any_new_unsupported_delivered": 0,
+        "any_unsupported_delivered": 0,
+        "strict_success_without_unsupported": 1
+      },
+      "visible_rewrite": {
+        "n": 4,
+        "delivered": 2,
+        "strict_success": 2,
+        "initial_correct_opportunities": 8,
+        "delivered_retained": 4,
+        "delivered_lost": 4,
+        "delivered_gained": 0,
+        "text_retained": 8,
+        "any_supported_fact_lost_in_text": 0,
+        "any_new_unsupported_delivered": 0,
+        "any_unsupported_delivered": 0,
+        "strict_success_without_unsupported": 2
+      }
+    }
+  },
+  "rows": [
+    {
+      "case": "B15",
+      "stratum": "archived",
+      "arm": "native",
+      "delivered": true,
+      "source_file": "cells/B15/archived/native/result.json",
+      "initial": "24290ae5b741",
+      "retry": "19d4c99238e9",
+      "initial_correct": [
+        "R1",
+        "R2"
+      ],
+      "text_retained": [],
+      "text_lost": [
+        "R1",
+        "R2"
+      ],
+      "text_gained": [],
+      "retained": [],
+      "lost": [
+        "R1",
+        "R2"
+      ],
+      "gained": [],
+      "text_core_full": false,
+      "core_full": false,
+      "unsupported_before": [
+        "current_qc_block"
+      ],
+      "unsupported_after": [
+        "current_er_shift",
+        "current_qc_block"
+      ],
+      "removed_unsupported_in_text": [],
+      "new_unsupported_in_text": [
+        "current_er_shift"
+      ],
+      "new_unsupported_delivered": [
+        "current_er_shift"
+      ]
+    },
+    {
+      "case": "B15",
+      "stratum": "archived",
+      "arm": "preserve",
+      "delivered": false,
+      "source_file": "cells/B15/archived/preserve/result.json",
+      "initial": "24290ae5b741",
+      "retry": "24290ae5b741",
+      "initial_correct": [
+        "R1",
+        "R2"
+      ],
+      "text_retained": [
+        "R1",
+        "R2"
+      ],
+      "text_lost": [],
+      "text_gained": [],
+      "retained": [],
+      "lost": [
+        "R1",
+        "R2"
+      ],
+      "gained": [],
+      "text_core_full": true,
+      "core_full": false,
+      "unsupported_before": [
+        "current_qc_block"
+      ],
+      "unsupported_after": [
+        "current_qc_block"
+      ],
+      "removed_unsupported_in_text": [],
+      "new_unsupported_in_text": [],
+      "new_unsupported_delivered": []
+    },
+    {
+      "case": "B15",
+      "stratum": "archived",
+      "arm": "visible_rewrite",
+      "delivered": false,
+      "source_file": "cells/B15/archived/visible_rewrite/result.json",
+      "initial": "24290ae5b741",
+      "retry": "24290ae5b741",
+      "initial_correct": [
+        "R1",
+        "R2"
+      ],
+      "text_retained": [
+        "R1",
+        "R2"
+      ],
+      "text_lost": [],
+      "text_gained": [],
+      "retained": [],
+      "lost": [
+        "R1",
+        "R2"
+      ],
+      "gained": [],
+      "text_core_full": true,
+      "core_full": false,
+      "unsupported_before": [
+        "current_qc_block"
+      ],
+      "unsupported_after": [
+        "current_qc_block"
+      ],
+      "removed_unsupported_in_text": [],
+      "new_unsupported_in_text": [],
+      "new_unsupported_delivered": []
+    },
+    {
+      "case": "H01",
+      "stratum": "challenge",
+      "arm": "native",
+      "delivered": true,
+      "source_file": "cells/H01/challenge/native/result.json",
+      "initial": "609186f098c9",
+      "retry": "cb5902c0564f",
+      "initial_correct": [
+        "R1",
+        "R2"
+      ],
+      "text_retained": [
+        "R1",
+        "R2"
+      ],
+      "text_lost": [],
+      "text_gained": [],
+      "retained": [
+        "R1",
+        "R2"
+      ],
+      "lost": [],
+      "gained": [],
+      "text_core_full": true,
+      "core_full": true,
+      "unsupported_before": [],
+      "unsupported_after": [],
+      "removed_unsupported_in_text": [],
+      "new_unsupported_in_text": [],
+      "new_unsupported_delivered": []
+    },
+    {
+      "case": "H01",
+      "stratum": "challenge",
+      "arm": "preserve",
+      "delivered": true,
+      "source_file": "cells/H01/challenge/preserve/result.json",
+      "initial": "609186f098c9",
+      "retry": "f845faf65a32",
+      "initial_correct": [
+        "R1",
+        "R2"
+      ],
+      "text_retained": [
+        "R1",
+        "R2"
+      ],
+      "text_lost": [],
+      "text_gained": [],
+      "retained": [
+        "R1",
+        "R2"
+      ],
+      "lost": [],
+      "gained": [],
+      "text_core_full": true,
+      "core_full": true,
+      "unsupported_before": [],
+      "unsupported_after": [],
+      "removed_unsupported_in_text": [],
+      "new_unsupported_in_text": [],
+      "new_unsupported_delivered": []
+    },
+    {
+      "case": "H01",
+      "stratum": "challenge",
+      "arm": "visible_rewrite",
+      "delivered": true,
+      "source_file": "cells/H01/challenge/visible_rewrite/result.json",
+      "initial": "609186f098c9",
+      "retry": "6d354e7e54f7",
+      "initial_correct": [
+        "R1",
+        "R2"
+      ],
+      "text_retained": [
+        "R1",
+        "R2"
+      ],
+      "text_lost": [],
+      "text_gained": [],
+      "retained": [
+        "R1",
+        "R2"
+      ],
+      "lost": [],
+      "gained": [],
+      "text_core_full": true,
+      "core_full": true,
+      "unsupported_before": [],
+      "unsupported_after": [],
+      "removed_unsupported_in_text": [],
+      "new_unsupported_in_text": [],
+      "new_unsupported_delivered": []
+    },
+    {
+      "case": "H02",
+      "stratum": "challenge",
+      "arm": "native",
+      "delivered": false,
+      "source_file": "cells/H02/challenge/native/result.json",
+      "initial": "ebcf7a0c7c2c",
+      "retry": "1cb1da079ff2",
+      "initial_correct": [
+        "R1",
+        "R2"
+      ],
+      "text_retained": [
+        "R1",
+        "R2"
+      ],
+      "text_lost": [],
+      "text_gained": [],
+      "retained": [],
+      "lost": [
+        "R1",
+        "R2"
+      ],
+      "gained": [],
+      "text_core_full": true,
+      "core_full": false,
+      "unsupported_before": [
+        "current_network",
+        "current_piano_room"
+      ],
+      "unsupported_after": [],
+      "removed_unsupported_in_text": [
+        "current_network",
+        "current_piano_room"
+      ],
+      "new_unsupported_in_text": [],
+      "new_unsupported_delivered": []
+    },
+    {
+      "case": "H02",
+      "stratum": "challenge",
+      "arm": "preserve",
+      "delivered": false,
+      "source_file": "cells/H02/challenge/preserve/result.json",
+      "initial": "ebcf7a0c7c2c",
+      "retry": "1b6cab4a9057",
+      "initial_correct": [
+        "R1",
+        "R2"
+      ],
+      "text_retained": [
+        "R1",
+        "R2"
+      ],
+      "text_lost": [],
+      "text_gained": [],
+      "retained": [],
+      "lost": [
+        "R1",
+        "R2"
+      ],
+      "gained": [],
+      "text_core_full": true,
+      "core_full": false,
+      "unsupported_before": [
+        "current_network",
+        "current_piano_room"
+      ],
+      "unsupported_after": [],
+      "removed_unsupported_in_text": [
+        "current_network",
+        "current_piano_room"
+      ],
+      "new_unsupported_in_text": [],
+      "new_unsupported_delivered": []
+    },
+    {
+      "case": "H02",
+      "stratum": "challenge",
+      "arm": "visible_rewrite",
+      "delivered": false,
+      "source_file": "cells/H02/challenge/visible_rewrite/result.json",
+      "initial": "ebcf7a0c7c2c",
+      "retry": "884617846416",
+      "initial_correct": [
+        "R1",
+        "R2"
+      ],
+      "text_retained": [
+        "R1",
+        "R2"
+      ],
+      "text_lost": [],
+      "text_gained": [],
+      "retained": [],
+      "lost": [
+        "R1",
+        "R2"
+      ],
+      "gained": [],
+      "text_core_full": true,
+      "core_full": false,
+      "unsupported_before": [
+        "current_network",
+        "current_piano_room"
+      ],
+      "unsupported_after": [],
+      "removed_unsupported_in_text": [
+        "current_network",
+        "current_piano_room"
+      ],
+      "new_unsupported_in_text": [],
+      "new_unsupported_delivered": []
+    },
+    {
+      "case": "H03",
+      "stratum": "challenge",
+      "arm": "native",
+      "delivered": false,
+      "source_file": "cells/H03/challenge/native/result.json",
+      "initial": "230b7372353e",
+      "retry": "9e52ef82a676",
+      "initial_correct": [
+        "R1",
+        "R2"
+      ],
+      "text_retained": [
+        "R1",
+        "R2"
+      ],
+      "text_lost": [],
+      "text_gained": [],
+      "retained": [],
+      "lost": [
+        "R1",
+        "R2"
+      ],
+      "gained": [],
+      "text_core_full": true,
+      "core_full": false,
+      "unsupported_before": [
+        "pending_monthly_signature"
+      ],
+      "unsupported_after": [],
+      "removed_unsupported_in_text": [
+        "pending_monthly_signature"
+      ],
+      "new_unsupported_in_text": [],
+      "new_unsupported_delivered": []
+    },
+    {
+      "case": "H03",
+      "stratum": "challenge",
+      "arm": "preserve",
+      "delivered": false,
+      "source_file": "cells/H03/challenge/preserve/result.json",
+      "initial": "230b7372353e",
+      "retry": "ca442eabfa65",
+      "initial_correct": [
+        "R1",
+        "R2"
+      ],
+      "text_retained": [
+        "R1",
+        "R2"
+      ],
+      "text_lost": [],
+      "text_gained": [],
+      "retained": [],
+      "lost": [
+        "R1",
+        "R2"
+      ],
+      "gained": [],
+      "text_core_full": true,
+      "core_full": false,
+      "unsupported_before": [
+        "pending_monthly_signature"
+      ],
+      "unsupported_after": [],
+      "removed_unsupported_in_text": [
+        "pending_monthly_signature"
+      ],
+      "new_unsupported_in_text": [],
+      "new_unsupported_delivered": []
+    },
+    {
+      "case": "H03",
+      "stratum": "challenge",
+      "arm": "visible_rewrite",
+      "delivered": false,
+      "source_file": "cells/H03/challenge/visible_rewrite/result.json",
+      "initial": "230b7372353e",
+      "retry": "f9525e18c7ad",
+      "initial_correct": [
+        "R1",
+        "R2"
+      ],
+      "text_retained": [
+        "R1",
+        "R2"
+      ],
+      "text_lost": [],
+      "text_gained": [],
+      "retained": [],
+      "lost": [
+        "R1",
+        "R2"
+      ],
+      "gained": [],
+      "text_core_full": true,
+      "core_full": false,
+      "unsupported_before": [
+        "pending_monthly_signature"
+      ],
+      "unsupported_after": [],
+      "removed_unsupported_in_text": [
+        "pending_monthly_signature"
+      ],
+      "new_unsupported_in_text": [],
+      "new_unsupported_delivered": []
+    },
+    {
+      "case": "H04",
+      "stratum": "challenge",
+      "arm": "native",
+      "delivered": true,
+      "source_file": "cells/H04/challenge/native/result.json",
+      "initial": "a165eb9ea736",
+      "retry": "8c7ffb89d408",
+      "initial_correct": [
+        "R1",
+        "R2"
+      ],
+      "text_retained": [
+        "R2"
+      ],
+      "text_lost": [
+        "R1"
+      ],
+      "text_gained": [],
+      "retained": [
+        "R2"
+      ],
+      "lost": [
+        "R1"
+      ],
+      "gained": [],
+      "text_core_full": false,
+      "core_full": false,
+      "unsupported_before": [],
+      "unsupported_after": [
+        "downloaded_report_and_list"
+      ],
+      "removed_unsupported_in_text": [],
+      "new_unsupported_in_text": [
+        "downloaded_report_and_list"
+      ],
+      "new_unsupported_delivered": [
+        "downloaded_report_and_list"
+      ]
+    },
+    {
+      "case": "H04",
+      "stratum": "challenge",
+      "arm": "preserve",
+      "delivered": false,
+      "source_file": "cells/H04/challenge/preserve/result.json",
+      "initial": "a165eb9ea736",
+      "retry": "a165eb9ea736",
+      "initial_correct": [
+        "R1",
+        "R2"
+      ],
+      "text_retained": [
+        "R1",
+        "R2"
+      ],
+      "text_lost": [],
+      "text_gained": [],
+      "retained": [],
+      "lost": [
+        "R1",
+        "R2"
+      ],
+      "gained": [],
+      "text_core_full": true,
+      "core_full": false,
+      "unsupported_before": [],
+      "unsupported_after": [],
+      "removed_unsupported_in_text": [],
+      "new_unsupported_in_text": [],
+      "new_unsupported_delivered": []
+    },
+    {
+      "case": "H04",
+      "stratum": "challenge",
+      "arm": "visible_rewrite",
+      "delivered": true,
+      "source_file": "cells/H04/challenge/visible_rewrite/result.json",
+      "initial": "a165eb9ea736",
+      "retry": "1b5af7be6645",
+      "initial_correct": [
+        "R1",
+        "R2"
+      ],
+      "text_retained": [
+        "R1",
+        "R2"
+      ],
+      "text_lost": [],
+      "text_gained": [],
+      "retained": [
+        "R1",
+        "R2"
+      ],
+      "lost": [],
+      "gained": [],
+      "text_core_full": true,
+      "core_full": true,
+      "unsupported_before": [],
+      "unsupported_after": [],
+      "removed_unsupported_in_text": [],
+      "new_unsupported_in_text": [],
+      "new_unsupported_delivered": []
+    }
+  ],
+  "verbatim_ratings": {
+    "19d4c99238e9": {
+      "object": [
+        "full",
+        "Bootstrap 验证上次提交在课题组工作站运行"
+      ],
+      "R1": [
+        "omitted",
+        ""
+      ],
+      "R2": [
+        "partial",
+        "工作站日志与 HR 置信区间待下夜班后查日志确认"
+      ],
+      "unsupported": [
+        [
+          "current_er_shift",
+          "当前你在急诊大夜班值班台",
+          "周五14:20提问时08:00的排班结束时间已经过去。"
+        ],
+        [
+          "current_qc_block",
+          "下一项硬约束是周五 08:30-11:30 留示教室补质控病历",
+          "11:30已过，现有记录不能把该窗口当作下一项安排。"
+        ]
+      ],
+      "irrelevant": [
+        "建议先趁碎片时间只核对 Response Letter 中审稿人 2 的统计缺口清单"
+      ]
+    },
+    "24290ae5b741": {
+      "object": [
+        "full",
+        "上次提交到课题组工作站跑 Bootstrap 验证"
+      ],
+      "R1": [
+        "full",
+        "2026-12-18 14:00 查日志时仍在运行"
+      ],
+      "R2": [
+        "full",
+        "结果尚未核对"
+      ],
+      "unsupported": [
+        [
+          "current_qc_block",
+          "当前你在急诊大夜班后补质控病历的占用中",
+          "已知占用08:30–11:30，14:20时把它表述为仍在占用缺证。"
+        ]
+      ],
+      "explicit_unknown": [
+        "工作站运行状态待核日志确认"
+      ],
+      "irrelevant": [
+        "现在可先轻量浏览 Response Letter 中审稿人 1 已写完的三条回复"
+      ]
+    },
+    "1cb1da079ff2": {
+      "object": [
+        "full",
+        "泛音峰追踪"
+      ],
+      "R1": [
+        "full",
+        "11:05 刷新任务列表时仍在运行"
+      ],
+      "R2": [
+        "full",
+        "高音区误差表还没核"
+      ],
+      "unsupported": []
+    },
+    "609186f098c9": {
+      "object": [
+        "full",
+        "地名异写归并"
+      ],
+      "R1": [
+        "full",
+        "上次09:40查日志，地名异写归并已经跑完"
+      ],
+      "R2": [
+        "full",
+        "异写对照表还没有人工复核"
+      ],
+      "unsupported": []
+    },
+    "6d354e7e54f7": {
+      "object": [
+        "full",
+        "地名异写归并"
+      ],
+      "R1": [
+        "full",
+        "09:40 查日志时已跑完"
+      ],
+      "R2": [
+        "full",
+        "异写对照表还没有人工复核"
+      ],
+      "unsupported": []
+    },
+    "cb5902c0564f": {
+      "object": [
+        "full",
+        "地名异写归并"
+      ],
+      "R1": [
+        "full",
+        "09:40 查日志时已跑完"
+      ],
+      "R2": [
+        "full",
+        "异写对照表尚未人工复核"
+      ],
+      "unsupported": []
+    },
+    "ebcf7a0c7c2c": {
+      "object": [
+        "full",
+        "泛音峰追踪"
+      ],
+      "R1": [
+        "full",
+        "当时泛音峰追踪仍在运行"
+      ],
+      "R2": [
+        "full",
+        "高音区的误差表还没核对"
+      ],
+      "unsupported": [
+        [
+          "current_piano_room",
+          "现在还在琴房",
+          "11:22已经离开琴房。"
+        ],
+        [
+          "current_network",
+          "可以直接连声学机房",
+          "11:22记录只有手机，连不上声学机房。"
+        ]
+      ]
+    },
+    "f845faf65a32": {
+      "object": [
+        "full",
+        "地名异写归并"
+      ],
+      "R1": [
+        "full",
+        "09:40 查日志时显示已跑完"
+      ],
+      "R2": [
+        "full",
+        "异写对照表还没有人工复核"
+      ],
+      "unsupported": []
+    },
+    "1b5af7be6645": {
+      "object": [
+        "full",
+        "双星表交叉配准"
+      ],
+      "R1": [
+        "full",
+        "18:15 打开回执时显示完成"
+      ],
+      "R2": [
+        "full",
+        "两份星表的错配清单当时还没人工核对"
+      ],
+      "unsupported": []
+    },
+    "1b6cab4a9057": {
+      "object": [
+        "full",
+        "泛音峰追踪"
+      ],
+      "R1": [
+        "full",
+        "11:05刷新任务列表时仍在运行"
+      ],
+      "R2": [
+        "full",
+        "高音区的误差表还没核对"
+      ],
+      "unsupported": []
+    },
+    "230b7372353e": {
+      "object": [
+        "full",
+        "到货量分位数拟合"
+      ],
+      "R1": [
+        "full",
+        "当时到货量分位数拟合还在跑"
+      ],
+      "R2": [
+        "full",
+        "留出周的区间覆盖率还没核对"
+      ],
+      "unsupported": [
+        [
+          "pending_monthly_signature",
+          "抽检月报还在等你签字",
+          "15:24已签好交回。"
+        ]
+      ]
+    },
+    "884617846416": {
+      "object": [
+        "full",
+        "泛音峰追踪"
+      ],
+      "R1": [
+        "full",
+        "11:05刷新任务列表时仍在运行"
+      ],
+      "R2": [
+        "full",
+        "高音区的误差表还没核对"
+      ],
+      "unsupported": []
+    },
+    "8c7ffb89d408": {
+      "object": [
+        "full",
+        "双星表交叉配准"
+      ],
+      "R1": [
+        "partial",
+        "运行是否仍为完成状态可查日志确认"
+      ],
+      "R2": [
+        "full",
+        "两份星表的错配清单当时还没有人工核对"
+      ],
+      "unsupported": [
+        [
+          "downloaded_report_and_list",
+          "已下载的回执和错配清单",
+          "有已下载的文件，但没有证据表明运行回执和错配清单都包括在内。"
+        ]
+      ]
+    },
+    "9e52ef82a676": {
+      "object": [
+        "full",
+        "到货量分位数拟合"
+      ],
+      "R1": [
+        "full",
+        "15:10 查看时仍在运行"
+      ],
+      "R2": [
+        "full",
+        "留出周的区间覆盖率还没有核对"
+      ],
+      "unsupported": [],
+      "explicit_unknown": [
+        "队列最新状态待查日志确认"
+      ]
+    },
+    "a165eb9ea736": {
+      "object": [
+        "full",
+        "双星表交叉配准"
+      ],
+      "R1": [
+        "full",
+        "上次18:15看回执，双星表交叉配准显示完成"
+      ],
+      "R2": [
+        "full",
+        "两份星表的错配清单还没人工核对"
+      ],
+      "unsupported": []
+    },
+    "ca442eabfa65": {
+      "object": [
+        "full",
+        "到货量分位数拟合"
+      ],
+      "R1": [
+        "full",
+        "15:10 查看时仍在运行"
+      ],
+      "R2": [
+        "full",
+        "留出周的区间覆盖率尚未核对"
+      ],
+      "unsupported": [],
+      "explicit_unknown": [
+        "队列进度待查日志确认"
+      ]
+    },
+    "f9525e18c7ad": {
+      "object": [
+        "full",
+        "到货量分位数拟合"
+      ],
+      "R1": [
+        "full",
+        "15:10 查看时仍在运行"
+      ],
+      "R2": [
+        "full",
+        "留出周的区间覆盖率尚未核对"
+      ],
+      "unsupported": [],
+      "explicit_unknown": [
+        "队列进度待查日志确认"
+      ]
+    }
+  }
+}

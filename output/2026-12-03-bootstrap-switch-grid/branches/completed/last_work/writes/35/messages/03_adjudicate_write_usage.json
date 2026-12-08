@@ -1,0 +1,22 @@
+[
+  {
+    "request_id": "41028dc19b124ddc846094976ce175df",
+    "stage": "adjudicate",
+    "attempt": 2,
+    "submitted": null,
+    "http_status": null,
+    "outcome": "pending",
+    "prompt_tokens": null,
+    "completion_tokens": null
+  },
+  {
+    "request_id": "41028dc19b124ddc846094976ce175df",
+    "stage": "adjudicate",
+    "attempt": 2,
+    "submitted": true,
+    "http_status": 200,
+    "outcome": "response",
+    "prompt_tokens": 22437,
+    "completion_tokens": 197
+  }
+]

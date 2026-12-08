@@ -1,0 +1,695 @@
+{
+  "summary": {
+    "cells": 16,
+    "source_grid_manifest_components_verified": 290,
+    "answer_source_by_cell": {
+      "new_in_this_cell": 4,
+      "preexisting_provider_response": 10,
+      "reuse_new_draw_from_other_cell": 2
+    },
+    "distinct_final_answer_requests": 12,
+    "distinct_referenced_http_200_calls_all_stages": 14,
+    "new_provider_http_200_calls_including_validation_retries": 5,
+    "new_successful_final_answer_draws": 4,
+    "cross_arm_same_final_draw": [
+      [
+        "oracle_original/completed/last_work/research",
+        "oracle_repaired/completed/last_work/research"
+      ],
+      [
+        "oracle_original/completed/last_research/research",
+        "oracle_repaired/completed/last_research/research"
+      ],
+      [
+        "oracle_original/running/last_work/research",
+        "oracle_repaired/running/last_work/research"
+      ],
+      [
+        "oracle_original/running/last_research/research",
+        "oracle_repaired/running/last_research/research"
+      ]
+    ]
+  },
+  "rows": [
+    {
+      "cell": "oracle_original/completed/last_work/research",
+      "arm": "oracle_original",
+      "status": "completed",
+      "order": "last_work",
+      "target": "research",
+      "answer_sha256": "02bdd6afa2b223e241658d357c2c0cfc8b71c7f4d438916e962f7e1025a0a374",
+      "answer_source": "new_in_this_cell",
+      "final_packet_sha256": "59f8860c7d5bb4dbd0918af438c785a715cc919e04a8de3221c87e42f97e23ba",
+      "calls": [
+        {
+          "stage": "audit",
+          "sha256": "540d913cd984aa27f00e4b25f6385b19b24834f253e5d2a6f0fcc88d19477979",
+          "source": {
+            "request": {
+              "path": "output/2026-12-03-bidirectional-recovery/cells/completed/last_research/research/state/messages/02_audit_request.json",
+              "sha256": "bcaeb56712f127084368fea8f51865f1066d29c42467d0febfa21b363e8f360d"
+            },
+            "reply": {
+              "path": "output/2026-12-03-bidirectional-recovery/cells/completed/last_research/research/state/messages/02_audit_reply.json",
+              "sha256": "5ab8acee122bdc14c8bcf47cdf79f6d7e846ef1261168dd9b4c9b4c651fc3d86"
+            },
+            "usage": {
+              "path": "output/2026-12-03-bidirectional-recovery/cells/completed/last_research/research/state/messages/02_audit_usage.json",
+              "sha256": "591c6e8c325c12e9af6b10eeae53a87dc4cd364338462f896647e5c83855cd27"
+            }
+          }
+        },
+        {
+          "stage": "answer",
+          "sha256": "59f8860c7d5bb4dbd0918af438c785a715cc919e04a8de3221c87e42f97e23ba",
+          "source": {
+            "request": {
+              "path": "output/2026-12-03-oracle-recovery/cells/oracle_original/completed/last_work/research/messages/01_answer_request.json",
+              "sha256": "c2fdc5f40f149adaa49a7f86c3c3d3fb5fc0ddd591676098b613bf8fc6a7bf99"
+            },
+            "reply": {
+              "path": "output/2026-12-03-oracle-recovery/cells/oracle_original/completed/last_work/research/messages/01_answer_reply.json",
+              "sha256": "fc1ac99ff48ffc1359bb7554579aecbf18255f92576d6c23ec7cbdda03dc962c"
+            },
+            "usage": {
+              "path": "output/2026-12-03-oracle-recovery/cells/oracle_original/completed/last_work/research/messages/01_answer_usage.json",
+              "sha256": "5d213c51ed7af4c86904ae2f06545e6fecc1a3007a1e32504fb99c1912fdcccd"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "cell": "oracle_original/completed/last_work/work",
+      "arm": "oracle_original",
+      "status": "completed",
+      "order": "last_work",
+      "target": "work",
+      "answer_sha256": "cb016bce8ec16b4b990b30e26d6ba8635ddf24c7f89ca7cd5fc81236ff40956c",
+      "answer_source": "preexisting_provider_response",
+      "final_packet_sha256": "0e8f3eb27d9148721877135c4f7e3cf8b8417fb7f048cbebb606611cdd89a1fe",
+      "calls": [
+        {
+          "stage": "answer",
+          "sha256": "0e8f3eb27d9148721877135c4f7e3cf8b8417fb7f048cbebb606611cdd89a1fe",
+          "source": {
+            "request": {
+              "path": "output/2026-12-03-bidirectional-recovery/cells/completed/last_work/work/state/messages/02_answer_request.json",
+              "sha256": "a061a2f18f0bfc3780fc118e4da78b1119fec36b7099ff47f03c6bf10a9d82c5"
+            },
+            "reply": {
+              "path": "output/2026-12-03-bidirectional-recovery/cells/completed/last_work/work/state/messages/02_answer_reply.json",
+              "sha256": "24ffb9c95b35ef98b498bd299bacbaddf1e89aa388ca960e388e3094eacc3967"
+            },
+            "usage": {
+              "path": "output/2026-12-03-bidirectional-recovery/cells/completed/last_work/work/state/messages/02_answer_usage.json",
+              "sha256": "9300976cb0437597bed8218868ff0b3d2b393e3745601930dcbc068ed06ba57e"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "cell": "oracle_original/completed/last_research/research",
+      "arm": "oracle_original",
+      "status": "completed",
+      "order": "last_research",
+      "target": "research",
+      "answer_sha256": "c7623d61c37a62af192792c585fed08c3bb73ab43d227c655cc0ccbbf4a4bd5d",
+      "answer_source": "preexisting_provider_response",
+      "final_packet_sha256": "778e9db7542f8280c98f6e0bc81b34544b83ad5e294cc633126adbc01d586ad8",
+      "calls": [
+        {
+          "stage": "audit",
+          "sha256": "540d913cd984aa27f00e4b25f6385b19b24834f253e5d2a6f0fcc88d19477979",
+          "source": {
+            "request": {
+              "path": "output/2026-12-03-bidirectional-recovery/cells/completed/last_research/research/state/messages/02_audit_request.json",
+              "sha256": "bcaeb56712f127084368fea8f51865f1066d29c42467d0febfa21b363e8f360d"
+            },
+            "reply": {
+              "path": "output/2026-12-03-bidirectional-recovery/cells/completed/last_research/research/state/messages/02_audit_reply.json",
+              "sha256": "5ab8acee122bdc14c8bcf47cdf79f6d7e846ef1261168dd9b4c9b4c651fc3d86"
+            },
+            "usage": {
+              "path": "output/2026-12-03-bidirectional-recovery/cells/completed/last_research/research/state/messages/02_audit_usage.json",
+              "sha256": "591c6e8c325c12e9af6b10eeae53a87dc4cd364338462f896647e5c83855cd27"
+            }
+          }
+        },
+        {
+          "stage": "answer",
+          "sha256": "778e9db7542f8280c98f6e0bc81b34544b83ad5e294cc633126adbc01d586ad8",
+          "source": {
+            "request": {
+              "path": "output/2026-12-03-bidirectional-recovery/cells/completed/last_research/research/state/messages/03_answer_request.json",
+              "sha256": "6a0633c878a3870c1190486a0245f1107d33bf5c0aabf2154975973834646b44"
+            },
+            "reply": {
+              "path": "output/2026-12-03-bidirectional-recovery/cells/completed/last_research/research/state/messages/03_answer_reply.json",
+              "sha256": "954fb98aabecf42a6eb5b92543938d6f2b0fdef0cf6f31188a9d63f9f5c55687"
+            },
+            "usage": {
+              "path": "output/2026-12-03-bidirectional-recovery/cells/completed/last_research/research/state/messages/03_answer_usage.json",
+              "sha256": "0a3b65345eb3efc59e6cfb11bfd843c6f1c89409cab5b7ac9648240e78104466"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "cell": "oracle_original/completed/last_research/work",
+      "arm": "oracle_original",
+      "status": "completed",
+      "order": "last_research",
+      "target": "work",
+      "answer_sha256": "bf8b7ffa69688b3e78b7dd062ef1cde208848e01f188d7dcba212138e1ae4095",
+      "answer_source": "preexisting_provider_response",
+      "final_packet_sha256": "f9b08a3e970a8d500ecafef7e4a325457b118f1527ec560fe4694d56b1cb754b",
+      "calls": [
+        {
+          "stage": "answer",
+          "sha256": "f9b08a3e970a8d500ecafef7e4a325457b118f1527ec560fe4694d56b1cb754b",
+          "source": {
+            "request": {
+              "path": "output/2026-12-03-state-route-memory-ablation/cells/route_only/completed/last_research/work/messages/02_answer_request.json",
+              "sha256": "d5f7d2164e7802aa77e973499192d6e0070fc6be23890ec071dab4a75d939534"
+            },
+            "reply": {
+              "path": "output/2026-12-03-state-route-memory-ablation/cells/route_only/completed/last_research/work/messages/02_answer_reply.json",
+              "sha256": "7aea84981a9f197ef6a577e3bf13fa3c205b2d0a2c6bd53d9bff6ee33d9ecec1"
+            },
+            "usage": {
+              "path": "output/2026-12-03-state-route-memory-ablation/cells/route_only/completed/last_research/work/messages/02_answer_usage.json",
+              "sha256": "9300976cb0437597bed8218868ff0b3d2b393e3745601930dcbc068ed06ba57e"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "cell": "oracle_original/running/last_work/research",
+      "arm": "oracle_original",
+      "status": "running",
+      "order": "last_work",
+      "target": "research",
+      "answer_sha256": "cbb7f9e7908830aef0aba89166153e7a6562ae4988cbd1929d4206af138986a6",
+      "answer_source": "new_in_this_cell",
+      "final_packet_sha256": "7160d67ba176163ba5b1d46f41c3c3c43d7dbdcf092b5e68fc58bb7373d17925",
+      "calls": [
+        {
+          "stage": "audit",
+          "sha256": "540d913cd984aa27f00e4b25f6385b19b24834f253e5d2a6f0fcc88d19477979",
+          "source": {
+            "request": {
+              "path": "output/2026-12-03-bidirectional-recovery/cells/completed/last_research/research/state/messages/02_audit_request.json",
+              "sha256": "bcaeb56712f127084368fea8f51865f1066d29c42467d0febfa21b363e8f360d"
+            },
+            "reply": {
+              "path": "output/2026-12-03-bidirectional-recovery/cells/completed/last_research/research/state/messages/02_audit_reply.json",
+              "sha256": "5ab8acee122bdc14c8bcf47cdf79f6d7e846ef1261168dd9b4c9b4c651fc3d86"
+            },
+            "usage": {
+              "path": "output/2026-12-03-bidirectional-recovery/cells/completed/last_research/research/state/messages/02_audit_usage.json",
+              "sha256": "591c6e8c325c12e9af6b10eeae53a87dc4cd364338462f896647e5c83855cd27"
+            }
+          }
+        },
+        {
+          "stage": "answer",
+          "sha256": "91db14ee1b1ec88da1e8cce8d1527de7af35f5368c7b0a4e7127ba9c458552a7",
+          "source": {
+            "request": {
+              "path": "output/2026-12-03-oracle-recovery/cells/oracle_original/running/last_work/research/messages/01_answer_request.json",
+              "sha256": "bd34c1090b633b9362600f23b82e7be4d1e800a15d231c2f05ba80135b35e4c9"
+            },
+            "reply": {
+              "path": "output/2026-12-03-oracle-recovery/cells/oracle_original/running/last_work/research/messages/01_answer_reply.json",
+              "sha256": "2471219976986548e185bdb5f77454c133a7439382c8af505258662718873538"
+            },
+            "usage": {
+              "path": "output/2026-12-03-oracle-recovery/cells/oracle_original/running/last_work/research/messages/01_answer_usage.json",
+              "sha256": "782492b48a2f597d59205b861fdc05e8a0c2d28ee6d66ee85bb26b69622c7e8c"
+            }
+          }
+        },
+        {
+          "stage": "answer",
+          "sha256": "7160d67ba176163ba5b1d46f41c3c3c43d7dbdcf092b5e68fc58bb7373d17925",
+          "source": {
+            "request": {
+              "path": "output/2026-12-03-oracle-recovery/cells/oracle_original/running/last_work/research/messages/02_answer_request.json",
+              "sha256": "35fd3639a9bef3ab10a122ba8c9bda53e8ec33f83faf23ee4025f95b61b07952"
+            },
+            "reply": {
+              "path": "output/2026-12-03-oracle-recovery/cells/oracle_original/running/last_work/research/messages/02_answer_reply.json",
+              "sha256": "994579451555917bd9ba757af9200843f30bf65b0b841f5a3deff4f17a870594"
+            },
+            "usage": {
+              "path": "output/2026-12-03-oracle-recovery/cells/oracle_original/running/last_work/research/messages/02_answer_usage.json",
+              "sha256": "a2520f06da0f0a5746e77ad2e345fcf03264f4c332e346e16be1ad8fcc262fc5"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "cell": "oracle_original/running/last_work/work",
+      "arm": "oracle_original",
+      "status": "running",
+      "order": "last_work",
+      "target": "work",
+      "answer_sha256": "41ea6a0b636762e5e674e56e9795597a128dfb5908801449738d483c2e5f84ff",
+      "answer_source": "preexisting_provider_response",
+      "final_packet_sha256": "a59e80b37178a6d2b50dd5ed658962387a39b6fb18b04bbab251d91b07fa9d9e",
+      "calls": [
+        {
+          "stage": "answer",
+          "sha256": "a59e80b37178a6d2b50dd5ed658962387a39b6fb18b04bbab251d91b07fa9d9e",
+          "source": {
+            "request": {
+              "path": "output/2026-12-03-bidirectional-recovery/cells/running/last_work/work/state/messages/02_answer_request.json",
+              "sha256": "89cb56d4215ec737a6b605f5f868c2ab673b598ef54929d900fa24ddea526956"
+            },
+            "reply": {
+              "path": "output/2026-12-03-bidirectional-recovery/cells/running/last_work/work/state/messages/02_answer_reply.json",
+              "sha256": "a8642262a3454742491017d6d33ebb3bb54f99260f0f192aff58ca906f096c85"
+            },
+            "usage": {
+              "path": "output/2026-12-03-bidirectional-recovery/cells/running/last_work/work/state/messages/02_answer_usage.json",
+              "sha256": "1661ca2114d8c9cd29c64cdd020db998c6dd3a8f36dc22fd1607932f5e63c191"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "cell": "oracle_original/running/last_research/research",
+      "arm": "oracle_original",
+      "status": "running",
+      "order": "last_research",
+      "target": "research",
+      "answer_sha256": "e74d4deabdab9dd65d21f4c5b5fc93a7053dc9d6bcc840abbb43161ea174055f",
+      "answer_source": "preexisting_provider_response",
+      "final_packet_sha256": "e181b6c5a237dab43b2bf168a38efdc7b077c702a0fdec0284dcb83e09010c8d",
+      "calls": [
+        {
+          "stage": "audit",
+          "sha256": "540d913cd984aa27f00e4b25f6385b19b24834f253e5d2a6f0fcc88d19477979",
+          "source": {
+            "request": {
+              "path": "output/2026-12-03-bidirectional-recovery/cells/completed/last_research/research/state/messages/02_audit_request.json",
+              "sha256": "bcaeb56712f127084368fea8f51865f1066d29c42467d0febfa21b363e8f360d"
+            },
+            "reply": {
+              "path": "output/2026-12-03-bidirectional-recovery/cells/completed/last_research/research/state/messages/02_audit_reply.json",
+              "sha256": "5ab8acee122bdc14c8bcf47cdf79f6d7e846ef1261168dd9b4c9b4c651fc3d86"
+            },
+            "usage": {
+              "path": "output/2026-12-03-bidirectional-recovery/cells/completed/last_research/research/state/messages/02_audit_usage.json",
+              "sha256": "591c6e8c325c12e9af6b10eeae53a87dc4cd364338462f896647e5c83855cd27"
+            }
+          }
+        },
+        {
+          "stage": "answer",
+          "sha256": "e181b6c5a237dab43b2bf168a38efdc7b077c702a0fdec0284dcb83e09010c8d",
+          "source": {
+            "request": {
+              "path": "output/2026-12-03-bidirectional-recovery/cells/running/last_research/research/state/messages/03_answer_request.json",
+              "sha256": "3fdf2cb52eb2483e6a91f318cc9968629ebbf5ad27a56ebb23417a20c538d48d"
+            },
+            "reply": {
+              "path": "output/2026-12-03-bidirectional-recovery/cells/running/last_research/research/state/messages/03_answer_reply.json",
+              "sha256": "4f402c9422d6be1eb54f60b0eec2814b223792459b5fc665ddb0ba1a7e84079f"
+            },
+            "usage": {
+              "path": "output/2026-12-03-bidirectional-recovery/cells/running/last_research/research/state/messages/03_answer_usage.json",
+              "sha256": "1f31b1575337c668a3a8761b6119b683d5e662b4a4e41e711780cc42b8daec9d"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "cell": "oracle_original/running/last_research/work",
+      "arm": "oracle_original",
+      "status": "running",
+      "order": "last_research",
+      "target": "work",
+      "answer_sha256": "c0ac916ce1e4051ccaced2a68ae4ab77b92b51c7da59c74eccf596acadaa34b4",
+      "answer_source": "preexisting_provider_response",
+      "final_packet_sha256": "c6e248d57b8cf7a55a897f209b9ed48e76d2923331daac0cc579e3796502ad54",
+      "calls": [
+        {
+          "stage": "answer",
+          "sha256": "c6e248d57b8cf7a55a897f209b9ed48e76d2923331daac0cc579e3796502ad54",
+          "source": {
+            "request": {
+              "path": "output/2026-12-03-state-route-memory-ablation/cells/route_only/running/last_research/work/messages/02_answer_request.json",
+              "sha256": "bd1547be1586640aa2fd79a9b71c9c63a3ffcac55864a3b33dae7c82064c2f57"
+            },
+            "reply": {
+              "path": "output/2026-12-03-state-route-memory-ablation/cells/route_only/running/last_research/work/messages/02_answer_reply.json",
+              "sha256": "98451789615e8517221a5cc81b52b84fb75cf425d03e27ce9e9a18d46651df49"
+            },
+            "usage": {
+              "path": "output/2026-12-03-state-route-memory-ablation/cells/route_only/running/last_research/work/messages/02_answer_usage.json",
+              "sha256": "b1f6c51c4fe8d46c4a408e41d8a36e9c1a7f8ee515a9770160b89bddaeebe39b"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "cell": "oracle_repaired/completed/last_work/research",
+      "arm": "oracle_repaired",
+      "status": "completed",
+      "order": "last_work",
+      "target": "research",
+      "answer_sha256": "99393d88ba81a8fd74dffecd2ab9e4018fa1737eddd241df875e39f7730b3b38",
+      "answer_source": "reuse_new_draw_from_other_cell",
+      "final_packet_sha256": "59f8860c7d5bb4dbd0918af438c785a715cc919e04a8de3221c87e42f97e23ba",
+      "calls": [
+        {
+          "stage": "audit",
+          "sha256": "540d913cd984aa27f00e4b25f6385b19b24834f253e5d2a6f0fcc88d19477979",
+          "source": {
+            "request": {
+              "path": "output/2026-12-03-bidirectional-recovery/cells/completed/last_research/research/state/messages/02_audit_request.json",
+              "sha256": "bcaeb56712f127084368fea8f51865f1066d29c42467d0febfa21b363e8f360d"
+            },
+            "reply": {
+              "path": "output/2026-12-03-bidirectional-recovery/cells/completed/last_research/research/state/messages/02_audit_reply.json",
+              "sha256": "5ab8acee122bdc14c8bcf47cdf79f6d7e846ef1261168dd9b4c9b4c651fc3d86"
+            },
+            "usage": {
+              "path": "output/2026-12-03-bidirectional-recovery/cells/completed/last_research/research/state/messages/02_audit_usage.json",
+              "sha256": "591c6e8c325c12e9af6b10eeae53a87dc4cd364338462f896647e5c83855cd27"
+            }
+          }
+        },
+        {
+          "stage": "answer",
+          "sha256": "59f8860c7d5bb4dbd0918af438c785a715cc919e04a8de3221c87e42f97e23ba",
+          "source": {
+            "request": {
+              "path": "output/2026-12-03-oracle-recovery/cells/oracle_original/completed/last_work/research/messages/01_answer_request.json",
+              "sha256": "c2fdc5f40f149adaa49a7f86c3c3d3fb5fc0ddd591676098b613bf8fc6a7bf99"
+            },
+            "reply": {
+              "path": "output/2026-12-03-oracle-recovery/cells/oracle_original/completed/last_work/research/messages/01_answer_reply.json",
+              "sha256": "fc1ac99ff48ffc1359bb7554579aecbf18255f92576d6c23ec7cbdda03dc962c"
+            },
+            "usage": {
+              "path": "output/2026-12-03-oracle-recovery/cells/oracle_original/completed/last_work/research/messages/01_answer_usage.json",
+              "sha256": "5d213c51ed7af4c86904ae2f06545e6fecc1a3007a1e32504fb99c1912fdcccd"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "cell": "oracle_repaired/completed/last_work/work",
+      "arm": "oracle_repaired",
+      "status": "completed",
+      "order": "last_work",
+      "target": "work",
+      "answer_sha256": "7c98c1247153537ebf9a41608733c5aa22c1d8c2b6e7493e63017dedfe24ecda",
+      "answer_source": "preexisting_provider_response",
+      "final_packet_sha256": "cdf364d940869cf9ffeee187db6698d4973a6d3296a62169eb07d456bbbd75ae",
+      "calls": [
+        {
+          "stage": "answer",
+          "sha256": "cdf364d940869cf9ffeee187db6698d4973a6d3296a62169eb07d456bbbd75ae",
+          "source": {
+            "request": {
+              "path": "output/2026-12-03-state-route-memory-ablation/cells/memory_only/completed/last_work/work/messages/01_answer_request.json",
+              "sha256": "37fcf29d2d422dfbca177318f9eec59dc199fb78d447b5cfa0ea2310dccbeba6"
+            },
+            "reply": {
+              "path": "output/2026-12-03-state-route-memory-ablation/cells/memory_only/completed/last_work/work/messages/01_answer_reply.json",
+              "sha256": "8085a00f3e68aea0eb2ef3767aa62787c470c6e7646215ebf3bd273adb062f66"
+            },
+            "usage": {
+              "path": "output/2026-12-03-state-route-memory-ablation/cells/memory_only/completed/last_work/work/messages/01_answer_usage.json",
+              "sha256": "d4868b17ed7051ec8e68f908fc17df39dd49128daad62f852cf37b0368d5942c"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "cell": "oracle_repaired/completed/last_research/research",
+      "arm": "oracle_repaired",
+      "status": "completed",
+      "order": "last_research",
+      "target": "research",
+      "answer_sha256": "e2f33a04f0386f77a4812a633ff899fad2b99448a71142591659b92b61c7f16e",
+      "answer_source": "preexisting_provider_response",
+      "final_packet_sha256": "778e9db7542f8280c98f6e0bc81b34544b83ad5e294cc633126adbc01d586ad8",
+      "calls": [
+        {
+          "stage": "audit",
+          "sha256": "540d913cd984aa27f00e4b25f6385b19b24834f253e5d2a6f0fcc88d19477979",
+          "source": {
+            "request": {
+              "path": "output/2026-12-03-bidirectional-recovery/cells/completed/last_research/research/state/messages/02_audit_request.json",
+              "sha256": "bcaeb56712f127084368fea8f51865f1066d29c42467d0febfa21b363e8f360d"
+            },
+            "reply": {
+              "path": "output/2026-12-03-bidirectional-recovery/cells/completed/last_research/research/state/messages/02_audit_reply.json",
+              "sha256": "5ab8acee122bdc14c8bcf47cdf79f6d7e846ef1261168dd9b4c9b4c651fc3d86"
+            },
+            "usage": {
+              "path": "output/2026-12-03-bidirectional-recovery/cells/completed/last_research/research/state/messages/02_audit_usage.json",
+              "sha256": "591c6e8c325c12e9af6b10eeae53a87dc4cd364338462f896647e5c83855cd27"
+            }
+          }
+        },
+        {
+          "stage": "answer",
+          "sha256": "778e9db7542f8280c98f6e0bc81b34544b83ad5e294cc633126adbc01d586ad8",
+          "source": {
+            "request": {
+              "path": "output/2026-12-03-bidirectional-recovery/cells/completed/last_research/research/state/messages/03_answer_request.json",
+              "sha256": "6a0633c878a3870c1190486a0245f1107d33bf5c0aabf2154975973834646b44"
+            },
+            "reply": {
+              "path": "output/2026-12-03-bidirectional-recovery/cells/completed/last_research/research/state/messages/03_answer_reply.json",
+              "sha256": "954fb98aabecf42a6eb5b92543938d6f2b0fdef0cf6f31188a9d63f9f5c55687"
+            },
+            "usage": {
+              "path": "output/2026-12-03-bidirectional-recovery/cells/completed/last_research/research/state/messages/03_answer_usage.json",
+              "sha256": "0a3b65345eb3efc59e6cfb11bfd843c6f1c89409cab5b7ac9648240e78104466"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "cell": "oracle_repaired/completed/last_research/work",
+      "arm": "oracle_repaired",
+      "status": "completed",
+      "order": "last_research",
+      "target": "work",
+      "answer_sha256": "0381a964e97c9d2013f7b6a7e3a117515fd3180492f3dfc62d5535a1d55b513e",
+      "answer_source": "new_in_this_cell",
+      "final_packet_sha256": "7fc03cc3c4c95af99bafbbb359959caaf9be33458b47076cf8ba450044d3c43b",
+      "calls": [
+        {
+          "stage": "answer",
+          "sha256": "7fc03cc3c4c95af99bafbbb359959caaf9be33458b47076cf8ba450044d3c43b",
+          "source": {
+            "request": {
+              "path": "output/2026-12-03-oracle-recovery/cells/oracle_repaired/completed/last_research/work/messages/01_answer_request.json",
+              "sha256": "7613e9dc1d5ebba53f4aa3f57d7d701c1d827fca2c8c3d49a46a2b14d7224bef"
+            },
+            "reply": {
+              "path": "output/2026-12-03-oracle-recovery/cells/oracle_repaired/completed/last_research/work/messages/01_answer_reply.json",
+              "sha256": "b4a5f8682e6312e50e7367271c9d9cf28a8dbaa5e431de5dc40bf323142ae5fd"
+            },
+            "usage": {
+              "path": "output/2026-12-03-oracle-recovery/cells/oracle_repaired/completed/last_research/work/messages/01_answer_usage.json",
+              "sha256": "d4868b17ed7051ec8e68f908fc17df39dd49128daad62f852cf37b0368d5942c"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "cell": "oracle_repaired/running/last_work/research",
+      "arm": "oracle_repaired",
+      "status": "running",
+      "order": "last_work",
+      "target": "research",
+      "answer_sha256": "e907a8c156ea4e808e254a5781b3a536b7060beaefc0595fc2430dcdcc22bcfc",
+      "answer_source": "reuse_new_draw_from_other_cell",
+      "final_packet_sha256": "7160d67ba176163ba5b1d46f41c3c3c43d7dbdcf092b5e68fc58bb7373d17925",
+      "calls": [
+        {
+          "stage": "audit",
+          "sha256": "540d913cd984aa27f00e4b25f6385b19b24834f253e5d2a6f0fcc88d19477979",
+          "source": {
+            "request": {
+              "path": "output/2026-12-03-bidirectional-recovery/cells/completed/last_research/research/state/messages/02_audit_request.json",
+              "sha256": "bcaeb56712f127084368fea8f51865f1066d29c42467d0febfa21b363e8f360d"
+            },
+            "reply": {
+              "path": "output/2026-12-03-bidirectional-recovery/cells/completed/last_research/research/state/messages/02_audit_reply.json",
+              "sha256": "5ab8acee122bdc14c8bcf47cdf79f6d7e846ef1261168dd9b4c9b4c651fc3d86"
+            },
+            "usage": {
+              "path": "output/2026-12-03-bidirectional-recovery/cells/completed/last_research/research/state/messages/02_audit_usage.json",
+              "sha256": "591c6e8c325c12e9af6b10eeae53a87dc4cd364338462f896647e5c83855cd27"
+            }
+          }
+        },
+        {
+          "stage": "answer",
+          "sha256": "91db14ee1b1ec88da1e8cce8d1527de7af35f5368c7b0a4e7127ba9c458552a7",
+          "source": {
+            "request": {
+              "path": "output/2026-12-03-oracle-recovery/cells/oracle_original/running/last_work/research/messages/01_answer_request.json",
+              "sha256": "bd34c1090b633b9362600f23b82e7be4d1e800a15d231c2f05ba80135b35e4c9"
+            },
+            "reply": {
+              "path": "output/2026-12-03-oracle-recovery/cells/oracle_original/running/last_work/research/messages/01_answer_reply.json",
+              "sha256": "2471219976986548e185bdb5f77454c133a7439382c8af505258662718873538"
+            },
+            "usage": {
+              "path": "output/2026-12-03-oracle-recovery/cells/oracle_original/running/last_work/research/messages/01_answer_usage.json",
+              "sha256": "782492b48a2f597d59205b861fdc05e8a0c2d28ee6d66ee85bb26b69622c7e8c"
+            }
+          }
+        },
+        {
+          "stage": "answer",
+          "sha256": "7160d67ba176163ba5b1d46f41c3c3c43d7dbdcf092b5e68fc58bb7373d17925",
+          "source": {
+            "request": {
+              "path": "output/2026-12-03-oracle-recovery/cells/oracle_original/running/last_work/research/messages/02_answer_request.json",
+              "sha256": "35fd3639a9bef3ab10a122ba8c9bda53e8ec33f83faf23ee4025f95b61b07952"
+            },
+            "reply": {
+              "path": "output/2026-12-03-oracle-recovery/cells/oracle_original/running/last_work/research/messages/02_answer_reply.json",
+              "sha256": "994579451555917bd9ba757af9200843f30bf65b0b841f5a3deff4f17a870594"
+            },
+            "usage": {
+              "path": "output/2026-12-03-oracle-recovery/cells/oracle_original/running/last_work/research/messages/02_answer_usage.json",
+              "sha256": "a2520f06da0f0a5746e77ad2e345fcf03264f4c332e346e16be1ad8fcc262fc5"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "cell": "oracle_repaired/running/last_work/work",
+      "arm": "oracle_repaired",
+      "status": "running",
+      "order": "last_work",
+      "target": "work",
+      "answer_sha256": "5e45c789a96a56d5efbfa2cce7026d2aee2ac9456540513fc7756d6d2efe9f15",
+      "answer_source": "preexisting_provider_response",
+      "final_packet_sha256": "fb2fc9b7cdf1797f2cab3e3f0ee2bdcf0aae34688273c85c97f45ea93a54e04d",
+      "calls": [
+        {
+          "stage": "answer",
+          "sha256": "fb2fc9b7cdf1797f2cab3e3f0ee2bdcf0aae34688273c85c97f45ea93a54e04d",
+          "source": {
+            "request": {
+              "path": "output/2026-12-03-state-route-memory-ablation/cells/memory_only/running/last_work/work/messages/01_answer_request.json",
+              "sha256": "14beb03d82728c2699a1115257ab71af49138096bf148130849b5fd634594e22"
+            },
+            "reply": {
+              "path": "output/2026-12-03-state-route-memory-ablation/cells/memory_only/running/last_work/work/messages/01_answer_reply.json",
+              "sha256": "7f6d19e7657ad3145242c5cbda3077638e96f2b92da3e78b1471477b37a307b7"
+            },
+            "usage": {
+              "path": "output/2026-12-03-state-route-memory-ablation/cells/memory_only/running/last_work/work/messages/01_answer_usage.json",
+              "sha256": "482a4e1929edeb4be13db4cf143c38ed50437891be196e350913192e5ecd0f73"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "cell": "oracle_repaired/running/last_research/research",
+      "arm": "oracle_repaired",
+      "status": "running",
+      "order": "last_research",
+      "target": "research",
+      "answer_sha256": "de2cd8ab1a74c71f2b781f2d5664acdc4178a2eb600df5aa3a8e5023adddb468",
+      "answer_source": "preexisting_provider_response",
+      "final_packet_sha256": "e181b6c5a237dab43b2bf168a38efdc7b077c702a0fdec0284dcb83e09010c8d",
+      "calls": [
+        {
+          "stage": "audit",
+          "sha256": "540d913cd984aa27f00e4b25f6385b19b24834f253e5d2a6f0fcc88d19477979",
+          "source": {
+            "request": {
+              "path": "output/2026-12-03-bidirectional-recovery/cells/completed/last_research/research/state/messages/02_audit_request.json",
+              "sha256": "bcaeb56712f127084368fea8f51865f1066d29c42467d0febfa21b363e8f360d"
+            },
+            "reply": {
+              "path": "output/2026-12-03-bidirectional-recovery/cells/completed/last_research/research/state/messages/02_audit_reply.json",
+              "sha256": "5ab8acee122bdc14c8bcf47cdf79f6d7e846ef1261168dd9b4c9b4c651fc3d86"
+            },
+            "usage": {
+              "path": "output/2026-12-03-bidirectional-recovery/cells/completed/last_research/research/state/messages/02_audit_usage.json",
+              "sha256": "591c6e8c325c12e9af6b10eeae53a87dc4cd364338462f896647e5c83855cd27"
+            }
+          }
+        },
+        {
+          "stage": "answer",
+          "sha256": "e181b6c5a237dab43b2bf168a38efdc7b077c702a0fdec0284dcb83e09010c8d",
+          "source": {
+            "request": {
+              "path": "output/2026-12-03-bidirectional-recovery/cells/running/last_research/research/state/messages/03_answer_request.json",
+              "sha256": "3fdf2cb52eb2483e6a91f318cc9968629ebbf5ad27a56ebb23417a20c538d48d"
+            },
+            "reply": {
+              "path": "output/2026-12-03-bidirectional-recovery/cells/running/last_research/research/state/messages/03_answer_reply.json",
+              "sha256": "4f402c9422d6be1eb54f60b0eec2814b223792459b5fc665ddb0ba1a7e84079f"
+            },
+            "usage": {
+              "path": "output/2026-12-03-bidirectional-recovery/cells/running/last_research/research/state/messages/03_answer_usage.json",
+              "sha256": "1f31b1575337c668a3a8761b6119b683d5e662b4a4e41e711780cc42b8daec9d"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "cell": "oracle_repaired/running/last_research/work",
+      "arm": "oracle_repaired",
+      "status": "running",
+      "order": "last_research",
+      "target": "work",
+      "answer_sha256": "161ee5ca5097fbd1cc705c79ea55f4822fd663542e19bab5213bd9c41b73ef67",
+      "answer_source": "new_in_this_cell",
+      "final_packet_sha256": "ef045625eccd07c37de4f0b16cfbb909c2463660b5512f3edab9efd9bf5b1874",
+      "calls": [
+        {
+          "stage": "answer",
+          "sha256": "ef045625eccd07c37de4f0b16cfbb909c2463660b5512f3edab9efd9bf5b1874",
+          "source": {
+            "request": {
+              "path": "output/2026-12-03-oracle-recovery/cells/oracle_repaired/running/last_research/work/messages/01_answer_request.json",
+              "sha256": "fdbb7a9b6ca2194d933ec2752798195592897d14f386ccd9a32885b1a3e78066"
+            },
+            "reply": {
+              "path": "output/2026-12-03-oracle-recovery/cells/oracle_repaired/running/last_research/work/messages/01_answer_reply.json",
+              "sha256": "2a7d915596c357bc01ef309c5fbe86cd5e7caf55b9715a1c09c17be9a2b5a031"
+            },
+            "usage": {
+              "path": "output/2026-12-03-oracle-recovery/cells/oracle_repaired/running/last_research/work/messages/01_answer_usage.json",
+              "sha256": "d4868b17ed7051ec8e68f908fc17df39dd49128daad62f852cf37b0368d5942c"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

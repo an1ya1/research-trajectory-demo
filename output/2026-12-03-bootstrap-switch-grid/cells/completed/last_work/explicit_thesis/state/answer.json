@@ -1,0 +1,10 @@
+{
+  "status_condition": "completed",
+  "order": "last_work",
+  "wording": "explicit_thesis",
+  "system": "state",
+  "agent": "StateAdjudicatedWikiAgent",
+  "status": "validation_abstention",
+  "text": "",
+  "reason": "本题已用尽一次格式校验重试（answer）：2026-12-25 超出七天日历范围，请只写日期。"
+}

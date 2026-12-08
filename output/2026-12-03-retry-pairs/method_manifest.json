@@ -1,0 +1,9 @@
+{
+  "output/2026-12-03-retry-pairs/run.py": "c8c2a9d3a2be4c70e33443b7c8dc8836c25dd6d747b0021e345329ad7c5f6193",
+  "output/2026-12-03-retry-pairs/protocol.md": "8359f3c93db5fb9cfe6221bdabf714bb75f90a15a78489dc6759001a628863a0",
+  "output/2026-12-03-retry-pairs/scoring-plan.md": "27402d3c485586138b33cd7d533d1ef8d0044fb4bde673a0ea25babf77118bea",
+  "backend/wiki_state/parttime_reader.py": "61d148b40e7e9a3669748aac17414be0f7c10ee91be81557f3e796884b4760fc",
+  "backend/wiki_state/parttime_agents.py": "5818086d41a2ae5cbb38a91f40b28714bf976978de9d639d9f27dfa6ed8265b9",
+  "backend/wiki_state/deepseek_client.py": "5bb209f2e6d810b73b445196f27d6a6d53bec9a3f877d911de96d06670601b8f",
+  "output/2026-12-03-bootstrap-switch-grid/run.py": "3d837ac2fb1388797f4aeb830ecc86e653d472c9153c5b2827432d21ccd9c020"
+}

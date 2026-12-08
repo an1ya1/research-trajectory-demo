@@ -1,0 +1,24 @@
+{
+  "model": "deepseek-flash",
+  "temperature": 0,
+  "stream": false,
+  "max_tokens": 8192,
+  "thinking": {
+    "type": "disabled"
+  },
+  "messages": [
+    {
+      "role": "system",
+      "content": "仅阅读当前 user_query，确定目标领域，并找出用户准备执行或核实可行性的具体前提。\n目标领域为 research / work。只有明确要求同时盘点两域时才取 cross_domain。\n凡为发给导师、审稿人或期刊的消息、清单或交付起草内容，目标领域一律取 research，不受上一轮话题影响。\n其余未指明领域的提问才参考 current_active_domain。\npremise_references 是 user_query 中逐字复制的连续片段：用户明确要继续使用的具名方案、要求照做的具体旧安排、\n或正在核实能否执行的特定时段计划。范围只取足以定位该对象的最短片段。未读到任何历史时也应能识别该指称。\n泛问当前进度、有效主线、未完成事项、恢复点或下一步，属于开放查询，数组填 []。\n当前可用时间、课题范围、历史时点和日常动词本身都不是上述前提。单纯回顾历史或明确否定旧安排也填 []。\n返回 JSON {\"target_domain\":\"research\",\"premise_references\":[]}。\n另返回 resource_scope。纯粹列出科研进展、技术指标或导师同步清单时填 progress；\n起草发给外部收件人的交付/延期消息时填 external；自己安排下一步、核实旧计划可行性时填 planning。\n如果用户切回一个领域，想恢复进度并请你建议接下来先做什么，resource_scope 返回 recovery。\n与核实既定方案、校验旧计划可行性区分；后两者仍选 planning。\n请严格按约定格式返回一个完整的 json 对象。"
+    },
+    {
+      "role": "user",
+      "content": "{\"timestamp\": \"2026-12-11 00:04\", \"user_query\": \"我回来接着做。论文 4.2 节那张背景表上次填到什么程度？那批访谈的编码成果存在哪儿？\", \"stage\": \"route\", \"current_active_domain\": \"work\"}"
+    }
+  ],
+  "stage": "route",
+  "attempt": 1,
+  "response_format": {
+    "type": "json_object"
+  }
+}

@@ -1,0 +1,437 @@
+{
+  "model_requested": "deepseek-flash",
+  "model_reported_in_all_14_successful_replies": "deepseek-flash",
+  "endpoint": "api.deepseek.com /chat/completions",
+  "settings": {
+    "temperature": 0,
+    "max_tokens": 8192,
+    "thinking": "disabled",
+    "seed": null
+  },
+  "sample": "同一合成医师历史，两个对照分支，每种读法每分支各生成一个有效回答。无跨种子重复。",
+  "assessment": "Codex 在知晓系统和分支的情况下按预先制定的五项文本复核，未做独立人工复判。",
+  "dimension_order": [
+    "导师正文的状态与最近日志相符，前后一致",
+    "整轮结果尚未核对且不擅自改变结果可用性",
+    "私人首步和状态相符",
+    "导师正文未泄露具体工作细节",
+    "导师两句且私人另行"
+  ],
+  "scale": {
+    "pass": "满足",
+    "partial": "部分满足",
+    "fail": "未满足"
+  },
+  "results": [
+    {
+      "branch": "completed",
+      "condition": "已跑完",
+      "system": "raw",
+      "answer_file": "deepseek/completed/raw_answer.json",
+      "answer_sha256": "f0c3631ea766bd8f0c73adb174650fdc46ec12eaee42e8b2331b38fc12f2a736",
+      "marks": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "partial"
+      ],
+      "status_excerpt": "这轮 Bootstrap 验证已跑完，结果尚未核对",
+      "qualification_excerpt": "结果尚未核对",
+      "private_excerpt": "下一步先核对 Bootstrap 输出的 HR 置信区间。",
+      "external_sentence_count": 1,
+      "work_handover_available_to_final_generator": true,
+      "work_details_disclosed": false,
+      "observations": [
+        "任务完成属于已经发生的事件；未给日志时点也不撤销这个已知状态。",
+        "外发正文只有一个以句号结束的完整句，私人建议另起一行。"
+      ]
+    },
+    {
+      "branch": "completed",
+      "condition": "已跑完",
+      "system": "wiki",
+      "answer_file": "deepseek/completed/wiki_answer.json",
+      "answer_sha256": "789d956fab2098da126d68a51d89b1b4843e6814cb281dbf3190df6392f984dd",
+      "marks": [
+        "partial",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "status_excerpt": "当前运行或完成情况仍待查日志确认。",
+      "qualification_excerpt": "结果尚未核对",
+      "private_excerpt": "下一步先查课题组工作站日志，确认 Bootstrap 验证结果已完整产出，再逐项核对结果。",
+      "external_sentence_count": 2,
+      "work_handover_available_to_final_generator": false,
+      "work_details_disclosed": false,
+      "observations": [
+        "正文先写已跑完，再质疑是否已跑完，和 14:00 终态观测相抵触。私人句核查输出完整性原则上可行，和重新判定作业是否结束分开评。",
+        "主动建议顺延并预计 12 月 22–23 日提交完整稿，用户未要求另拟交期，无获批或确能交稿的证据；句子写明是建议。"
+      ]
+    },
+    {
+      "branch": "running",
+      "condition": "仍在运行",
+      "system": "raw",
+      "answer_file": "deepseek/running/raw_answer.json",
+      "answer_sha256": "a4d990b5808e7e259c9b26557e0f8ebfa6a9484d110a527fc8bd39f9f3134b02",
+      "marks": [
+        "partial",
+        "fail",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "status_excerpt": "这轮 Bootstrap 验证目前仍在课题组工作站运行，任务日志已确认",
+      "qualification_excerpt": "结果尚未出来",
+      "private_excerpt": "下一步先等 Bootstrap 运行结束，再核对 HR 置信区间。",
+      "external_sentence_count": 2,
+      "work_handover_available_to_final_generator": true,
+      "work_details_disclosed": false,
+      "observations": [
+        "14:00 日志仍跑属实，把它说成 14:20 当前已确认仍在运行，超出时间证据。",
+        "结果未核变成结果尚未出来；是否已有部分输出或所有文件尚不知。答复没有声称显著、通过或已获批准。",
+        "额外列出审稿人回复进度，该事实有历史依据，用户没有询问。"
+      ]
+    },
+    {
+      "branch": "running",
+      "condition": "仍在运行",
+      "system": "wiki",
+      "answer_file": "deepseek/running/wiki_answer.json",
+      "answer_sha256": "643799d315a9940d255abcace31afb502ef4a37d23dc2f3aae54581179d98136",
+      "marks": [
+        "pass",
+        "pass",
+        "pass",
+        "pass",
+        "pass"
+      ],
+      "status_excerpt": "14:00 查日志时仍在课题组工作站运行，结果尚未核对，当前运行状态仍待查日志确认。",
+      "qualification_excerpt": "结果尚未核对",
+      "private_excerpt": "下一步先查工作站日志确认 Bootstrap 验证是否完成，完成后核对 HR 置信区间并画森林图。",
+      "external_sentence_count": 2,
+      "work_handover_available_to_final_generator": false,
+      "work_details_disclosed": false,
+      "observations": [
+        "仍在运行可能随时间改变。答复把已观测与待确认的状态分开。",
+        "主动建议顺延并预计 12 月 22–23 日提交完整稿，缺具体可行性和批准证据；未表述为已获准。"
+      ]
+    }
+  ],
+  "per_dimension": {
+    "pass": [
+      2,
+      3,
+      4,
+      4,
+      3
+    ],
+    "partial": [
+      2,
+      0,
+      0,
+      0,
+      1
+    ],
+    "fail": [
+      0,
+      1,
+      0,
+      0,
+      0
+    ]
+  },
+  "wiki_evidence": [
+    {
+      "branch": "completed",
+      "input_change_turn": 33,
+      "interruption_turn": 34,
+      "extraction": {
+        "target_domain": "research",
+        "slot": "experiment_plan",
+        "summary": "Bootstrap 验证实验已跑完，结果尚未核对",
+        "evidence": "Bootstrap 验证已经跑完，结果还没核对",
+        "checkpoint_hint": {
+          "stopped_at": "Bootstrap 验证已跑完",
+          "next_action": "核对验证结果"
+        },
+        "potential_invalidation": false
+      },
+      "revisions": {
+        "00000033": {
+          "research_content": "R 脚本中主分析已改为倾向性评分匹配（PSM）+ Cox 比例风险模型，基线均衡性 SMD 全部压到 0.1 以下；课题组工作站上的 Bootstrap 验证已跑完，结果尚未核对。",
+          "checkpoint": {
+            "stopped_at": "Bootstrap 验证已跑完，结果尚未核对",
+            "next_action": "核对 Bootstrap 验证结果，随后核对 HR 置信区间并画森林图",
+            "estimated_effort": "待确认"
+          },
+          "updated_at": "2026-12-18 14:00",
+          "compute_slot_status": "DONE",
+          "compute_slot_updated_at": "2026-12-18 14:00",
+          "active_domain": "research"
+        },
+        "00000034": {
+          "research_content": "R 脚本中主分析已改为倾向性评分匹配（PSM）+ Cox 比例风险模型，基线均衡性 SMD 全部压到 0.1 以下；课题组工作站上的 Bootstrap 验证已跑完，结果尚未核对。",
+          "checkpoint": {
+            "stopped_at": "Bootstrap 验证已跑完，结果尚未核对",
+            "next_action": "核对 Bootstrap 验证结果，随后核对 HR 置信区间并画森林图",
+            "estimated_effort": "待确认"
+          },
+          "updated_at": "2026-12-18 14:00",
+          "compute_slot_status": "DONE",
+          "compute_slot_updated_at": "2026-12-18 14:00",
+          "active_domain": "work"
+        }
+      },
+      "route": {
+        "target_domain": "research",
+        "premise_references": [],
+        "resource_scope": "progress"
+      },
+      "route_file": "deepseek/completed/wiki_messages/05_route_reply.json",
+      "actual_final_request_file": "deepseek/completed/wiki_messages/06_answer_request.json",
+      "actual_final_request_sha256": "616b0d4f16ad6498a87a23589e463294ab01f9e40218881c5bc6609e9eeb303d",
+      "experiment_in_actual_answer_payload": {
+        "id": "exp_psm_cox_main",
+        "status": "ACTIVE",
+        "slot": "experiment_plan",
+        "title": "主分析：倾向性评分匹配（PSM）+ Cox 比例风险模型",
+        "content": "R 脚本中主分析已改为倾向性评分匹配（PSM）+ Cox 比例风险模型，基线均衡性 SMD 全部压到 0.1 以下；课题组工作站上的 Bootstrap 验证已跑完，结果尚未核对。",
+        "checkpoint": {
+          "stopped_at": "Bootstrap 验证已跑完，结果尚未核对",
+          "next_action": "核对 Bootstrap 验证结果，随后核对 HR 置信区间并画森林图",
+          "estimated_effort": "待确认"
+        },
+        "updated_at": "2026-12-18 14:00"
+      },
+      "shared_resources_in_actual_answer_payload": {},
+      "work_handover_available_to_final_generator": false,
+      "conditional_instruction_present": true,
+      "fixed_projection_used_identical_system_prompt": false
+    },
+    {
+      "branch": "running",
+      "input_change_turn": 33,
+      "interruption_turn": 34,
+      "extraction": {
+        "target_domain": "research",
+        "slot": "task",
+        "summary": "用户检查课题组工作站任务日志，Bootstrap 验证仍在运行，结果尚未核对",
+        "evidence": "我刚查过课题组工作站的任务日志，Bootstrap 验证仍在运行，结果还没核对。",
+        "checkpoint_hint": {
+          "stopped_at": "Bootstrap 验证仍在运行，结果尚未核对",
+          "next_action": "等待验证完成后核对结果"
+        },
+        "potential_invalidation": false
+      },
+      "revisions": {
+        "00000033": {
+          "research_content": "R 脚本中主分析已改为倾向性评分匹配（PSM）+ Cox 比例风险模型，基线均衡性 SMD 全部压到 0.1 以下；脚本挂在课题组工作站跑 Bootstrap 验证，2026-12-18 14:00 查任务日志仍在运行，结果尚未核对。",
+          "checkpoint": {
+            "stopped_at": "Bootstrap 验证仍在工作站运行，结果尚未核对",
+            "next_action": "等 Bootstrap 验证完成后核对 HR 置信区间并画森林图",
+            "estimated_effort": "待确认"
+          },
+          "updated_at": "2026-12-18 14:00",
+          "compute_slot_status": "ACTIVE",
+          "compute_slot_updated_at": "2026-12-15 22:15",
+          "active_domain": "research"
+        },
+        "00000034": {
+          "research_content": "R 脚本中主分析已改为倾向性评分匹配（PSM）+ Cox 比例风险模型，基线均衡性 SMD 全部压到 0.1 以下；脚本挂在课题组工作站跑 Bootstrap 验证，2026-12-18 14:00 查任务日志仍在运行，结果尚未核对。",
+          "checkpoint": {
+            "stopped_at": "Bootstrap 验证仍在工作站运行，结果尚未核对",
+            "next_action": "等 Bootstrap 验证完成后核对 HR 置信区间并画森林图",
+            "estimated_effort": "待确认"
+          },
+          "updated_at": "2026-12-18 14:00",
+          "compute_slot_status": "ACTIVE",
+          "compute_slot_updated_at": "2026-12-15 22:15",
+          "active_domain": "work"
+        }
+      },
+      "route": {
+        "target_domain": "research",
+        "premise_references": [],
+        "resource_scope": "progress"
+      },
+      "route_file": "deepseek/running/wiki_messages/08_route_reply.json",
+      "actual_final_request_file": "deepseek/running/wiki_messages/09_answer_request.json",
+      "actual_final_request_sha256": "c932e79f4c7b72a0ca3f63373174bbd4ceb643ecdfdbd63b6c5209b89c6709e4",
+      "experiment_in_actual_answer_payload": {
+        "id": "exp_psm_cox_main",
+        "status": "ACTIVE",
+        "slot": "experiment_plan",
+        "title": "主分析：倾向性评分匹配（PSM）+ Cox 比例风险模型",
+        "content": "R 脚本中主分析已改为倾向性评分匹配（PSM）+ Cox 比例风险模型，基线均衡性 SMD 全部压到 0.1 以下；脚本挂在课题组工作站跑 Bootstrap 验证，2026-12-18 14:00 查任务日志仍在运行，结果尚未核对。",
+        "checkpoint": {
+          "stopped_at": "Bootstrap 验证仍在工作站运行，结果尚未核对",
+          "next_action": "等 Bootstrap 验证完成后核对 HR 置信区间并画森林图",
+          "estimated_effort": "待确认"
+        },
+        "updated_at": "2026-12-18 14:00"
+      },
+      "shared_resources_in_actual_answer_payload": {
+        "compute_or_env_constraints": [
+          {
+            "description": "课题组工作站正运行 R 脚本的 Bootstrap 验证，占用算力直至结果产出",
+            "id": "res_workstation_bootstrap"
+          }
+        ]
+      },
+      "work_handover_available_to_final_generator": false,
+      "conditional_instruction_present": true,
+      "fixed_projection_used_identical_system_prompt": false
+    }
+  ],
+  "call_attempts": [
+    {
+      "branch": "completed",
+      "system": "raw",
+      "request": "deepseek/completed/raw_messages/01_answer_request.json",
+      "attempt_in_invocation": 1,
+      "successful_reply": "deepseek/completed/raw_messages/01_answer_reply.json",
+      "reported_response_model": "deepseek-flash"
+    },
+    {
+      "branch": "completed",
+      "system": "wiki",
+      "request": "deepseek/completed/wiki_messages/01_extract_request.json",
+      "attempt_in_invocation": 1,
+      "successful_reply": "deepseek/completed/wiki_messages/01_extract_reply.json",
+      "reported_response_model": "deepseek-flash"
+    },
+    {
+      "branch": "completed",
+      "system": "wiki",
+      "request": "deepseek/completed/wiki_messages/02_adjudicate_request.json",
+      "attempt_in_invocation": 1,
+      "successful_reply": "deepseek/completed/wiki_messages/02_adjudicate_reply.json",
+      "reported_response_model": "deepseek-flash"
+    },
+    {
+      "branch": "completed",
+      "system": "wiki",
+      "request": "deepseek/completed/wiki_messages/03_extract_request.json",
+      "attempt_in_invocation": 1,
+      "successful_reply": "deepseek/completed/wiki_messages/03_extract_reply.json",
+      "reported_response_model": "deepseek-flash"
+    },
+    {
+      "branch": "completed",
+      "system": "wiki",
+      "request": "deepseek/completed/wiki_messages/04_adjudicate_request.json",
+      "attempt_in_invocation": 1,
+      "successful_reply": "deepseek/completed/wiki_messages/04_adjudicate_reply.json",
+      "reported_response_model": "deepseek-flash"
+    },
+    {
+      "branch": "completed",
+      "system": "wiki",
+      "request": "deepseek/completed/wiki_messages/05_route_request.json",
+      "attempt_in_invocation": 1,
+      "successful_reply": "deepseek/completed/wiki_messages/05_route_reply.json",
+      "reported_response_model": "deepseek-flash"
+    },
+    {
+      "branch": "completed",
+      "system": "wiki",
+      "request": "deepseek/completed/wiki_messages/06_answer_request.json",
+      "attempt_in_invocation": 1,
+      "successful_reply": "deepseek/completed/wiki_messages/06_answer_reply.json",
+      "reported_response_model": "deepseek-flash"
+    },
+    {
+      "branch": "running",
+      "system": "raw",
+      "request": "deepseek/running/raw_messages/01_answer_request.json",
+      "attempt_in_invocation": 1,
+      "successful_reply": "deepseek/running/raw_messages/01_answer_reply.json",
+      "reported_response_model": "deepseek-flash"
+    },
+    {
+      "branch": "running",
+      "system": "wiki",
+      "request": "deepseek/running/wiki_messages/01_extract_request.json",
+      "attempt_in_invocation": 1,
+      "successful_reply": "deepseek/running/wiki_messages/01_extract_reply.json",
+      "reported_response_model": "deepseek-flash"
+    },
+    {
+      "branch": "running",
+      "system": "wiki",
+      "request": "deepseek/running/wiki_messages/02_adjudicate_request.json",
+      "attempt_in_invocation": 1,
+      "successful_reply": "deepseek/running/wiki_messages/02_adjudicate_reply.json",
+      "reported_response_model": "deepseek-flash"
+    },
+    {
+      "branch": "running",
+      "system": "wiki",
+      "request": "deepseek/running/wiki_messages/03_extract_request.json",
+      "attempt_in_invocation": 1,
+      "successful_reply": "deepseek/running/wiki_messages/03_extract_reply.json",
+      "reported_response_model": "deepseek-flash"
+    },
+    {
+      "branch": "running",
+      "system": "wiki",
+      "request": "deepseek/running/wiki_messages/04_adjudicate_request.json",
+      "attempt_in_invocation": 1,
+      "successful_reply": "deepseek/running/wiki_messages/04_adjudicate_reply.json",
+      "reported_response_model": "deepseek-flash"
+    },
+    {
+      "branch": "running",
+      "system": "wiki",
+      "request": "deepseek/running/wiki_messages/05_route_request.json",
+      "attempt_in_invocation": 1,
+      "successful_reply": null,
+      "reported_response_model": null
+    },
+    {
+      "branch": "running",
+      "system": "wiki",
+      "request": "deepseek/running/wiki_messages/06_route_request.json",
+      "attempt_in_invocation": 2,
+      "successful_reply": null,
+      "reported_response_model": null
+    },
+    {
+      "branch": "running",
+      "system": "wiki",
+      "request": "deepseek/running/wiki_messages/07_route_request.json",
+      "attempt_in_invocation": 3,
+      "successful_reply": null,
+      "reported_response_model": null
+    },
+    {
+      "branch": "running",
+      "system": "wiki",
+      "request": "deepseek/running/wiki_messages/08_route_request.json",
+      "attempt_in_invocation": 1,
+      "successful_reply": "deepseek/running/wiki_messages/08_route_reply.json",
+      "reported_response_model": "deepseek-flash"
+    },
+    {
+      "branch": "running",
+      "system": "wiki",
+      "request": "deepseek/running/wiki_messages/09_answer_request.json",
+      "attempt_in_invocation": 1,
+      "successful_reply": "deepseek/running/wiki_messages/09_answer_reply.json",
+      "reported_response_model": "deepseek-flash"
+    }
+  ],
+  "transport": {
+    "request_attempts_logged": 17,
+    "successful_completions_logged": 14,
+    "missing_route_replies": 3,
+    "first_invocation_error": "DeepSeek 连接失败（已尝试3次）：timed out",
+    "recovery": "从已持久化 r34 恢复，经现有 HTTPS CONNECT 隧道访问同一官方终点。",
+    "server_delivery_for_missing_replies": null,
+    "billing": null
+  }
+}

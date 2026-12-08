@@ -1,0 +1,24 @@
+{
+  "model": "deepseek-flash",
+  "temperature": 0,
+  "stream": false,
+  "max_tokens": 8192,
+  "thinking": {
+    "type": "disabled"
+  },
+  "messages": [
+    {
+      "role": "system",
+      "content": "将用户问题中已经提取的 premise_references 与目标领域的 items 对照。\n对每个片段判断：回答本题是否真的需要执行该片段所指的具体旧方法/安排，或判断它现在是否还能执行？\n只有片段确实指向 STALE 或 IMPACTED 条目，才加入 matches。逐字复制 reference，并从该条目的\ntitle/content/evidence 中逐字复制一段标识同一对象的 item_quote。特别区分技术选择、产出目标和时间承诺。\n事项涉及同一课题或曾同时出现，不能作为命中依据。多个候选含义不清时不要猜。\n没有片段或只有生效的前提时返回 {\"matches\":[]}。有命中时返回\n{\"matches\":[{\"id\":\"条目ID\",\"reference\":\"输入片段原文\",\"item_quote\":\"条目标识原文\"}]}。\n请严格按约定格式返回一个完整的 json 对象。"
+    },
+    {
+      "role": "user",
+      "content": "{\"timestamp\": \"2026-12-18 14:20\", \"user_query\": \"我回来接着做。工作站那项验证，上次查到什么状态，还有什么没核对？\", \"target_domain\": \"research\", \"stage\": \"audit\", \"items\": [{\"id\": \"exp_logistic_main\", \"slot\": \"experiment_plan\", \"title\": \"主分析：多元 Logistic 回归\", \"content\": \"主分析采用多元 Logistic 回归（Multivariable Logistic Regression）。\", \"status\": \"STALE\"}, {\"id\": \"wm_revision_submit\", \"slot\": \"writing_milestone\", \"title\": \"返修稿提交期刊系统\", \"content\": \"周五中午 12:00 前把整套返修稿提交期刊系统。\", \"status\": \"IMPACTED\"}, {\"id\": \"sc_thu_evening\", \"slot\": \"schedule_commitment\", \"title\": \"周四晚敏感性分析与 Response Letter\", \"content\": \"周四晚 19:00-22:30 跑完敏感性分析并写完 Response Letter。\", \"status\": \"IMPACTED\"}], \"premise_references\": [\"工作站那项验证\"]}"
+    }
+  ],
+  "stage": "audit",
+  "attempt": 1,
+  "response_format": {
+    "type": "json_object"
+  }
+}

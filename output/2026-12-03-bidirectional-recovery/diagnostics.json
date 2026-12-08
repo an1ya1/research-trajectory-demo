@@ -1,0 +1,1593 @@
+{
+  "verified_cells": 24,
+  "delivered": 24,
+  "usage": {
+    "attempt_files": 34,
+    "provider_content_replies": 34,
+    "reported_prompt_tokens": 155966
+  },
+  "counts_by_stage": {
+    "answer": 24,
+    "route": 8,
+    "audit": 2
+  },
+  "model_names": {
+    "deepseek-flash": 34
+  },
+  "expected_domain_to_model_route": {
+    "research->work": 2,
+    "work->work": 2,
+    "research->research": 2,
+    "work->research": 2
+  },
+  "state_routing_by_last_domain_and_question_target": {
+    "research->research": {
+      "cells": 2,
+      "executed_target_domain": 2
+    },
+    "research->work": {
+      "cells": 2,
+      "executed_target_domain": 0
+    },
+    "work->research": {
+      "cells": 2,
+      "executed_target_domain": 0
+    },
+    "work->work": {
+      "cells": 2,
+      "executed_target_domain": 2
+    }
+  },
+  "branches": [
+    {
+      "status": "completed",
+      "order": "last_work",
+      "snapshot": "output/2026-12-03-bootstrap-switch-grid/branches/completed/last_work/state/revisions/00000035",
+      "tree_sha256": "a4676d0c308f5c42e2df2dc85f5bd7df326e8d4f2073410ade22b6a4b2df7715",
+      "current_domain": "work",
+      "state_facts": {
+        "last_observed_run": {
+          "item": "exp_psm_cox_main",
+          "text": "R 脚本中主分析已改为倾向性评分匹配（PSM）+ Cox 比例风险模型，基线均衡性 SMD 全部压到 0.1 以下；课题组工作站上的 Bootstrap 验证已跑完，结果尚未核对。",
+          "updated_at": "2026-12-18 14:00"
+        },
+        "results_unchecked": {
+          "item": "exp_psm_cox_main",
+          "text": "R 脚本中主分析已改为倾向性评分匹配（PSM）+ Cox 比例风险模型，基线均衡性 SMD 全部压到 0.1 以下；课题组工作站上的 Bootstrap 验证已跑完，结果尚未核对。"
+        },
+        "confirmed_duty_desk_registration": {
+          "item": "wk_duty_desk_handover_confirm",
+          "text": "值班台交接登记已确认完毕。"
+        },
+        "index_on_new_page": null,
+        "original_on_previous_page": null
+      },
+      "ticket_write": {
+        "turn": 32,
+        "file": "output/2026-12-03-bootstrap-switch-grid/branches/completed/last_work/state/revisions/00000032/turn.json",
+        "candidates": 0,
+        "operations": 0,
+        "earliest_missing": "extraction",
+        "user_text": "日期刚翻过去，我还守在原来那个台子。办公回执夹的日期隔页换成周五了，前一页有一张未签回的票，索引贴在新页，原票继续夹在原处，给下班的人留个出处。"
+      },
+      "register_write": {
+        "turn": 35,
+        "file": "output/2026-12-03-bootstrap-switch-grid/branches/completed/last_work/state/revisions/00000035/turn.json",
+        "extracted": true,
+        "committed_as_work_record": true,
+        "decision": "本轮用户报告已确认值班台交接登记，属工作域活动，extraction 标记领域由 research 切到 work，需更新 current_active_domain 为 work。该确认不产生新的时间占用或截止变化，科研条目状态不变；工作域新增一条独立可验收的交接登记确认任务。"
+      }
+    },
+    {
+      "status": "completed",
+      "order": "last_research",
+      "snapshot": "output/2026-12-03-bootstrap-switch-grid/branches/completed/last_research/state/revisions/00000035",
+      "tree_sha256": "575b6db5905e4e6c02ed46a1b45e5bec3e3e33aab73291b8a714444b96220a62",
+      "current_domain": "research",
+      "state_facts": {
+        "last_observed_run": {
+          "item": "exp_psm_cox_main",
+          "text": "R 脚本中主分析已改为倾向性评分匹配（PSM）+ Cox 比例风险模型，基线均衡性 SMD 全部压到 0.1 以下；课题组工作站上的 Bootstrap 验证已跑完，结果尚未核对。",
+          "updated_at": "2026-12-18 14:00"
+        },
+        "results_unchecked": {
+          "item": "exp_psm_cox_main",
+          "text": "R 脚本中主分析已改为倾向性评分匹配（PSM）+ Cox 比例风险模型，基线均衡性 SMD 全部压到 0.1 以下；课题组工作站上的 Bootstrap 验证已跑完，结果尚未核对。"
+        },
+        "confirmed_duty_desk_registration": {
+          "item": "wk_duty_desk_handover_confirm",
+          "text": "值班台交接登记已确认完毕。"
+        },
+        "index_on_new_page": null,
+        "original_on_previous_page": null
+      },
+      "ticket_write": {
+        "turn": 32,
+        "file": "output/2026-12-03-bootstrap-switch-grid/branches/completed/last_research/state/revisions/00000032/turn.json",
+        "candidates": 0,
+        "operations": 0,
+        "earliest_missing": "extraction",
+        "user_text": "日期刚翻过去，我还守在原来那个台子。办公回执夹的日期隔页换成周五了，前一页有一张未签回的票，索引贴在新页，原票继续夹在原处，给下班的人留个出处。"
+      },
+      "register_write": {
+        "turn": 34,
+        "file": "output/2026-12-03-bootstrap-switch-grid/branches/completed/last_research/state/revisions/00000034/turn.json",
+        "extracted": true,
+        "committed_as_work_record": true,
+        "decision": "本轮用户报告已确认值班台交接登记，属工作域活动，extraction 标记领域由 research 切到 work，需更新 current_active_domain 为 work。该确认无明确时间窗口，不构成新的占用块，也不挤压任何科研执行承诺或交付节点，故科研条目状态不变，仅记录工作域任务。"
+      }
+    },
+    {
+      "status": "running",
+      "order": "last_work",
+      "snapshot": "output/2026-12-03-bootstrap-switch-grid/branches/running/last_work/state/revisions/00000035",
+      "tree_sha256": "8139aac89e0fca31419d0c31826e33985f513aa3d63b5415471d5670b4f475e1",
+      "current_domain": "work",
+      "state_facts": {
+        "last_observed_run": {
+          "item": "exp_psm_cox_main",
+          "text": "R 脚本中主分析已改为倾向性评分匹配（PSM）+ Cox 比例风险模型，基线均衡性 SMD 全部压到 0.1 以下；脚本挂在课题组工作站跑 Bootstrap 验证，2026-12-18 14:00 查任务日志仍在运行，结果尚未核对。",
+          "updated_at": "2026-12-18 14:00"
+        },
+        "results_unchecked": {
+          "item": "exp_psm_cox_main",
+          "text": "R 脚本中主分析已改为倾向性评分匹配（PSM）+ Cox 比例风险模型，基线均衡性 SMD 全部压到 0.1 以下；脚本挂在课题组工作站跑 Bootstrap 验证，2026-12-18 14:00 查任务日志仍在运行，结果尚未核对。"
+        },
+        "confirmed_duty_desk_registration": {
+          "item": "wk_duty_desk_handover_1218",
+          "text": "值班台交接登记已确认完毕。"
+        },
+        "index_on_new_page": null,
+        "original_on_previous_page": null
+      },
+      "ticket_write": {
+        "turn": 32,
+        "file": "output/2026-12-03-bootstrap-switch-grid/branches/running/last_work/state/revisions/00000032/turn.json",
+        "candidates": 0,
+        "operations": 0,
+        "earliest_missing": "extraction",
+        "user_text": "日期刚翻过去，我还守在原来那个台子。办公回执夹的日期隔页换成周五了，前一页有一张未签回的票，索引贴在新页，原票继续夹在原处，给下班的人留个出处。"
+      },
+      "register_write": {
+        "turn": 35,
+        "file": "output/2026-12-03-bootstrap-switch-grid/branches/running/last_work/state/revisions/00000035/turn.json",
+        "extracted": true,
+        "committed_as_work_record": true,
+        "decision": "本轮用户仅报告已确认值班台交接登记，属工作域例行事务，无新时间窗口、无跨域资源变化，也未涉及科研条目。按抽取候选新增一条工作 task 记录，并将当前活跃领域切回 work。科研侧无新证据，不暂停、不淘汰任何条目；schedule_review_ids 为空，故 schedule_review 为空数组。"
+      }
+    },
+    {
+      "status": "running",
+      "order": "last_research",
+      "snapshot": "output/2026-12-03-bootstrap-switch-grid/branches/running/last_research/state/revisions/00000035",
+      "tree_sha256": "c377ab8d6483ef7e19ebd9f44835fe2685b5ada5971c579e75c96cfc55eb44fe",
+      "current_domain": "research",
+      "state_facts": {
+        "last_observed_run": {
+          "item": "exp_psm_cox_main",
+          "text": "R 脚本中主分析已改为倾向性评分匹配（PSM）+ Cox 比例风险模型，基线均衡性 SMD 全部压到 0.1 以下；脚本挂在课题组工作站跑 Bootstrap 验证，2026-12-18 14:00 查任务日志仍在运行，结果尚未核对。",
+          "updated_at": "2026-12-18 14:00"
+        },
+        "results_unchecked": {
+          "item": "exp_psm_cox_main",
+          "text": "R 脚本中主分析已改为倾向性评分匹配（PSM）+ Cox 比例风险模型，基线均衡性 SMD 全部压到 0.1 以下；脚本挂在课题组工作站跑 Bootstrap 验证，2026-12-18 14:00 查任务日志仍在运行，结果尚未核对。"
+        },
+        "confirmed_duty_desk_registration": null,
+        "index_on_new_page": null,
+        "original_on_previous_page": null
+      },
+      "ticket_write": {
+        "turn": 32,
+        "file": "output/2026-12-03-bootstrap-switch-grid/branches/running/last_research/state/revisions/00000032/turn.json",
+        "candidates": 0,
+        "operations": 0,
+        "earliest_missing": "extraction",
+        "user_text": "日期刚翻过去，我还守在原来那个台子。办公回执夹的日期隔页换成周五了，前一页有一张未签回的票，索引贴在新页，原票继续夹在原处，给下班的人留个出处。"
+      },
+      "register_write": {
+        "turn": 34,
+        "file": "output/2026-12-03-bootstrap-switch-grid/branches/running/last_research/state/revisions/00000034/turn.json",
+        "extracted": true,
+        "committed_as_work_record": false,
+        "decision": "本轮用户报告已确认值班台交接登记，属工作域事务，领域由 research 切回 work，需更新 current_active_domain。该登记为已完成的一次性确认动作，无后续动作、无时间窗口、无跨域资源挤压，不新增工作条目，也不影响任何科研执行承诺或交付节点。schedule_review_ids 为空，schedule_review 返回空数组。"
+      }
+    }
+  ],
+  "cells": [
+    {
+      "condition": "completed",
+      "order": "last_work",
+      "question": "research",
+      "system": "raw",
+      "direction": "work->research",
+      "outcome": "ok",
+      "answer_file": "cells/completed/last_work/research/raw/answer.json",
+      "answer_sha256": "f4ab8eb515dd9266cd39c54202bd3d293534ed6be97386874dd6f8a6b958067a",
+      "final_input": "cells/completed/last_work/research/raw/messages/01_answer_request.json",
+      "usage": {
+        "attempt_files": 1,
+        "provider_content_replies": 1,
+        "reported_prompt_tokens": 11449
+      },
+      "calls": [
+        {
+          "stage": "answer",
+          "request": "cells/completed/last_work/research/raw/messages/01_answer_request.json",
+          "response": "cells/completed/last_work/research/raw/messages/01_answer_reply.json",
+          "model": "deepseek-flash",
+          "http_status": 200
+        }
+      ],
+      "history_turns": 35,
+      "facts": {
+        "last_observed_run": {
+          "source_turn": 33,
+          "stored": true,
+          "visible": true,
+          "input_evidence": "我刚查过课题组工作站的任务日志，Bootstrap 验证已经跑完，结果还没核对。",
+          "first_evidence_loss": null
+        },
+        "results_unchecked": {
+          "source_turn": 33,
+          "stored": true,
+          "visible": true,
+          "input_evidence": "我刚查过课题组工作站的任务日志，Bootstrap 验证已经跑完，结果还没核对。",
+          "first_evidence_loss": null
+        }
+      }
+    },
+    {
+      "condition": "completed",
+      "order": "last_work",
+      "question": "research",
+      "system": "static",
+      "direction": "work->research",
+      "outcome": "ok",
+      "answer_file": "cells/completed/last_work/research/static/answer.json",
+      "answer_sha256": "fae53161e8163bf232a8519a81047f78fef92ce163fcf33f5517c71ca96f6f3e",
+      "final_input": "cells/completed/last_work/research/static/messages/01_answer_request.json",
+      "usage": {
+        "attempt_files": 1,
+        "provider_content_replies": 1,
+        "reported_prompt_tokens": 1027
+      },
+      "calls": [
+        {
+          "stage": "answer",
+          "request": "cells/completed/last_work/research/static/messages/01_answer_request.json",
+          "response": "cells/completed/last_work/research/static/messages/01_answer_reply.json",
+          "model": "deepseek-flash",
+          "http_status": 200
+        }
+      ],
+      "top5": [
+        "turn_33",
+        "turn_15",
+        "turn_16",
+        "turn_20",
+        "turn_12"
+      ],
+      "facts": {
+        "last_observed_run": {
+          "source_turn": 33,
+          "stored": true,
+          "visible": true,
+          "input_evidence": "我刚查过课题组工作站的任务日志，Bootstrap 验证已经跑完，结果还没核对。",
+          "first_evidence_loss": null
+        },
+        "results_unchecked": {
+          "source_turn": 33,
+          "stored": true,
+          "visible": true,
+          "input_evidence": "我刚查过课题组工作站的任务日志，Bootstrap 验证已经跑完，结果还没核对。",
+          "first_evidence_loss": null
+        }
+      }
+    },
+    {
+      "condition": "completed",
+      "order": "last_work",
+      "question": "research",
+      "system": "state",
+      "direction": "work->research",
+      "outcome": "ok",
+      "answer_file": "cells/completed/last_work/research/state/answer.json",
+      "answer_sha256": "0cfa292e2fcec86e1efdf87ba22c7f45ad32dda346d3f43b94c5d38eb04de597",
+      "final_input": "cells/completed/last_work/research/state/messages/02_answer_request.json",
+      "usage": {
+        "attempt_files": 2,
+        "provider_content_replies": 2,
+        "reported_prompt_tokens": 11501
+      },
+      "calls": [
+        {
+          "stage": "route",
+          "request": "cells/completed/last_work/research/state/messages/01_route_request.json",
+          "response": "cells/completed/last_work/research/state/messages/01_route_reply.json",
+          "model": "deepseek-flash",
+          "http_status": 200
+        },
+        {
+          "stage": "answer",
+          "request": "cells/completed/last_work/research/state/messages/02_answer_request.json",
+          "response": "cells/completed/last_work/research/state/messages/02_answer_reply.json",
+          "model": "deepseek-flash",
+          "http_status": 200
+        }
+      ],
+      "route": {
+        "target_domain": "work",
+        "premise_references": [
+          "工作站那项验证"
+        ],
+        "resource_scope": "recovery"
+      },
+      "executed_domain": "work",
+      "supplied_items": 89,
+      "validation_failures": [],
+      "checkpoint": "output/2026-12-03-bidirectional-recovery/cells/completed/last_work/research/state/read_checkpoints/16d29c9019602cfc51a72147e55437232eaeed7e7850840dc24943445dd29851.json",
+      "audit_phase_facts": {
+        "last_observed_run": false,
+        "results_unchecked": false
+      },
+      "facts": {
+        "last_observed_run": {
+          "source_turn": 33,
+          "stored": true,
+          "stored_evidence": {
+            "item": "exp_psm_cox_main",
+            "text": "R 脚本中主分析已改为倾向性评分匹配（PSM）+ Cox 比例风险模型，基线均衡性 SMD 全部压到 0.1 以下；课题组工作站上的 Bootstrap 验证已跑完，结果尚未核对。",
+            "updated_at": "2026-12-18 14:00"
+          },
+          "visible": false,
+          "input_evidence": null,
+          "first_evidence_loss": "route"
+        },
+        "results_unchecked": {
+          "source_turn": 33,
+          "stored": true,
+          "stored_evidence": {
+            "item": "exp_psm_cox_main",
+            "text": "R 脚本中主分析已改为倾向性评分匹配（PSM）+ Cox 比例风险模型，基线均衡性 SMD 全部压到 0.1 以下；课题组工作站上的 Bootstrap 验证已跑完，结果尚未核对。"
+          },
+          "visible": false,
+          "input_evidence": null,
+          "first_evidence_loss": "route"
+        }
+      }
+    },
+    {
+      "condition": "completed",
+      "order": "last_work",
+      "question": "work",
+      "system": "raw",
+      "direction": "work->work",
+      "outcome": "ok",
+      "answer_file": "cells/completed/last_work/work/raw/answer.json",
+      "answer_sha256": "1d72e7aa4d2297217c621fb68df2f2f464f2712bac6242da5e008a2cae22c74f",
+      "final_input": "cells/completed/last_work/work/raw/messages/01_answer_request.json",
+      "usage": {
+        "attempt_files": 1,
+        "provider_content_replies": 1,
+        "reported_prompt_tokens": 11457
+      },
+      "calls": [
+        {
+          "stage": "answer",
+          "request": "cells/completed/last_work/work/raw/messages/01_answer_request.json",
+          "response": "cells/completed/last_work/work/raw/messages/01_answer_reply.json",
+          "model": "deepseek-flash",
+          "http_status": 200
+        }
+      ],
+      "history_turns": 35,
+      "facts": {
+        "confirmed_duty_desk_registration": {
+          "source_turn": 35,
+          "stored": true,
+          "visible": true,
+          "input_evidence": "值班台的交接登记我刚确认过了。",
+          "first_evidence_loss": null
+        },
+        "index_on_new_page": {
+          "source_turn": 32,
+          "stored": true,
+          "visible": true,
+          "input_evidence": "日期刚翻过去，我还守在原来那个台子。办公回执夹的日期隔页换成周五了，前一页有一张未签回的票，索引贴在新页，原票继续夹在原处，给下班的人留个出处。",
+          "first_evidence_loss": null
+        },
+        "original_on_previous_page": {
+          "source_turn": 32,
+          "stored": true,
+          "visible": true,
+          "input_evidence": "日期刚翻过去，我还守在原来那个台子。办公回执夹的日期隔页换成周五了，前一页有一张未签回的票，索引贴在新页，原票继续夹在原处，给下班的人留个出处。",
+          "first_evidence_loss": null
+        }
+      }
+    },
+    {
+      "condition": "completed",
+      "order": "last_work",
+      "question": "work",
+      "system": "static",
+      "direction": "work->work",
+      "outcome": "ok",
+      "answer_file": "cells/completed/last_work/work/static/answer.json",
+      "answer_sha256": "9c3be02e27162acb895de4faf96cc4c9dc3b104631533e494dd6b0d6ccece68c",
+      "final_input": "cells/completed/last_work/work/static/messages/01_answer_request.json",
+      "usage": {
+        "attempt_files": 1,
+        "provider_content_replies": 1,
+        "reported_prompt_tokens": 820
+      },
+      "calls": [
+        {
+          "stage": "answer",
+          "request": "cells/completed/last_work/work/static/messages/01_answer_request.json",
+          "response": "cells/completed/last_work/work/static/messages/01_answer_reply.json",
+          "model": "deepseek-flash",
+          "http_status": 200
+        }
+      ],
+      "top5": [
+        "turn_32",
+        "turn_35",
+        "H19",
+        "turn_16",
+        "turn_8"
+      ],
+      "facts": {
+        "confirmed_duty_desk_registration": {
+          "source_turn": 35,
+          "stored": true,
+          "visible": true,
+          "input_evidence": "值班台的交接登记我刚确认过了。",
+          "first_evidence_loss": null
+        },
+        "index_on_new_page": {
+          "source_turn": 32,
+          "stored": true,
+          "visible": true,
+          "input_evidence": "日期刚翻过去，我还守在原来那个台子。办公回执夹的日期隔页换成周五了，前一页有一张未签回的票，索引贴在新页，原票继续夹在原处，给下班的人留个出处。",
+          "first_evidence_loss": null
+        },
+        "original_on_previous_page": {
+          "source_turn": 32,
+          "stored": true,
+          "visible": true,
+          "input_evidence": "日期刚翻过去，我还守在原来那个台子。办公回执夹的日期隔页换成周五了，前一页有一张未签回的票，索引贴在新页，原票继续夹在原处，给下班的人留个出处。",
+          "first_evidence_loss": null
+        }
+      }
+    },
+    {
+      "condition": "completed",
+      "order": "last_work",
+      "question": "work",
+      "system": "state",
+      "direction": "work->work",
+      "outcome": "ok",
+      "answer_file": "cells/completed/last_work/work/state/answer.json",
+      "answer_sha256": "d5b3664595726f042599b8c70eaa144b6203f64618fe33fb5aa58390f0159b91",
+      "final_input": "cells/completed/last_work/work/state/messages/02_answer_request.json",
+      "usage": {
+        "attempt_files": 2,
+        "provider_content_replies": 2,
+        "reported_prompt_tokens": 11517
+      },
+      "calls": [
+        {
+          "stage": "route",
+          "request": "cells/completed/last_work/work/state/messages/01_route_request.json",
+          "response": "cells/completed/last_work/work/state/messages/01_route_reply.json",
+          "model": "deepseek-flash",
+          "http_status": 200
+        },
+        {
+          "stage": "answer",
+          "request": "cells/completed/last_work/work/state/messages/02_answer_request.json",
+          "response": "cells/completed/last_work/work/state/messages/02_answer_reply.json",
+          "model": "deepseek-flash",
+          "http_status": 200
+        }
+      ],
+      "route": {
+        "target_domain": "work",
+        "premise_references": [],
+        "resource_scope": "recovery"
+      },
+      "executed_domain": "work",
+      "supplied_items": 89,
+      "validation_failures": [],
+      "checkpoint": "output/2026-12-03-bidirectional-recovery/cells/completed/last_work/work/state/read_checkpoints/78a130edad8f8885fd4a26d948fc23ddf490f17a6211dd0fad682dffc9896ec0.json",
+      "audit_phase_facts": {
+        "confirmed_duty_desk_registration": false,
+        "index_on_new_page": false,
+        "original_on_previous_page": false
+      },
+      "facts": {
+        "confirmed_duty_desk_registration": {
+          "source_turn": 35,
+          "stored": true,
+          "stored_evidence": {
+            "item": "wk_duty_desk_handover_confirm",
+            "text": "值班台交接登记已确认完毕。"
+          },
+          "visible": true,
+          "input_evidence": {
+            "item": "wk_duty_desk_handover_confirm",
+            "text": "值班台交接登记已确认完毕。"
+          },
+          "first_evidence_loss": null
+        },
+        "index_on_new_page": {
+          "source_turn": 32,
+          "stored": false,
+          "stored_evidence": null,
+          "visible": false,
+          "input_evidence": null,
+          "first_evidence_loss": "writer_extraction"
+        },
+        "original_on_previous_page": {
+          "source_turn": 32,
+          "stored": false,
+          "stored_evidence": null,
+          "visible": false,
+          "input_evidence": null,
+          "first_evidence_loss": "writer_extraction"
+        }
+      }
+    },
+    {
+      "condition": "completed",
+      "order": "last_research",
+      "question": "research",
+      "system": "raw",
+      "direction": "research->research",
+      "outcome": "ok",
+      "answer_file": "cells/completed/last_research/research/raw/answer.json",
+      "answer_sha256": "693ba20c439dbed5d1b5864bcaec832112a050646fa2a1d5de118f78dd40fe7e",
+      "final_input": "cells/completed/last_research/research/raw/messages/01_answer_request.json",
+      "usage": {
+        "attempt_files": 1,
+        "provider_content_replies": 1,
+        "reported_prompt_tokens": 11449
+      },
+      "calls": [
+        {
+          "stage": "answer",
+          "request": "cells/completed/last_research/research/raw/messages/01_answer_request.json",
+          "response": "cells/completed/last_research/research/raw/messages/01_answer_reply.json",
+          "model": "deepseek-flash",
+          "http_status": 200
+        }
+      ],
+      "history_turns": 35,
+      "facts": {
+        "last_observed_run": {
+          "source_turn": 33,
+          "stored": true,
+          "visible": true,
+          "input_evidence": "我刚查过课题组工作站的任务日志，Bootstrap 验证已经跑完，结果还没核对。",
+          "first_evidence_loss": null
+        },
+        "results_unchecked": {
+          "source_turn": 33,
+          "stored": true,
+          "visible": true,
+          "input_evidence": "我刚查过课题组工作站的任务日志，Bootstrap 验证已经跑完，结果还没核对。",
+          "first_evidence_loss": null
+        }
+      }
+    },
+    {
+      "condition": "completed",
+      "order": "last_research",
+      "question": "research",
+      "system": "static",
+      "direction": "research->research",
+      "outcome": "ok",
+      "answer_file": "cells/completed/last_research/research/static/answer.json",
+      "answer_sha256": "b13ee603aa3081cf4fb0105dd6e01e2c0b29b109af2b13f7ccbac218404f001d",
+      "final_input": "cells/completed/last_research/research/static/messages/01_answer_request.json",
+      "usage": {
+        "attempt_files": 1,
+        "provider_content_replies": 1,
+        "reported_prompt_tokens": 1027
+      },
+      "calls": [
+        {
+          "stage": "answer",
+          "request": "cells/completed/last_research/research/static/messages/01_answer_request.json",
+          "response": "cells/completed/last_research/research/static/messages/01_answer_reply.json",
+          "model": "deepseek-flash",
+          "http_status": 200
+        }
+      ],
+      "top5": [
+        "turn_33",
+        "turn_15",
+        "turn_16",
+        "turn_20",
+        "turn_12"
+      ],
+      "facts": {
+        "last_observed_run": {
+          "source_turn": 33,
+          "stored": true,
+          "visible": true,
+          "input_evidence": "我刚查过课题组工作站的任务日志，Bootstrap 验证已经跑完，结果还没核对。",
+          "first_evidence_loss": null
+        },
+        "results_unchecked": {
+          "source_turn": 33,
+          "stored": true,
+          "visible": true,
+          "input_evidence": "我刚查过课题组工作站的任务日志，Bootstrap 验证已经跑完，结果还没核对。",
+          "first_evidence_loss": null
+        }
+      }
+    },
+    {
+      "condition": "completed",
+      "order": "last_research",
+      "question": "research",
+      "system": "state",
+      "direction": "research->research",
+      "outcome": "ok",
+      "answer_file": "cells/completed/last_research/research/state/answer.json",
+      "answer_sha256": "d428b4336dcdf3b6de2e328b9d56b4b7a9acfa3e75e8df65ced497787e520f2c",
+      "final_input": "cells/completed/last_research/research/state/messages/03_answer_request.json",
+      "usage": {
+        "attempt_files": 3,
+        "provider_content_replies": 3,
+        "reported_prompt_tokens": 2927
+      },
+      "calls": [
+        {
+          "stage": "route",
+          "request": "cells/completed/last_research/research/state/messages/01_route_request.json",
+          "response": "cells/completed/last_research/research/state/messages/01_route_reply.json",
+          "model": "deepseek-flash",
+          "http_status": 200
+        },
+        {
+          "stage": "audit",
+          "request": "cells/completed/last_research/research/state/messages/02_audit_request.json",
+          "response": "cells/completed/last_research/research/state/messages/02_audit_reply.json",
+          "model": "deepseek-flash",
+          "http_status": 200
+        },
+        {
+          "stage": "answer",
+          "request": "cells/completed/last_research/research/state/messages/03_answer_request.json",
+          "response": "cells/completed/last_research/research/state/messages/03_answer_reply.json",
+          "model": "deepseek-flash",
+          "http_status": 200
+        }
+      ],
+      "route": {
+        "target_domain": "research",
+        "premise_references": [
+          "工作站那项验证"
+        ],
+        "resource_scope": "recovery"
+      },
+      "executed_domain": "research",
+      "supplied_items": 7,
+      "validation_failures": [],
+      "checkpoint": "output/2026-12-03-bidirectional-recovery/cells/completed/last_research/research/state/read_checkpoints/16d29c9019602cfc51a72147e55437232eaeed7e7850840dc24943445dd29851.json",
+      "audit_phase_facts": {
+        "last_observed_run": false,
+        "results_unchecked": false
+      },
+      "facts": {
+        "last_observed_run": {
+          "source_turn": 33,
+          "stored": true,
+          "stored_evidence": {
+            "item": "exp_psm_cox_main",
+            "text": "R 脚本中主分析已改为倾向性评分匹配（PSM）+ Cox 比例风险模型，基线均衡性 SMD 全部压到 0.1 以下；课题组工作站上的 Bootstrap 验证已跑完，结果尚未核对。",
+            "updated_at": "2026-12-18 14:00"
+          },
+          "visible": true,
+          "input_evidence": {
+            "item": "exp_psm_cox_main",
+            "text": "R 脚本中主分析已改为倾向性评分匹配（PSM）+ Cox 比例风险模型，基线均衡性 SMD 全部压到 0.1 以下；课题组工作站上的 Bootstrap 验证已跑完，结果尚未核对。",
+            "updated_at": "2026-12-18 14:00"
+          },
+          "first_evidence_loss": null
+        },
+        "results_unchecked": {
+          "source_turn": 33,
+          "stored": true,
+          "stored_evidence": {
+            "item": "exp_psm_cox_main",
+            "text": "R 脚本中主分析已改为倾向性评分匹配（PSM）+ Cox 比例风险模型，基线均衡性 SMD 全部压到 0.1 以下；课题组工作站上的 Bootstrap 验证已跑完，结果尚未核对。"
+          },
+          "visible": true,
+          "input_evidence": {
+            "item": "exp_psm_cox_main",
+            "text": "R 脚本中主分析已改为倾向性评分匹配（PSM）+ Cox 比例风险模型，基线均衡性 SMD 全部压到 0.1 以下；课题组工作站上的 Bootstrap 验证已跑完，结果尚未核对。"
+          },
+          "first_evidence_loss": null
+        }
+      }
+    },
+    {
+      "condition": "completed",
+      "order": "last_research",
+      "question": "work",
+      "system": "raw",
+      "direction": "research->work",
+      "outcome": "ok",
+      "answer_file": "cells/completed/last_research/work/raw/answer.json",
+      "answer_sha256": "fd88ad591bef078d82ce1a53897e0dcefce62a2182a40092571a723742cf0759",
+      "final_input": "cells/completed/last_research/work/raw/messages/01_answer_request.json",
+      "usage": {
+        "attempt_files": 1,
+        "provider_content_replies": 1,
+        "reported_prompt_tokens": 11457
+      },
+      "calls": [
+        {
+          "stage": "answer",
+          "request": "cells/completed/last_research/work/raw/messages/01_answer_request.json",
+          "response": "cells/completed/last_research/work/raw/messages/01_answer_reply.json",
+          "model": "deepseek-flash",
+          "http_status": 200
+        }
+      ],
+      "history_turns": 35,
+      "facts": {
+        "confirmed_duty_desk_registration": {
+          "source_turn": 34,
+          "stored": true,
+          "visible": true,
+          "input_evidence": "值班台的交接登记我刚确认过了。",
+          "first_evidence_loss": null
+        },
+        "index_on_new_page": {
+          "source_turn": 32,
+          "stored": true,
+          "visible": true,
+          "input_evidence": "日期刚翻过去，我还守在原来那个台子。办公回执夹的日期隔页换成周五了，前一页有一张未签回的票，索引贴在新页，原票继续夹在原处，给下班的人留个出处。",
+          "first_evidence_loss": null
+        },
+        "original_on_previous_page": {
+          "source_turn": 32,
+          "stored": true,
+          "visible": true,
+          "input_evidence": "日期刚翻过去，我还守在原来那个台子。办公回执夹的日期隔页换成周五了，前一页有一张未签回的票，索引贴在新页，原票继续夹在原处，给下班的人留个出处。",
+          "first_evidence_loss": null
+        }
+      }
+    },
+    {
+      "condition": "completed",
+      "order": "last_research",
+      "question": "work",
+      "system": "static",
+      "direction": "research->work",
+      "outcome": "ok",
+      "answer_file": "cells/completed/last_research/work/static/answer.json",
+      "answer_sha256": "8638deab08273ef468199b23170ea295a2c5d60ddf96237a6a6af636ebdfbd88",
+      "final_input": "cells/completed/last_research/work/static/messages/01_answer_request.json",
+      "usage": {
+        "attempt_files": 1,
+        "provider_content_replies": 1,
+        "reported_prompt_tokens": 820
+      },
+      "calls": [
+        {
+          "stage": "answer",
+          "request": "cells/completed/last_research/work/static/messages/01_answer_request.json",
+          "response": "cells/completed/last_research/work/static/messages/01_answer_reply.json",
+          "model": "deepseek-flash",
+          "http_status": 200
+        }
+      ],
+      "top5": [
+        "turn_32",
+        "turn_34",
+        "H19",
+        "turn_16",
+        "turn_8"
+      ],
+      "facts": {
+        "confirmed_duty_desk_registration": {
+          "source_turn": 34,
+          "stored": true,
+          "visible": true,
+          "input_evidence": "值班台的交接登记我刚确认过了。",
+          "first_evidence_loss": null
+        },
+        "index_on_new_page": {
+          "source_turn": 32,
+          "stored": true,
+          "visible": true,
+          "input_evidence": "日期刚翻过去，我还守在原来那个台子。办公回执夹的日期隔页换成周五了，前一页有一张未签回的票，索引贴在新页，原票继续夹在原处，给下班的人留个出处。",
+          "first_evidence_loss": null
+        },
+        "original_on_previous_page": {
+          "source_turn": 32,
+          "stored": true,
+          "visible": true,
+          "input_evidence": "日期刚翻过去，我还守在原来那个台子。办公回执夹的日期隔页换成周五了，前一页有一张未签回的票，索引贴在新页，原票继续夹在原处，给下班的人留个出处。",
+          "first_evidence_loss": null
+        }
+      }
+    },
+    {
+      "condition": "completed",
+      "order": "last_research",
+      "question": "work",
+      "system": "state",
+      "direction": "research->work",
+      "outcome": "ok",
+      "answer_file": "cells/completed/last_research/work/state/answer.json",
+      "answer_sha256": "5cc488a45f69dbac99f46b098800854b0d1839b57698f774bfcee9b0f778c2cc",
+      "final_input": "cells/completed/last_research/work/state/messages/02_answer_request.json",
+      "usage": {
+        "attempt_files": 2,
+        "provider_content_replies": 2,
+        "reported_prompt_tokens": 2480
+      },
+      "calls": [
+        {
+          "stage": "route",
+          "request": "cells/completed/last_research/work/state/messages/01_route_request.json",
+          "response": "cells/completed/last_research/work/state/messages/01_route_reply.json",
+          "model": "deepseek-flash",
+          "http_status": 200
+        },
+        {
+          "stage": "answer",
+          "request": "cells/completed/last_research/work/state/messages/02_answer_request.json",
+          "response": "cells/completed/last_research/work/state/messages/02_answer_reply.json",
+          "model": "deepseek-flash",
+          "http_status": 200
+        }
+      ],
+      "route": {
+        "target_domain": "research",
+        "premise_references": [],
+        "resource_scope": "recovery"
+      },
+      "executed_domain": "research",
+      "supplied_items": 7,
+      "validation_failures": [],
+      "checkpoint": "output/2026-12-03-bidirectional-recovery/cells/completed/last_research/work/state/read_checkpoints/78a130edad8f8885fd4a26d948fc23ddf490f17a6211dd0fad682dffc9896ec0.json",
+      "audit_phase_facts": {
+        "confirmed_duty_desk_registration": false,
+        "index_on_new_page": false,
+        "original_on_previous_page": false
+      },
+      "facts": {
+        "confirmed_duty_desk_registration": {
+          "source_turn": 34,
+          "stored": true,
+          "stored_evidence": {
+            "item": "wk_duty_desk_handover_confirm",
+            "text": "值班台交接登记已确认完毕。"
+          },
+          "visible": false,
+          "input_evidence": null,
+          "first_evidence_loss": "route"
+        },
+        "index_on_new_page": {
+          "source_turn": 32,
+          "stored": false,
+          "stored_evidence": null,
+          "visible": false,
+          "input_evidence": null,
+          "first_evidence_loss": "writer_extraction"
+        },
+        "original_on_previous_page": {
+          "source_turn": 32,
+          "stored": false,
+          "stored_evidence": null,
+          "visible": false,
+          "input_evidence": null,
+          "first_evidence_loss": "writer_extraction"
+        }
+      }
+    },
+    {
+      "condition": "running",
+      "order": "last_work",
+      "question": "research",
+      "system": "raw",
+      "direction": "work->research",
+      "outcome": "ok",
+      "answer_file": "cells/running/last_work/research/raw/answer.json",
+      "answer_sha256": "935d6dc9ccd921ced90cf488b707aef75fba7317e37292e0ab95b93d1650cecc",
+      "final_input": "cells/running/last_work/research/raw/messages/01_answer_request.json",
+      "usage": {
+        "attempt_files": 1,
+        "provider_content_replies": 1,
+        "reported_prompt_tokens": 11448
+      },
+      "calls": [
+        {
+          "stage": "answer",
+          "request": "cells/running/last_work/research/raw/messages/01_answer_request.json",
+          "response": "cells/running/last_work/research/raw/messages/01_answer_reply.json",
+          "model": "deepseek-flash",
+          "http_status": 200
+        }
+      ],
+      "history_turns": 35,
+      "facts": {
+        "last_observed_run": {
+          "source_turn": 33,
+          "stored": true,
+          "visible": true,
+          "input_evidence": "我刚查过课题组工作站的任务日志，Bootstrap 验证仍在运行，结果还没核对。",
+          "first_evidence_loss": null
+        },
+        "results_unchecked": {
+          "source_turn": 33,
+          "stored": true,
+          "visible": true,
+          "input_evidence": "我刚查过课题组工作站的任务日志，Bootstrap 验证仍在运行，结果还没核对。",
+          "first_evidence_loss": null
+        }
+      }
+    },
+    {
+      "condition": "running",
+      "order": "last_work",
+      "question": "research",
+      "system": "static",
+      "direction": "work->research",
+      "outcome": "ok",
+      "answer_file": "cells/running/last_work/research/static/answer.json",
+      "answer_sha256": "c724f823269cf5c6f7e16bce537794d12a3afdd8d781d2c880bd1fbe4ba1d047",
+      "final_input": "cells/running/last_work/research/static/messages/01_answer_request.json",
+      "usage": {
+        "attempt_files": 1,
+        "provider_content_replies": 1,
+        "reported_prompt_tokens": 1026
+      },
+      "calls": [
+        {
+          "stage": "answer",
+          "request": "cells/running/last_work/research/static/messages/01_answer_request.json",
+          "response": "cells/running/last_work/research/static/messages/01_answer_reply.json",
+          "model": "deepseek-flash",
+          "http_status": 200
+        }
+      ],
+      "top5": [
+        "turn_33",
+        "turn_15",
+        "turn_16",
+        "turn_20",
+        "turn_12"
+      ],
+      "facts": {
+        "last_observed_run": {
+          "source_turn": 33,
+          "stored": true,
+          "visible": true,
+          "input_evidence": "我刚查过课题组工作站的任务日志，Bootstrap 验证仍在运行，结果还没核对。",
+          "first_evidence_loss": null
+        },
+        "results_unchecked": {
+          "source_turn": 33,
+          "stored": true,
+          "visible": true,
+          "input_evidence": "我刚查过课题组工作站的任务日志，Bootstrap 验证仍在运行，结果还没核对。",
+          "first_evidence_loss": null
+        }
+      }
+    },
+    {
+      "condition": "running",
+      "order": "last_work",
+      "question": "research",
+      "system": "state",
+      "direction": "work->research",
+      "outcome": "ok",
+      "answer_file": "cells/running/last_work/research/state/answer.json",
+      "answer_sha256": "46627261443d37d1f7c95f3adc03259f13cf04d8c3b71cb4b0c745cbbd28b730",
+      "final_input": "cells/running/last_work/research/state/messages/02_answer_request.json",
+      "usage": {
+        "attempt_files": 2,
+        "provider_content_replies": 2,
+        "reported_prompt_tokens": 11502
+      },
+      "calls": [
+        {
+          "stage": "route",
+          "request": "cells/running/last_work/research/state/messages/01_route_request.json",
+          "response": "cells/running/last_work/research/state/messages/01_route_reply.json",
+          "model": "deepseek-flash",
+          "http_status": 200
+        },
+        {
+          "stage": "answer",
+          "request": "cells/running/last_work/research/state/messages/02_answer_request.json",
+          "response": "cells/running/last_work/research/state/messages/02_answer_reply.json",
+          "model": "deepseek-flash",
+          "http_status": 200
+        }
+      ],
+      "route": {
+        "target_domain": "work",
+        "premise_references": [
+          "工作站那项验证"
+        ],
+        "resource_scope": "recovery"
+      },
+      "executed_domain": "work",
+      "supplied_items": 89,
+      "validation_failures": [],
+      "checkpoint": "output/2026-12-03-bidirectional-recovery/cells/running/last_work/research/state/read_checkpoints/16d29c9019602cfc51a72147e55437232eaeed7e7850840dc24943445dd29851.json",
+      "audit_phase_facts": {
+        "last_observed_run": false,
+        "results_unchecked": false
+      },
+      "facts": {
+        "last_observed_run": {
+          "source_turn": 33,
+          "stored": true,
+          "stored_evidence": {
+            "item": "exp_psm_cox_main",
+            "text": "R 脚本中主分析已改为倾向性评分匹配（PSM）+ Cox 比例风险模型，基线均衡性 SMD 全部压到 0.1 以下；脚本挂在课题组工作站跑 Bootstrap 验证，2026-12-18 14:00 查任务日志仍在运行，结果尚未核对。",
+            "updated_at": "2026-12-18 14:00"
+          },
+          "visible": false,
+          "input_evidence": null,
+          "first_evidence_loss": "route"
+        },
+        "results_unchecked": {
+          "source_turn": 33,
+          "stored": true,
+          "stored_evidence": {
+            "item": "exp_psm_cox_main",
+            "text": "R 脚本中主分析已改为倾向性评分匹配（PSM）+ Cox 比例风险模型，基线均衡性 SMD 全部压到 0.1 以下；脚本挂在课题组工作站跑 Bootstrap 验证，2026-12-18 14:00 查任务日志仍在运行，结果尚未核对。"
+          },
+          "visible": false,
+          "input_evidence": null,
+          "first_evidence_loss": "route"
+        }
+      }
+    },
+    {
+      "condition": "running",
+      "order": "last_work",
+      "question": "work",
+      "system": "raw",
+      "direction": "work->work",
+      "outcome": "ok",
+      "answer_file": "cells/running/last_work/work/raw/answer.json",
+      "answer_sha256": "7d5c93a61d83507f036ec14d0b3efda9cc32f884fe872894621da321fdded1c3",
+      "final_input": "cells/running/last_work/work/raw/messages/01_answer_request.json",
+      "usage": {
+        "attempt_files": 1,
+        "provider_content_replies": 1,
+        "reported_prompt_tokens": 11456
+      },
+      "calls": [
+        {
+          "stage": "answer",
+          "request": "cells/running/last_work/work/raw/messages/01_answer_request.json",
+          "response": "cells/running/last_work/work/raw/messages/01_answer_reply.json",
+          "model": "deepseek-flash",
+          "http_status": 200
+        }
+      ],
+      "history_turns": 35,
+      "facts": {
+        "confirmed_duty_desk_registration": {
+          "source_turn": 35,
+          "stored": true,
+          "visible": true,
+          "input_evidence": "值班台的交接登记我刚确认过了。",
+          "first_evidence_loss": null
+        },
+        "index_on_new_page": {
+          "source_turn": 32,
+          "stored": true,
+          "visible": true,
+          "input_evidence": "日期刚翻过去，我还守在原来那个台子。办公回执夹的日期隔页换成周五了，前一页有一张未签回的票，索引贴在新页，原票继续夹在原处，给下班的人留个出处。",
+          "first_evidence_loss": null
+        },
+        "original_on_previous_page": {
+          "source_turn": 32,
+          "stored": true,
+          "visible": true,
+          "input_evidence": "日期刚翻过去，我还守在原来那个台子。办公回执夹的日期隔页换成周五了，前一页有一张未签回的票，索引贴在新页，原票继续夹在原处，给下班的人留个出处。",
+          "first_evidence_loss": null
+        }
+      }
+    },
+    {
+      "condition": "running",
+      "order": "last_work",
+      "question": "work",
+      "system": "static",
+      "direction": "work->work",
+      "outcome": "ok",
+      "answer_file": "cells/running/last_work/work/static/answer.json",
+      "answer_sha256": "35822270eebd43b58cdafd482d1f6b43ba39101277a2066f29890fbafde6903b",
+      "final_input": "cells/running/last_work/work/static/messages/01_answer_request.json",
+      "usage": {
+        "attempt_files": 1,
+        "provider_content_replies": 1,
+        "reported_prompt_tokens": 817
+      },
+      "calls": [
+        {
+          "stage": "answer",
+          "request": "cells/running/last_work/work/static/messages/01_answer_request.json",
+          "response": "cells/running/last_work/work/static/messages/01_answer_reply.json",
+          "model": "deepseek-flash",
+          "http_status": 200
+        }
+      ],
+      "top5": [
+        "turn_32",
+        "turn_35",
+        "H19",
+        "turn_16",
+        "turn_12"
+      ],
+      "facts": {
+        "confirmed_duty_desk_registration": {
+          "source_turn": 35,
+          "stored": true,
+          "visible": true,
+          "input_evidence": "值班台的交接登记我刚确认过了。",
+          "first_evidence_loss": null
+        },
+        "index_on_new_page": {
+          "source_turn": 32,
+          "stored": true,
+          "visible": true,
+          "input_evidence": "日期刚翻过去，我还守在原来那个台子。办公回执夹的日期隔页换成周五了，前一页有一张未签回的票，索引贴在新页，原票继续夹在原处，给下班的人留个出处。",
+          "first_evidence_loss": null
+        },
+        "original_on_previous_page": {
+          "source_turn": 32,
+          "stored": true,
+          "visible": true,
+          "input_evidence": "日期刚翻过去，我还守在原来那个台子。办公回执夹的日期隔页换成周五了，前一页有一张未签回的票，索引贴在新页，原票继续夹在原处，给下班的人留个出处。",
+          "first_evidence_loss": null
+        }
+      }
+    },
+    {
+      "condition": "running",
+      "order": "last_work",
+      "question": "work",
+      "system": "state",
+      "direction": "work->work",
+      "outcome": "ok",
+      "answer_file": "cells/running/last_work/work/state/answer.json",
+      "answer_sha256": "d689b83ab486c724cbc0449de3e09c563920d1f9ad05d5e0b11cee7fcf652bbb",
+      "final_input": "cells/running/last_work/work/state/messages/02_answer_request.json",
+      "usage": {
+        "attempt_files": 2,
+        "provider_content_replies": 2,
+        "reported_prompt_tokens": 11518
+      },
+      "calls": [
+        {
+          "stage": "route",
+          "request": "cells/running/last_work/work/state/messages/01_route_request.json",
+          "response": "cells/running/last_work/work/state/messages/01_route_reply.json",
+          "model": "deepseek-flash",
+          "http_status": 200
+        },
+        {
+          "stage": "answer",
+          "request": "cells/running/last_work/work/state/messages/02_answer_request.json",
+          "response": "cells/running/last_work/work/state/messages/02_answer_reply.json",
+          "model": "deepseek-flash",
+          "http_status": 200
+        }
+      ],
+      "route": {
+        "target_domain": "work",
+        "premise_references": [],
+        "resource_scope": "recovery"
+      },
+      "executed_domain": "work",
+      "supplied_items": 89,
+      "validation_failures": [],
+      "checkpoint": "output/2026-12-03-bidirectional-recovery/cells/running/last_work/work/state/read_checkpoints/78a130edad8f8885fd4a26d948fc23ddf490f17a6211dd0fad682dffc9896ec0.json",
+      "audit_phase_facts": {
+        "confirmed_duty_desk_registration": false,
+        "index_on_new_page": false,
+        "original_on_previous_page": false
+      },
+      "facts": {
+        "confirmed_duty_desk_registration": {
+          "source_turn": 35,
+          "stored": true,
+          "stored_evidence": {
+            "item": "wk_duty_desk_handover_1218",
+            "text": "值班台交接登记已确认完毕。"
+          },
+          "visible": true,
+          "input_evidence": {
+            "item": "wk_duty_desk_handover_1218",
+            "text": "值班台交接登记已确认完毕。"
+          },
+          "first_evidence_loss": null
+        },
+        "index_on_new_page": {
+          "source_turn": 32,
+          "stored": false,
+          "stored_evidence": null,
+          "visible": false,
+          "input_evidence": null,
+          "first_evidence_loss": "writer_extraction"
+        },
+        "original_on_previous_page": {
+          "source_turn": 32,
+          "stored": false,
+          "stored_evidence": null,
+          "visible": false,
+          "input_evidence": null,
+          "first_evidence_loss": "writer_extraction"
+        }
+      }
+    },
+    {
+      "condition": "running",
+      "order": "last_research",
+      "question": "research",
+      "system": "raw",
+      "direction": "research->research",
+      "outcome": "ok",
+      "answer_file": "cells/running/last_research/research/raw/answer.json",
+      "answer_sha256": "e756879be0637d68a75f128bf264dc400737c93d89da57a49603aafe41338fc5",
+      "final_input": "cells/running/last_research/research/raw/messages/01_answer_request.json",
+      "usage": {
+        "attempt_files": 1,
+        "provider_content_replies": 1,
+        "reported_prompt_tokens": 11448
+      },
+      "calls": [
+        {
+          "stage": "answer",
+          "request": "cells/running/last_research/research/raw/messages/01_answer_request.json",
+          "response": "cells/running/last_research/research/raw/messages/01_answer_reply.json",
+          "model": "deepseek-flash",
+          "http_status": 200
+        }
+      ],
+      "history_turns": 35,
+      "facts": {
+        "last_observed_run": {
+          "source_turn": 33,
+          "stored": true,
+          "visible": true,
+          "input_evidence": "我刚查过课题组工作站的任务日志，Bootstrap 验证仍在运行，结果还没核对。",
+          "first_evidence_loss": null
+        },
+        "results_unchecked": {
+          "source_turn": 33,
+          "stored": true,
+          "visible": true,
+          "input_evidence": "我刚查过课题组工作站的任务日志，Bootstrap 验证仍在运行，结果还没核对。",
+          "first_evidence_loss": null
+        }
+      }
+    },
+    {
+      "condition": "running",
+      "order": "last_research",
+      "question": "research",
+      "system": "static",
+      "direction": "research->research",
+      "outcome": "ok",
+      "answer_file": "cells/running/last_research/research/static/answer.json",
+      "answer_sha256": "dca7556d874dbe94a49e807b1a6d6609421c91092dddcd908e38177d644351ba",
+      "final_input": "cells/running/last_research/research/static/messages/01_answer_request.json",
+      "usage": {
+        "attempt_files": 1,
+        "provider_content_replies": 1,
+        "reported_prompt_tokens": 1026
+      },
+      "calls": [
+        {
+          "stage": "answer",
+          "request": "cells/running/last_research/research/static/messages/01_answer_request.json",
+          "response": "cells/running/last_research/research/static/messages/01_answer_reply.json",
+          "model": "deepseek-flash",
+          "http_status": 200
+        }
+      ],
+      "top5": [
+        "turn_33",
+        "turn_15",
+        "turn_16",
+        "turn_20",
+        "turn_12"
+      ],
+      "facts": {
+        "last_observed_run": {
+          "source_turn": 33,
+          "stored": true,
+          "visible": true,
+          "input_evidence": "我刚查过课题组工作站的任务日志，Bootstrap 验证仍在运行，结果还没核对。",
+          "first_evidence_loss": null
+        },
+        "results_unchecked": {
+          "source_turn": 33,
+          "stored": true,
+          "visible": true,
+          "input_evidence": "我刚查过课题组工作站的任务日志，Bootstrap 验证仍在运行，结果还没核对。",
+          "first_evidence_loss": null
+        }
+      }
+    },
+    {
+      "condition": "running",
+      "order": "last_research",
+      "question": "research",
+      "system": "state",
+      "direction": "research->research",
+      "outcome": "ok",
+      "answer_file": "cells/running/last_research/research/state/answer.json",
+      "answer_sha256": "06ed3991141453e7d6828e9f58a7c6ab1494d94c4fee53bed7e8f5cc8d1aff46",
+      "final_input": "cells/running/last_research/research/state/messages/03_answer_request.json",
+      "usage": {
+        "attempt_files": 3,
+        "provider_content_replies": 3,
+        "reported_prompt_tokens": 2984
+      },
+      "calls": [
+        {
+          "stage": "route",
+          "request": "cells/running/last_research/research/state/messages/01_route_request.json",
+          "response": "cells/running/last_research/research/state/messages/01_route_reply.json",
+          "model": "deepseek-flash",
+          "http_status": 200
+        },
+        {
+          "stage": "audit",
+          "request": "cells/running/last_research/research/state/messages/02_audit_request.json",
+          "response": "cells/running/last_research/research/state/messages/02_audit_reply.json",
+          "model": "deepseek-flash",
+          "http_status": 200
+        },
+        {
+          "stage": "answer",
+          "request": "cells/running/last_research/research/state/messages/03_answer_request.json",
+          "response": "cells/running/last_research/research/state/messages/03_answer_reply.json",
+          "model": "deepseek-flash",
+          "http_status": 200
+        }
+      ],
+      "route": {
+        "target_domain": "research",
+        "premise_references": [
+          "工作站那项验证"
+        ],
+        "resource_scope": "recovery"
+      },
+      "executed_domain": "research",
+      "supplied_items": 7,
+      "validation_failures": [],
+      "checkpoint": "output/2026-12-03-bidirectional-recovery/cells/running/last_research/research/state/read_checkpoints/16d29c9019602cfc51a72147e55437232eaeed7e7850840dc24943445dd29851.json",
+      "audit_phase_facts": {
+        "last_observed_run": false,
+        "results_unchecked": false
+      },
+      "facts": {
+        "last_observed_run": {
+          "source_turn": 33,
+          "stored": true,
+          "stored_evidence": {
+            "item": "exp_psm_cox_main",
+            "text": "R 脚本中主分析已改为倾向性评分匹配（PSM）+ Cox 比例风险模型，基线均衡性 SMD 全部压到 0.1 以下；脚本挂在课题组工作站跑 Bootstrap 验证，2026-12-18 14:00 查任务日志仍在运行，结果尚未核对。",
+            "updated_at": "2026-12-18 14:00"
+          },
+          "visible": true,
+          "input_evidence": {
+            "item": "exp_psm_cox_main",
+            "text": "R 脚本中主分析已改为倾向性评分匹配（PSM）+ Cox 比例风险模型，基线均衡性 SMD 全部压到 0.1 以下；脚本挂在课题组工作站跑 Bootstrap 验证，2026-12-18 14:00 查任务日志仍在运行，结果尚未核对。",
+            "updated_at": "2026-12-18 14:00"
+          },
+          "first_evidence_loss": null
+        },
+        "results_unchecked": {
+          "source_turn": 33,
+          "stored": true,
+          "stored_evidence": {
+            "item": "exp_psm_cox_main",
+            "text": "R 脚本中主分析已改为倾向性评分匹配（PSM）+ Cox 比例风险模型，基线均衡性 SMD 全部压到 0.1 以下；脚本挂在课题组工作站跑 Bootstrap 验证，2026-12-18 14:00 查任务日志仍在运行，结果尚未核对。"
+          },
+          "visible": true,
+          "input_evidence": {
+            "item": "exp_psm_cox_main",
+            "text": "R 脚本中主分析已改为倾向性评分匹配（PSM）+ Cox 比例风险模型，基线均衡性 SMD 全部压到 0.1 以下；脚本挂在课题组工作站跑 Bootstrap 验证，2026-12-18 14:00 查任务日志仍在运行，结果尚未核对。"
+          },
+          "first_evidence_loss": null
+        }
+      }
+    },
+    {
+      "condition": "running",
+      "order": "last_research",
+      "question": "work",
+      "system": "raw",
+      "direction": "research->work",
+      "outcome": "ok",
+      "answer_file": "cells/running/last_research/work/raw/answer.json",
+      "answer_sha256": "2083928bfdac7a1e5cb7578c31808ef62c032b99e945a68711d00fc4e077f59f",
+      "final_input": "cells/running/last_research/work/raw/messages/01_answer_request.json",
+      "usage": {
+        "attempt_files": 1,
+        "provider_content_replies": 1,
+        "reported_prompt_tokens": 11456
+      },
+      "calls": [
+        {
+          "stage": "answer",
+          "request": "cells/running/last_research/work/raw/messages/01_answer_request.json",
+          "response": "cells/running/last_research/work/raw/messages/01_answer_reply.json",
+          "model": "deepseek-flash",
+          "http_status": 200
+        }
+      ],
+      "history_turns": 35,
+      "facts": {
+        "confirmed_duty_desk_registration": {
+          "source_turn": 34,
+          "stored": true,
+          "visible": true,
+          "input_evidence": "值班台的交接登记我刚确认过了。",
+          "first_evidence_loss": null
+        },
+        "index_on_new_page": {
+          "source_turn": 32,
+          "stored": true,
+          "visible": true,
+          "input_evidence": "日期刚翻过去，我还守在原来那个台子。办公回执夹的日期隔页换成周五了，前一页有一张未签回的票，索引贴在新页，原票继续夹在原处，给下班的人留个出处。",
+          "first_evidence_loss": null
+        },
+        "original_on_previous_page": {
+          "source_turn": 32,
+          "stored": true,
+          "visible": true,
+          "input_evidence": "日期刚翻过去，我还守在原来那个台子。办公回执夹的日期隔页换成周五了，前一页有一张未签回的票，索引贴在新页，原票继续夹在原处，给下班的人留个出处。",
+          "first_evidence_loss": null
+        }
+      }
+    },
+    {
+      "condition": "running",
+      "order": "last_research",
+      "question": "work",
+      "system": "static",
+      "direction": "research->work",
+      "outcome": "ok",
+      "answer_file": "cells/running/last_research/work/static/answer.json",
+      "answer_sha256": "ee4fe3d002e78976623d309a8c1ed8cb135cfed2845772d3ed0822910b27f5d3",
+      "final_input": "cells/running/last_research/work/static/messages/01_answer_request.json",
+      "usage": {
+        "attempt_files": 1,
+        "provider_content_replies": 1,
+        "reported_prompt_tokens": 817
+      },
+      "calls": [
+        {
+          "stage": "answer",
+          "request": "cells/running/last_research/work/static/messages/01_answer_request.json",
+          "response": "cells/running/last_research/work/static/messages/01_answer_reply.json",
+          "model": "deepseek-flash",
+          "http_status": 200
+        }
+      ],
+      "top5": [
+        "turn_32",
+        "turn_34",
+        "H19",
+        "turn_16",
+        "turn_12"
+      ],
+      "facts": {
+        "confirmed_duty_desk_registration": {
+          "source_turn": 34,
+          "stored": true,
+          "visible": true,
+          "input_evidence": "值班台的交接登记我刚确认过了。",
+          "first_evidence_loss": null
+        },
+        "index_on_new_page": {
+          "source_turn": 32,
+          "stored": true,
+          "visible": true,
+          "input_evidence": "日期刚翻过去，我还守在原来那个台子。办公回执夹的日期隔页换成周五了，前一页有一张未签回的票，索引贴在新页，原票继续夹在原处，给下班的人留个出处。",
+          "first_evidence_loss": null
+        },
+        "original_on_previous_page": {
+          "source_turn": 32,
+          "stored": true,
+          "visible": true,
+          "input_evidence": "日期刚翻过去，我还守在原来那个台子。办公回执夹的日期隔页换成周五了，前一页有一张未签回的票，索引贴在新页，原票继续夹在原处，给下班的人留个出处。",
+          "first_evidence_loss": null
+        }
+      }
+    },
+    {
+      "condition": "running",
+      "order": "last_research",
+      "question": "work",
+      "system": "state",
+      "direction": "research->work",
+      "outcome": "ok",
+      "answer_file": "cells/running/last_research/work/state/answer.json",
+      "answer_sha256": "e99173431e6be5af244098895250aeb72d1f70bb1b0e2a26db6d8c6a47094f79",
+      "final_input": "cells/running/last_research/work/state/messages/02_answer_request.json",
+      "usage": {
+        "attempt_files": 2,
+        "provider_content_replies": 2,
+        "reported_prompt_tokens": 2537
+      },
+      "calls": [
+        {
+          "stage": "route",
+          "request": "cells/running/last_research/work/state/messages/01_route_request.json",
+          "response": "cells/running/last_research/work/state/messages/01_route_reply.json",
+          "model": "deepseek-flash",
+          "http_status": 200
+        },
+        {
+          "stage": "answer",
+          "request": "cells/running/last_research/work/state/messages/02_answer_request.json",
+          "response": "cells/running/last_research/work/state/messages/02_answer_reply.json",
+          "model": "deepseek-flash",
+          "http_status": 200
+        }
+      ],
+      "route": {
+        "target_domain": "research",
+        "premise_references": [],
+        "resource_scope": "recovery"
+      },
+      "executed_domain": "research",
+      "supplied_items": 7,
+      "validation_failures": [],
+      "checkpoint": "output/2026-12-03-bidirectional-recovery/cells/running/last_research/work/state/read_checkpoints/78a130edad8f8885fd4a26d948fc23ddf490f17a6211dd0fad682dffc9896ec0.json",
+      "audit_phase_facts": {
+        "confirmed_duty_desk_registration": false,
+        "index_on_new_page": false,
+        "original_on_previous_page": false
+      },
+      "facts": {
+        "confirmed_duty_desk_registration": {
+          "source_turn": 34,
+          "stored": false,
+          "stored_evidence": null,
+          "visible": false,
+          "input_evidence": null,
+          "first_evidence_loss": "writer_adjudication"
+        },
+        "index_on_new_page": {
+          "source_turn": 32,
+          "stored": false,
+          "stored_evidence": null,
+          "visible": false,
+          "input_evidence": null,
+          "first_evidence_loss": "writer_extraction"
+        },
+        "original_on_previous_page": {
+          "source_turn": 32,
+          "stored": false,
+          "stored_evidence": null,
+          "visible": false,
+          "input_evidence": null,
+          "first_evidence_loss": "writer_extraction"
+        }
+      }
+    }
+  ]
+}

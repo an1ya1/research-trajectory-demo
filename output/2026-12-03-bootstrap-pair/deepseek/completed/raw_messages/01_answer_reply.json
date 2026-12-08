@@ -1,0 +1,4 @@
+{
+  "model": "deepseek-flash",
+  "content": "导师您好，这轮 Bootstrap 验证已跑完，结果尚未核对，接下来会核对 HR 置信区间并整理图表。  \n下一步先核对 Bootstrap 输出的 HR 置信区间。"
+}

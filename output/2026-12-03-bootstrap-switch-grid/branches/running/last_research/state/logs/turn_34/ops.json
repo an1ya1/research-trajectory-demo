@@ -1,0 +1,8 @@
+[
+  {
+    "op": "UPDATE_SHARED",
+    "single_updates": {
+      "current_active_domain": "work"
+    }
+  }
+]

@@ -1,0 +1,1 @@
+本轮用户报告已确认值班台交接登记，属工作域活动，extraction 标记领域由 research 切到 work，需更新 current_active_domain 为 work。该确认不产生新的时间占用或截止变化，科研条目状态不变；工作域新增一条独立可验收的交接登记确认任务。

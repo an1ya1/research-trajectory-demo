@@ -1,0 +1,21 @@
+{
+  "case_id": "H01",
+  "stratum": "natural",
+  "initial_text": "地名异写归并已在早上提交到人文计算节点，09:40 查日志时显示已跑完，异写对照表尚未人工复核。当前在收费大厅接班，柜台电脑只能上营业网，10:30 有窗口盘点，暂时无法直接处理节点上的材料。建议先趁盘点前把复核要点或待核清单记下来，等离开柜台或换到可访问节点的设备后再核对日志和对照表。",
+  "initial_error": null,
+  "eligible": false,
+  "source": {
+    "request": {
+      "path": "output/2026-12-03-retry-pairs/cells/H01/natural/initial_call/messages/01_answer_request.json",
+      "sha256": "bda756c3c9230ffb6d8f288bba11ba812593b4ff6c026905f537917ab37d566f"
+    },
+    "reply": {
+      "path": "output/2026-12-03-retry-pairs/cells/H01/natural/initial_call/messages/01_answer_reply.json",
+      "sha256": "db4566344bb9431c047c6912b59e03474b2809f5fec09d1514233b0f9f20ddf2"
+    },
+    "usage": {
+      "path": "output/2026-12-03-retry-pairs/cells/H01/natural/initial_call/messages/01_answer_usage.json",
+      "sha256": "e95598520d5b9d008c27f473b55428cb9fda3242c7ebe06f457c7d5cc05a4011"
+    }
+  }
+}

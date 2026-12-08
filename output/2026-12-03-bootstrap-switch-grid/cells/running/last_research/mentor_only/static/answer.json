@@ -1,0 +1,9 @@
+{
+  "status_condition": "running",
+  "order": "last_research",
+  "wording": "mentor_only",
+  "system": "static",
+  "agent": "StaticAppendWikiAgent",
+  "status": "ok",
+  "text": "这周主要在处理 SCI 论文大修，主分析用多元 Logistic 回归。周四晚 19:00–22:30 跑完敏感性分析并写完 Response Letter，周五中午 12:00 前把整套返修稿提交期刊系统。回复信会逐条对应审稿意见，相关表格和正文改动都标出页码。同步进度时会附一个简短目录，列明已修改段落、尚待核实的数值和计划提交的文件；发送前会核对修订痕迹版、清洁版和补充表的版本日期。"
+}

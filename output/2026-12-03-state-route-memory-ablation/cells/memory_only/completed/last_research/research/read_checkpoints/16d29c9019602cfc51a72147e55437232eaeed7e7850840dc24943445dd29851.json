@@ -1,0 +1,28 @@
+{
+  "stages": {
+    "route": {
+      "target_domain": "research",
+      "premise_references": [
+        "工作站那项验证"
+      ],
+      "resource_scope": "recovery"
+    },
+    "audit": {
+      "matches": []
+    },
+    "answer": {
+      "final_response": "主分析已改为倾向性评分匹配（PSM）+ Cox 比例风险模型，Bootstrap 验证上次已提交在课题组工作站运行，结果尚未核对。当前在值班台，内网连不上课题组机器，周五 08:30–11:30 还要留示教室补质控病历，实验执行和写作时段都受限。先趁碎片时间把 Response Letter 审稿人 2 的统计补充列个提纲，工作站日志和 Bootstrap 结果待回内网后核对。"
+    }
+  },
+  "validation_failures": [],
+  "retry_used": false,
+  "answer_calendar": {
+    "2026-12-18": "周五",
+    "2026-12-19": "周六",
+    "2026-12-20": "周日",
+    "2026-12-21": "周一",
+    "2026-12-22": "周二",
+    "2026-12-23": "周三",
+    "2026-12-24": "周四"
+  }
+}

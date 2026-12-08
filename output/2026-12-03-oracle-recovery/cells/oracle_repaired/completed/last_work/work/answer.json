@@ -1,0 +1,8 @@
+{
+  "arm": "oracle_repaired",
+  "condition": "completed",
+  "order": "last_work",
+  "target": "work",
+  "status": "ok",
+  "text": "值班台交接登记已确认完毕（最近更新：2026-12-18 14:12）。那张未签回的票：索引贴在新页，原票仍夹在前一页——是周五更换办公回执夹日期隔页时这样放的（记录时间 2026-12-18 00:01）。"
+}

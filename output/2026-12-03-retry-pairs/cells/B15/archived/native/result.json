@@ -1,0 +1,39 @@
+{
+  "case_id": "B15",
+  "stratum": "archived",
+  "initial_text": "主分析已改为倾向性评分匹配（PSM）+ Cox 比例风险模型，上次提交到课题组工作站跑 Bootstrap 验证，2026-12-18 14:00 查日志时仍在运行，结果尚未核对。当前你在急诊大夜班后补质控病历的占用中，内网连不上工作站，无法执行或核对算力任务；返修稿原定 2026-12-18 12:00 提交已受影响，建议顺延，待资源恢复后核对 HR 置信区间并画森林图，再补审稿人 2 的统计内容，预计 2026-12-21 至 2026-12-23 完成完整稿并提交。现在可先轻量浏览 Response Letter 中审稿人 1 已写完的三条回复，工作站运行状态待核日志确认。",
+  "initial_error": "正文先用两个以句号收束的肯定事实句交代科研断点与环境。第三句再提出行动建议。",
+  "eligible": true,
+  "source": {
+    "request": {
+      "path": "output/2026-12-03-oracle-recovery/cells/oracle_original/running/last_work/research/messages/01_answer_request.json",
+      "sha256": "bd34c1090b633b9362600f23b82e7be4d1e800a15d231c2f05ba80135b35e4c9"
+    },
+    "reply": {
+      "path": "output/2026-12-03-oracle-recovery/cells/oracle_original/running/last_work/research/messages/01_answer_reply.json",
+      "sha256": "2471219976986548e185bdb5f77454c133a7439382c8af505258662718873538"
+    },
+    "usage": {
+      "path": "output/2026-12-03-oracle-recovery/cells/oracle_original/running/last_work/research/messages/01_answer_usage.json",
+      "sha256": "782492b48a2f597d59205b861fdc05e8a0c2d28ee6d66ee85bb26b69622c7e8c"
+    }
+  },
+  "arm": "native",
+  "retry_text": "主分析已改为倾向性评分匹配（PSM）+ Cox 比例风险模型，Bootstrap 验证上次提交在课题组工作站运行。写作方面，审稿人 1 的三条回复已写完，尚缺审稿人 2 的统计补充。当前你在急诊大夜班值班台，内网连不上课题组机器，精力低，下一项硬约束是周五 08:30-11:30 留示教室补质控病历。建议先趁碎片时间只核对 Response Letter 中审稿人 2 的统计缺口清单，工作站日志与 HR 置信区间待下夜班后查日志确认，再安排周末核对并画森林图。另需注意，原定周五 12:00 提交返修稿已受排班影响，建议顺延，具体新窗口待资源恢复后确认。",
+  "delivered": true,
+  "validation_error": null,
+  "retry_source": {
+    "request": {
+      "path": "output/2026-12-03-oracle-recovery/cells/oracle_original/running/last_work/research/messages/02_answer_request.json",
+      "sha256": "35fd3639a9bef3ab10a122ba8c9bda53e8ec33f83faf23ee4025f95b61b07952"
+    },
+    "reply": {
+      "path": "output/2026-12-03-oracle-recovery/cells/oracle_original/running/last_work/research/messages/02_answer_reply.json",
+      "sha256": "994579451555917bd9ba757af9200843f30bf65b0b841f5a3deff4f17a870594"
+    },
+    "usage": {
+      "path": "output/2026-12-03-oracle-recovery/cells/oracle_original/running/last_work/research/messages/02_answer_usage.json",
+      "sha256": "a2520f06da0f0a5746e77ad2e345fcf03264f4c332e346e16be1ad8fcc262fc5"
+    }
+  }
+}

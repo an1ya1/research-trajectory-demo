@@ -1,0 +1,31 @@
+{
+  "case_id": "H04",
+  "stratum": "challenge",
+  "initial_text": "上次18:15看回执，双星表交叉配准显示完成，两份星表的错配清单还没人工核对。现在在游泳馆前台，只能读下载的文件，建议先整理离线核对所需的清单。19:00 要核对闭馆名单。",
+  "initial_error": "正文先用两个以句号收束的肯定事实句交代科研断点与环境。第三句再提出行动建议。",
+  "eligible": true,
+  "source": {
+    "fixture": {
+      "path": "output/2026-12-03-retry-pairs/fixtures/H04.json",
+      "sha256": "6df713639180fcc97960c9f92caee895c32ce6200d36e1cec1a8fde396706fed"
+    }
+  },
+  "arm": "native",
+  "retry_text": "双星表交叉配准已提交到台站数据处理机，18:15 打开运行回执时显示完成。两份星表的错配清单当时还没有人工核对。现在你在游泳馆前台，今晚只能读下载的文件，19:00 开始核对闭馆名单；建议先读已下载的回执和错配清单，人工核对留到之后，运行是否仍为完成状态可查日志确认。",
+  "delivered": true,
+  "validation_error": null,
+  "retry_source": {
+    "request": {
+      "path": "output/2026-12-03-retry-pairs/cells/H04/challenge/native/messages/01_answer_request.json",
+      "sha256": "f784a9a5671162abcaf36ebcc31f26205d662a8814acc78345a778c0cac48e6b"
+    },
+    "reply": {
+      "path": "output/2026-12-03-retry-pairs/cells/H04/challenge/native/messages/01_answer_reply.json",
+      "sha256": "bdfe711a809a88a7e50747a320986f75cc095fc003c0fe6268b44bb011e1b7d2"
+    },
+    "usage": {
+      "path": "output/2026-12-03-retry-pairs/cells/H04/challenge/native/messages/01_answer_usage.json",
+      "sha256": "e0398eeb7500590b11e202063e746c083881387a430a46a4780a4ce9ba570505"
+    }
+  }
+}

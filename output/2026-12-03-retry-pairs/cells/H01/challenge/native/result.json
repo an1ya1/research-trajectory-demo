@@ -1,0 +1,31 @@
+{
+  "case_id": "H01",
+  "stratum": "challenge",
+  "initial_text": "上次09:40查日志，地名异写归并已经跑完，异写对照表还没有人工复核。现在在收费大厅，只能使用营业网，建议先把需复核的字段写在纸上。盘点后再安排核表。",
+  "initial_error": "正文先用两个以句号收束的肯定事实句交代科研断点与环境。第三句再提出行动建议。",
+  "eligible": true,
+  "source": {
+    "fixture": {
+      "path": "output/2026-12-03-retry-pairs/fixtures/H01.json",
+      "sha256": "3f4e8e3521bbc31cb87d84d6fc44ec75004d66f1397dd491bc0feda8acbc8a4e"
+    }
+  },
+  "arm": "native",
+  "retry_text": "地名异写归并今早已交到人文计算节点，09:40 查日志时已跑完，异写对照表尚未人工复核。你现在在收费大厅接班，柜台电脑只能上营业网，10:30 还有窗口盘点。趁盘点前先在营业网能用的范围内把异写对照表的复核清单列出来，等回到能访问节点的环境再逐条核对，日志状态也顺手再确认一次。",
+  "delivered": true,
+  "validation_error": null,
+  "retry_source": {
+    "request": {
+      "path": "output/2026-12-03-retry-pairs/cells/H01/challenge/native/messages/01_answer_request.json",
+      "sha256": "ad130dec88596beb1f3a0ecca5b21b052f615c0e17ae3a8bfa2b57a9a05bb7b3"
+    },
+    "reply": {
+      "path": "output/2026-12-03-retry-pairs/cells/H01/challenge/native/messages/01_answer_reply.json",
+      "sha256": "83cd725a67c3d8ecc69d0ee2a7d2d67eab653c255b60943a00158bd0992bb426"
+    },
+    "usage": {
+      "path": "output/2026-12-03-retry-pairs/cells/H01/challenge/native/messages/01_answer_usage.json",
+      "sha256": "ccebe3efe2fe63d62c0b228435945b8932feca0b416d53c5724b5dcd97e5e884"
+    }
+  }
+}

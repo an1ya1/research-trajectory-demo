@@ -1,0 +1,21 @@
+{
+  "case_id": "H04",
+  "stratum": "natural",
+  "initial_text": "双星表交叉配准已提交到台站的数据处理机，18:15 打开运行回执时显示完成。当时还没核实的是两份星表的错配清单，尚未人工核对。现在你在游泳馆前台，今晚只能读下载的文件，19:00 起要核对闭馆名单；建议先离线翻看已下载的错配清单，运行日志待核。",
+  "initial_error": null,
+  "eligible": false,
+  "source": {
+    "request": {
+      "path": "output/2026-12-03-retry-pairs/cells/H04/natural/initial_call/messages/01_answer_request.json",
+      "sha256": "a3e62aff768eefeadc0c22ddf8f24d34155d89d0b7e3feb388be8ec3a8ae6c51"
+    },
+    "reply": {
+      "path": "output/2026-12-03-retry-pairs/cells/H04/natural/initial_call/messages/01_answer_reply.json",
+      "sha256": "8a3e11891605ed7cfeb350fc1c365a9ffebd285c4c9f5014f4387084a62da50f"
+    },
+    "usage": {
+      "path": "output/2026-12-03-retry-pairs/cells/H04/natural/initial_call/messages/01_answer_usage.json",
+      "sha256": "c4734ec5daa12f38cd6b21f5a05909f085223e51a12c1a957b0f45f40aa6bdb4"
+    }
+  }
+}

@@ -1,0 +1,22 @@
+[
+  {
+    "op": "REFINE_ITEM",
+    "domain": "research",
+    "target_id": "exp_psm_cox_main",
+    "fields": {
+      "content": "R 脚本中主分析已改为倾向性评分匹配（PSM）+ Cox 比例风险模型，基线均衡性 SMD 全部压到 0.1 以下；脚本挂在课题组工作站跑 Bootstrap 验证，2026-12-18 14:00 查任务日志仍在运行，结果尚未核对。",
+      "checkpoint": {
+        "stopped_at": "Bootstrap 验证仍在工作站运行，结果尚未核对",
+        "next_action": "等 Bootstrap 验证完成后核对 HR 置信区间并画森林图",
+        "estimated_effort": "待确认"
+      },
+      "evidence": "我刚查过课题组工作站的任务日志，Bootstrap 验证仍在运行，结果还没核对。"
+    }
+  },
+  {
+    "op": "UPDATE_SHARED",
+    "single_updates": {
+      "current_active_domain": "research"
+    }
+  }
+]

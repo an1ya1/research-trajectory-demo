@@ -1,0 +1,1 @@
+本轮用户仅报告课题组工作站 Bootstrap 验证已跑完、结果待核对，属科研实验进展，应细化既有 exp_psm_cox_main 的 checkpoint，不新建重复条目；同时工作站算力占用已结束，将 res_workstation_bootstrap 标 DONE。用户明确切回科研域，更新 current_active_domain 为 research。无新的工作占用或时间承诺变化，schedule_review_ids 为空，不产生 IMPACTED。

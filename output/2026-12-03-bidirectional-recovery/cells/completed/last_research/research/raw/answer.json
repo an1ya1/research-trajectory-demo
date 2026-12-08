@@ -1,0 +1,9 @@
+{
+  "status_condition": "completed",
+  "order": "last_research",
+  "question": "research",
+  "system": "raw",
+  "agent": "RawChatAgent",
+  "status": "ok",
+  "text": "工作站那项验证，上次查到：Bootstrap 验证已经跑完，结果还没核对。还没核对的是 HR 置信区间，以及森林图还没画。"
+}

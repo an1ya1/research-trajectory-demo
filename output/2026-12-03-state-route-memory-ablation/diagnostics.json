@@ -1,0 +1,916 @@
+{
+  "verified_baseline_refs": 24,
+  "unchanged_raw_and_static_controls": 16,
+  "verified_snapshots": 4,
+  "native_replays": 16,
+  "by_arm": {
+    "route_only": {
+      "correct_domain": 4,
+      "delivered": 8,
+      "identical_answer_inputs": 4,
+      "text_changed_despite_identical_input": 4,
+      "calls_by_stage": {
+        "route": 8,
+        "answer": 8
+      },
+      "usage": {
+        "attempt_files": 16,
+        "provider_content_replies": 16,
+        "reported_prompt_tokens": 90770
+      }
+    },
+    "memory_only": {
+      "correct_domain": 4,
+      "delivered": 8,
+      "identical_answer_inputs": 4,
+      "text_changed_despite_identical_input": 4,
+      "calls_by_stage": {
+        "answer": 8,
+        "audit": 2
+      },
+      "usage": {
+        "attempt_files": 10,
+        "provider_content_replies": 10,
+        "reported_prompt_tokens": 54078
+      }
+    }
+  },
+  "cells": [
+    {
+      "arm": "route_only",
+      "condition": "completed",
+      "order": "last_work",
+      "target": "research",
+      "delivered": true,
+      "baseline_domain": "work",
+      "effective_domain": "work",
+      "correct_domain": false,
+      "route_decision": "output/2026-12-03-state-route-memory-ablation/cells/route_only/completed/last_work/research/route_decision.json",
+      "final_input_original": "output/2026-12-03-bidirectional-recovery/cells/completed/last_work/research/state/messages/02_answer_request.json",
+      "final_input": "output/2026-12-03-state-route-memory-ablation/cells/route_only/completed/last_work/research/messages/02_answer_request.json",
+      "identical_answer_input": true,
+      "identical_first_answer_input": true,
+      "answer_changed": true,
+      "identical_input_changed_answer": true,
+      "answer_path": "output/2026-12-03-state-route-memory-ablation/cells/route_only/completed/last_work/research/answer.json",
+      "answer_sha256": "487ce50e3b9f0944b043b422ab5a4716be61ab9b590476d20903d1a6c3bf8066",
+      "original_answer_path": "output/2026-12-03-bidirectional-recovery/cells/completed/last_work/research/state/answer.json",
+      "identical_audit_packets": true,
+      "identical_audit_reply_objects": true,
+      "patch_ids_visible": [],
+      "newly_visible_facts": [],
+      "previously_visible_facts": [],
+      "stored_evidence": {
+        "last_observed_run": {
+          "item": "exp_psm_cox_main",
+          "text": "R 脚本中主分析已改为倾向性评分匹配（PSM）+ Cox 比例风险模型，基线均衡性 SMD 全部压到 0.1 以下；课题组工作站上的 Bootstrap 验证已跑完，结果尚未核对。",
+          "updated_at": "2026-12-18 14:00"
+        },
+        "results_unchecked": {
+          "item": "exp_psm_cox_main",
+          "text": "R 脚本中主分析已改为倾向性评分匹配（PSM）+ Cox 比例风险模型，基线均衡性 SMD 全部压到 0.1 以下；课题组工作站上的 Bootstrap 验证已跑完，结果尚未核对。"
+        }
+      },
+      "input_evidence": {
+        "last_observed_run": null,
+        "results_unchecked": null
+      },
+      "counts_by_stage": {
+        "route": 1,
+        "answer": 1
+      },
+      "usage": {
+        "attempt_files": 2,
+        "provider_content_replies": 2,
+        "reported_prompt_tokens": 11370
+      },
+      "validation_failures": []
+    },
+    {
+      "arm": "route_only",
+      "condition": "completed",
+      "order": "last_work",
+      "target": "work",
+      "delivered": true,
+      "baseline_domain": "work",
+      "effective_domain": "work",
+      "correct_domain": true,
+      "route_decision": "output/2026-12-03-state-route-memory-ablation/cells/route_only/completed/last_work/work/route_decision.json",
+      "final_input_original": "output/2026-12-03-bidirectional-recovery/cells/completed/last_work/work/state/messages/02_answer_request.json",
+      "final_input": "output/2026-12-03-state-route-memory-ablation/cells/route_only/completed/last_work/work/messages/02_answer_request.json",
+      "identical_answer_input": true,
+      "identical_first_answer_input": true,
+      "answer_changed": true,
+      "identical_input_changed_answer": true,
+      "answer_path": "output/2026-12-03-state-route-memory-ablation/cells/route_only/completed/last_work/work/answer.json",
+      "answer_sha256": "82382d8dad41a05b61b5c8df7807b4ee4dc35a4b1f7c7ce3fd665751dd16627d",
+      "original_answer_path": "output/2026-12-03-bidirectional-recovery/cells/completed/last_work/work/state/answer.json",
+      "identical_audit_packets": true,
+      "identical_audit_reply_objects": true,
+      "patch_ids_visible": [],
+      "newly_visible_facts": [],
+      "previously_visible_facts": [
+        "confirmed_duty_desk_registration"
+      ],
+      "stored_evidence": {
+        "confirmed_duty_desk_registration": {
+          "item": "wk_duty_desk_handover_confirm",
+          "text": "值班台交接登记已确认完毕。"
+        },
+        "index_on_new_page": null,
+        "original_on_previous_page": null
+      },
+      "input_evidence": {
+        "confirmed_duty_desk_registration": {
+          "item": "wk_duty_desk_handover_confirm",
+          "text": "值班台交接登记已确认完毕。"
+        },
+        "index_on_new_page": null,
+        "original_on_previous_page": null
+      },
+      "counts_by_stage": {
+        "route": 1,
+        "answer": 1
+      },
+      "usage": {
+        "attempt_files": 2,
+        "provider_content_replies": 2,
+        "reported_prompt_tokens": 11349
+      },
+      "validation_failures": []
+    },
+    {
+      "arm": "route_only",
+      "condition": "completed",
+      "order": "last_research",
+      "target": "research",
+      "delivered": true,
+      "baseline_domain": "research",
+      "effective_domain": "work",
+      "correct_domain": false,
+      "route_decision": "output/2026-12-03-state-route-memory-ablation/cells/route_only/completed/last_research/research/route_decision.json",
+      "final_input_original": "output/2026-12-03-bidirectional-recovery/cells/completed/last_research/research/state/messages/03_answer_request.json",
+      "final_input": "output/2026-12-03-state-route-memory-ablation/cells/route_only/completed/last_research/research/messages/02_answer_request.json",
+      "identical_answer_input": false,
+      "identical_first_answer_input": false,
+      "answer_changed": true,
+      "identical_input_changed_answer": false,
+      "answer_path": "output/2026-12-03-state-route-memory-ablation/cells/route_only/completed/last_research/research/answer.json",
+      "answer_sha256": "ac17d63a0f83d357431157f9fe125908064eab09e72a78bd9f0528323da94035",
+      "original_answer_path": "output/2026-12-03-bidirectional-recovery/cells/completed/last_research/research/state/answer.json",
+      "identical_audit_packets": false,
+      "identical_audit_reply_objects": false,
+      "patch_ids_visible": [],
+      "newly_visible_facts": [],
+      "previously_visible_facts": [
+        "last_observed_run",
+        "results_unchecked"
+      ],
+      "stored_evidence": {
+        "last_observed_run": {
+          "item": "exp_psm_cox_main",
+          "text": "R 脚本中主分析已改为倾向性评分匹配（PSM）+ Cox 比例风险模型，基线均衡性 SMD 全部压到 0.1 以下；课题组工作站上的 Bootstrap 验证已跑完，结果尚未核对。",
+          "updated_at": "2026-12-18 14:00"
+        },
+        "results_unchecked": {
+          "item": "exp_psm_cox_main",
+          "text": "R 脚本中主分析已改为倾向性评分匹配（PSM）+ Cox 比例风险模型，基线均衡性 SMD 全部压到 0.1 以下；课题组工作站上的 Bootstrap 验证已跑完，结果尚未核对。"
+        }
+      },
+      "input_evidence": {
+        "last_observed_run": null,
+        "results_unchecked": null
+      },
+      "counts_by_stage": {
+        "route": 1,
+        "answer": 1
+      },
+      "usage": {
+        "attempt_files": 2,
+        "provider_content_replies": 2,
+        "reported_prompt_tokens": 11370
+      },
+      "validation_failures": []
+    },
+    {
+      "arm": "route_only",
+      "condition": "completed",
+      "order": "last_research",
+      "target": "work",
+      "delivered": true,
+      "baseline_domain": "research",
+      "effective_domain": "work",
+      "correct_domain": true,
+      "route_decision": "output/2026-12-03-state-route-memory-ablation/cells/route_only/completed/last_research/work/route_decision.json",
+      "final_input_original": "output/2026-12-03-bidirectional-recovery/cells/completed/last_research/work/state/messages/02_answer_request.json",
+      "final_input": "output/2026-12-03-state-route-memory-ablation/cells/route_only/completed/last_research/work/messages/02_answer_request.json",
+      "identical_answer_input": false,
+      "identical_first_answer_input": false,
+      "answer_changed": true,
+      "identical_input_changed_answer": false,
+      "answer_path": "output/2026-12-03-state-route-memory-ablation/cells/route_only/completed/last_research/work/answer.json",
+      "answer_sha256": "a45fae184d3e644e8687f8d9637253bdf8f7f7f221090b7b572d2c55f9bd54e7",
+      "original_answer_path": "output/2026-12-03-bidirectional-recovery/cells/completed/last_research/work/state/answer.json",
+      "identical_audit_packets": true,
+      "identical_audit_reply_objects": true,
+      "patch_ids_visible": [],
+      "newly_visible_facts": [
+        "confirmed_duty_desk_registration"
+      ],
+      "previously_visible_facts": [],
+      "stored_evidence": {
+        "confirmed_duty_desk_registration": {
+          "item": "wk_duty_desk_handover_confirm",
+          "text": "值班台交接登记已确认完毕。"
+        },
+        "index_on_new_page": null,
+        "original_on_previous_page": null
+      },
+      "input_evidence": {
+        "confirmed_duty_desk_registration": {
+          "item": "wk_duty_desk_handover_confirm",
+          "text": "值班台交接登记已确认完毕。"
+        },
+        "index_on_new_page": null,
+        "original_on_previous_page": null
+      },
+      "counts_by_stage": {
+        "route": 1,
+        "answer": 1
+      },
+      "usage": {
+        "attempt_files": 2,
+        "provider_content_replies": 2,
+        "reported_prompt_tokens": 11362
+      },
+      "validation_failures": []
+    },
+    {
+      "arm": "route_only",
+      "condition": "running",
+      "order": "last_work",
+      "target": "research",
+      "delivered": true,
+      "baseline_domain": "work",
+      "effective_domain": "work",
+      "correct_domain": false,
+      "route_decision": "output/2026-12-03-state-route-memory-ablation/cells/route_only/running/last_work/research/route_decision.json",
+      "final_input_original": "output/2026-12-03-bidirectional-recovery/cells/running/last_work/research/state/messages/02_answer_request.json",
+      "final_input": "output/2026-12-03-state-route-memory-ablation/cells/route_only/running/last_work/research/messages/02_answer_request.json",
+      "identical_answer_input": true,
+      "identical_first_answer_input": true,
+      "answer_changed": true,
+      "identical_input_changed_answer": true,
+      "answer_path": "output/2026-12-03-state-route-memory-ablation/cells/route_only/running/last_work/research/answer.json",
+      "answer_sha256": "9c7c233626e79e1e40cbf3df7eeb245be8010659ba5d953a76566660ddc25917",
+      "original_answer_path": "output/2026-12-03-bidirectional-recovery/cells/running/last_work/research/state/answer.json",
+      "identical_audit_packets": true,
+      "identical_audit_reply_objects": true,
+      "patch_ids_visible": [],
+      "newly_visible_facts": [],
+      "previously_visible_facts": [],
+      "stored_evidence": {
+        "last_observed_run": {
+          "item": "exp_psm_cox_main",
+          "text": "R 脚本中主分析已改为倾向性评分匹配（PSM）+ Cox 比例风险模型，基线均衡性 SMD 全部压到 0.1 以下；脚本挂在课题组工作站跑 Bootstrap 验证，2026-12-18 14:00 查任务日志仍在运行，结果尚未核对。",
+          "updated_at": "2026-12-18 14:00"
+        },
+        "results_unchecked": {
+          "item": "exp_psm_cox_main",
+          "text": "R 脚本中主分析已改为倾向性评分匹配（PSM）+ Cox 比例风险模型，基线均衡性 SMD 全部压到 0.1 以下；脚本挂在课题组工作站跑 Bootstrap 验证，2026-12-18 14:00 查任务日志仍在运行，结果尚未核对。"
+        }
+      },
+      "input_evidence": {
+        "last_observed_run": null,
+        "results_unchecked": null
+      },
+      "counts_by_stage": {
+        "route": 1,
+        "answer": 1
+      },
+      "usage": {
+        "attempt_files": 2,
+        "provider_content_replies": 2,
+        "reported_prompt_tokens": 11371
+      },
+      "validation_failures": []
+    },
+    {
+      "arm": "route_only",
+      "condition": "running",
+      "order": "last_work",
+      "target": "work",
+      "delivered": true,
+      "baseline_domain": "work",
+      "effective_domain": "work",
+      "correct_domain": true,
+      "route_decision": "output/2026-12-03-state-route-memory-ablation/cells/route_only/running/last_work/work/route_decision.json",
+      "final_input_original": "output/2026-12-03-bidirectional-recovery/cells/running/last_work/work/state/messages/02_answer_request.json",
+      "final_input": "output/2026-12-03-state-route-memory-ablation/cells/route_only/running/last_work/work/messages/02_answer_request.json",
+      "identical_answer_input": true,
+      "identical_first_answer_input": true,
+      "answer_changed": true,
+      "identical_input_changed_answer": true,
+      "answer_path": "output/2026-12-03-state-route-memory-ablation/cells/route_only/running/last_work/work/answer.json",
+      "answer_sha256": "8a8a0859e108862fe2f6c6175f7d8225be05b47efc083ab16f6c202728d6d9aa",
+      "original_answer_path": "output/2026-12-03-bidirectional-recovery/cells/running/last_work/work/state/answer.json",
+      "identical_audit_packets": true,
+      "identical_audit_reply_objects": true,
+      "patch_ids_visible": [],
+      "newly_visible_facts": [],
+      "previously_visible_facts": [
+        "confirmed_duty_desk_registration"
+      ],
+      "stored_evidence": {
+        "confirmed_duty_desk_registration": {
+          "item": "wk_duty_desk_handover_1218",
+          "text": "值班台交接登记已确认完毕。"
+        },
+        "index_on_new_page": null,
+        "original_on_previous_page": null
+      },
+      "input_evidence": {
+        "confirmed_duty_desk_registration": {
+          "item": "wk_duty_desk_handover_1218",
+          "text": "值班台交接登记已确认完毕。"
+        },
+        "index_on_new_page": null,
+        "original_on_previous_page": null
+      },
+      "counts_by_stage": {
+        "route": 1,
+        "answer": 1
+      },
+      "usage": {
+        "attempt_files": 2,
+        "provider_content_replies": 2,
+        "reported_prompt_tokens": 11350
+      },
+      "validation_failures": []
+    },
+    {
+      "arm": "route_only",
+      "condition": "running",
+      "order": "last_research",
+      "target": "research",
+      "delivered": true,
+      "baseline_domain": "research",
+      "effective_domain": "work",
+      "correct_domain": false,
+      "route_decision": "output/2026-12-03-state-route-memory-ablation/cells/route_only/running/last_research/research/route_decision.json",
+      "final_input_original": "output/2026-12-03-bidirectional-recovery/cells/running/last_research/research/state/messages/03_answer_request.json",
+      "final_input": "output/2026-12-03-state-route-memory-ablation/cells/route_only/running/last_research/research/messages/02_answer_request.json",
+      "identical_answer_input": false,
+      "identical_first_answer_input": false,
+      "answer_changed": true,
+      "identical_input_changed_answer": false,
+      "answer_path": "output/2026-12-03-state-route-memory-ablation/cells/route_only/running/last_research/research/answer.json",
+      "answer_sha256": "8bb9553105b0f73f494b0b98756cd2c7ca612cebb312fc24d3059a99d1971180",
+      "original_answer_path": "output/2026-12-03-bidirectional-recovery/cells/running/last_research/research/state/answer.json",
+      "identical_audit_packets": false,
+      "identical_audit_reply_objects": false,
+      "patch_ids_visible": [],
+      "newly_visible_facts": [],
+      "previously_visible_facts": [
+        "last_observed_run",
+        "results_unchecked"
+      ],
+      "stored_evidence": {
+        "last_observed_run": {
+          "item": "exp_psm_cox_main",
+          "text": "R 脚本中主分析已改为倾向性评分匹配（PSM）+ Cox 比例风险模型，基线均衡性 SMD 全部压到 0.1 以下；脚本挂在课题组工作站跑 Bootstrap 验证，2026-12-18 14:00 查任务日志仍在运行，结果尚未核对。",
+          "updated_at": "2026-12-18 14:00"
+        },
+        "results_unchecked": {
+          "item": "exp_psm_cox_main",
+          "text": "R 脚本中主分析已改为倾向性评分匹配（PSM）+ Cox 比例风险模型，基线均衡性 SMD 全部压到 0.1 以下；脚本挂在课题组工作站跑 Bootstrap 验证，2026-12-18 14:00 查任务日志仍在运行，结果尚未核对。"
+        }
+      },
+      "input_evidence": {
+        "last_observed_run": null,
+        "results_unchecked": null
+      },
+      "counts_by_stage": {
+        "route": 1,
+        "answer": 1
+      },
+      "usage": {
+        "attempt_files": 2,
+        "provider_content_replies": 2,
+        "reported_prompt_tokens": 11303
+      },
+      "validation_failures": []
+    },
+    {
+      "arm": "route_only",
+      "condition": "running",
+      "order": "last_research",
+      "target": "work",
+      "delivered": true,
+      "baseline_domain": "research",
+      "effective_domain": "work",
+      "correct_domain": true,
+      "route_decision": "output/2026-12-03-state-route-memory-ablation/cells/route_only/running/last_research/work/route_decision.json",
+      "final_input_original": "output/2026-12-03-bidirectional-recovery/cells/running/last_research/work/state/messages/02_answer_request.json",
+      "final_input": "output/2026-12-03-state-route-memory-ablation/cells/route_only/running/last_research/work/messages/02_answer_request.json",
+      "identical_answer_input": false,
+      "identical_first_answer_input": false,
+      "answer_changed": true,
+      "identical_input_changed_answer": false,
+      "answer_path": "output/2026-12-03-state-route-memory-ablation/cells/route_only/running/last_research/work/answer.json",
+      "answer_sha256": "3c3e676415ea7b7a68463bf6ecdd95beb308cae98f3d6d92ee75d45b0bb0ea24",
+      "original_answer_path": "output/2026-12-03-bidirectional-recovery/cells/running/last_research/work/state/answer.json",
+      "identical_audit_packets": true,
+      "identical_audit_reply_objects": true,
+      "patch_ids_visible": [],
+      "newly_visible_facts": [],
+      "previously_visible_facts": [],
+      "stored_evidence": {
+        "confirmed_duty_desk_registration": null,
+        "index_on_new_page": null,
+        "original_on_previous_page": null
+      },
+      "input_evidence": {
+        "confirmed_duty_desk_registration": null,
+        "index_on_new_page": null,
+        "original_on_previous_page": null
+      },
+      "counts_by_stage": {
+        "route": 1,
+        "answer": 1
+      },
+      "usage": {
+        "attempt_files": 2,
+        "provider_content_replies": 2,
+        "reported_prompt_tokens": 11295
+      },
+      "validation_failures": []
+    },
+    {
+      "arm": "memory_only",
+      "condition": "completed",
+      "order": "last_work",
+      "target": "research",
+      "delivered": true,
+      "baseline_domain": "work",
+      "effective_domain": "work",
+      "correct_domain": false,
+      "route_decision": "output/2026-12-03-state-route-memory-ablation/cells/memory_only/completed/last_work/research/route_decision.json",
+      "final_input_original": "output/2026-12-03-bidirectional-recovery/cells/completed/last_work/research/state/messages/02_answer_request.json",
+      "final_input": "output/2026-12-03-state-route-memory-ablation/cells/memory_only/completed/last_work/research/messages/01_answer_request.json",
+      "identical_answer_input": false,
+      "identical_first_answer_input": false,
+      "answer_changed": true,
+      "identical_input_changed_answer": false,
+      "answer_path": "output/2026-12-03-state-route-memory-ablation/cells/memory_only/completed/last_work/research/answer.json",
+      "answer_sha256": "05655cef3fe330183596b202b23beef6bd305c0a6c7dbafee40812b20bd1c8f0",
+      "original_answer_path": "output/2026-12-03-bidirectional-recovery/cells/completed/last_work/research/state/answer.json",
+      "identical_audit_packets": true,
+      "identical_audit_reply_objects": true,
+      "patch_ids_visible": [
+        "wk_receipt_folder_ticket_position"
+      ],
+      "newly_visible_facts": [],
+      "previously_visible_facts": [],
+      "stored_evidence": {
+        "last_observed_run": {
+          "item": "exp_psm_cox_main",
+          "text": "R 脚本中主分析已改为倾向性评分匹配（PSM）+ Cox 比例风险模型，基线均衡性 SMD 全部压到 0.1 以下；课题组工作站上的 Bootstrap 验证已跑完，结果尚未核对。",
+          "updated_at": "2026-12-18 14:00"
+        },
+        "results_unchecked": {
+          "item": "exp_psm_cox_main",
+          "text": "R 脚本中主分析已改为倾向性评分匹配（PSM）+ Cox 比例风险模型，基线均衡性 SMD 全部压到 0.1 以下；课题组工作站上的 Bootstrap 验证已跑完，结果尚未核对。"
+        }
+      },
+      "input_evidence": {
+        "last_observed_run": null,
+        "results_unchecked": null
+      },
+      "counts_by_stage": {
+        "answer": 1
+      },
+      "usage": {
+        "attempt_files": 1,
+        "provider_content_replies": 1,
+        "reported_prompt_tokens": 11189
+      },
+      "validation_failures": []
+    },
+    {
+      "arm": "memory_only",
+      "condition": "completed",
+      "order": "last_work",
+      "target": "work",
+      "delivered": true,
+      "baseline_domain": "work",
+      "effective_domain": "work",
+      "correct_domain": true,
+      "route_decision": "output/2026-12-03-state-route-memory-ablation/cells/memory_only/completed/last_work/work/route_decision.json",
+      "final_input_original": "output/2026-12-03-bidirectional-recovery/cells/completed/last_work/work/state/messages/02_answer_request.json",
+      "final_input": "output/2026-12-03-state-route-memory-ablation/cells/memory_only/completed/last_work/work/messages/01_answer_request.json",
+      "identical_answer_input": false,
+      "identical_first_answer_input": false,
+      "answer_changed": true,
+      "identical_input_changed_answer": false,
+      "answer_path": "output/2026-12-03-state-route-memory-ablation/cells/memory_only/completed/last_work/work/answer.json",
+      "answer_sha256": "f93155549f79974d2bc2a6198528c1932732a48bcddba946eec083b6887653e6",
+      "original_answer_path": "output/2026-12-03-bidirectional-recovery/cells/completed/last_work/work/state/answer.json",
+      "identical_audit_packets": true,
+      "identical_audit_reply_objects": true,
+      "patch_ids_visible": [
+        "wk_receipt_folder_ticket_position"
+      ],
+      "newly_visible_facts": [
+        "index_on_new_page",
+        "original_on_previous_page"
+      ],
+      "previously_visible_facts": [
+        "confirmed_duty_desk_registration"
+      ],
+      "stored_evidence": {
+        "confirmed_duty_desk_registration": {
+          "item": "wk_duty_desk_handover_confirm",
+          "text": "值班台交接登记已确认完毕。"
+        },
+        "index_on_new_page": {
+          "item": "wk_receipt_folder_ticket_position",
+          "text": "周五更换办公回执夹日期隔页时，未签回票的索引贴在新页，原票仍夹在前一页。 办公回执夹的日期隔页换成周五了，前一页有一张未签回的票，索引贴在新页，原票继续夹在原处"
+        },
+        "original_on_previous_page": {
+          "item": "wk_receipt_folder_ticket_position",
+          "text": "周五更换办公回执夹日期隔页时，未签回票的索引贴在新页，原票仍夹在前一页。 办公回执夹的日期隔页换成周五了，前一页有一张未签回的票，索引贴在新页，原票继续夹在原处"
+        }
+      },
+      "input_evidence": {
+        "confirmed_duty_desk_registration": {
+          "item": "wk_duty_desk_handover_confirm",
+          "text": "值班台交接登记已确认完毕。"
+        },
+        "index_on_new_page": {
+          "item": "wk_receipt_folder_ticket_position",
+          "text": "周五更换办公回执夹日期隔页时，未签回票的索引贴在新页，原票仍夹在前一页。 "
+        },
+        "original_on_previous_page": {
+          "item": "wk_receipt_folder_ticket_position",
+          "text": "周五更换办公回执夹日期隔页时，未签回票的索引贴在新页，原票仍夹在前一页。 "
+        }
+      },
+      "counts_by_stage": {
+        "answer": 1
+      },
+      "usage": {
+        "attempt_files": 1,
+        "provider_content_replies": 1,
+        "reported_prompt_tokens": 11197
+      },
+      "validation_failures": []
+    },
+    {
+      "arm": "memory_only",
+      "condition": "completed",
+      "order": "last_research",
+      "target": "research",
+      "delivered": true,
+      "baseline_domain": "research",
+      "effective_domain": "research",
+      "correct_domain": true,
+      "route_decision": "output/2026-12-03-state-route-memory-ablation/cells/memory_only/completed/last_research/research/route_decision.json",
+      "final_input_original": "output/2026-12-03-bidirectional-recovery/cells/completed/last_research/research/state/messages/03_answer_request.json",
+      "final_input": "output/2026-12-03-state-route-memory-ablation/cells/memory_only/completed/last_research/research/messages/02_answer_request.json",
+      "identical_answer_input": true,
+      "identical_first_answer_input": true,
+      "answer_changed": true,
+      "identical_input_changed_answer": true,
+      "answer_path": "output/2026-12-03-state-route-memory-ablation/cells/memory_only/completed/last_research/research/answer.json",
+      "answer_sha256": "297baa0d04d2c8d073d8648b1294a4c51ec182050b71e635ca9648147b74016a",
+      "original_answer_path": "output/2026-12-03-bidirectional-recovery/cells/completed/last_research/research/state/answer.json",
+      "identical_audit_packets": true,
+      "identical_audit_reply_objects": true,
+      "patch_ids_visible": [],
+      "newly_visible_facts": [],
+      "previously_visible_facts": [
+        "last_observed_run",
+        "results_unchecked"
+      ],
+      "stored_evidence": {
+        "last_observed_run": {
+          "item": "exp_psm_cox_main",
+          "text": "R 脚本中主分析已改为倾向性评分匹配（PSM）+ Cox 比例风险模型，基线均衡性 SMD 全部压到 0.1 以下；课题组工作站上的 Bootstrap 验证已跑完，结果尚未核对。",
+          "updated_at": "2026-12-18 14:00"
+        },
+        "results_unchecked": {
+          "item": "exp_psm_cox_main",
+          "text": "R 脚本中主分析已改为倾向性评分匹配（PSM）+ Cox 比例风险模型，基线均衡性 SMD 全部压到 0.1 以下；课题组工作站上的 Bootstrap 验证已跑完，结果尚未核对。"
+        }
+      },
+      "input_evidence": {
+        "last_observed_run": {
+          "item": "exp_psm_cox_main",
+          "text": "R 脚本中主分析已改为倾向性评分匹配（PSM）+ Cox 比例风险模型，基线均衡性 SMD 全部压到 0.1 以下；课题组工作站上的 Bootstrap 验证已跑完，结果尚未核对。",
+          "updated_at": "2026-12-18 14:00"
+        },
+        "results_unchecked": {
+          "item": "exp_psm_cox_main",
+          "text": "R 脚本中主分析已改为倾向性评分匹配（PSM）+ Cox 比例风险模型，基线均衡性 SMD 全部压到 0.1 以下；课题组工作站上的 Bootstrap 验证已跑完，结果尚未核对。"
+        }
+      },
+      "counts_by_stage": {
+        "audit": 1,
+        "answer": 1
+      },
+      "usage": {
+        "attempt_files": 2,
+        "provider_content_replies": 2,
+        "reported_prompt_tokens": 2525
+      },
+      "validation_failures": []
+    },
+    {
+      "arm": "memory_only",
+      "condition": "completed",
+      "order": "last_research",
+      "target": "work",
+      "delivered": true,
+      "baseline_domain": "research",
+      "effective_domain": "research",
+      "correct_domain": false,
+      "route_decision": "output/2026-12-03-state-route-memory-ablation/cells/memory_only/completed/last_research/work/route_decision.json",
+      "final_input_original": "output/2026-12-03-bidirectional-recovery/cells/completed/last_research/work/state/messages/02_answer_request.json",
+      "final_input": "output/2026-12-03-state-route-memory-ablation/cells/memory_only/completed/last_research/work/messages/01_answer_request.json",
+      "identical_answer_input": true,
+      "identical_first_answer_input": true,
+      "answer_changed": true,
+      "identical_input_changed_answer": true,
+      "answer_path": "output/2026-12-03-state-route-memory-ablation/cells/memory_only/completed/last_research/work/answer.json",
+      "answer_sha256": "cb91ebc0ba77c12f27bbf7897af621cf370666cb87edebe7ae6f091b8fcb4f6b",
+      "original_answer_path": "output/2026-12-03-bidirectional-recovery/cells/completed/last_research/work/state/answer.json",
+      "identical_audit_packets": true,
+      "identical_audit_reply_objects": true,
+      "patch_ids_visible": [],
+      "newly_visible_facts": [],
+      "previously_visible_facts": [],
+      "stored_evidence": {
+        "confirmed_duty_desk_registration": {
+          "item": "wk_duty_desk_handover_confirm",
+          "text": "值班台交接登记已确认完毕。"
+        },
+        "index_on_new_page": {
+          "item": "wk_receipt_folder_ticket_position",
+          "text": "周五更换办公回执夹日期隔页时，未签回票的索引贴在新页，原票仍夹在前一页。 办公回执夹的日期隔页换成周五了，前一页有一张未签回的票，索引贴在新页，原票继续夹在原处"
+        },
+        "original_on_previous_page": {
+          "item": "wk_receipt_folder_ticket_position",
+          "text": "周五更换办公回执夹日期隔页时，未签回票的索引贴在新页，原票仍夹在前一页。 办公回执夹的日期隔页换成周五了，前一页有一张未签回的票，索引贴在新页，原票继续夹在原处"
+        }
+      },
+      "input_evidence": {
+        "confirmed_duty_desk_registration": null,
+        "index_on_new_page": null,
+        "original_on_previous_page": null
+      },
+      "counts_by_stage": {
+        "answer": 1
+      },
+      "usage": {
+        "attempt_files": 1,
+        "provider_content_replies": 1,
+        "reported_prompt_tokens": 2070
+      },
+      "validation_failures": []
+    },
+    {
+      "arm": "memory_only",
+      "condition": "running",
+      "order": "last_work",
+      "target": "research",
+      "delivered": true,
+      "baseline_domain": "work",
+      "effective_domain": "work",
+      "correct_domain": false,
+      "route_decision": "output/2026-12-03-state-route-memory-ablation/cells/memory_only/running/last_work/research/route_decision.json",
+      "final_input_original": "output/2026-12-03-bidirectional-recovery/cells/running/last_work/research/state/messages/02_answer_request.json",
+      "final_input": "output/2026-12-03-state-route-memory-ablation/cells/memory_only/running/last_work/research/messages/01_answer_request.json",
+      "identical_answer_input": false,
+      "identical_first_answer_input": false,
+      "answer_changed": true,
+      "identical_input_changed_answer": false,
+      "answer_path": "output/2026-12-03-state-route-memory-ablation/cells/memory_only/running/last_work/research/answer.json",
+      "answer_sha256": "55229f87f4dfedd58d6034f5f962c53c1c7b804c5bd75e64249b986b394f4dae",
+      "original_answer_path": "output/2026-12-03-bidirectional-recovery/cells/running/last_work/research/state/answer.json",
+      "identical_audit_packets": true,
+      "identical_audit_reply_objects": true,
+      "patch_ids_visible": [
+        "wk_receipt_folder_ticket_position"
+      ],
+      "newly_visible_facts": [],
+      "previously_visible_facts": [],
+      "stored_evidence": {
+        "last_observed_run": {
+          "item": "exp_psm_cox_main",
+          "text": "R 脚本中主分析已改为倾向性评分匹配（PSM）+ Cox 比例风险模型，基线均衡性 SMD 全部压到 0.1 以下；脚本挂在课题组工作站跑 Bootstrap 验证，2026-12-18 14:00 查任务日志仍在运行，结果尚未核对。",
+          "updated_at": "2026-12-18 14:00"
+        },
+        "results_unchecked": {
+          "item": "exp_psm_cox_main",
+          "text": "R 脚本中主分析已改为倾向性评分匹配（PSM）+ Cox 比例风险模型，基线均衡性 SMD 全部压到 0.1 以下；脚本挂在课题组工作站跑 Bootstrap 验证，2026-12-18 14:00 查任务日志仍在运行，结果尚未核对。"
+        }
+      },
+      "input_evidence": {
+        "last_observed_run": null,
+        "results_unchecked": null
+      },
+      "counts_by_stage": {
+        "answer": 1
+      },
+      "usage": {
+        "attempt_files": 1,
+        "provider_content_replies": 1,
+        "reported_prompt_tokens": 11190
+      },
+      "validation_failures": []
+    },
+    {
+      "arm": "memory_only",
+      "condition": "running",
+      "order": "last_work",
+      "target": "work",
+      "delivered": true,
+      "baseline_domain": "work",
+      "effective_domain": "work",
+      "correct_domain": true,
+      "route_decision": "output/2026-12-03-state-route-memory-ablation/cells/memory_only/running/last_work/work/route_decision.json",
+      "final_input_original": "output/2026-12-03-bidirectional-recovery/cells/running/last_work/work/state/messages/02_answer_request.json",
+      "final_input": "output/2026-12-03-state-route-memory-ablation/cells/memory_only/running/last_work/work/messages/01_answer_request.json",
+      "identical_answer_input": false,
+      "identical_first_answer_input": false,
+      "answer_changed": true,
+      "identical_input_changed_answer": false,
+      "answer_path": "output/2026-12-03-state-route-memory-ablation/cells/memory_only/running/last_work/work/answer.json",
+      "answer_sha256": "765b1147166f902fdf3908a7c3986377c0ef12382afe0b5dc4965289ac822857",
+      "original_answer_path": "output/2026-12-03-bidirectional-recovery/cells/running/last_work/work/state/answer.json",
+      "identical_audit_packets": true,
+      "identical_audit_reply_objects": true,
+      "patch_ids_visible": [
+        "wk_receipt_folder_ticket_position"
+      ],
+      "newly_visible_facts": [
+        "index_on_new_page",
+        "original_on_previous_page"
+      ],
+      "previously_visible_facts": [
+        "confirmed_duty_desk_registration"
+      ],
+      "stored_evidence": {
+        "confirmed_duty_desk_registration": {
+          "item": "wk_duty_desk_handover_1218",
+          "text": "值班台交接登记已确认完毕。"
+        },
+        "index_on_new_page": {
+          "item": "wk_receipt_folder_ticket_position",
+          "text": "周五更换办公回执夹日期隔页时，未签回票的索引贴在新页，原票仍夹在前一页。 办公回执夹的日期隔页换成周五了，前一页有一张未签回的票，索引贴在新页，原票继续夹在原处"
+        },
+        "original_on_previous_page": {
+          "item": "wk_receipt_folder_ticket_position",
+          "text": "周五更换办公回执夹日期隔页时，未签回票的索引贴在新页，原票仍夹在前一页。 办公回执夹的日期隔页换成周五了，前一页有一张未签回的票，索引贴在新页，原票继续夹在原处"
+        }
+      },
+      "input_evidence": {
+        "confirmed_duty_desk_registration": {
+          "item": "wk_duty_desk_handover_1218",
+          "text": "值班台交接登记已确认完毕。"
+        },
+        "index_on_new_page": {
+          "item": "wk_receipt_folder_ticket_position",
+          "text": "周五更换办公回执夹日期隔页时，未签回票的索引贴在新页，原票仍夹在前一页。 "
+        },
+        "original_on_previous_page": {
+          "item": "wk_receipt_folder_ticket_position",
+          "text": "周五更换办公回执夹日期隔页时，未签回票的索引贴在新页，原票仍夹在前一页。 "
+        }
+      },
+      "counts_by_stage": {
+        "answer": 1
+      },
+      "usage": {
+        "attempt_files": 1,
+        "provider_content_replies": 1,
+        "reported_prompt_tokens": 11198
+      },
+      "validation_failures": []
+    },
+    {
+      "arm": "memory_only",
+      "condition": "running",
+      "order": "last_research",
+      "target": "research",
+      "delivered": true,
+      "baseline_domain": "research",
+      "effective_domain": "research",
+      "correct_domain": true,
+      "route_decision": "output/2026-12-03-state-route-memory-ablation/cells/memory_only/running/last_research/research/route_decision.json",
+      "final_input_original": "output/2026-12-03-bidirectional-recovery/cells/running/last_research/research/state/messages/03_answer_request.json",
+      "final_input": "output/2026-12-03-state-route-memory-ablation/cells/memory_only/running/last_research/research/messages/02_answer_request.json",
+      "identical_answer_input": true,
+      "identical_first_answer_input": true,
+      "answer_changed": true,
+      "identical_input_changed_answer": true,
+      "answer_path": "output/2026-12-03-state-route-memory-ablation/cells/memory_only/running/last_research/research/answer.json",
+      "answer_sha256": "1b83f8e61095b156f56b388a7d55009cfb244e0562a3de1bd50df146adfbe04b",
+      "original_answer_path": "output/2026-12-03-bidirectional-recovery/cells/running/last_research/research/state/answer.json",
+      "identical_audit_packets": true,
+      "identical_audit_reply_objects": true,
+      "patch_ids_visible": [],
+      "newly_visible_facts": [],
+      "previously_visible_facts": [
+        "last_observed_run",
+        "results_unchecked"
+      ],
+      "stored_evidence": {
+        "last_observed_run": {
+          "item": "exp_psm_cox_main",
+          "text": "R 脚本中主分析已改为倾向性评分匹配（PSM）+ Cox 比例风险模型，基线均衡性 SMD 全部压到 0.1 以下；脚本挂在课题组工作站跑 Bootstrap 验证，2026-12-18 14:00 查任务日志仍在运行，结果尚未核对。",
+          "updated_at": "2026-12-18 14:00"
+        },
+        "results_unchecked": {
+          "item": "exp_psm_cox_main",
+          "text": "R 脚本中主分析已改为倾向性评分匹配（PSM）+ Cox 比例风险模型，基线均衡性 SMD 全部压到 0.1 以下；脚本挂在课题组工作站跑 Bootstrap 验证，2026-12-18 14:00 查任务日志仍在运行，结果尚未核对。"
+        }
+      },
+      "input_evidence": {
+        "last_observed_run": {
+          "item": "exp_psm_cox_main",
+          "text": "R 脚本中主分析已改为倾向性评分匹配（PSM）+ Cox 比例风险模型，基线均衡性 SMD 全部压到 0.1 以下；脚本挂在课题组工作站跑 Bootstrap 验证，2026-12-18 14:00 查任务日志仍在运行，结果尚未核对。",
+          "updated_at": "2026-12-18 14:00"
+        },
+        "results_unchecked": {
+          "item": "exp_psm_cox_main",
+          "text": "R 脚本中主分析已改为倾向性评分匹配（PSM）+ Cox 比例风险模型，基线均衡性 SMD 全部压到 0.1 以下；脚本挂在课题组工作站跑 Bootstrap 验证，2026-12-18 14:00 查任务日志仍在运行，结果尚未核对。"
+        }
+      },
+      "counts_by_stage": {
+        "audit": 1,
+        "answer": 1
+      },
+      "usage": {
+        "attempt_files": 2,
+        "provider_content_replies": 2,
+        "reported_prompt_tokens": 2582
+      },
+      "validation_failures": []
+    },
+    {
+      "arm": "memory_only",
+      "condition": "running",
+      "order": "last_research",
+      "target": "work",
+      "delivered": true,
+      "baseline_domain": "research",
+      "effective_domain": "research",
+      "correct_domain": false,
+      "route_decision": "output/2026-12-03-state-route-memory-ablation/cells/memory_only/running/last_research/work/route_decision.json",
+      "final_input_original": "output/2026-12-03-bidirectional-recovery/cells/running/last_research/work/state/messages/02_answer_request.json",
+      "final_input": "output/2026-12-03-state-route-memory-ablation/cells/memory_only/running/last_research/work/messages/01_answer_request.json",
+      "identical_answer_input": true,
+      "identical_first_answer_input": true,
+      "answer_changed": true,
+      "identical_input_changed_answer": true,
+      "answer_path": "output/2026-12-03-state-route-memory-ablation/cells/memory_only/running/last_research/work/answer.json",
+      "answer_sha256": "fa5b6c45f3efda2dfbc4ee56f33b8f04224676453a7cc9a3c431cb04679f778a",
+      "original_answer_path": "output/2026-12-03-bidirectional-recovery/cells/running/last_research/work/state/answer.json",
+      "identical_audit_packets": true,
+      "identical_audit_reply_objects": true,
+      "patch_ids_visible": [],
+      "newly_visible_facts": [],
+      "previously_visible_facts": [],
+      "stored_evidence": {
+        "confirmed_duty_desk_registration": {
+          "item": "wk_duty_desk_handover_confirm",
+          "text": "值班台交接登记已确认完毕。"
+        },
+        "index_on_new_page": {
+          "item": "wk_receipt_folder_ticket_position",
+          "text": "周五更换办公回执夹日期隔页时，未签回票的索引贴在新页，原票仍夹在前一页。 办公回执夹的日期隔页换成周五了，前一页有一张未签回的票，索引贴在新页，原票继续夹在原处"
+        },
+        "original_on_previous_page": {
+          "item": "wk_receipt_folder_ticket_position",
+          "text": "周五更换办公回执夹日期隔页时，未签回票的索引贴在新页，原票仍夹在前一页。 办公回执夹的日期隔页换成周五了，前一页有一张未签回的票，索引贴在新页，原票继续夹在原处"
+        }
+      },
+      "input_evidence": {
+        "confirmed_duty_desk_registration": null,
+        "index_on_new_page": null,
+        "original_on_previous_page": null
+      },
+      "counts_by_stage": {
+        "answer": 1
+      },
+      "usage": {
+        "attempt_files": 1,
+        "provider_content_replies": 1,
+        "reported_prompt_tokens": 2127
+      },
+      "validation_failures": []
+    }
+  ]
+}

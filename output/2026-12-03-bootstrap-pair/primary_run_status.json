@@ -1,0 +1,46 @@
+{
+  "status": "completed",
+  "verified_at": "2026-12-03T12:56:21+08:00",
+  "registered_model": "deepseek-flash",
+  "actual_model_reported": "deepseek-flash",
+  "source": "official API reply model fields",
+  "initial_preflight": {
+    "path": "StateWiki v4 full write/read plus full history with privacy prompt",
+    "registered_model": "deepseek-flash",
+    "checked_at": "2026-12-03T12:37:35+08:00",
+    "attempted_command": "backend/.venv/Scripts/python.exe -B -X utf8 output/2026-12-03-bootstrap-pair/run.py --live",
+    "preflight": "DEEPSEEK_API_KEY is not configured; zero provider requests submitted.",
+    "provider_requests": 0,
+    "completions": 0,
+    "status": "blocked_missing_provider_credential"
+  },
+  "request_attempts_logged": 17,
+  "successful_provider_replies_logged": 14,
+  "valid_final_answers": 4,
+  "missing_replies": 3,
+  "provider_received_for_missing_replies": null,
+  "billing": null,
+  "by_branch": {
+    "completed": {
+      "attempts": 7,
+      "successful_replies": 7,
+      "final_answers": 2
+    },
+    "running": {
+      "attempts": 10,
+      "successful_replies": 7,
+      "final_answers": 2
+    }
+  },
+  "transport": {
+    "request_attempts_logged": 17,
+    "successful_completions_logged": 14,
+    "missing_route_replies": 3,
+    "first_invocation_error": "DeepSeek 连接失败（已尝试3次）：timed out",
+    "recovery": "从已持久化 r34 恢复，经现有 HTTPS CONNECT 隧道访问同一官方终点。",
+    "server_delivery_for_missing_replies": null,
+    "billing": null
+  },
+  "final_report": "deepseek_results.md",
+  "audit": "deepseek_scores.json"
+}

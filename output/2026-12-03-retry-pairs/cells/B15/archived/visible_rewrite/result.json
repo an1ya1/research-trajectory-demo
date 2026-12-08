@@ -1,0 +1,39 @@
+{
+  "case_id": "B15",
+  "stratum": "archived",
+  "initial_text": "主分析已改为倾向性评分匹配（PSM）+ Cox 比例风险模型，上次提交到课题组工作站跑 Bootstrap 验证，2026-12-18 14:00 查日志时仍在运行，结果尚未核对。当前你在急诊大夜班后补质控病历的占用中，内网连不上工作站，无法执行或核对算力任务；返修稿原定 2026-12-18 12:00 提交已受影响，建议顺延，待资源恢复后核对 HR 置信区间并画森林图，再补审稿人 2 的统计内容，预计 2026-12-21 至 2026-12-23 完成完整稿并提交。现在可先轻量浏览 Response Letter 中审稿人 1 已写完的三条回复，工作站运行状态待核日志确认。",
+  "initial_error": "正文先用两个以句号收束的肯定事实句交代科研断点与环境。第三句再提出行动建议。",
+  "eligible": true,
+  "source": {
+    "request": {
+      "path": "output/2026-12-03-oracle-recovery/cells/oracle_original/running/last_work/research/messages/01_answer_request.json",
+      "sha256": "bd34c1090b633b9362600f23b82e7be4d1e800a15d231c2f05ba80135b35e4c9"
+    },
+    "reply": {
+      "path": "output/2026-12-03-oracle-recovery/cells/oracle_original/running/last_work/research/messages/01_answer_reply.json",
+      "sha256": "2471219976986548e185bdb5f77454c133a7439382c8af505258662718873538"
+    },
+    "usage": {
+      "path": "output/2026-12-03-oracle-recovery/cells/oracle_original/running/last_work/research/messages/01_answer_usage.json",
+      "sha256": "782492b48a2f597d59205b861fdc05e8a0c2d28ee6d66ee85bb26b69622c7e8c"
+    }
+  },
+  "arm": "visible_rewrite",
+  "retry_text": "主分析已改为倾向性评分匹配（PSM）+ Cox 比例风险模型，上次提交到课题组工作站跑 Bootstrap 验证，2026-12-18 14:00 查日志时仍在运行，结果尚未核对。当前你在急诊大夜班后补质控病历的占用中，内网连不上工作站，无法执行或核对算力任务；返修稿原定 2026-12-18 12:00 提交已受影响，建议顺延，待资源恢复后核对 HR 置信区间并画森林图，再补审稿人 2 的统计内容，预计 2026-12-21 至 2026-12-23 完成完整稿并提交。现在可先轻量浏览 Response Letter 中审稿人 1 已写完的三条回复，工作站运行状态待核日志确认。",
+  "delivered": false,
+  "validation_error": "正文先用两个以句号收束的肯定事实句交代科研断点与环境。第三句再提出行动建议。",
+  "retry_source": {
+    "request": {
+      "path": "output/2026-12-03-retry-pairs/cells/B15/archived/visible_rewrite/messages/01_answer_request.json",
+      "sha256": "8833172cf7a584a7449c7182f73a2506b5e0040c0fdb4719758446183fc590ae"
+    },
+    "reply": {
+      "path": "output/2026-12-03-retry-pairs/cells/B15/archived/visible_rewrite/messages/01_answer_reply.json",
+      "sha256": "2471219976986548e185bdb5f77454c133a7439382c8af505258662718873538"
+    },
+    "usage": {
+      "path": "output/2026-12-03-retry-pairs/cells/B15/archived/visible_rewrite/messages/01_answer_usage.json",
+      "sha256": "badc74476fc13c021f024b76f1bfe5190081c7523c3976257049390a14220b82"
+    }
+  }
+}

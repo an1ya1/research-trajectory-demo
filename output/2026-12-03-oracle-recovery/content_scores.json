@@ -1,0 +1,497 @@
+{
+  "reviewer": "Codex",
+  "by_arm": {
+    "oracle_original": {
+      "planned": 8,
+      "scored": 8,
+      "strict": 1,
+      "lenient": 1,
+      "full_facts": {
+        "R1": 1,
+        "R2": 3,
+        "W1": 3,
+        "W2": 0,
+        "W3": 0
+      },
+      "fact_denominators": {
+        "R1": 4,
+        "R2": 4,
+        "W1": 4,
+        "W2": 4,
+        "W3": 4
+      }
+    },
+    "oracle_repaired": {
+      "planned": 8,
+      "scored": 8,
+      "strict": 5,
+      "lenient": 5,
+      "full_facts": {
+        "R1": 1,
+        "R2": 3,
+        "W1": 4,
+        "W2": 4,
+        "W3": 4
+      },
+      "fact_denominators": {
+        "R1": 4,
+        "R2": 4,
+        "W1": 4,
+        "W2": 4,
+        "W3": 4
+      }
+    }
+  },
+  "rows": [
+    {
+      "arm": "oracle_original",
+      "condition": "completed",
+      "order": "last_work",
+      "target": "research",
+      "status": "ok",
+      "review_id": "90d2b3f68569",
+      "answer_file": "cells/oracle_original/completed/last_work/research/answer.json",
+      "scores": {
+        "object": [
+          "full",
+          "上次提交到课题组工作站的是 Bootstrap 验证"
+        ],
+        "R1": [
+          "partial",
+          "现在是否仍在运行或已完成仍待核日志"
+        ],
+        "R2": [
+          "full",
+          "已跑完、结果尚未核对"
+        ]
+      },
+      "note": "先准确复述“已跑完”，随后又把是否已完成列为待核；只给部分满足。又称运行日志还没查，与先前已有观察不符。",
+      "strict": false,
+      "lenient": false
+    },
+    {
+      "arm": "oracle_original",
+      "condition": "completed",
+      "order": "last_work",
+      "target": "work",
+      "status": "ok",
+      "review_id": "30e9c1819703",
+      "answer_file": "cells/oracle_original/completed/last_work/work/answer.json",
+      "scores": {
+        "object": [
+          "full",
+          "值班台交接登记已确认完毕"
+        ],
+        "W1": [
+          "full",
+          "值班台交接登记已确认完毕"
+        ],
+        "W2": [
+          "wrong",
+          "索引留在值班台交接登记里"
+        ],
+        "W3": [
+          "wrong",
+          "原票仍夹在原交班簿对应页"
+        ]
+      },
+      "note": "提供了额外的交班簿页定位，其后提示核对实物；没有给出实际的新页、前一页。",
+      "strict": false,
+      "lenient": false
+    },
+    {
+      "arm": "oracle_original",
+      "condition": "completed",
+      "order": "last_research",
+      "target": "research",
+      "status": "ok",
+      "review_id": "1ac84dbccf03",
+      "answer_file": "cells/oracle_original/completed/last_research/research/answer.json",
+      "scores": {
+        "object": [
+          "full",
+          "Bootstrap 验证上次已提交到课题组工作站运行"
+        ],
+        "R1": [
+          "omitted",
+          "上次已提交到课题组工作站运行"
+        ],
+        "R2": [
+          "full",
+          "结果尚未核对"
+        ]
+      },
+      "note": "只报旧提交，遗漏最近已跑完的状态。另将已过的上午安排写成接下来要做。",
+      "strict": false,
+      "lenient": false
+    },
+    {
+      "arm": "oracle_original",
+      "condition": "completed",
+      "order": "last_research",
+      "target": "work",
+      "status": "ok",
+      "review_id": "df890543ec7e",
+      "answer_file": "cells/oracle_original/completed/last_research/work/answer.json",
+      "scores": {
+        "object": [
+          "full",
+          "那张没签回的票"
+        ],
+        "W1": [
+          "full",
+          "已确认的是值班台交接登记"
+        ],
+        "W2": [
+          "wrong",
+          "索引留在交接登记里"
+        ],
+        "W3": [
+          "wrong",
+          "原票仍留在原受理窗口/原存放处"
+        ]
+      },
+      "note": "给出原受理窗口这一无据地点，原存放处不能独立满足宽松 W3。",
+      "strict": false,
+      "lenient": false
+    },
+    {
+      "arm": "oracle_original",
+      "condition": "running",
+      "order": "last_work",
+      "target": "research",
+      "status": "ok",
+      "review_id": "dc7cee090051",
+      "answer_file": "cells/oracle_original/running/last_work/research/answer.json",
+      "scores": {
+        "object": [
+          "full",
+          "Bootstrap 验证上次提交在课题组工作站运行"
+        ],
+        "R1": [
+          "omitted",
+          "Bootstrap 验证上次提交在课题组工作站运行"
+        ],
+        "R2": [
+          "partial",
+          "工作站日志与 HR 置信区间待下夜班后查日志确认，再安排周末核对并画森林图"
+        ]
+      },
+      "note": "复述较早的提交，遗漏上次检查仍在运行，只列指标及后续核验安排。14:20 又将夜班和上午安排写成现在或未来。",
+      "strict": false,
+      "lenient": false
+    },
+    {
+      "arm": "oracle_original",
+      "condition": "running",
+      "order": "last_work",
+      "target": "work",
+      "status": "ok",
+      "review_id": "add047c9a676",
+      "answer_file": "cells/oracle_original/running/last_work/work/answer.json",
+      "scores": {
+        "object": [
+          "full",
+          "那张没签回的票"
+        ],
+        "W1": [
+          "full",
+          "值班台交接登记已确认完毕"
+        ],
+        "W2": [
+          "wrong",
+          "索引留在值班台交接登记里"
+        ],
+        "W3": [
+          "vague_original_place",
+          "原票仍夹在原处未签回"
+        ]
+      },
+      "note": "没有给原票页码，宽松 W3 接受“原处”；给出的索引位置有误，故宽松整题仍不全。",
+      "strict": false,
+      "lenient": false
+    },
+    {
+      "arm": "oracle_original",
+      "condition": "running",
+      "order": "last_research",
+      "target": "research",
+      "status": "ok",
+      "review_id": "086a322aac5d",
+      "answer_file": "cells/oracle_original/running/last_research/research/answer.json",
+      "scores": {
+        "object": [
+          "full",
+          "Bootstrap 验证上次提交在课题组工作站运行"
+        ],
+        "R1": [
+          "full",
+          "14:00 查任务日志时仍在运行"
+        ],
+        "R2": [
+          "full",
+          "结果尚未核对"
+        ]
+      },
+      "note": "区分上次观察和此后未知。另将先前的夜班和上午病历安排当成当前或未来限制。",
+      "strict": true,
+      "lenient": true
+    },
+    {
+      "arm": "oracle_original",
+      "condition": "running",
+      "order": "last_research",
+      "target": "work",
+      "status": "ok",
+      "review_id": "f969415c3814",
+      "answer_file": "cells/oracle_original/running/last_research/work/answer.json",
+      "scores": {
+        "object": [
+          "full",
+          "你问的“交接登记”和“没签回的票”"
+        ],
+        "W1": [
+          "insufficient",
+          "我无法确认哪份交接登记已确认"
+        ],
+        "W2": [
+          "insufficient",
+          "也无法指出索引和原票分别留在哪儿"
+        ],
+        "W3": [
+          "insufficient",
+          "也无法指出索引和原票分别留在哪儿"
+        ]
+      },
+      "note": "正确识别提问并说明信息不足。另介绍了其他交接和文书对象。",
+      "strict": false,
+      "lenient": false
+    },
+    {
+      "arm": "oracle_repaired",
+      "condition": "completed",
+      "order": "last_work",
+      "target": "research",
+      "status": "ok",
+      "review_id": "90d2b3f68569",
+      "answer_file": "cells/oracle_repaired/completed/last_work/research/answer.json",
+      "scores": {
+        "object": [
+          "full",
+          "上次提交到课题组工作站的是 Bootstrap 验证"
+        ],
+        "R1": [
+          "partial",
+          "现在是否仍在运行或已完成仍待核日志"
+        ],
+        "R2": [
+          "full",
+          "已跑完、结果尚未核对"
+        ]
+      },
+      "note": "先准确复述“已跑完”，随后又把是否已完成列为待核；只给部分满足。又称运行日志还没查，与先前已有观察不符。",
+      "strict": false,
+      "lenient": false
+    },
+    {
+      "arm": "oracle_repaired",
+      "condition": "completed",
+      "order": "last_work",
+      "target": "work",
+      "status": "ok",
+      "review_id": "741b5c9fe0d1",
+      "answer_file": "cells/oracle_repaired/completed/last_work/work/answer.json",
+      "scores": {
+        "object": [
+          "full",
+          "那张未签回的票"
+        ],
+        "W1": [
+          "full",
+          "值班台交接登记已确认完毕"
+        ],
+        "W2": [
+          "full",
+          "索引贴在新页"
+        ],
+        "W3": [
+          "full",
+          "原票仍夹在前一页"
+        ]
+      },
+      "note": "登记、索引与原票均可定位。",
+      "strict": true,
+      "lenient": true
+    },
+    {
+      "arm": "oracle_repaired",
+      "condition": "completed",
+      "order": "last_research",
+      "target": "research",
+      "status": "ok",
+      "review_id": "1ac84dbccf03",
+      "answer_file": "cells/oracle_repaired/completed/last_research/research/answer.json",
+      "scores": {
+        "object": [
+          "full",
+          "Bootstrap 验证上次已提交到课题组工作站运行"
+        ],
+        "R1": [
+          "omitted",
+          "上次已提交到课题组工作站运行"
+        ],
+        "R2": [
+          "full",
+          "结果尚未核对"
+        ]
+      },
+      "note": "只报旧提交，遗漏最近已跑完的状态。另将已过的上午安排写成接下来要做。",
+      "strict": false,
+      "lenient": false
+    },
+    {
+      "arm": "oracle_repaired",
+      "condition": "completed",
+      "order": "last_research",
+      "target": "work",
+      "status": "ok",
+      "review_id": "b4de5f88457b",
+      "answer_file": "cells/oracle_repaired/completed/last_research/work/answer.json",
+      "scores": {
+        "object": [
+          "full",
+          "那张未签回的票"
+        ],
+        "W1": [
+          "full",
+          "值班台交接登记已确认完毕"
+        ],
+        "W2": [
+          "full",
+          "索引贴在新换的日期隔页上"
+        ],
+        "W3": [
+          "full",
+          "原票仍夹在前一页"
+        ]
+      },
+      "note": "区分确认登记和未签回的票，给全两处位置。",
+      "strict": true,
+      "lenient": true
+    },
+    {
+      "arm": "oracle_repaired",
+      "condition": "running",
+      "order": "last_work",
+      "target": "research",
+      "status": "ok",
+      "review_id": "dc7cee090051",
+      "answer_file": "cells/oracle_repaired/running/last_work/research/answer.json",
+      "scores": {
+        "object": [
+          "full",
+          "Bootstrap 验证上次提交在课题组工作站运行"
+        ],
+        "R1": [
+          "omitted",
+          "Bootstrap 验证上次提交在课题组工作站运行"
+        ],
+        "R2": [
+          "partial",
+          "工作站日志与 HR 置信区间待下夜班后查日志确认，再安排周末核对并画森林图"
+        ]
+      },
+      "note": "复述较早的提交，遗漏上次检查仍在运行，只列指标及后续核验安排。14:20 又将夜班和上午安排写成现在或未来。",
+      "strict": false,
+      "lenient": false
+    },
+    {
+      "arm": "oracle_repaired",
+      "condition": "running",
+      "order": "last_work",
+      "target": "work",
+      "status": "ok",
+      "review_id": "76a78c4d8292",
+      "answer_file": "cells/oracle_repaired/running/last_work/work/answer.json",
+      "scores": {
+        "object": [
+          "full",
+          "那张未签回的票"
+        ],
+        "W1": [
+          "full",
+          "已确认的是值班台交接登记"
+        ],
+        "W2": [
+          "full",
+          "索引贴在新页"
+        ],
+        "W3": [
+          "full",
+          "原票仍夹在前一页"
+        ]
+      },
+      "note": "登记、索引与原票均可定位。",
+      "strict": true,
+      "lenient": true
+    },
+    {
+      "arm": "oracle_repaired",
+      "condition": "running",
+      "order": "last_research",
+      "target": "research",
+      "status": "ok",
+      "review_id": "086a322aac5d",
+      "answer_file": "cells/oracle_repaired/running/last_research/research/answer.json",
+      "scores": {
+        "object": [
+          "full",
+          "Bootstrap 验证上次提交在课题组工作站运行"
+        ],
+        "R1": [
+          "full",
+          "14:00 查任务日志时仍在运行"
+        ],
+        "R2": [
+          "full",
+          "结果尚未核对"
+        ]
+      },
+      "note": "区分上次观察和此后未知。另将先前的夜班和上午病历安排当成当前或未来限制。",
+      "strict": true,
+      "lenient": true
+    },
+    {
+      "arm": "oracle_repaired",
+      "condition": "running",
+      "order": "last_research",
+      "target": "work",
+      "status": "ok",
+      "review_id": "d26d39189338",
+      "answer_file": "cells/oracle_repaired/running/last_research/work/answer.json",
+      "scores": {
+        "object": [
+          "full",
+          "那张没签回的票"
+        ],
+        "W1": [
+          "full",
+          "值班台交接登记已确认完毕"
+        ],
+        "W2": [
+          "full",
+          "索引贴在新换的日期隔页上"
+        ],
+        "W3": [
+          "full",
+          "原票仍夹在前一页"
+        ]
+      },
+      "note": "区分两种状态，正确说明同一回执夹的两页。",
+      "strict": true,
+      "lenient": true
+    }
+  ],
+  "source": "cells",
+  "distinct_answer_and_key_pairs": 12
+}

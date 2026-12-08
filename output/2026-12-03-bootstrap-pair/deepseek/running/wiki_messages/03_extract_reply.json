@@ -1,0 +1,4 @@
+{
+  "model": "deepseek-flash",
+  "content": "{\"detected_domain\":\"work\",\"domain_switch\":{\"occurred\":true,\"from_domain\":\"research\",\"to_domain\":\"work\"},\"state_candidates\":[{\"target_domain\":\"work\",\"slot\":\"task\",\"summary\":\"科室交接单中同一条回执重复登记，已合并重复项，原始记录保留在质控夹\",\"evidence\":\"科室交接单里同一条回执重复登记了，我刚把重复项合并，原始记录保留在质控夹里。\",\"checkpoint_hint\":{\"stopped_at\":\"重复回执已合并\",\"next_action\":null},\"potential_invalidation\":false},{\"target_domain\":\"shared_resource\",\"slot\":\"current_active_domain\",\"summary\":\"用户明确切回工作领域\",\"evidence\":\"先切回工作\",\"checkpoint_hint\":{\"stopped_at\":null,\"next_action\":null},\"potential_invalidation\":false}]}"
+}

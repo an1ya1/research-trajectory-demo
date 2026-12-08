@@ -1,0 +1,7 @@
+{
+  "output/2026-12-03-bidirectional-recovery/manifest.json": "961b088bd419b8628768c1453d0588b88908081e6580cdd38e8b485abf7b54c4",
+  "output/2026-12-03-state-route-memory-ablation/manifest.json": "f327394c3a06423d024f0aba2670bfc90ff8efb409ce68042cb69cae2170b29c",
+  "output/2026-12-03-bidirectional-recovery/rubric.md": "9a999f85a3a98389b648ebaa9ff371c3f9d9f78e69a62efdc40cfcb48b83d85f",
+  "output/2026-12-03-oracle-recovery/run.py": "5ce9972f5b3993fbc8b229ca6d3ec8a7f164bb202d542b2b0161e1fceb9dd5fb",
+  "output/2026-12-03-oracle-recovery/protocol.md": "ddf9e77a17e275b4c9082d4d7bd5706eb8c882a5612489afa825aa4ea1474378"
+}

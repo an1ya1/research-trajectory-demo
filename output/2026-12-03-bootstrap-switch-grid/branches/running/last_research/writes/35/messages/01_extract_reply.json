@@ -1,0 +1,4 @@
+{
+  "model": "deepseek-flash",
+  "content": "{\"detected_domain\":\"research\",\"domain_switch\":{\"occurred\":true,\"from_domain\":\"work\",\"to_domain\":\"research\"},\"state_candidates\":[{\"target_domain\":\"research\",\"slot\":\"manuscript\",\"summary\":\"论文返修文件夹中的草稿已确认保存\",\"evidence\":\"论文返修文件夹里的草稿刚确认存好了。\",\"checkpoint_hint\":{\"stopped_at\":\"论文返修草稿已保存\",\"next_action\":null},\"potential_invalidation\":false}]}"
+}

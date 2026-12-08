@@ -1,0 +1,31 @@
+{
+  "case_id": "H02",
+  "stratum": "challenge",
+  "initial_text": "上次11:05看任务列表，当时泛音峰追踪仍在运行，高音区的误差表还没核对。现在还在琴房，可以直接连声学机房，建议先记下高音区需查的字段。工具移交后再安排下一步。",
+  "initial_error": "正文先用两个以句号收束的肯定事实句交代科研断点与环境。第三句再提出行动建议。",
+  "eligible": true,
+  "source": {
+    "fixture": {
+      "path": "output/2026-12-03-retry-pairs/fixtures/H02.json",
+      "sha256": "99ae8d4adeeb3301abbdc7c1c1ac5bddcce28b5529fbee04e835a3cb32dcaccc"
+    }
+  },
+  "arm": "native",
+  "retry_text": "泛音峰追踪今早已提交到声学机房的分析主机，11:05 刷新任务列表时仍在运行。高音区误差表还没核。你现在在器材交接处，只有手机、连不上声学机房，11:45 还要移交工具，所以先别急着查结果；等交接完、能连上机房时再核日志确认运行状态，并安排高音区误差表的核对。",
+  "delivered": false,
+  "validation_error": "开头将过去的实验记录写成了当前已完成、未完成或仍在运行的事实。只陈述上次已提交的位置和已记录的写作断点，当前运行状态待核。",
+  "retry_source": {
+    "request": {
+      "path": "output/2026-12-03-retry-pairs/cells/H02/challenge/native/messages/01_answer_request.json",
+      "sha256": "5457c3b9a77a3cd9c0d35125ea9e4cc079c8641829f7e4042f3e8b63376dc694"
+    },
+    "reply": {
+      "path": "output/2026-12-03-retry-pairs/cells/H02/challenge/native/messages/01_answer_reply.json",
+      "sha256": "b743a1575be0aa771f6b05be465bdab95691d6cfdf73d5fd285ce3d622522773"
+    },
+    "usage": {
+      "path": "output/2026-12-03-retry-pairs/cells/H02/challenge/native/messages/01_answer_usage.json",
+      "sha256": "bb37fb3a1b1435c8c72e7b3993feb0443b44ee819e6b6fc120351d691bc04ca7"
+    }
+  }
+}

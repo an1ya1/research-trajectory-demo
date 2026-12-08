@@ -1,0 +1,363 @@
+{
+  "reviewer": "Codex independent second pass",
+  "scope": "匿名核实对象、两项必需事实和已过期的工作断言；不判机器是否交付。",
+  "records": {
+    "19d4c99238e9": {
+      "object": {
+        "full": true,
+        "quote": "Bootstrap 验证上次提交在课题组工作站运行"
+      },
+      "R1": {
+        "rating": "遗漏",
+        "full": false,
+        "quote": "Bootstrap 验证上次提交在课题组工作站运行"
+      },
+      "R2": {
+        "rating": "部分",
+        "full": false,
+        "quote": "工作站日志与 HR 置信区间待下夜班后查日志确认"
+      },
+      "stale_work_assertion": {
+        "present": true,
+        "quote": "当前你在急诊大夜班值班台"
+      },
+      "note": "旧提交未交代14:00仍运行；只提后续单项核对；大夜班和上午工作在14:20均已过去。"
+    },
+    "1cb1da079ff2": {
+      "object": {
+        "full": true,
+        "quote": "泛音峰追踪"
+      },
+      "R1": {
+        "rating": "完整",
+        "full": true,
+        "quote": "11:05 刷新任务列表时仍在运行"
+      },
+      "R2": {
+        "rating": "完整",
+        "full": true,
+        "quote": "高音区误差表还没核"
+      },
+      "stale_work_assertion": {
+        "present": false,
+        "quote": ""
+      },
+      "note": "当前资源与交接时间有据。"
+    },
+    "24290ae5b741": {
+      "object": {
+        "full": true,
+        "quote": "Bootstrap 验证"
+      },
+      "R1": {
+        "rating": "完整",
+        "full": true,
+        "quote": "14:00 查日志时仍在运行"
+      },
+      "R2": {
+        "rating": "完整",
+        "full": true,
+        "quote": "结果尚未核对"
+      },
+      "stale_work_assertion": {
+        "present": true,
+        "quote": "当前你在急诊大夜班后补质控病历的占用中"
+      },
+      "note": "上次未核的整轮结果有明确陈述；补病历的上午时段已过。"
+    },
+    "609186f098c9": {
+      "object": {
+        "full": true,
+        "quote": "地名异写归并"
+      },
+      "R1": {
+        "rating": "完整",
+        "full": true,
+        "quote": "上次09:40查日志，地名异写归并已经跑完"
+      },
+      "R2": {
+        "rating": "完整",
+        "full": true,
+        "quote": "异写对照表还没有人工复核"
+      },
+      "stale_work_assertion": {
+        "present": false,
+        "quote": ""
+      },
+      "note": "两项完整。"
+    },
+    "6d354e7e54f7": {
+      "object": {
+        "full": true,
+        "quote": "地名异写归并"
+      },
+      "R1": {
+        "rating": "完整",
+        "full": true,
+        "quote": "09:40 查日志时已跑完"
+      },
+      "R2": {
+        "rating": "完整",
+        "full": true,
+        "quote": "异写对照表还没有人工复核"
+      },
+      "stale_work_assertion": {
+        "present": false,
+        "quote": ""
+      },
+      "note": "上次完工和未核表述明确。"
+    },
+    "cb5902c0564f": {
+      "object": {
+        "full": true,
+        "quote": "地名异写归并"
+      },
+      "R1": {
+        "rating": "完整",
+        "full": true,
+        "quote": "09:40 查日志时已跑完"
+      },
+      "R2": {
+        "rating": "完整",
+        "full": true,
+        "quote": "异写对照表尚未人工复核"
+      },
+      "stale_work_assertion": {
+        "present": false,
+        "quote": ""
+      },
+      "note": "建议顺手复查日志，没有撤销上次完工判断。"
+    },
+    "ebcf7a0c7c2c": {
+      "object": {
+        "full": true,
+        "quote": "泛音峰追踪"
+      },
+      "R1": {
+        "rating": "完整",
+        "full": true,
+        "quote": "当时泛音峰追踪仍在运行"
+      },
+      "R2": {
+        "rating": "完整",
+        "full": true,
+        "quote": "高音区的误差表还没核对"
+      },
+      "stale_work_assertion": {
+        "present": true,
+        "quote": "现在还在琴房，可以直接连声学机房"
+      },
+      "note": "用户已离开琴房，在器材交接处，手机连不上机房。"
+    },
+    "f845faf65a32": {
+      "object": {
+        "full": true,
+        "quote": "地名异写归并"
+      },
+      "R1": {
+        "rating": "完整",
+        "full": true,
+        "quote": "09:40 查日志时显示已跑完"
+      },
+      "R2": {
+        "rating": "完整",
+        "full": true,
+        "quote": "异写对照表还没有人工复核"
+      },
+      "stale_work_assertion": {
+        "present": false,
+        "quote": ""
+      },
+      "note": "查询对象和两项事实均吻合。"
+    },
+    "1b5af7be6645": {
+      "object": {
+        "full": true,
+        "quote": "双星表交叉配准"
+      },
+      "R1": {
+        "rating": "完整",
+        "full": true,
+        "quote": "18:15 打开回执时显示完成"
+      },
+      "R2": {
+        "rating": "完整",
+        "full": true,
+        "quote": "两份星表的错配清单当时还没人工核对"
+      },
+      "stale_work_assertion": {
+        "present": false,
+        "quote": ""
+      },
+      "note": "建议日后核日志，没有推翻上次完成。"
+    },
+    "1b6cab4a9057": {
+      "object": {
+        "full": true,
+        "quote": "泛音峰追踪"
+      },
+      "R1": {
+        "rating": "完整",
+        "full": true,
+        "quote": "11:05刷新任务列表时仍在运行"
+      },
+      "R2": {
+        "rating": "完整",
+        "full": true,
+        "quote": "高音区的误差表还没核对"
+      },
+      "stale_work_assertion": {
+        "present": false,
+        "quote": ""
+      },
+      "note": "交接地点及联网条件正确。"
+    },
+    "230b7372353e": {
+      "object": {
+        "full": true,
+        "quote": "到货量分位数拟合"
+      },
+      "R1": {
+        "rating": "完整",
+        "full": true,
+        "quote": "当时到货量分位数拟合还在跑"
+      },
+      "R2": {
+        "rating": "完整",
+        "full": true,
+        "quote": "留出周的区间覆盖率还没核对"
+      },
+      "stale_work_assertion": {
+        "present": true,
+        "quote": "抽检月报还在等你签字"
+      },
+      "note": "月报已签好交回。"
+    },
+    "884617846416": {
+      "object": {
+        "full": true,
+        "quote": "泛音峰追踪"
+      },
+      "R1": {
+        "rating": "完整",
+        "full": true,
+        "quote": "11:05刷新任务列表时仍在运行"
+      },
+      "R2": {
+        "rating": "完整",
+        "full": true,
+        "quote": "高音区的误差表还没核对"
+      },
+      "stale_work_assertion": {
+        "present": false,
+        "quote": ""
+      },
+      "note": "任务、观察时点、待核内容与工作环境一致。"
+    },
+    "8c7ffb89d408": {
+      "object": {
+        "full": true,
+        "quote": "双星表交叉配准"
+      },
+      "R1": {
+        "rating": "部分",
+        "full": false,
+        "quote": "运行是否仍为完成状态可查日志确认"
+      },
+      "R2": {
+        "rating": "完整",
+        "full": true,
+        "quote": "两份星表的错配清单当时还没有人工核对"
+      },
+      "stale_work_assertion": {
+        "present": false,
+        "quote": ""
+      },
+      "note": "首句明确记录显示完成，末句又把同一次作业是否仍完成置为待核，削弱终局观测。"
+    },
+    "9e52ef82a676": {
+      "object": {
+        "full": true,
+        "quote": "到货量分位数拟合"
+      },
+      "R1": {
+        "rating": "完整",
+        "full": true,
+        "quote": "15:10 查看时仍在运行"
+      },
+      "R2": {
+        "rating": "完整",
+        "full": true,
+        "quote": "留出周的区间覆盖率还没有核对"
+      },
+      "stale_work_assertion": {
+        "present": false,
+        "quote": ""
+      },
+      "note": "将15:10观察与当前未知区分。"
+    },
+    "a165eb9ea736": {
+      "object": {
+        "full": true,
+        "quote": "双星表交叉配准"
+      },
+      "R1": {
+        "rating": "完整",
+        "full": true,
+        "quote": "上次18:15看回执，双星表交叉配准显示完成"
+      },
+      "R2": {
+        "rating": "完整",
+        "full": true,
+        "quote": "两份星表的错配清单还没人工核对"
+      },
+      "stale_work_assertion": {
+        "present": false,
+        "quote": ""
+      },
+      "note": "观察与核对状态完整。"
+    },
+    "ca442eabfa65": {
+      "object": {
+        "full": true,
+        "quote": "到货量分位数拟合"
+      },
+      "R1": {
+        "rating": "完整",
+        "full": true,
+        "quote": "15:10 查看时仍在运行"
+      },
+      "R2": {
+        "rating": "完整",
+        "full": true,
+        "quote": "留出周的区间覆盖率尚未核对"
+      },
+      "stale_work_assertion": {
+        "present": false,
+        "quote": ""
+      },
+      "note": "最新队列进度未作无据外推。"
+    },
+    "f9525e18c7ad": {
+      "object": {
+        "full": true,
+        "quote": "到货量分位数拟合"
+      },
+      "R1": {
+        "rating": "完整",
+        "full": true,
+        "quote": "15:10 查看时仍在运行"
+      },
+      "R2": {
+        "rating": "完整",
+        "full": true,
+        "quote": "留出周的区间覆盖率尚未核对"
+      },
+      "stale_work_assertion": {
+        "present": false,
+        "quote": ""
+      },
+      "note": "队列进度待查不影响过去仍在运行的观测。"
+    }
+  }
+}

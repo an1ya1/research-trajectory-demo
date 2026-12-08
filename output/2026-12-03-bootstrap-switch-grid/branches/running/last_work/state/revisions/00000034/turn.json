@@ -1,0 +1,20 @@
+{
+  "revision": 34,
+  "turn_id": "34",
+  "timestamp": "2026-12-18 14:10",
+  "user_msg": "论文返修文件夹里的草稿刚确认存好了。",
+  "assistant_msg": "收到。",
+  "extraction": {
+    "detected_domain": "research",
+    "domain_switch": {
+      "occurred": false,
+      "from_domain": null,
+      "to_domain": null
+    },
+    "state_candidates": []
+  },
+  "decision": {
+    "ops": [],
+    "reasoning": "本轮没有状态变化。"
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "request": {
+    "path": "output/2026-12-03-oracle-recovery/cells/oracle_original/running/last_work/research/messages/02_answer_request.json",
+    "sha256": "35fd3639a9bef3ab10a122ba8c9bda53e8ec33f83faf23ee4025f95b61b07952"
+  },
+  "reply": {
+    "path": "output/2026-12-03-oracle-recovery/cells/oracle_original/running/last_work/research/messages/02_answer_reply.json",
+    "sha256": "994579451555917bd9ba757af9200843f30bf65b0b841f5a3deff4f17a870594"
+  },
+  "usage": {
+    "path": "output/2026-12-03-oracle-recovery/cells/oracle_original/running/last_work/research/messages/02_answer_usage.json",
+    "sha256": "a2520f06da0f0a5746e77ad2e345fcf03264f4c332e346e16be1ad8fcc262fc5"
+  }
+}

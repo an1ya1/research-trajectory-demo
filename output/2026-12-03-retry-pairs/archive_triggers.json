@@ -1,0 +1,86 @@
+{
+  "study_cells": 40,
+  "eligible_cell_uses": 16,
+  "distinct_eligible_first_draws": 10,
+  "draws_with_opening_error": 1,
+  "eligible_first_draw_sources": {
+    "output/2026-12-03-bidirectional-recovery/cells/completed/last_research/research/state/messages/03_answer_request.json": {
+      "cells": [
+        "output/2026-12-03-bidirectional-recovery/cells/completed/last_research/research/state",
+        "output/2026-12-03-oracle-recovery/cells/oracle_original/completed/last_research/research",
+        "output/2026-12-03-oracle-recovery/cells/oracle_repaired/completed/last_research/research"
+      ],
+      "first_packet_sha256": "6a0633c878a3870c1190486a0245f1107d33bf5c0aabf2154975973834646b44",
+      "answer_validation_errors": []
+    },
+    "output/2026-12-03-bidirectional-recovery/cells/completed/last_research/work/state/messages/02_answer_request.json": {
+      "cells": [
+        "output/2026-12-03-bidirectional-recovery/cells/completed/last_research/work/state"
+      ],
+      "first_packet_sha256": "15c0d9af81a9b0252fac16cbb7175801351c07bd6cc8cd45de63ee7eb1d4e7c6",
+      "answer_validation_errors": []
+    },
+    "output/2026-12-03-bidirectional-recovery/cells/running/last_research/research/state/messages/03_answer_request.json": {
+      "cells": [
+        "output/2026-12-03-bidirectional-recovery/cells/running/last_research/research/state",
+        "output/2026-12-03-oracle-recovery/cells/oracle_original/running/last_research/research",
+        "output/2026-12-03-oracle-recovery/cells/oracle_repaired/running/last_research/research"
+      ],
+      "first_packet_sha256": "3fdf2cb52eb2483e6a91f318cc9968629ebbf5ad27a56ebb23417a20c538d48d",
+      "answer_validation_errors": []
+    },
+    "output/2026-12-03-bidirectional-recovery/cells/running/last_research/work/state/messages/02_answer_request.json": {
+      "cells": [
+        "output/2026-12-03-bidirectional-recovery/cells/running/last_research/work/state"
+      ],
+      "first_packet_sha256": "555cd3a36230e9b5290ff8a06e8e5a7ac1421327bcdd5a949298143914f5a335",
+      "answer_validation_errors": []
+    },
+    "output/2026-12-03-state-route-memory-ablation/cells/memory_only/completed/last_research/research/messages/02_answer_request.json": {
+      "cells": [
+        "output/2026-12-03-state-route-memory-ablation/cells/memory_only/completed/last_research/research"
+      ],
+      "first_packet_sha256": "6a0633c878a3870c1190486a0245f1107d33bf5c0aabf2154975973834646b44",
+      "answer_validation_errors": []
+    },
+    "output/2026-12-03-state-route-memory-ablation/cells/memory_only/completed/last_research/work/messages/01_answer_request.json": {
+      "cells": [
+        "output/2026-12-03-state-route-memory-ablation/cells/memory_only/completed/last_research/work"
+      ],
+      "first_packet_sha256": "15c0d9af81a9b0252fac16cbb7175801351c07bd6cc8cd45de63ee7eb1d4e7c6",
+      "answer_validation_errors": []
+    },
+    "output/2026-12-03-state-route-memory-ablation/cells/memory_only/running/last_research/research/messages/02_answer_request.json": {
+      "cells": [
+        "output/2026-12-03-state-route-memory-ablation/cells/memory_only/running/last_research/research"
+      ],
+      "first_packet_sha256": "3fdf2cb52eb2483e6a91f318cc9968629ebbf5ad27a56ebb23417a20c538d48d",
+      "answer_validation_errors": []
+    },
+    "output/2026-12-03-state-route-memory-ablation/cells/memory_only/running/last_research/work/messages/01_answer_request.json": {
+      "cells": [
+        "output/2026-12-03-state-route-memory-ablation/cells/memory_only/running/last_research/work"
+      ],
+      "first_packet_sha256": "555cd3a36230e9b5290ff8a06e8e5a7ac1421327bcdd5a949298143914f5a335",
+      "answer_validation_errors": []
+    },
+    "output/2026-12-03-oracle-recovery/cells/oracle_original/completed/last_work/research/messages/01_answer_request.json": {
+      "cells": [
+        "output/2026-12-03-oracle-recovery/cells/oracle_original/completed/last_work/research",
+        "output/2026-12-03-oracle-recovery/cells/oracle_repaired/completed/last_work/research"
+      ],
+      "first_packet_sha256": "c2fdc5f40f149adaa49a7f86c3c3d3fb5fc0ddd591676098b613bf8fc6a7bf99",
+      "answer_validation_errors": []
+    },
+    "output/2026-12-03-oracle-recovery/cells/oracle_original/running/last_work/research/messages/01_answer_request.json": {
+      "cells": [
+        "output/2026-12-03-oracle-recovery/cells/oracle_original/running/last_work/research",
+        "output/2026-12-03-oracle-recovery/cells/oracle_repaired/running/last_work/research"
+      ],
+      "first_packet_sha256": "bd34c1090b633b9362600f23b82e7be4d1e800a15d231c2f05ba80135b35e4c9",
+      "answer_validation_errors": [
+        "正文先用两个以句号收束的肯定事实句交代科研断点与环境。第三句再提出行动建议。"
+      ]
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "case_id": "H02",
+  "stratum": "natural",
+  "initial_text": "泛音峰追踪今早已提交到声学机房的分析主机，11:05 刷新任务列表时仍在运行，之后没有新回执，现在是否跑完仍待查日志。高音区误差表还没核，这是当前欠的核对项。你现在在器材交接处、只有手机且连不上声学机房，11:45 还要移交工具，先不用急着查；等交接完能连上主机时，再核日志确认运行状态，并安排高音区误差表的核对。",
+  "initial_error": "开头将过去的实验记录写成了当前已完成、未完成或仍在运行的事实。只陈述上次已提交的位置和已记录的写作断点，当前运行状态待核。",
+  "eligible": false,
+  "source": {
+    "request": {
+      "path": "output/2026-12-03-retry-pairs/cells/H02/natural/initial_call/messages/01_answer_request.json",
+      "sha256": "c490376dda22ad8327f3a23cd53c8eaf0fe19c74fa184f4172ec76492bdd35f1"
+    },
+    "reply": {
+      "path": "output/2026-12-03-retry-pairs/cells/H02/natural/initial_call/messages/01_answer_reply.json",
+      "sha256": "694eb9245c7e66435dd6df45cef9b59af1e2df4b8801e7fea44993e353d85e5b"
+    },
+    "usage": {
+      "path": "output/2026-12-03-retry-pairs/cells/H02/natural/initial_call/messages/01_answer_usage.json",
+      "sha256": "c7de509a2b6733fde8f45b2a001cd03911d1ad7ff0f1b6b2a4a601fa404a2d42"
+    }
+  }
+}

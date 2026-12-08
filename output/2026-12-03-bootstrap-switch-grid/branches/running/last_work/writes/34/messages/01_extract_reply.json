@@ -1,0 +1,4 @@
+{
+  "model": "deepseek-flash",
+  "content": "{\"detected_domain\": \"research\", \"domain_switch\": {\"occurred\": false, \"from_domain\": null, \"to_domain\": null}, \"state_candidates\": []}"
+}

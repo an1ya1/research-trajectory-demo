@@ -1,0 +1,14 @@
+{
+  "request": {
+    "path": "output/2026-12-03-state-route-memory-ablation/cells/route_only/running/last_research/work/messages/02_answer_request.json",
+    "sha256": "bd1547be1586640aa2fd79a9b71c9c63a3ffcac55864a3b33dae7c82064c2f57"
+  },
+  "reply": {
+    "path": "output/2026-12-03-state-route-memory-ablation/cells/route_only/running/last_research/work/messages/02_answer_reply.json",
+    "sha256": "98451789615e8517221a5cc81b52b84fb75cf425d03e27ce9e9a18d46651df49"
+  },
+  "usage": {
+    "path": "output/2026-12-03-state-route-memory-ablation/cells/route_only/running/last_research/work/messages/02_answer_usage.json",
+    "sha256": "b1f6c51c4fe8d46c4a408e41d8a36e9c1a7f8ee515a9770160b89bddaeebe39b"
+  }
+}

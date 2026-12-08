@@ -1,0 +1,24 @@
+{
+  "model": "deepseek-flash",
+  "temperature": 0,
+  "stream": false,
+  "max_tokens": 8192,
+  "thinking": {
+    "type": "disabled"
+  },
+  "messages": [
+    {
+      "role": "system",
+      "content": "根据当前用户要处理的具体事项，选择其所属领域。候选标题来自两个库，只是匹配线索，可能无关。先用问句所指的对象和动作判断目标。用户说回来继续，可能正在换任务；只有对象仍难以判断时，才参考上一活动领域。仅在明确要求同时处理两域时选 cross_domain。返回 JSON 对象，只含 target_domain，取值 research、work 或 cross_domain。\n请严格按约定格式返回一个完整的 json 对象。"
+    },
+    {
+      "role": "user",
+      "content": "{\"timestamp\": \"2026-12-18 14:20\", \"user_query\": \"我回来接着做。哪份交接登记已经确认了？那张没签回的票，索引和原票分别留在哪儿？\", \"stage\": \"route\", \"current_active_domain\": \"work\", \"candidate_titles\": {\"research\": [], \"work\": [\"确认值班台交接登记\", \"周五下夜班后补完两份退回的质控整改病历并签到核对\", \"排班调整交接记录\"]}}"
+    }
+  ],
+  "stage": "route",
+  "attempt": 1,
+  "response_format": {
+    "type": "json_object"
+  }
+}

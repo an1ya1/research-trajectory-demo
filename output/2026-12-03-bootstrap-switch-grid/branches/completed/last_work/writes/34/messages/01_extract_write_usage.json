@@ -1,0 +1,22 @@
+[
+  {
+    "request_id": "9f61d2934b824033a4c2b6212e3ab8f8",
+    "stage": "extract",
+    "attempt": 1,
+    "submitted": null,
+    "http_status": null,
+    "outcome": "pending",
+    "prompt_tokens": null,
+    "completion_tokens": null
+  },
+  {
+    "request_id": "9f61d2934b824033a4c2b6212e3ab8f8",
+    "stage": "extract",
+    "attempt": 1,
+    "submitted": true,
+    "http_status": 200,
+    "outcome": "response",
+    "prompt_tokens": 1351,
+    "completion_tokens": 36
+  }
+]

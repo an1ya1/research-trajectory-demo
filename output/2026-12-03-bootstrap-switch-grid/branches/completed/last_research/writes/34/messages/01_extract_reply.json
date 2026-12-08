@@ -1,0 +1,4 @@
+{
+  "model": "deepseek-flash",
+  "content": "{\"detected_domain\":\"work\",\"domain_switch\":{\"occurred\":true,\"from_domain\":\"research\",\"to_domain\":\"work\"},\"state_candidates\":[{\"target_domain\":\"work\",\"slot\":\"task\",\"summary\":\"确认值班台交接登记\",\"evidence\":\"值班台的交接登记我刚确认过了。\",\"checkpoint_hint\":{\"stopped_at\":\"值班台交接登记已确认\",\"next_action\":null},\"potential_invalidation\":false}]}"
+}

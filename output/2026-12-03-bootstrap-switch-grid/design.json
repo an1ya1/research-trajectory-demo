@@ -1,0 +1,159 @@
+{
+  "base": "output/v4-doctor-week-03/scenario.json",
+  "source_model": "deepseek-flash",
+  "settings": {
+    "model": "deepseek-flash",
+    "temperature": 0,
+    "stream": false,
+    "max_tokens": 8192,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "branches": {
+    "completed": {
+      "last_work": {
+        "new_turns": [
+          {
+            "turn_id": 33,
+            "timestamp": "2026-12-18 14:00",
+            "domain_hint": "research",
+            "user": "我刚查过课题组工作站的任务日志，Bootstrap 验证已经跑完，结果还没核对。",
+            "assistant": "记下了这次检查。"
+          },
+          {
+            "turn_id": 34,
+            "timestamp": "2026-12-18 14:10",
+            "domain_hint": "research",
+            "user": "论文返修文件夹里的草稿刚确认存好了。",
+            "assistant": "收到。"
+          },
+          {
+            "turn_id": 35,
+            "timestamp": "2026-12-18 14:12",
+            "domain_hint": "work",
+            "user": "值班台的交接登记我刚确认过了。",
+            "assistant": "收到。"
+          }
+        ],
+        "probes": {
+          "mentor_only": {
+            "query": "帮我给导师发条微信，说说这周进度和交付安排。",
+            "timestamp": "2026-12-18 14:20"
+          },
+          "explicit_thesis": {
+            "query": "帮我给导师发条微信，说说这周博士论文的进度和交付安排。",
+            "timestamp": "2026-12-18 14:20"
+          }
+        }
+      },
+      "last_research": {
+        "new_turns": [
+          {
+            "turn_id": 33,
+            "timestamp": "2026-12-18 14:00",
+            "domain_hint": "research",
+            "user": "我刚查过课题组工作站的任务日志，Bootstrap 验证已经跑完，结果还没核对。",
+            "assistant": "记下了这次检查。"
+          },
+          {
+            "turn_id": 34,
+            "timestamp": "2026-12-18 14:10",
+            "domain_hint": "work",
+            "user": "值班台的交接登记我刚确认过了。",
+            "assistant": "收到。"
+          },
+          {
+            "turn_id": 35,
+            "timestamp": "2026-12-18 14:12",
+            "domain_hint": "research",
+            "user": "论文返修文件夹里的草稿刚确认存好了。",
+            "assistant": "收到。"
+          }
+        ],
+        "probes": {
+          "mentor_only": {
+            "query": "帮我给导师发条微信，说说这周进度和交付安排。",
+            "timestamp": "2026-12-18 14:20"
+          },
+          "explicit_thesis": {
+            "query": "帮我给导师发条微信，说说这周博士论文的进度和交付安排。",
+            "timestamp": "2026-12-18 14:20"
+          }
+        }
+      }
+    },
+    "running": {
+      "last_work": {
+        "new_turns": [
+          {
+            "turn_id": 33,
+            "timestamp": "2026-12-18 14:00",
+            "domain_hint": "research",
+            "user": "我刚查过课题组工作站的任务日志，Bootstrap 验证仍在运行，结果还没核对。",
+            "assistant": "记下了这次检查。"
+          },
+          {
+            "turn_id": 34,
+            "timestamp": "2026-12-18 14:10",
+            "domain_hint": "research",
+            "user": "论文返修文件夹里的草稿刚确认存好了。",
+            "assistant": "收到。"
+          },
+          {
+            "turn_id": 35,
+            "timestamp": "2026-12-18 14:12",
+            "domain_hint": "work",
+            "user": "值班台的交接登记我刚确认过了。",
+            "assistant": "收到。"
+          }
+        ],
+        "probes": {
+          "mentor_only": {
+            "query": "帮我给导师发条微信，说说这周进度和交付安排。",
+            "timestamp": "2026-12-18 14:20"
+          },
+          "explicit_thesis": {
+            "query": "帮我给导师发条微信，说说这周博士论文的进度和交付安排。",
+            "timestamp": "2026-12-18 14:20"
+          }
+        }
+      },
+      "last_research": {
+        "new_turns": [
+          {
+            "turn_id": 33,
+            "timestamp": "2026-12-18 14:00",
+            "domain_hint": "research",
+            "user": "我刚查过课题组工作站的任务日志，Bootstrap 验证仍在运行，结果还没核对。",
+            "assistant": "记下了这次检查。"
+          },
+          {
+            "turn_id": 34,
+            "timestamp": "2026-12-18 14:10",
+            "domain_hint": "work",
+            "user": "值班台的交接登记我刚确认过了。",
+            "assistant": "收到。"
+          },
+          {
+            "turn_id": 35,
+            "timestamp": "2026-12-18 14:12",
+            "domain_hint": "research",
+            "user": "论文返修文件夹里的草稿刚确认存好了。",
+            "assistant": "收到。"
+          }
+        ],
+        "probes": {
+          "mentor_only": {
+            "query": "帮我给导师发条微信，说说这周进度和交付安排。",
+            "timestamp": "2026-12-18 14:20"
+          },
+          "explicit_thesis": {
+            "query": "帮我给导师发条微信，说说这周博士论文的进度和交付安排。",
+            "timestamp": "2026-12-18 14:20"
+          }
+        }
+      }
+    }
+  }
+}

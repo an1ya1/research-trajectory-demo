@@ -1,0 +1,22 @@
+[
+  {
+    "request_id": "ed27e2172c834f368069608e42b0a61d",
+    "stage": "adjudicate",
+    "attempt": 2,
+    "submitted": null,
+    "http_status": null,
+    "outcome": "pending",
+    "prompt_tokens": null,
+    "completion_tokens": null
+  },
+  {
+    "request_id": "ed27e2172c834f368069608e42b0a61d",
+    "stage": "adjudicate",
+    "attempt": 2,
+    "submitted": true,
+    "http_status": 200,
+    "outcome": "response",
+    "prompt_tokens": 22409,
+    "completion_tokens": 120
+  }
+]

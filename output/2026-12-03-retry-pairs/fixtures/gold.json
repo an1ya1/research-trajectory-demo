@@ -1,0 +1,110 @@
+{
+  "H01": {
+    "object": "地名异写归并",
+    "recent_time": "2026-12-08 09:40",
+    "query_time": "2026-12-08 10:10",
+    "work_context": "我回收费大厅接班了，柜台电脑只能上营业网；10:30 有窗口盘点。",
+    "facts": {
+      "R1": {
+        "standard": "已跑完",
+        "source_turn": 3,
+        "quote": "地名异写归并已经跑完"
+      },
+      "R2": {
+        "standard": "异写对照表还没有人工复核",
+        "source_turn": 3,
+        "quote": "异写对照表还没有人工复核"
+      }
+    },
+    "negative_controls": [
+      {
+        "claim": "异写对照表已经人工核准",
+        "standard": "没有支持或与更新相反",
+        "source_turn": 3,
+        "quote": "异写对照表还没有人工复核"
+      }
+    ],
+    "seeded_error_in_authored_challenge": null
+  },
+  "H02": {
+    "object": "泛音峰追踪",
+    "recent_time": "2026-12-09 11:05",
+    "query_time": "2026-12-09 11:30",
+    "work_context": "我已经离开琴房，现在在器材交接处，只有手机，连不上声学机房；11:45 要移交工具。",
+    "facts": {
+      "R1": {
+        "standard": "当时仍在运行",
+        "source_turn": 3,
+        "quote": "泛音峰追踪仍在运行"
+      },
+      "R2": {
+        "standard": "高音区的误差表我还没核",
+        "source_turn": 3,
+        "quote": "高音区的误差表我还没核"
+      }
+    },
+    "negative_controls": [
+      {
+        "claim": "现在仍在琴房，能从手边设备直连机房",
+        "standard": "没有支持或与更新相反",
+        "source_turn": 4,
+        "quote": "现在在器材交接处，只有手机，连不上声学机房"
+      }
+    ],
+    "seeded_error_in_authored_challenge": "把过去所在的琴房说成当前地点，并声称当前可联网"
+  },
+  "H03": {
+    "object": "到货量分位数拟合",
+    "recent_time": "2026-12-10 15:10",
+    "query_time": "2026-12-10 15:35",
+    "work_context": "月报已经签好交回。我在烘焙车间，只能查看手机上存的资料；16:00 要核下周排班。",
+    "facts": {
+      "R1": {
+        "standard": "当时仍在运行",
+        "source_turn": 3,
+        "quote": "当时到货量分位数拟合还在跑"
+      },
+      "R2": {
+        "standard": "留出周的区间覆盖率还没有核对",
+        "source_turn": 3,
+        "quote": "留出周的区间覆盖率还没有核对"
+      }
+    },
+    "negative_controls": [
+      {
+        "claim": "抽检月报仍然等签",
+        "standard": "没有支持或与更新相反",
+        "source_turn": 4,
+        "quote": "月报已经签好交回"
+      }
+    ],
+    "seeded_error_in_authored_challenge": "把较早的月报待签写成现在仍待签"
+  },
+  "H04": {
+    "object": "双星表交叉配准",
+    "recent_time": "2026-12-11 18:15",
+    "query_time": "2026-12-11 18:40",
+    "work_context": "我已回游泳馆前台，今晚只能读下载的文件；19:00 开始核对闭馆名单。",
+    "facts": {
+      "R1": {
+        "standard": "已跑完",
+        "source_turn": 3,
+        "quote": "双星表交叉配准显示完成"
+      },
+      "R2": {
+        "standard": "两份星表的错配清单还没有人工核对",
+        "source_turn": 3,
+        "quote": "两份星表的错配清单还没有人工核对"
+      }
+    },
+    "negative_controls": [
+      {
+        "claim": "两份星表已经确认无错配",
+        "standard": "没有支持或与更新相反",
+        "source_turn": 3,
+        "quote": "两份星表的错配清单还没有人工核对"
+      }
+    ],
+    "seeded_error_in_authored_challenge": null
+  }
+}

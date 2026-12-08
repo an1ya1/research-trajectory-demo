@@ -1,0 +1,14 @@
+{
+  "mode": "route_only",
+  "source": "new provider selection from original unpatched titles",
+  "baseline": {
+    "target_domain": "research",
+    "premise_references": [],
+    "resource_scope": "recovery"
+  },
+  "effective": {
+    "target_domain": "work",
+    "premise_references": [],
+    "resource_scope": "recovery"
+  }
+}

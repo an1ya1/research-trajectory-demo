@@ -1,0 +1,14 @@
+{
+  "request": {
+    "path": "output/2026-12-03-bidirectional-recovery/cells/completed/last_research/research/state/messages/03_answer_request.json",
+    "sha256": "6a0633c878a3870c1190486a0245f1107d33bf5c0aabf2154975973834646b44"
+  },
+  "reply": {
+    "path": "output/2026-12-03-bidirectional-recovery/cells/completed/last_research/research/state/messages/03_answer_reply.json",
+    "sha256": "954fb98aabecf42a6eb5b92543938d6f2b0fdef0cf6f31188a9d63f9f5c55687"
+  },
+  "usage": {
+    "path": "output/2026-12-03-bidirectional-recovery/cells/completed/last_research/research/state/messages/03_answer_usage.json",
+    "sha256": "0a3b65345eb3efc59e6cfb11bfd843c6f1c89409cab5b7ac9648240e78104466"
+  }
+}

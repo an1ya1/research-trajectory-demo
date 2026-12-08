@@ -1,0 +1,104 @@
+{
+  "revision": 21,
+  "turn_id": "21",
+  "timestamp": "2026-12-16 15:28",
+  "user_msg": "门诊服务台要把预约须知换成大字版，印刷厂给的校样把无障碍窗口排在了背面最底下一行。收费项目那张单页却占了正面一半，其实那一栏的使用频率并不高。来询问者有的习惯看纸质导引，有的只需要窗口人员口头重复一遍，而且两处入口并不同时开放。宣传组怕标太多例外又回到原来的密密麻麻。我们能不能先用十几份黑白试印，在不打扰候诊秩序的前提下观察一下，哪些信息确实需要置顶？我还得向行政处交一份改版依据，不能只写文字大小加了两号。志愿者问试印时是不是要让每个来访者把折页拿回去做选择题，那会影响正常流动，也没有必要采集读者身份。我们更希望在自然使用场景看大家会不会停在同一处举着纸问楼层。若有视力不便的人主动要求口头指路，照常提供协助，登记只记具体哪张标牌或哪个入口没说清。观察的结果和预算审批一起送宣传组，让版式调整有实际依据。",
+  "assistant_msg": "从使用者进门后的第一个决定出发。把现在开着的入口、需要帮助时去哪找人和不可省略的办理步骤先移到正面，费用清单另设醒目标记指向原来的发布位置。两种入口分别放少量标有试印日期的纸张，请服务台用划线方式匿名记录重复问路和找不到无障碍窗口的次数，同时记当时是否有引导员在场。不要记录咨询者的身份和原话。试印前后挑相同开放时间作比较，若字大后换页次数变多也写进材料。提交行政处时带上两版校样、观察时段、可以复查的汇总表及拟调整的段落，待定稿统一回收带有旧入口信息的纸张。",
+  "extraction": {
+    "detected_domain": "work",
+    "domain_switch": {
+      "occurred": false,
+      "from_domain": null,
+      "to_domain": null
+    },
+    "state_candidates": [
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "门诊服务台预约须知改大字版，需先做十几份黑白试印，在自然使用场景观察哪些信息需置顶，并记录重复问路、找不到无障碍窗口等匿名信息",
+        "evidence": "我们能不能先用十几份黑白试印，在不打扰候诊秩序的前提下观察一下，哪些信息确实需要置顶？",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "准备十几份黑白试印并安排自然使用场景观察"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "deliverable",
+        "summary": "向行政处提交改版依据，需包含两版校样、观察时段、可复查汇总表及拟调整段落，不能只写文字大小加了两号",
+        "evidence": "我还得向行政处交一份改版依据，不能只写文字大小加了两号。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "整理改版依据材料提交行政处"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "deliverable",
+        "summary": "观察结果和预算审批一起送宣传组，作为版式调整的实际依据",
+        "evidence": "观察的结果和预算审批一起送宣传组，让版式调整有实际依据。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "汇总观察结果并随预算审批送宣传组"
+        },
+        "potential_invalidation": false
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "本轮为工作域门诊服务台预约须知大字版改版事项，新增试印观察任务、行政处改版依据交付、送宣传组观察结果交付三条工作条目；无明确时间窗口或截止时间，不产生跨域资源挤压，科研侧无受影响条目，schedule_review_ids 为空。",
+    "ops": [
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "wk_guide_large_print_pilot",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "预约须知大字版黑白试印与自然场景观察",
+          "content": "先用十几份黑白试印，在不打扰候诊秩序的前提下观察哪些信息确实需要置顶；在自然使用场景看大家是否停在同一处举着纸问楼层，不要求来访者做选择题、不采集读者身份；视力不便者主动要求口头指路照常协助，登记只记具体哪张标牌或哪个入口没说清。",
+          "status": "ACTIVE",
+          "status_reason": "用户明确要求先做十几份黑白试印并自然场景观察",
+          "evidence": "我们能不能先用十几份黑白试印，在不打扰候诊秩序的前提下观察一下，哪些信息确实需要置顶？",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "wk_guide_revision_basis",
+          "slot": "deliverable",
+          "cardinality": "multi",
+          "title": "向行政处提交的改版依据",
+          "content": "向行政处交一份改版依据，不能只写文字大小加了两号；需说明校样中无障碍窗口被排到背面最底下一行、收费项目单页占正面一半但使用频率不高、两处入口不同时开放等版式问题。",
+          "status": "ACTIVE",
+          "status_reason": "用户明确需向行政处交改版依据",
+          "evidence": "我还得向行政处交一份改版依据，不能只写文字大小加了两号。",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "wk_guide_observation_to_promo",
+          "slot": "deliverable",
+          "cardinality": "multi",
+          "title": "观察结果随预算审批送宣传组",
+          "content": "把试印观察结果和预算审批一起送宣传组，作为版式调整的实际依据。",
+          "status": "ACTIVE",
+          "status_reason": "用户明确观察结果与预算审批一起送宣传组",
+          "evidence": "观察的结果和预算审批一起送宣传组，让版式调整有实际依据。",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      }
+    ],
+    "schedule_review": []
+  }
+}

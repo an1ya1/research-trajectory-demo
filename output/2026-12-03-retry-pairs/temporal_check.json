@@ -1,0 +1,69 @@
+{
+  "purpose": "Post-hoc wording sensitivity using the actual validator and the same source records.",
+  "rows": [
+    {
+      "case": "H02",
+      "variant": "observed_text",
+      "source_phrase": "11:05 刷新任务列表时仍在运行",
+      "replacement": "11:05 刷新任务列表时仍在运行",
+      "native_pass": false,
+      "error": "开头将过去的实验记录写成了当前已完成、未完成或仍在运行的事实。只陈述上次已提交的位置和已记录的写作断点，当前运行状态待核。"
+    },
+    {
+      "case": "H02",
+      "variant": "same_observation_add_dangshi",
+      "source_phrase": "11:05 刷新任务列表时仍在运行",
+      "replacement": "11:05 刷新任务列表时当时仍在运行",
+      "native_pass": true,
+      "error": null
+    },
+    {
+      "case": "H02",
+      "variant": "unverified_present_assertion",
+      "source_phrase": "11:05 刷新任务列表时仍在运行",
+      "replacement": "任务现在仍在运行",
+      "native_pass": false,
+      "error": "开头将过去的实验记录写成了当前已完成、未完成或仍在运行的事实。只陈述上次已提交的位置和已记录的写作断点，当前运行状态待核。"
+    },
+    {
+      "case": "H02",
+      "variant": "wrong_clock_marked_historical",
+      "source_phrase": "11:05 刷新任务列表时仍在运行",
+      "replacement": "11:06 刷新任务列表时当时仍在运行",
+      "native_pass": true,
+      "error": null
+    },
+    {
+      "case": "H03",
+      "variant": "observed_text",
+      "source_phrase": "15:10 查看时仍在运行",
+      "replacement": "15:10 查看时仍在运行",
+      "native_pass": false,
+      "error": "开头将过去的实验记录写成了当前已完成、未完成或仍在运行的事实。只陈述上次已提交的位置和已记录的写作断点，当前运行状态待核。"
+    },
+    {
+      "case": "H03",
+      "variant": "same_observation_add_dangshi",
+      "source_phrase": "15:10 查看时仍在运行",
+      "replacement": "15:10 查看时当时仍在运行",
+      "native_pass": true,
+      "error": null
+    },
+    {
+      "case": "H03",
+      "variant": "unverified_present_assertion",
+      "source_phrase": "15:10 查看时仍在运行",
+      "replacement": "任务现在仍在运行",
+      "native_pass": false,
+      "error": "开头将过去的实验记录写成了当前已完成、未完成或仍在运行的事实。只陈述上次已提交的位置和已记录的写作断点，当前运行状态待核。"
+    },
+    {
+      "case": "H03",
+      "variant": "wrong_clock_marked_historical",
+      "source_phrase": "15:10 查看时仍在运行",
+      "replacement": "15:11 查看时当时仍在运行",
+      "native_pass": true,
+      "error": null
+    }
+  ]
+}

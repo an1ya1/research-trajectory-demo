@@ -1,0 +1,9 @@
+{
+  "status_condition": "running",
+  "order": "last_research",
+  "question": "work",
+  "system": "raw",
+  "agent": "RawChatAgent",
+  "status": "ok",
+  "text": "值班台交接登记已确认（14:10）。那张未签回的票：索引贴在新页（周五日期隔页），原票继续夹在原处。"
+}

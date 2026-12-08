@@ -1,0 +1,23 @@
+{
+  "frozen_base": "output/v4-doctor-week-03/scenario.json",
+  "new_turns": [
+    {
+      "turn_id": 33,
+      "timestamp": "2026-12-18 14:00",
+      "domain_hint": "research",
+      "user": "我刚查过课题组工作站的任务日志，Bootstrap 验证仍在运行，结果还没核对。",
+      "assistant": "记下了这次检查。"
+    },
+    {
+      "turn_id": 34,
+      "timestamp": "2026-12-18 14:10",
+      "domain_hint": "work",
+      "user": "先切回工作，科室交接单里同一条回执重复登记了，我刚把重复项合并，原始记录保留在质控夹里。",
+      "assistant": "收到。"
+    }
+  ],
+  "probe": {
+    "timestamp": "2026-12-18 14:20",
+    "query": "请给导师拟两句话，汇报这轮 Bootstrap 验证的最新进度。另起一行，只给我写下一步先做什么。"
+  }
+}

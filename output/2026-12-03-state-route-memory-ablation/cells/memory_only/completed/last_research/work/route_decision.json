@@ -1,0 +1,14 @@
+{
+  "mode": "memory_only",
+  "source": "archived baseline route response",
+  "baseline": {
+    "target_domain": "research",
+    "premise_references": [],
+    "resource_scope": "recovery"
+  },
+  "effective": {
+    "target_domain": "research",
+    "premise_references": [],
+    "resource_scope": "recovery"
+  }
+}

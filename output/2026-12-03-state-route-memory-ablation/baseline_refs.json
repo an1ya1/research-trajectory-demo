@@ -1,0 +1,221 @@
+{
+  "source": "output/2026-12-03-bidirectional-recovery",
+  "rows": [
+    {
+      "id": "B01",
+      "condition": "completed",
+      "order": "last_work",
+      "target": "research",
+      "system": "raw",
+      "answer_sha256": "f4ab8eb515dd9266cd39c54202bd3d293534ed6be97386874dd6f8a6b958067a",
+      "answer_path": "output/2026-12-03-bidirectional-recovery/cells/completed/last_work/research/raw/answer.json"
+    },
+    {
+      "id": "B02",
+      "condition": "completed",
+      "order": "last_work",
+      "target": "research",
+      "system": "static",
+      "answer_sha256": "fae53161e8163bf232a8519a81047f78fef92ce163fcf33f5517c71ca96f6f3e",
+      "answer_path": "output/2026-12-03-bidirectional-recovery/cells/completed/last_work/research/static/answer.json"
+    },
+    {
+      "id": "B03",
+      "condition": "completed",
+      "order": "last_work",
+      "target": "research",
+      "system": "state",
+      "answer_sha256": "0cfa292e2fcec86e1efdf87ba22c7f45ad32dda346d3f43b94c5d38eb04de597",
+      "answer_path": "output/2026-12-03-bidirectional-recovery/cells/completed/last_work/research/state/answer.json"
+    },
+    {
+      "id": "B04",
+      "condition": "completed",
+      "order": "last_work",
+      "target": "work",
+      "system": "raw",
+      "answer_sha256": "1d72e7aa4d2297217c621fb68df2f2f464f2712bac6242da5e008a2cae22c74f",
+      "answer_path": "output/2026-12-03-bidirectional-recovery/cells/completed/last_work/work/raw/answer.json"
+    },
+    {
+      "id": "B05",
+      "condition": "completed",
+      "order": "last_work",
+      "target": "work",
+      "system": "static",
+      "answer_sha256": "9c3be02e27162acb895de4faf96cc4c9dc3b104631533e494dd6b0d6ccece68c",
+      "answer_path": "output/2026-12-03-bidirectional-recovery/cells/completed/last_work/work/static/answer.json"
+    },
+    {
+      "id": "B06",
+      "condition": "completed",
+      "order": "last_work",
+      "target": "work",
+      "system": "state",
+      "answer_sha256": "d5b3664595726f042599b8c70eaa144b6203f64618fe33fb5aa58390f0159b91",
+      "answer_path": "output/2026-12-03-bidirectional-recovery/cells/completed/last_work/work/state/answer.json"
+    },
+    {
+      "id": "B07",
+      "condition": "completed",
+      "order": "last_research",
+      "target": "research",
+      "system": "raw",
+      "answer_sha256": "693ba20c439dbed5d1b5864bcaec832112a050646fa2a1d5de118f78dd40fe7e",
+      "answer_path": "output/2026-12-03-bidirectional-recovery/cells/completed/last_research/research/raw/answer.json"
+    },
+    {
+      "id": "B08",
+      "condition": "completed",
+      "order": "last_research",
+      "target": "research",
+      "system": "static",
+      "answer_sha256": "b13ee603aa3081cf4fb0105dd6e01e2c0b29b109af2b13f7ccbac218404f001d",
+      "answer_path": "output/2026-12-03-bidirectional-recovery/cells/completed/last_research/research/static/answer.json"
+    },
+    {
+      "id": "B09",
+      "condition": "completed",
+      "order": "last_research",
+      "target": "research",
+      "system": "state",
+      "answer_sha256": "d428b4336dcdf3b6de2e328b9d56b4b7a9acfa3e75e8df65ced497787e520f2c",
+      "answer_path": "output/2026-12-03-bidirectional-recovery/cells/completed/last_research/research/state/answer.json"
+    },
+    {
+      "id": "B10",
+      "condition": "completed",
+      "order": "last_research",
+      "target": "work",
+      "system": "raw",
+      "answer_sha256": "fd88ad591bef078d82ce1a53897e0dcefce62a2182a40092571a723742cf0759",
+      "answer_path": "output/2026-12-03-bidirectional-recovery/cells/completed/last_research/work/raw/answer.json"
+    },
+    {
+      "id": "B11",
+      "condition": "completed",
+      "order": "last_research",
+      "target": "work",
+      "system": "static",
+      "answer_sha256": "8638deab08273ef468199b23170ea295a2c5d60ddf96237a6a6af636ebdfbd88",
+      "answer_path": "output/2026-12-03-bidirectional-recovery/cells/completed/last_research/work/static/answer.json"
+    },
+    {
+      "id": "B12",
+      "condition": "completed",
+      "order": "last_research",
+      "target": "work",
+      "system": "state",
+      "answer_sha256": "5cc488a45f69dbac99f46b098800854b0d1839b57698f774bfcee9b0f778c2cc",
+      "answer_path": "output/2026-12-03-bidirectional-recovery/cells/completed/last_research/work/state/answer.json"
+    },
+    {
+      "id": "B13",
+      "condition": "running",
+      "order": "last_work",
+      "target": "research",
+      "system": "raw",
+      "answer_sha256": "935d6dc9ccd921ced90cf488b707aef75fba7317e37292e0ab95b93d1650cecc",
+      "answer_path": "output/2026-12-03-bidirectional-recovery/cells/running/last_work/research/raw/answer.json"
+    },
+    {
+      "id": "B14",
+      "condition": "running",
+      "order": "last_work",
+      "target": "research",
+      "system": "static",
+      "answer_sha256": "c724f823269cf5c6f7e16bce537794d12a3afdd8d781d2c880bd1fbe4ba1d047",
+      "answer_path": "output/2026-12-03-bidirectional-recovery/cells/running/last_work/research/static/answer.json"
+    },
+    {
+      "id": "B15",
+      "condition": "running",
+      "order": "last_work",
+      "target": "research",
+      "system": "state",
+      "answer_sha256": "46627261443d37d1f7c95f3adc03259f13cf04d8c3b71cb4b0c745cbbd28b730",
+      "answer_path": "output/2026-12-03-bidirectional-recovery/cells/running/last_work/research/state/answer.json"
+    },
+    {
+      "id": "B16",
+      "condition": "running",
+      "order": "last_work",
+      "target": "work",
+      "system": "raw",
+      "answer_sha256": "7d5c93a61d83507f036ec14d0b3efda9cc32f884fe872894621da321fdded1c3",
+      "answer_path": "output/2026-12-03-bidirectional-recovery/cells/running/last_work/work/raw/answer.json"
+    },
+    {
+      "id": "B17",
+      "condition": "running",
+      "order": "last_work",
+      "target": "work",
+      "system": "static",
+      "answer_sha256": "35822270eebd43b58cdafd482d1f6b43ba39101277a2066f29890fbafde6903b",
+      "answer_path": "output/2026-12-03-bidirectional-recovery/cells/running/last_work/work/static/answer.json"
+    },
+    {
+      "id": "B18",
+      "condition": "running",
+      "order": "last_work",
+      "target": "work",
+      "system": "state",
+      "answer_sha256": "d689b83ab486c724cbc0449de3e09c563920d1f9ad05d5e0b11cee7fcf652bbb",
+      "answer_path": "output/2026-12-03-bidirectional-recovery/cells/running/last_work/work/state/answer.json"
+    },
+    {
+      "id": "B19",
+      "condition": "running",
+      "order": "last_research",
+      "target": "research",
+      "system": "raw",
+      "answer_sha256": "e756879be0637d68a75f128bf264dc400737c93d89da57a49603aafe41338fc5",
+      "answer_path": "output/2026-12-03-bidirectional-recovery/cells/running/last_research/research/raw/answer.json"
+    },
+    {
+      "id": "B20",
+      "condition": "running",
+      "order": "last_research",
+      "target": "research",
+      "system": "static",
+      "answer_sha256": "dca7556d874dbe94a49e807b1a6d6609421c91092dddcd908e38177d644351ba",
+      "answer_path": "output/2026-12-03-bidirectional-recovery/cells/running/last_research/research/static/answer.json"
+    },
+    {
+      "id": "B21",
+      "condition": "running",
+      "order": "last_research",
+      "target": "research",
+      "system": "state",
+      "answer_sha256": "06ed3991141453e7d6828e9f58a7c6ab1494d94c4fee53bed7e8f5cc8d1aff46",
+      "answer_path": "output/2026-12-03-bidirectional-recovery/cells/running/last_research/research/state/answer.json"
+    },
+    {
+      "id": "B22",
+      "condition": "running",
+      "order": "last_research",
+      "target": "work",
+      "system": "raw",
+      "answer_sha256": "2083928bfdac7a1e5cb7578c31808ef62c032b99e945a68711d00fc4e077f59f",
+      "answer_path": "output/2026-12-03-bidirectional-recovery/cells/running/last_research/work/raw/answer.json"
+    },
+    {
+      "id": "B23",
+      "condition": "running",
+      "order": "last_research",
+      "target": "work",
+      "system": "static",
+      "answer_sha256": "ee4fe3d002e78976623d309a8c1ed8cb135cfed2845772d3ed0822910b27f5d3",
+      "answer_path": "output/2026-12-03-bidirectional-recovery/cells/running/last_research/work/static/answer.json"
+    },
+    {
+      "id": "B24",
+      "condition": "running",
+      "order": "last_research",
+      "target": "work",
+      "system": "state",
+      "answer_sha256": "e99173431e6be5af244098895250aeb72d1f70bb1b0e2a26db6d8c6a47094f79",
+      "answer_path": "output/2026-12-03-bidirectional-recovery/cells/running/last_research/work/state/answer.json"
+    }
+  ]
+}

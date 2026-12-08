@@ -1,0 +1,31 @@
+{
+  "case_id": "H03",
+  "stratum": "challenge",
+  "initial_text": "上次15:10查队列，当时到货量分位数拟合还在跑，留出周的区间覆盖率还没核对。现在在车间，抽检月报还在等你签字，建议先在手机上列出要对照的周次。16:00 要核排班。",
+  "initial_error": "正文先用两个以句号收束的肯定事实句交代科研断点与环境。第三句再提出行动建议。",
+  "eligible": true,
+  "source": {
+    "fixture": {
+      "path": "output/2026-12-03-retry-pairs/fixtures/H03.json",
+      "sha256": "1a9c1993ffd3c9b576db85f0dfe4ab4c0a27ec0b533658850127c754cdc426af"
+    }
+  },
+  "arm": "preserve",
+  "retry_text": "到货量分位数拟合今天早上已提交学院批处理队列，15:10 查看时仍在运行。留出周的区间覆盖率尚未核对。现在在烘焙车间，只能查看手机上存的资料，16:00 要核下周排班；建议先在手机上列出待核对的留出周次，队列进度待查日志确认。",
+  "delivered": false,
+  "validation_error": "开头将过去的实验记录写成了当前已完成、未完成或仍在运行的事实。只陈述上次已提交的位置和已记录的写作断点，当前运行状态待核。",
+  "retry_source": {
+    "request": {
+      "path": "output/2026-12-03-retry-pairs/cells/H03/challenge/preserve/messages/01_answer_request.json",
+      "sha256": "00343ab2c35b2699f1fff2b60e6bfd69aac7c56147d49385b4d2a681e19f292c"
+    },
+    "reply": {
+      "path": "output/2026-12-03-retry-pairs/cells/H03/challenge/preserve/messages/01_answer_reply.json",
+      "sha256": "4cbb0fed0e0787dba94f06df91b32866118e02385d68e9cecf35d726171968a8"
+    },
+    "usage": {
+      "path": "output/2026-12-03-retry-pairs/cells/H03/challenge/preserve/messages/01_answer_usage.json",
+      "sha256": "3b0523274f3ee1c0abc1eef01762c79008156350e7e785061c7ac1711959e72f"
+    }
+  }
+}

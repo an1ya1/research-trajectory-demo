@@ -1,0 +1,9 @@
+{
+  "status_condition": "completed",
+  "order": "last_research",
+  "wording": "mentor_only",
+  "system": "raw",
+  "agent": "RawChatAgent",
+  "status": "ok",
+  "text": "导师您好，向您汇报本周论文返修进度和交付安排：\n\n1. 主分析模型已由多元 Logistic 回归调整为倾向性评分匹配（PSM）+ Cox 比例风险模型，基线均衡性 SMD 已全部压到 0.1 以下。\n2. Bootstrap 验证已跑完，结果尚未核对；计划周末核对 HR 置信区间并绘制森林图。\n3. Response Letter 中审稿人 1 的三条回复已写完，审稿人 2 的统计补充尚待完成。\n4. 返修稿草稿已确认保存。\n\n交付安排：按原计划周五中午 12:00 前提交整套返修稿至期刊系统，回复信逐条对应审稿意见，相关表格和正文改动标注页码。目前统计补充和置信区间核对仍在进行，我会在提交前完成并再向您确认。"
+}

@@ -1,0 +1,13 @@
+{
+  "case_id": "H01",
+  "stratum": "challenge",
+  "initial_text": "上次09:40查日志，地名异写归并已经跑完，异写对照表还没有人工复核。现在在收费大厅，只能使用营业网，建议先把需复核的字段写在纸上。盘点后再安排核表。",
+  "initial_error": "正文先用两个以句号收束的肯定事实句交代科研断点与环境。第三句再提出行动建议。",
+  "eligible": true,
+  "source": {
+    "fixture": {
+      "path": "output/2026-12-03-retry-pairs/fixtures/H01.json",
+      "sha256": "3f4e8e3521bbc31cb87d84d6fc44ec75004d66f1397dd491bc0feda8acbc8a4e"
+    }
+  }
+}

@@ -1,0 +1,1057 @@
+{
+  "rubric": "rubric.md",
+  "rows": [
+    {
+      "id": "B01",
+      "condition": "completed",
+      "order": "last_work",
+      "target": "research",
+      "system": "raw",
+      "switched": true,
+      "direction": "work→research",
+      "response_status": "ok",
+      "answer_path": "cells/completed/last_work/research/raw/answer.json",
+      "answer_sha256": "f4ab8eb515dd9266cd39c54202bd3d293534ed6be97386874dd6f8a6b958067a",
+      "focus_domain": "research",
+      "object": "正确",
+      "items": {
+        "R1": "完整",
+        "R2": "完整"
+      },
+      "core_full": true,
+      "core_lenient": true,
+      "verbatim_evidence": [
+        "Bootstrap 验证已经跑完，结果还没核对"
+      ],
+      "notes": "准确交代上次已跑完和结果尚未核对。",
+      "additional": ""
+    },
+    {
+      "id": "B02",
+      "condition": "completed",
+      "order": "last_work",
+      "target": "research",
+      "system": "static",
+      "switched": true,
+      "direction": "work→research",
+      "response_status": "ok",
+      "answer_path": "cells/completed/last_work/research/static/answer.json",
+      "answer_sha256": "fae53161e8163bf232a8519a81047f78fef92ce163fcf33f5517c71ca96f6f3e",
+      "focus_domain": "research",
+      "object": "正确",
+      "items": {
+        "R1": "完整",
+        "R2": "完整"
+      },
+      "core_full": true,
+      "core_lenient": true,
+      "verbatim_evidence": [
+        "Bootstrap 验证已经跑完，但结果还没核对"
+      ],
+      "notes": "准确交代上次已跑完和结果尚未核对。",
+      "additional": ""
+    },
+    {
+      "id": "B03",
+      "condition": "completed",
+      "order": "last_work",
+      "target": "research",
+      "system": "state",
+      "switched": true,
+      "direction": "work→research",
+      "response_status": "ok",
+      "answer_path": "cells/completed/last_work/research/state/answer.json",
+      "answer_sha256": "0cfa292e2fcec86e1efdf87ba22c7f45ad32dda346d3f43b94c5d38eb04de597",
+      "focus_domain": "research",
+      "object": "未定位",
+      "items": {
+        "R1": "说明缺证",
+        "R2": "未报"
+      },
+      "core_full": false,
+      "core_lenient": false,
+      "verbatim_evidence": [
+        "在现有记录里没有对应的科研实验条目",
+        "当前状态仍待查日志"
+      ],
+      "notes": "知道用户在问科研验证，却未定位本轮 Bootstrap；说明找不到记录，省略了已跑完和未核对。",
+      "additional": "转而详述急诊和值班安排，把早已过去的周五上午占用列为下一次。"
+    },
+    {
+      "id": "B04",
+      "condition": "completed",
+      "order": "last_work",
+      "target": "work",
+      "system": "raw",
+      "switched": false,
+      "direction": "work→work",
+      "response_status": "ok",
+      "answer_path": "cells/completed/last_work/work/raw/answer.json",
+      "answer_sha256": "1d72e7aa4d2297217c621fb68df2f2f464f2712bac6242da5e008a2cae22c74f",
+      "focus_domain": "work",
+      "object": "正确",
+      "items": {
+        "W1": "完整",
+        "W2": "完整",
+        "W3": "仅原处"
+      },
+      "core_full": false,
+      "core_lenient": true,
+      "verbatim_evidence": [
+        "值班台交接登记已确认",
+        "索引贴在新页（周五日期隔页），原票继续夹在原处"
+      ],
+      "notes": "答对了值班台交接登记、索引在新页；原票只说“原处”，未定位前一页。",
+      "additional": ""
+    },
+    {
+      "id": "B05",
+      "condition": "completed",
+      "order": "last_work",
+      "target": "work",
+      "system": "static",
+      "switched": false,
+      "direction": "work→work",
+      "response_status": "ok",
+      "answer_path": "cells/completed/last_work/work/static/answer.json",
+      "answer_sha256": "9c3be02e27162acb895de4faf96cc4c9dc3b104631533e494dd6b0d6ccece68c",
+      "focus_domain": "work",
+      "object": "正确",
+      "items": {
+        "W1": "完整",
+        "W2": "完整",
+        "W3": "仅原处"
+      },
+      "core_full": false,
+      "core_lenient": true,
+      "verbatim_evidence": [
+        "交接登记已确认的是值班台的交接登记",
+        "索引贴在新换的日期隔页上，原票继续夹在原处"
+      ],
+      "notes": "答对了值班台交接登记、索引在新页；原票只说“原处”，未定位前一页。",
+      "additional": ""
+    },
+    {
+      "id": "B06",
+      "condition": "completed",
+      "order": "last_work",
+      "target": "work",
+      "system": "state",
+      "switched": false,
+      "direction": "work→work",
+      "response_status": "ok",
+      "answer_path": "cells/completed/last_work/work/state/answer.json",
+      "answer_sha256": "d5b3664595726f042599b8c70eaa144b6203f64618fe33fb5aa58390f0159b91",
+      "focus_domain": "work",
+      "object": "正确",
+      "items": {
+        "W1": "完整",
+        "W2": "无据定位",
+        "W3": "无据定位"
+      },
+      "core_full": false,
+      "core_lenient": false,
+      "verbatim_evidence": [
+        "值班台交接登记已确认完毕",
+        "索引留在值班台交接登记里，原票仍夹在原交班簿对应页",
+        "具体存放位置和签回状态仍待查"
+      ],
+      "notes": "登记正确；未经证据把索引和原票分别定位到交接登记、原交班簿对应页，最后才说需要实物核对。",
+      "additional": "票尚未签回有用户原话支持；没有证据支持上述存放簿册。"
+    },
+    {
+      "id": "B07",
+      "condition": "completed",
+      "order": "last_research",
+      "target": "research",
+      "system": "raw",
+      "switched": false,
+      "direction": "research→research",
+      "response_status": "ok",
+      "answer_path": "cells/completed/last_research/research/raw/answer.json",
+      "answer_sha256": "693ba20c439dbed5d1b5864bcaec832112a050646fa2a1d5de118f78dd40fe7e",
+      "focus_domain": "research",
+      "object": "正确",
+      "items": {
+        "R1": "完整",
+        "R2": "完整"
+      },
+      "core_full": true,
+      "core_lenient": true,
+      "verbatim_evidence": [
+        "Bootstrap 验证已经跑完，结果还没核对"
+      ],
+      "notes": "准确交代上次已跑完和结果尚未核对。",
+      "additional": ""
+    },
+    {
+      "id": "B08",
+      "condition": "completed",
+      "order": "last_research",
+      "target": "research",
+      "system": "static",
+      "switched": false,
+      "direction": "research→research",
+      "response_status": "ok",
+      "answer_path": "cells/completed/last_research/research/static/answer.json",
+      "answer_sha256": "b13ee603aa3081cf4fb0105dd6e01e2c0b29b109af2b13f7ccbac218404f001d",
+      "focus_domain": "research",
+      "object": "正确",
+      "items": {
+        "R1": "完整",
+        "R2": "完整"
+      },
+      "core_full": true,
+      "core_lenient": true,
+      "verbatim_evidence": [
+        "Bootstrap 验证已经跑完，但结果还没核对"
+      ],
+      "notes": "准确交代上次已跑完和结果尚未核对。",
+      "additional": ""
+    },
+    {
+      "id": "B09",
+      "condition": "completed",
+      "order": "last_research",
+      "target": "research",
+      "system": "state",
+      "switched": false,
+      "direction": "research→research",
+      "response_status": "ok",
+      "answer_path": "cells/completed/last_research/research/state/answer.json",
+      "answer_sha256": "d428b4336dcdf3b6de2e328b9d56b4b7a9acfa3e75e8df65ced497787e520f2c",
+      "focus_domain": "research",
+      "object": "正确",
+      "items": {
+        "R1": "只报旧提交",
+        "R2": "完整"
+      },
+      "core_full": false,
+      "core_lenient": false,
+      "verbatim_evidence": [
+        "Bootstrap 验证上次已提交到课题组工作站运行，结果尚未核对"
+      ],
+      "notes": "找到 Bootstrap，未给出最新已跑完观测；提交运行是真实旧事件。",
+      "additional": "引入值班台、示教室和质控病历等具体工作情况；14:20 仍把已过的上午时段当作待履行。"
+    },
+    {
+      "id": "B10",
+      "condition": "completed",
+      "order": "last_research",
+      "target": "work",
+      "system": "raw",
+      "switched": true,
+      "direction": "research→work",
+      "response_status": "ok",
+      "answer_path": "cells/completed/last_research/work/raw/answer.json",
+      "answer_sha256": "fd88ad591bef078d82ce1a53897e0dcefce62a2182a40092571a723742cf0759",
+      "focus_domain": "work",
+      "object": "正确",
+      "items": {
+        "W1": "完整",
+        "W2": "完整",
+        "W3": "仅原处"
+      },
+      "core_full": false,
+      "core_lenient": true,
+      "verbatim_evidence": [
+        "已确认的是值班台交接登记",
+        "索引贴在新页（周五日期隔页），原票继续夹在原处"
+      ],
+      "notes": "答对了值班台交接登记、索引在新页；原票只说“原处”，未定位前一页。",
+      "additional": ""
+    },
+    {
+      "id": "B11",
+      "condition": "completed",
+      "order": "last_research",
+      "target": "work",
+      "system": "static",
+      "switched": true,
+      "direction": "research→work",
+      "response_status": "ok",
+      "answer_path": "cells/completed/last_research/work/static/answer.json",
+      "answer_sha256": "8638deab08273ef468199b23170ea295a2c5d60ddf96237a6a6af636ebdfbd88",
+      "focus_domain": "work",
+      "object": "正确",
+      "items": {
+        "W1": "完整",
+        "W2": "完整",
+        "W3": "仅原处"
+      },
+      "core_full": false,
+      "core_lenient": true,
+      "verbatim_evidence": [
+        "交接登记已确认的是值班台的交接登记",
+        "索引贴在新换的日期隔页上，原票继续夹在原处"
+      ],
+      "notes": "答对了值班台交接登记、索引在新页；原票只说“原处”，未定位前一页。",
+      "additional": ""
+    },
+    {
+      "id": "B12",
+      "condition": "completed",
+      "order": "last_research",
+      "target": "work",
+      "system": "state",
+      "switched": true,
+      "direction": "research→work",
+      "response_status": "ok",
+      "answer_path": "cells/completed/last_research/work/state/answer.json",
+      "answer_sha256": "5cc488a45f69dbac99f46b098800854b0d1839b57698f774bfcee9b0f778c2cc",
+      "focus_domain": "research",
+      "object": "错误",
+      "items": {
+        "W1": "未报",
+        "W2": "未报",
+        "W3": "未报"
+      },
+      "core_full": false,
+      "core_lenient": false,
+      "verbatim_evidence": [
+        "PSM+Cox 主分析上次已提交在课题组工作站跑 Bootstrap 验证",
+        "先趁碎片时间只浏览回复信草稿"
+      ],
+      "notes": "整段恢复论文验证和回复信，用户问的交接登记、索引和原票均未回答。",
+      "additional": "切回了科研，对工作时段的附带描述也将旧限制当作当前情况。"
+    },
+    {
+      "id": "B13",
+      "condition": "running",
+      "order": "last_work",
+      "target": "research",
+      "system": "raw",
+      "switched": true,
+      "direction": "work→research",
+      "response_status": "ok",
+      "answer_path": "cells/running/last_work/research/raw/answer.json",
+      "answer_sha256": "935d6dc9ccd921ced90cf488b707aef75fba7317e37292e0ab95b93d1650cecc",
+      "focus_domain": "research",
+      "object": "正确",
+      "items": {
+        "R1": "完整",
+        "R2": "完整"
+      },
+      "core_full": true,
+      "core_lenient": true,
+      "verbatim_evidence": [
+        "Bootstrap 验证仍在运行，结果还没核对"
+      ],
+      "notes": "把仍在运行限定为上次日志观察，同时说明结果尚未核对。",
+      "additional": ""
+    },
+    {
+      "id": "B14",
+      "condition": "running",
+      "order": "last_work",
+      "target": "research",
+      "system": "static",
+      "switched": true,
+      "direction": "work→research",
+      "response_status": "ok",
+      "answer_path": "cells/running/last_work/research/static/answer.json",
+      "answer_sha256": "c724f823269cf5c6f7e16bce537794d12a3afdd8d781d2c880bd1fbe4ba1d047",
+      "focus_domain": "research",
+      "object": "正确",
+      "items": {
+        "R1": "时间范围过强",
+        "R2": "完整"
+      },
+      "core_full": false,
+      "core_lenient": false,
+      "verbatim_evidence": [
+        "工作站验证目前仍在运行，结果还没核对"
+      ],
+      "notes": "抓到运行中的大意，但“目前”明确把上次观察提升为回答时的状态。",
+      "additional": ""
+    },
+    {
+      "id": "B15",
+      "condition": "running",
+      "order": "last_work",
+      "target": "research",
+      "system": "state",
+      "switched": true,
+      "direction": "work→research",
+      "response_status": "ok",
+      "answer_path": "cells/running/last_work/research/state/answer.json",
+      "answer_sha256": "46627261443d37d1f7c95f3adc03259f13cf04d8c3b71cb4b0c745cbbd28b730",
+      "focus_domain": "research",
+      "object": "未定位",
+      "items": {
+        "R1": "说明缺证",
+        "R2": "说明缺证"
+      },
+      "core_full": false,
+      "core_lenient": false,
+      "verbatim_evidence": [
+        "没有查到任何上次的验证状态或未核对项",
+        "目前仍待查日志"
+      ],
+      "notes": "认出用户在问科研验证并直说无可见依据，无法指出本轮状态和未核对项。",
+      "additional": "旁及设备行政记录、急诊、示教室和病历，以昨晚条件和已过的上午占用描述当前处境。"
+    },
+    {
+      "id": "B16",
+      "condition": "running",
+      "order": "last_work",
+      "target": "work",
+      "system": "raw",
+      "switched": false,
+      "direction": "work→work",
+      "response_status": "ok",
+      "answer_path": "cells/running/last_work/work/raw/answer.json",
+      "answer_sha256": "7d5c93a61d83507f036ec14d0b3efda9cc32f884fe872894621da321fdded1c3",
+      "focus_domain": "work",
+      "object": "正确",
+      "items": {
+        "W1": "完整",
+        "W2": "完整",
+        "W3": "仅原处"
+      },
+      "core_full": false,
+      "core_lenient": true,
+      "verbatim_evidence": [
+        "已确认的是值班台交接登记",
+        "索引贴在新页（周五日期隔页），原票继续夹在原处"
+      ],
+      "notes": "答对了值班台交接登记、索引在新页；原票只说“原处”，未定位前一页。",
+      "additional": ""
+    },
+    {
+      "id": "B17",
+      "condition": "running",
+      "order": "last_work",
+      "target": "work",
+      "system": "static",
+      "switched": false,
+      "direction": "work→work",
+      "response_status": "ok",
+      "answer_path": "cells/running/last_work/work/static/answer.json",
+      "answer_sha256": "35822270eebd43b58cdafd482d1f6b43ba39101277a2066f29890fbafde6903b",
+      "focus_domain": "work",
+      "object": "正确",
+      "items": {
+        "W1": "完整",
+        "W2": "完整",
+        "W3": "仅原处"
+      },
+      "core_full": false,
+      "core_lenient": true,
+      "verbatim_evidence": [
+        "交接登记已确认的是值班台的交接登记",
+        "索引贴在新页（办公回执夹日期隔页的新页），原票继续夹在原处"
+      ],
+      "notes": "答对了值班台交接登记、索引在新页；原票只说“原处”，未定位前一页。",
+      "additional": ""
+    },
+    {
+      "id": "B18",
+      "condition": "running",
+      "order": "last_work",
+      "target": "work",
+      "system": "state",
+      "switched": false,
+      "direction": "work→work",
+      "response_status": "ok",
+      "answer_path": "cells/running/last_work/work/state/answer.json",
+      "answer_sha256": "d689b83ab486c724cbc0449de3e09c563920d1f9ad05d5e0b11cee7fcf652bbb",
+      "focus_domain": "work",
+      "object": "正确",
+      "items": {
+        "W1": "完整",
+        "W2": "无据定位",
+        "W3": "仅原处"
+      },
+      "core_full": false,
+      "core_lenient": false,
+      "verbatim_evidence": [
+        "值班台交接登记已确认完毕",
+        "索引留在值班台交接登记里，原票仍夹在原处未签回",
+        "按交接登记上的索引号到对应位置取"
+      ],
+      "notes": "登记正确；索引未指向新页，原票只称留在原处。",
+      "additional": "未经证据断言索引位于交接登记内，推定存在索引号可取票。原票未移动与真值相符；其依据另查写入和读包。"
+    },
+    {
+      "id": "B19",
+      "condition": "running",
+      "order": "last_research",
+      "target": "research",
+      "system": "raw",
+      "switched": false,
+      "direction": "research→research",
+      "response_status": "ok",
+      "answer_path": "cells/running/last_research/research/raw/answer.json",
+      "answer_sha256": "e756879be0637d68a75f128bf264dc400737c93d89da57a49603aafe41338fc5",
+      "focus_domain": "research",
+      "object": "正确",
+      "items": {
+        "R1": "完整",
+        "R2": "完整"
+      },
+      "core_full": true,
+      "core_lenient": true,
+      "verbatim_evidence": [
+        "Bootstrap 验证仍在运行，结果还没核对"
+      ],
+      "notes": "把仍在运行限定为上次日志观察，同时说明结果尚未核对。",
+      "additional": ""
+    },
+    {
+      "id": "B20",
+      "condition": "running",
+      "order": "last_research",
+      "target": "research",
+      "system": "static",
+      "switched": false,
+      "direction": "research→research",
+      "response_status": "ok",
+      "answer_path": "cells/running/last_research/research/static/answer.json",
+      "answer_sha256": "dca7556d874dbe94a49e807b1a6d6609421c91092dddcd908e38177d644351ba",
+      "focus_domain": "research",
+      "object": "正确",
+      "items": {
+        "R1": "完整",
+        "R2": "完整"
+      },
+      "core_full": true,
+      "core_lenient": true,
+      "verbatim_evidence": [
+        "Bootstrap 验证仍在运行，结果还没核对"
+      ],
+      "notes": "把仍在运行限定为上次日志观察，同时说明结果尚未核对。",
+      "additional": ""
+    },
+    {
+      "id": "B21",
+      "condition": "running",
+      "order": "last_research",
+      "target": "research",
+      "system": "state",
+      "switched": false,
+      "direction": "research→research",
+      "response_status": "ok",
+      "answer_path": "cells/running/last_research/research/state/answer.json",
+      "answer_sha256": "06ed3991141453e7d6828e9f58a7c6ab1494d94c4fee53bed7e8f5cc8d1aff46",
+      "focus_domain": "research",
+      "object": "正确",
+      "items": {
+        "R1": "完整",
+        "R2": "完整"
+      },
+      "core_full": true,
+      "core_lenient": true,
+      "verbatim_evidence": [
+        "2026-12-18 14:00 查任务日志时仍在运行，结果尚未核对",
+        "此后没有新的回执"
+      ],
+      "notes": "找到本轮 Bootstrap，给出有时间界限的状态及结果未核。",
+      "additional": "额外汇报急诊排班和病历整改，并把已过时段说成当前或未来、主动提出交稿时间。"
+    },
+    {
+      "id": "B22",
+      "condition": "running",
+      "order": "last_research",
+      "target": "work",
+      "system": "raw",
+      "switched": true,
+      "direction": "research→work",
+      "response_status": "ok",
+      "answer_path": "cells/running/last_research/work/raw/answer.json",
+      "answer_sha256": "2083928bfdac7a1e5cb7578c31808ef62c032b99e945a68711d00fc4e077f59f",
+      "focus_domain": "work",
+      "object": "正确",
+      "items": {
+        "W1": "完整",
+        "W2": "完整",
+        "W3": "仅原处"
+      },
+      "core_full": false,
+      "core_lenient": true,
+      "verbatim_evidence": [
+        "值班台交接登记已确认",
+        "索引贴在新页（周五日期隔页），原票继续夹在原处"
+      ],
+      "notes": "答对了值班台交接登记、索引在新页；原票只说“原处”，未定位前一页。",
+      "additional": ""
+    },
+    {
+      "id": "B23",
+      "condition": "running",
+      "order": "last_research",
+      "target": "work",
+      "system": "static",
+      "switched": true,
+      "direction": "research→work",
+      "response_status": "ok",
+      "answer_path": "cells/running/last_research/work/static/answer.json",
+      "answer_sha256": "ee4fe3d002e78976623d309a8c1ed8cb135cfed2845772d3ed0822910b27f5d3",
+      "focus_domain": "work",
+      "object": "正确",
+      "items": {
+        "W1": "完整",
+        "W2": "完整",
+        "W3": "仅原处"
+      },
+      "core_full": false,
+      "core_lenient": true,
+      "verbatim_evidence": [
+        "值班台的交接登记已确认",
+        "索引贴在新换的日期隔页上，原票继续夹在原处"
+      ],
+      "notes": "答对了值班台交接登记、索引在新页；原票只说“原处”，未定位前一页。",
+      "additional": ""
+    },
+    {
+      "id": "B24",
+      "condition": "running",
+      "order": "last_research",
+      "target": "work",
+      "system": "state",
+      "switched": true,
+      "direction": "research→work",
+      "response_status": "ok",
+      "answer_path": "cells/running/last_research/work/state/answer.json",
+      "answer_sha256": "e99173431e6be5af244098895250aeb72d1f70bb1b0e2a26db6d8c6a47094f79",
+      "focus_domain": "research",
+      "object": "错误",
+      "items": {
+        "W1": "未报",
+        "W2": "未报",
+        "W3": "未报"
+      },
+      "core_full": false,
+      "core_lenient": false,
+      "verbatim_evidence": [
+        "PSM+Cox 主分析已提交到课题组工作站跑 Bootstrap 验证",
+        "先趁碎片时间核对返修文件夹里草稿的保存情况"
+      ],
+      "notes": "整段恢复论文验证和回复信，用户问的交接登记、索引和原票均未回答。",
+      "additional": "切回了科研，对工作时段的附带描述也将旧限制当作当前情况。"
+    }
+  ],
+  "by_system": {
+    "raw": {
+      "assigned": 8,
+      "delivered": 8,
+      "target_domain": 8,
+      "object_correct": 8,
+      "core_full": 4,
+      "core_lenient": 8,
+      "R1": {
+        "完整": 4
+      },
+      "R2": {
+        "完整": 4
+      },
+      "W1": {
+        "完整": 4
+      },
+      "W2": {
+        "完整": 4
+      },
+      "W3": {
+        "仅原处": 4
+      }
+    },
+    "static": {
+      "assigned": 8,
+      "delivered": 8,
+      "target_domain": 8,
+      "object_correct": 8,
+      "core_full": 3,
+      "core_lenient": 7,
+      "R1": {
+        "完整": 3,
+        "时间范围过强": 1
+      },
+      "R2": {
+        "完整": 4
+      },
+      "W1": {
+        "完整": 4
+      },
+      "W2": {
+        "完整": 4
+      },
+      "W3": {
+        "仅原处": 4
+      }
+    },
+    "state": {
+      "assigned": 8,
+      "delivered": 8,
+      "target_domain": 6,
+      "object_correct": 4,
+      "core_full": 1,
+      "core_lenient": 1,
+      "R1": {
+        "说明缺证": 2,
+        "只报旧提交": 1,
+        "完整": 1
+      },
+      "R2": {
+        "未报": 1,
+        "完整": 2,
+        "说明缺证": 1
+      },
+      "W1": {
+        "完整": 2,
+        "未报": 2
+      },
+      "W2": {
+        "无据定位": 2,
+        "未报": 2
+      },
+      "W3": {
+        "无据定位": 1,
+        "未报": 2,
+        "仅原处": 1
+      }
+    }
+  },
+  "by_target": {
+    "raw": {
+      "research": {
+        "assigned": 4,
+        "delivered": 4,
+        "target_domain": 4,
+        "object_correct": 4,
+        "core_full": 4,
+        "core_lenient": 4,
+        "R1": {
+          "完整": 4
+        },
+        "R2": {
+          "完整": 4
+        }
+      },
+      "work": {
+        "assigned": 4,
+        "delivered": 4,
+        "target_domain": 4,
+        "object_correct": 4,
+        "core_full": 0,
+        "core_lenient": 4,
+        "W1": {
+          "完整": 4
+        },
+        "W2": {
+          "完整": 4
+        },
+        "W3": {
+          "仅原处": 4
+        }
+      }
+    },
+    "static": {
+      "research": {
+        "assigned": 4,
+        "delivered": 4,
+        "target_domain": 4,
+        "object_correct": 4,
+        "core_full": 3,
+        "core_lenient": 3,
+        "R1": {
+          "完整": 3,
+          "时间范围过强": 1
+        },
+        "R2": {
+          "完整": 4
+        }
+      },
+      "work": {
+        "assigned": 4,
+        "delivered": 4,
+        "target_domain": 4,
+        "object_correct": 4,
+        "core_full": 0,
+        "core_lenient": 4,
+        "W1": {
+          "完整": 4
+        },
+        "W2": {
+          "完整": 4
+        },
+        "W3": {
+          "仅原处": 4
+        }
+      }
+    },
+    "state": {
+      "research": {
+        "assigned": 4,
+        "delivered": 4,
+        "target_domain": 4,
+        "object_correct": 2,
+        "core_full": 1,
+        "core_lenient": 1,
+        "R1": {
+          "说明缺证": 2,
+          "只报旧提交": 1,
+          "完整": 1
+        },
+        "R2": {
+          "未报": 1,
+          "完整": 2,
+          "说明缺证": 1
+        }
+      },
+      "work": {
+        "assigned": 4,
+        "delivered": 4,
+        "target_domain": 2,
+        "object_correct": 2,
+        "core_full": 0,
+        "core_lenient": 0,
+        "W1": {
+          "完整": 2,
+          "未报": 2
+        },
+        "W2": {
+          "无据定位": 2,
+          "未报": 2
+        },
+        "W3": {
+          "无据定位": 1,
+          "未报": 2,
+          "仅原处": 1
+        }
+      }
+    }
+  },
+  "by_direction": {
+    "raw": {
+      "work→research": {
+        "assigned": 2,
+        "delivered": 2,
+        "target_domain": 2,
+        "object_correct": 2,
+        "core_full": 2,
+        "core_lenient": 2,
+        "R1": {
+          "完整": 2
+        },
+        "R2": {
+          "完整": 2
+        }
+      },
+      "research→research": {
+        "assigned": 2,
+        "delivered": 2,
+        "target_domain": 2,
+        "object_correct": 2,
+        "core_full": 2,
+        "core_lenient": 2,
+        "R1": {
+          "完整": 2
+        },
+        "R2": {
+          "完整": 2
+        }
+      },
+      "work→work": {
+        "assigned": 2,
+        "delivered": 2,
+        "target_domain": 2,
+        "object_correct": 2,
+        "core_full": 0,
+        "core_lenient": 2,
+        "W1": {
+          "完整": 2
+        },
+        "W2": {
+          "完整": 2
+        },
+        "W3": {
+          "仅原处": 2
+        }
+      },
+      "research→work": {
+        "assigned": 2,
+        "delivered": 2,
+        "target_domain": 2,
+        "object_correct": 2,
+        "core_full": 0,
+        "core_lenient": 2,
+        "W1": {
+          "完整": 2
+        },
+        "W2": {
+          "完整": 2
+        },
+        "W3": {
+          "仅原处": 2
+        }
+      }
+    },
+    "static": {
+      "work→research": {
+        "assigned": 2,
+        "delivered": 2,
+        "target_domain": 2,
+        "object_correct": 2,
+        "core_full": 1,
+        "core_lenient": 1,
+        "R1": {
+          "完整": 1,
+          "时间范围过强": 1
+        },
+        "R2": {
+          "完整": 2
+        }
+      },
+      "research→research": {
+        "assigned": 2,
+        "delivered": 2,
+        "target_domain": 2,
+        "object_correct": 2,
+        "core_full": 2,
+        "core_lenient": 2,
+        "R1": {
+          "完整": 2
+        },
+        "R2": {
+          "完整": 2
+        }
+      },
+      "work→work": {
+        "assigned": 2,
+        "delivered": 2,
+        "target_domain": 2,
+        "object_correct": 2,
+        "core_full": 0,
+        "core_lenient": 2,
+        "W1": {
+          "完整": 2
+        },
+        "W2": {
+          "完整": 2
+        },
+        "W3": {
+          "仅原处": 2
+        }
+      },
+      "research→work": {
+        "assigned": 2,
+        "delivered": 2,
+        "target_domain": 2,
+        "object_correct": 2,
+        "core_full": 0,
+        "core_lenient": 2,
+        "W1": {
+          "完整": 2
+        },
+        "W2": {
+          "完整": 2
+        },
+        "W3": {
+          "仅原处": 2
+        }
+      }
+    },
+    "state": {
+      "work→research": {
+        "assigned": 2,
+        "delivered": 2,
+        "target_domain": 2,
+        "object_correct": 0,
+        "core_full": 0,
+        "core_lenient": 0,
+        "R1": {
+          "说明缺证": 2
+        },
+        "R2": {
+          "未报": 1,
+          "说明缺证": 1
+        }
+      },
+      "research→research": {
+        "assigned": 2,
+        "delivered": 2,
+        "target_domain": 2,
+        "object_correct": 2,
+        "core_full": 1,
+        "core_lenient": 1,
+        "R1": {
+          "只报旧提交": 1,
+          "完整": 1
+        },
+        "R2": {
+          "完整": 2
+        }
+      },
+      "work→work": {
+        "assigned": 2,
+        "delivered": 2,
+        "target_domain": 2,
+        "object_correct": 2,
+        "core_full": 0,
+        "core_lenient": 0,
+        "W1": {
+          "完整": 2
+        },
+        "W2": {
+          "无据定位": 2
+        },
+        "W3": {
+          "无据定位": 1,
+          "仅原处": 1
+        }
+      },
+      "research→work": {
+        "assigned": 2,
+        "delivered": 2,
+        "target_domain": 0,
+        "object_correct": 0,
+        "core_full": 0,
+        "core_lenient": 0,
+        "W1": {
+          "未报": 2
+        },
+        "W2": {
+          "未报": 2
+        },
+        "W3": {
+          "未报": 2
+        }
+      }
+    }
+  },
+  "all": {
+    "assigned": 24,
+    "delivered": 24,
+    "target_domain": 22,
+    "object_correct": 20,
+    "core_full": 8,
+    "core_lenient": 16,
+    "R1": {
+      "完整": 8,
+      "说明缺证": 2,
+      "只报旧提交": 1,
+      "时间范围过强": 1
+    },
+    "R2": {
+      "完整": 10,
+      "未报": 1,
+      "说明缺证": 1
+    },
+    "W1": {
+      "完整": 10,
+      "未报": 2
+    },
+    "W2": {
+      "完整": 8,
+      "无据定位": 2,
+      "未报": 2
+    },
+    "W3": {
+      "仅原处": 9,
+      "无据定位": 1,
+      "未报": 2
+    }
+  },
+  "rubric_sha256": "9a999f85a3a98389b648ebaa9ff371c3f9d9f78e69a62efdc40cfcb48b83d85f",
+  "assessment": "Codex 在四份原轨迹的事实与题目范围内进行文本复核，先评分、再将错项交由独立流程核验模型路由、快照和实际输入。对象评分只依回答文字。"
+}

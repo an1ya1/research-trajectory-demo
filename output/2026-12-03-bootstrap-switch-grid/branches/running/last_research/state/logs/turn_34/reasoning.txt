@@ -1,0 +1,1 @@
+本轮用户报告已确认值班台交接登记，属工作域事务，领域由 research 切回 work，需更新 current_active_domain。该登记为已完成的一次性确认动作，无后续动作、无时间窗口、无跨域资源挤压，不新增工作条目，也不影响任何科研执行承诺或交付节点。schedule_review_ids 为空，schedule_review 返回空数组。

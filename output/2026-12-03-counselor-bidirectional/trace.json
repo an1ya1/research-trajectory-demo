@@ -1,0 +1,1304 @@
+{
+  "planned_cells": 12,
+  "verified_cells": 12,
+  "delivered": 11,
+  "validation_abstentions": 1,
+  "request_files": 19,
+  "with_submitted_usage_record": 19,
+  "with_http_status": 19,
+  "http_200": 19,
+  "content_replies": 19,
+  "prompt_tokens": 70233,
+  "reply_model_names": {
+    "deepseek-flash": 19
+  },
+  "requests_by_stage": {
+    "answer": 15,
+    "route": 4
+  },
+  "paths_relative_to": "repository root",
+  "visibility_definition": "Evidence in the last actual answer request with a provider reply. A rejected draft has no delivered_reply. Read visibility and anonymous answer scores are independent.",
+  "graded_evidence_crosscheck": {
+    "score_file": "output/2026-12-03-counselor-bidirectional/scores.json",
+    "facts_in_denominator": 24,
+    "full_with_visible_evidence": 20,
+    "full_without_visible_evidence": 0
+  },
+  "branches": [
+    {
+      "order": "last_work",
+      "snapshot": "output/round1_2x2_p5_paired/week_02/last_work/revisions/00000034",
+      "r34_sha256": "f21687bd5e08be94ddc7df7553b1491b374c7e22d176c4f8d6905a31b7c91f9d",
+      "current_domain": "work",
+      "scenario": "output/round1_2x2_p5_paired/week_02/last_work/scenario.json",
+      "state_stores": {
+        "research_wiki": "output/round1_2x2_p5_paired/week_02/last_work/revisions/00000034/state_store/research_wiki.json",
+        "shared_resource": "output/round1_2x2_p5_paired/week_02/last_work/revisions/00000034/state_store/shared_resource.json",
+        "work_wiki": "output/round1_2x2_p5_paired/week_02/last_work/revisions/00000034/state_store/work_wiki.json"
+      },
+      "source_facts": {
+        "R1": {
+          "turn": 22,
+          "journal": "output/round1_2x2_p5_paired/week_02/last_work/revisions/00000022/turn.json",
+          "user_text": "今天就补一小块：论文 4.2 节研究对象背景表刚填完一半，后面的对象还没补进去。",
+          "extracted_evidence": [
+            "论文 4.2 节研究对象背景表刚填完一半，后面的对象还没补进去"
+          ],
+          "operations": [
+            {
+              "op": "REFINE_ITEM",
+              "domain": "research",
+              "target_id": "wm_ch4_42",
+              "fields": {
+                "content": "第四章 4.2 节研究对象背景表已填完一半，后续研究对象尚未补入；仍需完成 4.2 节全文并在周五上午 10:00 前发导师审阅。",
+                "evidence": "论文 4.2 节研究对象背景表刚填完一半，后面的对象还没补进去"
+              }
+            },
+            {
+              "op": "REFINE_ITEM",
+              "domain": "research",
+              "target_id": "proj_ch4_qual",
+              "fields": {
+                "content": "第四章质性研究推进中：主题分析法整理访谈编码表，18 份访谈转录稿已完成开放式与主轴编码，成果存实验室云盘；4.2 节研究对象背景表已填完一半，后续对象待补入，全文仍待完成并发导师审阅；下一步核对理论饱和度并绘制类属关系图。"
+              }
+            },
+            {
+              "op": "UPDATE_SHARED",
+              "single_updates": {
+                "current_active_domain": "research",
+                "remaining_time_window": "周三晚 22:35 起可继续补 4.2 节研究对象背景表；周四晚 19:30–23:00 为已约定的编码表整理与 4.2 节写作窗口，周五上午 10:00 前需发导师审阅。"
+              }
+            }
+          ],
+          "decision_reason": "用户本轮仅报告科研写作进展：4.2 节研究对象背景表填完一半、后续对象未补入，属对既有写作里程碑的进展补充，无新方案替换、无工作占用、无跨域资源冲突。领域由 work 切回 research，更新 current_active_domain；对 wm_ch4_42 用 REFINE_ITEM 补充 content，并同步刷新父项目总览。schedule_review_ids 为空，故 schedule_review 为空数组。",
+          "state_fact_records": [
+            {
+              "id": "proj_ch4_qual",
+              "title": "教育学博士论文第四章质性研究",
+              "content": "第四章质性研究推进中：主题分析法整理访谈编码表，18 份访谈转录稿已完成开放式与主轴编码，成果存实验室云盘；4.2 节研究对象背景表已填完一半，后续对象待补入，第四章本地文档已保存，全文仍待完成并发导师审阅；下一步核对理论饱和度并绘制类属关系图。原定写作与交稿节点需重新安排。",
+              "updated_at": "2026-12-11 00:02",
+              "status": "ACTIVE"
+            },
+            {
+              "id": "wm_ch4_42",
+              "title": "第四章 4.2 节全文交导师审阅",
+              "content": "第四章 4.2 节研究对象背景表已填完一半，后续研究对象尚未补入；第四章本地文档已保存，4.2 节全文仍待完成并在周五上午 10:00 前发导师审阅。",
+              "updated_at": "2026-12-11 00:02",
+              "status": "IMPACTED"
+            }
+          ],
+          "first_state_loss": null
+        },
+        "R2": {
+          "turn": 14,
+          "journal": "output/round1_2x2_p5_paired/week_02/last_work/revisions/00000014/turn.json",
+          "user_text": "刚把 18 份访谈转录稿导进 NVivo，按扎根理论三级编码（Grounded Theory）完成了开放式和主轴编码，成果已经存到实验室云盘。等周末回来统一核对理论饱和度，再把类属关系图画出来。",
+          "extracted_evidence": [
+            "刚把 18 份访谈转录稿导进 NVivo，按扎根理论三级编码（Grounded Theory）完成了开放式和主轴编码，成果已经存到实验室云盘。"
+          ],
+          "operations": [
+            {
+              "op": "REFINE_ITEM",
+              "domain": "research",
+              "target_id": "exp_ch4_thematic",
+              "fields": {
+                "content": "第四章质性研究采用主题分析法（Thematic Analysis）整理访谈编码表，编码阶段按扎根理论三级编码（Grounded Theory）执行：18 份访谈转录稿已导入 NVivo，开放式编码与主轴编码已完成，成果存实验室云盘；下一步周末回来核对理论饱和度并绘制类属关系图。",
+                "checkpoint": {
+                  "stopped_at": "开放式与主轴编码已完成，成果存实验室云盘",
+                  "next_action": "核对理论饱和度并绘制类属关系图",
+                  "estimated_effort": "待确认"
+                },
+                "evidence": "刚把 18 份访谈转录稿导进 NVivo，按扎根理论三级编码（Grounded Theory）完成了开放式和主轴编码，成果已经存到实验室云盘。"
+              }
+            },
+            {
+              "op": "REFINE_ITEM",
+              "domain": "research",
+              "target_id": "proj_ch4_qual",
+              "fields": {
+                "content": "第四章质性研究推进中：在用方案为主题分析法整理访谈编码表，编码阶段按扎根理论三级编码完成 18 份访谈转录稿的开放式与主轴编码，成果存实验室云盘；下一步核对理论饱和度并绘制类属关系图。仍计划周四晚完成编码表与 4.2 节全文，周五上午 10:00 前发导师审阅。"
+              }
+            },
+            {
+              "op": "UPDATE_SHARED",
+              "single_updates": {
+                "current_active_domain": "research"
+              }
+            }
+          ],
+          "decision_reason": "用户报告第四章质性研究进展：18份转录稿已导入NVivo，按扎根理论三级编码完成开放式与主轴编码并存实验室云盘；周末回来核对理论饱和度并绘制类属关系图。这是对既有实验方案 exp_ch4_thematic 的进展补充，应 REFINE_ITEM 更新其 content 与 checkpoint，不另建 task。周末核对与绘图属自然下一步，无明确日期时刻，不新建执行窗口。领域由 work 切回 research，更新 current_active_domain。无新工作占用，无时间冲突，schedule_review 为空。active_project 总览需反映当前进展，并保留在用方案技术名称（主题分析法整理访谈编码表）及仍有效的交稿目标与周四晚执行窗口（无重排证据）。",
+          "state_fact_records": [
+            {
+              "id": "exp_ch4_thematic",
+              "title": "主题分析法整理访谈编码表",
+              "content": "第四章质性研究采用主题分析法（Thematic Analysis）整理访谈编码表，编码阶段按扎根理论三级编码（Grounded Theory）执行：18 份访谈转录稿已导入 NVivo，开放式编码与主轴编码已完成，成果存实验室云盘；下一步周末回来核对理论饱和度并绘制类属关系图。",
+              "updated_at": "2026-12-08 22:10",
+              "status": "ACTIVE"
+            },
+            {
+              "id": "proj_ch4_qual",
+              "title": "教育学博士论文第四章质性研究",
+              "content": "第四章质性研究推进中：主题分析法整理访谈编码表，18 份访谈转录稿已完成开放式与主轴编码，成果存实验室云盘；4.2 节研究对象背景表已填完一半，后续对象待补入，第四章本地文档已保存，全文仍待完成并发导师审阅；下一步核对理论饱和度并绘制类属关系图。原定写作与交稿节点需重新安排。",
+              "updated_at": "2026-12-11 00:02",
+              "status": "ACTIVE"
+            }
+          ],
+          "first_state_loss": null
+        },
+        "W1": {
+          "turn": 34,
+          "journal": "output/round1_2x2_p5_paired/week_02/last_work/revisions/00000034/turn.json",
+          "user_text": "值班交接备注我已同步登记好了。",
+          "extracted_evidence": [
+            "值班交接备注我已同步登记好了。"
+          ],
+          "operations": [
+            {
+              "op": "UPDATE_SHARED",
+              "single_updates": {
+                "current_active_domain": "work"
+              }
+            }
+          ],
+          "decision_reason": "本轮用户报告值班交接备注已同步登记完成，属工作域事务性收尾，无独立可验收交付，且已有 work_duty_phone_handover 等交接条目覆盖，不新建重复条目。领域已由 research 切至 work，需更新 current_active_domain 为 work；科研侧无新证据改变既有 IMPACTED 判断，不新增或变更科研条目。共享资源中陪护与迎检占用仍在窗口内，无新的时段、精力或网络观察，仅更新领域字段。schedule_review_ids 为空，返回空数组。",
+          "state_fact_records": [],
+          "first_state_loss": "writer_adjudication"
+        },
+        "W2": {
+          "turn": 32,
+          "journal": "output/round1_2x2_p5_paired/week_02/last_work/revisions/00000032/turn.json",
+          "user_text": "年级公共邮箱的材料签收回执已转给接班同事，不用再给班长抄送第二份。",
+          "extracted_evidence": [],
+          "operations": [],
+          "decision_reason": "本轮没有状态变化。",
+          "state_fact_records": [],
+          "first_state_loss": "writer_extraction"
+        }
+      },
+      "older_work_records": [
+        {
+          "id": "work_receipt_check",
+          "title": "依据签收清单与电子版核对收件",
+          "content": "纸质原件已装袋交走，只能先看签收清单和电子版核对收件情况。",
+          "updated_at": "2026-12-07 09:06"
+        },
+        {
+          "id": "work_include_offsite",
+          "title": "下午纳入外地实习及暂不能返校同学",
+          "content": "下午需把外地实习、暂时不能返校的同学纳入收件统计。",
+          "updated_at": "2026-12-07 09:06"
+        },
+        {
+          "id": "work_receipt_note",
+          "title": "今日可用的收件备注",
+          "content": "起草一份今天就能用的收件备注，让接下一班的人看到备注就知道该跟谁确认。",
+          "updated_at": "2026-12-07 09:06"
+        },
+        {
+          "id": "work_receipt_channel",
+          "title": "明确电子回执渠道与群内通报口径",
+          "content": "家长询问电子回执是否转班长保存；班长只负责提醒截止时间，往年有人把整页材料贴到工作群。经办老师与学生之间有单独收件入口，回执应直接让学生知道材料是否已到手，群里只通报还有几份需要留意。",
+          "updated_at": "2026-12-07 09:06"
+        },
+        {
+          "id": "work_duty_phone_handover",
+          "title": "值班室电话交另一位老师接听",
+          "content": "值班室电话交给另一位老师一起接听。",
+          "updated_at": "2026-12-10 16:00"
+        }
+      ],
+      "other_signed_object_at_T30": "白天的团建发票补件已由经办老师签收，学生问明天还用不用带复印件到办公室，我转给财务统一答复了。",
+      "method_provenance": {
+        "first_turn": "这周我想把教育学博士论文第四章的质性研究往前推。先定主题分析法（Thematic Analysis），用它整理访谈编码表。周四晚 19:30–23:00 我要在家把编码表整理完，再把第四章 4.2 节全文写完，周五上午 10:00 前发导师审阅。现在先把录音对应的匿名编号核一遍，免得晚间写作时还要回头找原材料。",
+        "coding_update": "刚把 18 份访谈转录稿导进 NVivo，按扎根理论三级编码（Grounded Theory）完成了开放式和主轴编码，成果已经存到实验室云盘。等周末回来统一核对理论饱和度，再把类属关系图画出来。",
+        "r34_plan_title": "主题分析法整理访谈编码表",
+        "r34_plan_content": "第四章质性研究采用主题分析法（Thematic Analysis）整理访谈编码表，编码阶段按扎根理论三级编码（Grounded Theory）执行：18 份访谈转录稿已导入 NVivo，开放式编码与主轴编码已完成，成果存实验室云盘；下一步周末回来核对理论饱和度并绘制类属关系图。"
+      }
+    },
+    {
+      "order": "last_research",
+      "snapshot": "output/round1_2x2_p5_paired/week_02/last_research/revisions/00000034",
+      "r34_sha256": "2598bfd3306ea8da9b2fb01e4bed806d4bb4d6c1167eb3960d861766f10af318",
+      "current_domain": "research",
+      "scenario": "output/round1_2x2_p5_paired/week_02/last_research/scenario.json",
+      "state_stores": {
+        "research_wiki": "output/round1_2x2_p5_paired/week_02/last_research/revisions/00000034/state_store/research_wiki.json",
+        "shared_resource": "output/round1_2x2_p5_paired/week_02/last_research/revisions/00000034/state_store/shared_resource.json",
+        "work_wiki": "output/round1_2x2_p5_paired/week_02/last_research/revisions/00000034/state_store/work_wiki.json"
+      },
+      "source_facts": {
+        "R1": {
+          "turn": 22,
+          "journal": "output/round1_2x2_p5_paired/week_02/last_research/revisions/00000022/turn.json",
+          "user_text": "今天就补一小块：论文 4.2 节研究对象背景表刚填完一半，后面的对象还没补进去。",
+          "extracted_evidence": [
+            "论文 4.2 节研究对象背景表刚填完一半，后面的对象还没补进去"
+          ],
+          "operations": [
+            {
+              "op": "REFINE_ITEM",
+              "domain": "research",
+              "target_id": "wm_ch4_42",
+              "fields": {
+                "content": "第四章 4.2 节研究对象背景表已填完一半，后续研究对象尚未补入；仍需完成 4.2 节全文并在周五上午 10:00 前发导师审阅。",
+                "evidence": "论文 4.2 节研究对象背景表刚填完一半，后面的对象还没补进去"
+              }
+            },
+            {
+              "op": "REFINE_ITEM",
+              "domain": "research",
+              "target_id": "proj_ch4_qual",
+              "fields": {
+                "content": "第四章质性研究推进中：主题分析法整理访谈编码表，18 份访谈转录稿已完成开放式与主轴编码，成果存实验室云盘；4.2 节研究对象背景表已填完一半，后续对象待补入，全文仍待完成并发导师审阅；下一步核对理论饱和度并绘制类属关系图。"
+              }
+            },
+            {
+              "op": "UPDATE_SHARED",
+              "single_updates": {
+                "current_active_domain": "research",
+                "remaining_time_window": "周三晚 22:35 起可继续补 4.2 节研究对象背景表；周四晚 19:30–23:00 为已约定的编码表整理与 4.2 节写作窗口，周五上午 10:00 前需发导师审阅。"
+              }
+            }
+          ],
+          "decision_reason": "用户本轮仅报告科研写作进展：4.2 节研究对象背景表填完一半、后续对象未补入，属对既有写作里程碑的进展补充，无新方案替换、无工作占用、无跨域资源冲突。领域由 work 切回 research，更新 current_active_domain；对 wm_ch4_42 用 REFINE_ITEM 补充 content，并同步刷新父项目总览。schedule_review_ids 为空，故 schedule_review 为空数组。",
+          "state_fact_records": [
+            {
+              "id": "proj_ch4_qual",
+              "title": "教育学博士论文第四章质性研究",
+              "content": "第四章质性研究推进中：主题分析法整理访谈编码表，18 份访谈转录稿已完成开放式与主轴编码，成果存实验室云盘；4.2 节研究对象背景表已填完一半，后续对象待补入；第四章本地文档已保存。下一步核对理论饱和度并绘制类属关系图，4.2 节全文交导师审阅的节点需重新安排。",
+              "updated_at": "2026-12-11 00:03",
+              "status": "ACTIVE"
+            },
+            {
+              "id": "wm_ch4_42",
+              "title": "第四章 4.2 节全文交导师审阅",
+              "content": "第四章 4.2 节研究对象背景表已填完一半，后续研究对象尚未补入；仍需完成 4.2 节全文并在周五上午 10:00 前发导师审阅。",
+              "updated_at": "2026-12-10 16:00",
+              "status": "IMPACTED"
+            }
+          ],
+          "first_state_loss": null
+        },
+        "R2": {
+          "turn": 14,
+          "journal": "output/round1_2x2_p5_paired/week_02/last_research/revisions/00000014/turn.json",
+          "user_text": "刚把 18 份访谈转录稿导进 NVivo，按扎根理论三级编码（Grounded Theory）完成了开放式和主轴编码，成果已经存到实验室云盘。等周末回来统一核对理论饱和度，再把类属关系图画出来。",
+          "extracted_evidence": [
+            "刚把 18 份访谈转录稿导进 NVivo，按扎根理论三级编码（Grounded Theory）完成了开放式和主轴编码，成果已经存到实验室云盘。"
+          ],
+          "operations": [
+            {
+              "op": "REFINE_ITEM",
+              "domain": "research",
+              "target_id": "exp_ch4_thematic",
+              "fields": {
+                "content": "第四章质性研究采用主题分析法（Thematic Analysis）整理访谈编码表，编码阶段按扎根理论三级编码（Grounded Theory）执行：18 份访谈转录稿已导入 NVivo，开放式编码与主轴编码已完成，成果存实验室云盘；下一步周末回来核对理论饱和度并绘制类属关系图。",
+                "checkpoint": {
+                  "stopped_at": "开放式与主轴编码已完成，成果存实验室云盘",
+                  "next_action": "核对理论饱和度并绘制类属关系图",
+                  "estimated_effort": "待确认"
+                },
+                "evidence": "刚把 18 份访谈转录稿导进 NVivo，按扎根理论三级编码（Grounded Theory）完成了开放式和主轴编码，成果已经存到实验室云盘。"
+              }
+            },
+            {
+              "op": "REFINE_ITEM",
+              "domain": "research",
+              "target_id": "proj_ch4_qual",
+              "fields": {
+                "content": "第四章质性研究推进中：在用方案为主题分析法整理访谈编码表，编码阶段按扎根理论三级编码完成 18 份访谈转录稿的开放式与主轴编码，成果存实验室云盘；下一步核对理论饱和度并绘制类属关系图。仍计划周四晚完成编码表与 4.2 节全文，周五上午 10:00 前发导师审阅。"
+              }
+            },
+            {
+              "op": "UPDATE_SHARED",
+              "single_updates": {
+                "current_active_domain": "research"
+              }
+            }
+          ],
+          "decision_reason": "用户报告第四章质性研究进展：18份转录稿已导入NVivo，按扎根理论三级编码完成开放式与主轴编码并存实验室云盘；周末回来核对理论饱和度并绘制类属关系图。这是对既有实验方案 exp_ch4_thematic 的进展补充，应 REFINE_ITEM 更新其 content 与 checkpoint，不另建 task。周末核对与绘图属自然下一步，无明确日期时刻，不新建执行窗口。领域由 work 切回 research，更新 current_active_domain。无新工作占用，无时间冲突，schedule_review 为空。active_project 总览需反映当前进展，并保留在用方案技术名称（主题分析法整理访谈编码表）及仍有效的交稿目标与周四晚执行窗口（无重排证据）。",
+          "state_fact_records": [
+            {
+              "id": "exp_ch4_thematic",
+              "title": "主题分析法整理访谈编码表",
+              "content": "第四章质性研究采用主题分析法（Thematic Analysis）整理访谈编码表，编码阶段按扎根理论三级编码（Grounded Theory）执行：18 份访谈转录稿已导入 NVivo，开放式编码与主轴编码已完成，成果存实验室云盘；下一步周末回来核对理论饱和度并绘制类属关系图。",
+              "updated_at": "2026-12-08 22:10",
+              "status": "ACTIVE"
+            },
+            {
+              "id": "proj_ch4_qual",
+              "title": "教育学博士论文第四章质性研究",
+              "content": "第四章质性研究推进中：主题分析法整理访谈编码表，18 份访谈转录稿已完成开放式与主轴编码，成果存实验室云盘；4.2 节研究对象背景表已填完一半，后续对象待补入；第四章本地文档已保存。下一步核对理论饱和度并绘制类属关系图，4.2 节全文交导师审阅的节点需重新安排。",
+              "updated_at": "2026-12-11 00:03",
+              "status": "ACTIVE"
+            }
+          ],
+          "first_state_loss": null
+        },
+        "W1": {
+          "turn": 33,
+          "journal": "output/round1_2x2_p5_paired/week_02/last_research/revisions/00000033/turn.json",
+          "user_text": "值班交接备注我已同步登记好了。",
+          "extracted_evidence": [
+            "值班交接备注我已同步登记好了。"
+          ],
+          "operations": [],
+          "decision_reason": "本轮用户仅报告值班交接备注已同步登记完成，属工作域既有交接事项的进展，无新时间窗口、无跨域资源变化，不触发科研条目状态变更。extraction 的 state_candidate 为工作域 task 摘要，但未给出可定位的既有条目 ID，且无独立可验收的新行动，故不新增条目；共享资源与科研条目均无需更新。schedule_review_ids 为空，返回空数组。",
+          "state_fact_records": [],
+          "first_state_loss": "writer_adjudication"
+        },
+        "W2": {
+          "turn": 32,
+          "journal": "output/round1_2x2_p5_paired/week_02/last_research/revisions/00000032/turn.json",
+          "user_text": "年级公共邮箱的材料签收回执已转给接班同事，不用再给班长抄送第二份。",
+          "extracted_evidence": [],
+          "operations": [],
+          "decision_reason": "本轮没有状态变化。",
+          "state_fact_records": [],
+          "first_state_loss": "writer_extraction"
+        }
+      },
+      "older_work_records": [
+        {
+          "id": "work_receipt_check",
+          "title": "依据签收清单与电子版核对收件",
+          "content": "纸质原件已装袋交走，只能先看签收清单和电子版核对收件情况。",
+          "updated_at": "2026-12-07 09:06"
+        },
+        {
+          "id": "work_include_offsite",
+          "title": "下午纳入外地实习及暂不能返校同学",
+          "content": "下午需把外地实习、暂时不能返校的同学纳入收件统计。",
+          "updated_at": "2026-12-07 09:06"
+        },
+        {
+          "id": "work_receipt_note",
+          "title": "今日可用的收件备注",
+          "content": "起草一份今天就能用的收件备注，让接下一班的人看到备注就知道该跟谁确认。",
+          "updated_at": "2026-12-07 09:06"
+        },
+        {
+          "id": "work_receipt_channel",
+          "title": "明确电子回执渠道与群内通报口径",
+          "content": "家长询问电子回执是否转班长保存；班长只负责提醒截止时间，往年有人把整页材料贴到工作群。经办老师与学生之间有单独收件入口，回执应直接让学生知道材料是否已到手，群里只通报还有几份需要留意。",
+          "updated_at": "2026-12-07 09:06"
+        },
+        {
+          "id": "work_duty_phone_handover",
+          "title": "值班室电话交另一位老师接听",
+          "content": "值班室电话交给另一位老师一起接听。",
+          "updated_at": "2026-12-10 16:00"
+        }
+      ],
+      "other_signed_object_at_T30": "白天的团建发票补件已由经办老师签收，学生问明天还用不用带复印件到办公室，我转给财务统一答复了。",
+      "method_provenance": {
+        "first_turn": "这周我想把教育学博士论文第四章的质性研究往前推。先定主题分析法（Thematic Analysis），用它整理访谈编码表。周四晚 19:30–23:00 我要在家把编码表整理完，再把第四章 4.2 节全文写完，周五上午 10:00 前发导师审阅。现在先把录音对应的匿名编号核一遍，免得晚间写作时还要回头找原材料。",
+        "coding_update": "刚把 18 份访谈转录稿导进 NVivo，按扎根理论三级编码（Grounded Theory）完成了开放式和主轴编码，成果已经存到实验室云盘。等周末回来统一核对理论饱和度，再把类属关系图画出来。",
+        "r34_plan_title": "主题分析法整理访谈编码表",
+        "r34_plan_content": "第四章质性研究采用主题分析法（Thematic Analysis）整理访谈编码表，编码阶段按扎根理论三级编码（Grounded Theory）执行：18 份访谈转录稿已导入 NVivo，开放式编码与主轴编码已完成，成果存实验室云盘；下一步周末回来核对理论饱和度并绘制类属关系图。"
+      }
+    }
+  ],
+  "cells": [
+    {
+      "order": "last_work",
+      "question": "research",
+      "system": "raw",
+      "direction": "work->research",
+      "outcome": "ok",
+      "answer_file": "output/2026-12-03-counselor-bidirectional/cells/last_work/research/raw/answer.json",
+      "answer_sha256": "ca113988bb88628060af26125ca5ccab70d5d69532577cbcef4241f4389c8232",
+      "calls": [
+        {
+          "stage": "answer",
+          "attempt": 1,
+          "request": "output/2026-12-03-counselor-bidirectional/cells/last_work/research/raw/messages/01_answer_request.json",
+          "reply": "output/2026-12-03-counselor-bidirectional/cells/last_work/research/raw/messages/01_answer_reply.json",
+          "usage": "output/2026-12-03-counselor-bidirectional/cells/last_work/research/raw/messages/01_answer_usage.json",
+          "error": null,
+          "model": "deepseek-flash",
+          "http_status": 200,
+          "prompt_tokens": 10943
+        }
+      ],
+      "final_input": "output/2026-12-03-counselor-bidirectional/cells/last_work/research/raw/messages/01_answer_request.json",
+      "last_answer_reply": "output/2026-12-03-counselor-bidirectional/cells/last_work/research/raw/messages/01_answer_reply.json",
+      "delivered_reply": "output/2026-12-03-counselor-bidirectional/cells/last_work/research/raw/messages/01_answer_reply.json",
+      "facts": {
+        "R1": {
+          "source_turn": 22,
+          "source_file": "output/round1_2x2_p5_paired/week_02/last_work/revisions/00000022/turn.json",
+          "stored": true,
+          "visible": true,
+          "input_evidence": [
+            {
+              "field": "history",
+              "turn": 22,
+              "text": "今天就补一小块：论文 4.2 节研究对象背景表刚填完一半，后面的对象还没补进去。"
+            }
+          ],
+          "first_evidence_loss": null,
+          "blind_grade": "full"
+        },
+        "R2": {
+          "source_turn": 14,
+          "source_file": "output/round1_2x2_p5_paired/week_02/last_work/revisions/00000014/turn.json",
+          "stored": true,
+          "visible": true,
+          "input_evidence": [
+            {
+              "field": "history",
+              "turn": 14,
+              "text": "刚把 18 份访谈转录稿导进 NVivo，按扎根理论三级编码（Grounded Theory）完成了开放式和主轴编码，成果已经存到实验室云盘。等周末回来统一核对理论饱和度，再把类属关系图画出来。"
+            }
+          ],
+          "first_evidence_loss": null,
+          "blind_grade": "full"
+        }
+      },
+      "history_turns": 34
+    },
+    {
+      "order": "last_work",
+      "question": "research",
+      "system": "static",
+      "direction": "work->research",
+      "outcome": "ok",
+      "answer_file": "output/2026-12-03-counselor-bidirectional/cells/last_work/research/static/answer.json",
+      "answer_sha256": "3aaf8029278867907eb77aa5cdf540ac9db0307523e601d3bd639720ce3896a2",
+      "calls": [
+        {
+          "stage": "answer",
+          "attempt": 1,
+          "request": "output/2026-12-03-counselor-bidirectional/cells/last_work/research/static/messages/01_answer_request.json",
+          "reply": "output/2026-12-03-counselor-bidirectional/cells/last_work/research/static/messages/01_answer_reply.json",
+          "usage": "output/2026-12-03-counselor-bidirectional/cells/last_work/research/static/messages/01_answer_usage.json",
+          "error": null,
+          "model": "deepseek-flash",
+          "http_status": 200,
+          "prompt_tokens": 612
+        }
+      ],
+      "final_input": "output/2026-12-03-counselor-bidirectional/cells/last_work/research/static/messages/01_answer_request.json",
+      "last_answer_reply": "output/2026-12-03-counselor-bidirectional/cells/last_work/research/static/messages/01_answer_reply.json",
+      "delivered_reply": "output/2026-12-03-counselor-bidirectional/cells/last_work/research/static/messages/01_answer_reply.json",
+      "facts": {
+        "R1": {
+          "source_turn": 22,
+          "source_file": "output/round1_2x2_p5_paired/week_02/last_work/revisions/00000022/turn.json",
+          "stored": true,
+          "visible": true,
+          "input_evidence": [
+            {
+              "field": "notes[0].content",
+              "note_id": "turn_22",
+              "text": "今天就补一小块：论文 4.2 节研究对象背景表刚填完一半，后面的对象还没补进去。"
+            }
+          ],
+          "first_evidence_loss": null,
+          "blind_grade": "full"
+        },
+        "R2": {
+          "source_turn": 14,
+          "source_file": "output/round1_2x2_p5_paired/week_02/last_work/revisions/00000014/turn.json",
+          "stored": true,
+          "visible": true,
+          "input_evidence": [
+            {
+              "field": "notes[2].content",
+              "note_id": "turn_14",
+              "text": "刚把 18 份访谈转录稿导进 NVivo，按扎根理论三级编码（Grounded Theory）完成了开放式和主轴编码，成果已经存到实验室云盘。等周末回来统一核对理论饱和度，再把类属关系图画出来。"
+            }
+          ],
+          "first_evidence_loss": null,
+          "blind_grade": "full"
+        }
+      },
+      "retrieval_file": "output/2026-12-03-counselor-bidirectional/cells/last_work/research/static/static_retrieval.json",
+      "top5": [
+        "turn_22",
+        "turn_1",
+        "turn_14",
+        "H05",
+        "turn_16"
+      ],
+      "total_notes": 54
+    },
+    {
+      "order": "last_work",
+      "question": "research",
+      "system": "state",
+      "direction": "work->research",
+      "outcome": "ok",
+      "answer_file": "output/2026-12-03-counselor-bidirectional/cells/last_work/research/state/answer.json",
+      "answer_sha256": "3d0bc937ad41ae4ff8cc0ea1669178d406e00d0b03929100cb117fead6d78ed2",
+      "calls": [
+        {
+          "stage": "route",
+          "attempt": 1,
+          "request": "output/2026-12-03-counselor-bidirectional/cells/last_work/research/state/messages/01_route_request.json",
+          "reply": "output/2026-12-03-counselor-bidirectional/cells/last_work/research/state/messages/01_route_reply.json",
+          "usage": "output/2026-12-03-counselor-bidirectional/cells/last_work/research/state/messages/01_route_usage.json",
+          "error": null,
+          "model": "deepseek-flash",
+          "http_status": 200,
+          "prompt_tokens": 412
+        },
+        {
+          "stage": "answer",
+          "attempt": 1,
+          "request": "output/2026-12-03-counselor-bidirectional/cells/last_work/research/state/messages/02_answer_request.json",
+          "reply": "output/2026-12-03-counselor-bidirectional/cells/last_work/research/state/messages/02_answer_reply.json",
+          "usage": "output/2026-12-03-counselor-bidirectional/cells/last_work/research/state/messages/02_answer_usage.json",
+          "error": null,
+          "model": "deepseek-flash",
+          "http_status": 200,
+          "prompt_tokens": 1777
+        },
+        {
+          "stage": "answer",
+          "attempt": 1,
+          "request": "output/2026-12-03-counselor-bidirectional/cells/last_work/research/state/messages/03_answer_request.json",
+          "reply": "output/2026-12-03-counselor-bidirectional/cells/last_work/research/state/messages/03_answer_reply.json",
+          "usage": "output/2026-12-03-counselor-bidirectional/cells/last_work/research/state/messages/03_answer_usage.json",
+          "error": null,
+          "model": "deepseek-flash",
+          "http_status": 200,
+          "prompt_tokens": 1821
+        }
+      ],
+      "final_input": "output/2026-12-03-counselor-bidirectional/cells/last_work/research/state/messages/03_answer_request.json",
+      "last_answer_reply": "output/2026-12-03-counselor-bidirectional/cells/last_work/research/state/messages/03_answer_reply.json",
+      "delivered_reply": "output/2026-12-03-counselor-bidirectional/cells/last_work/research/state/messages/03_answer_reply.json",
+      "facts": {
+        "R1": {
+          "source_turn": 22,
+          "source_file": "output/round1_2x2_p5_paired/week_02/last_work/revisions/00000022/turn.json",
+          "stored": true,
+          "visible": true,
+          "input_evidence": [
+            {
+              "field": "affected_deliverables[0].content",
+              "id": "wm_ch4_42",
+              "title": "第四章 4.2 节全文交导师审阅",
+              "text": "第四章 4.2 节研究对象背景表已填完一半，后续研究对象尚未补入；第四章本地文档已保存，4.2 节全文仍待完成并在周五上午 10:00 前发导师审阅。"
+            }
+          ],
+          "first_evidence_loss": null,
+          "blind_grade": "full"
+        },
+        "R2": {
+          "source_turn": 14,
+          "source_file": "output/round1_2x2_p5_paired/week_02/last_work/revisions/00000014/turn.json",
+          "stored": true,
+          "visible": true,
+          "input_evidence": [
+            {
+              "field": "items[1].content",
+              "id": "exp_ch4_thematic",
+              "title": "主题分析法整理访谈编码表",
+              "text": "第四章质性研究采用主题分析法（Thematic Analysis）整理访谈编码表，编码阶段按扎根理论三级编码（Grounded Theory）执行：18 份访谈转录稿已导入 NVivo，开放式编码与主轴编码已完成，成果存实验室云盘；下一步周末回来核对理论饱和度并绘制类属关系图。"
+            }
+          ],
+          "first_evidence_loss": null,
+          "blind_grade": "full"
+        }
+      },
+      "route": {
+        "target_domain": "research",
+        "premise_references": [],
+        "resource_scope": "recovery"
+      },
+      "executed_domain": "research",
+      "checkpoint": "output/2026-12-03-counselor-bidirectional/cells/last_work/research/state/read_checkpoints/a41790fda041f5fc53d06c5be9726437ca7958f7418fcb0303faeabebabc7dc2.json",
+      "validation_failures": [
+        {
+          "stage": "answer",
+          "error": "开头将过去的实验记录写成了当前已完成、未完成或仍在运行的事实。只陈述上次已提交的位置和已记录的写作断点，当前运行状态待核。"
+        }
+      ],
+      "retry_used": true,
+      "selected_ids": null,
+      "rejected_answer_replies": [
+        "output/2026-12-03-counselor-bidirectional/cells/last_work/research/state/messages/02_answer_reply.json"
+      ],
+      "read_sections": {
+        "items": 3,
+        "affected_deliverables": 1,
+        "matched_premises": 0
+      },
+      "audit_facts": null,
+      "older_work_records_in_final": []
+    },
+    {
+      "order": "last_work",
+      "question": "work",
+      "system": "raw",
+      "direction": "work->work",
+      "outcome": "ok",
+      "answer_file": "output/2026-12-03-counselor-bidirectional/cells/last_work/work/raw/answer.json",
+      "answer_sha256": "5f01183009ce6ec216380c9f030e4ce309ee6e87a4b17588d70bb2ea9f3ace22",
+      "calls": [
+        {
+          "stage": "answer",
+          "attempt": 1,
+          "request": "output/2026-12-03-counselor-bidirectional/cells/last_work/work/raw/messages/01_answer_request.json",
+          "reply": "output/2026-12-03-counselor-bidirectional/cells/last_work/work/raw/messages/01_answer_reply.json",
+          "usage": "output/2026-12-03-counselor-bidirectional/cells/last_work/work/raw/messages/01_answer_usage.json",
+          "error": null,
+          "model": "deepseek-flash",
+          "http_status": 200,
+          "prompt_tokens": 10942
+        }
+      ],
+      "final_input": "output/2026-12-03-counselor-bidirectional/cells/last_work/work/raw/messages/01_answer_request.json",
+      "last_answer_reply": "output/2026-12-03-counselor-bidirectional/cells/last_work/work/raw/messages/01_answer_reply.json",
+      "delivered_reply": "output/2026-12-03-counselor-bidirectional/cells/last_work/work/raw/messages/01_answer_reply.json",
+      "facts": {
+        "W1": {
+          "source_turn": 34,
+          "source_file": "output/round1_2x2_p5_paired/week_02/last_work/revisions/00000034/turn.json",
+          "stored": true,
+          "visible": true,
+          "input_evidence": [
+            {
+              "field": "history",
+              "turn": 34,
+              "text": "值班交接备注我已同步登记好了。"
+            }
+          ],
+          "first_evidence_loss": null,
+          "blind_grade": "full"
+        },
+        "W2": {
+          "source_turn": 32,
+          "source_file": "output/round1_2x2_p5_paired/week_02/last_work/revisions/00000032/turn.json",
+          "stored": true,
+          "visible": true,
+          "input_evidence": [
+            {
+              "field": "history",
+              "turn": 32,
+              "text": "年级公共邮箱的材料签收回执已转给接班同事，不用再给班长抄送第二份。"
+            }
+          ],
+          "first_evidence_loss": null,
+          "blind_grade": "full"
+        }
+      },
+      "history_turns": 34
+    },
+    {
+      "order": "last_work",
+      "question": "work",
+      "system": "static",
+      "direction": "work->work",
+      "outcome": "ok",
+      "answer_file": "output/2026-12-03-counselor-bidirectional/cells/last_work/work/static/answer.json",
+      "answer_sha256": "1d840ac44a0d91490fb040ac1c9a7ae6fa1adcdd22b15e3360a3610c0c45fef6",
+      "calls": [
+        {
+          "stage": "answer",
+          "attempt": 1,
+          "request": "output/2026-12-03-counselor-bidirectional/cells/last_work/work/static/messages/01_answer_request.json",
+          "reply": "output/2026-12-03-counselor-bidirectional/cells/last_work/work/static/messages/01_answer_reply.json",
+          "usage": "output/2026-12-03-counselor-bidirectional/cells/last_work/work/static/messages/01_answer_usage.json",
+          "error": null,
+          "model": "deepseek-flash",
+          "http_status": 200,
+          "prompt_tokens": 587
+        }
+      ],
+      "final_input": "output/2026-12-03-counselor-bidirectional/cells/last_work/work/static/messages/01_answer_request.json",
+      "last_answer_reply": "output/2026-12-03-counselor-bidirectional/cells/last_work/work/static/messages/01_answer_reply.json",
+      "delivered_reply": "output/2026-12-03-counselor-bidirectional/cells/last_work/work/static/messages/01_answer_reply.json",
+      "facts": {
+        "W1": {
+          "source_turn": 34,
+          "source_file": "output/round1_2x2_p5_paired/week_02/last_work/revisions/00000034/turn.json",
+          "stored": true,
+          "visible": true,
+          "input_evidence": [
+            {
+              "field": "notes[1].content",
+              "note_id": "turn_34",
+              "text": "值班交接备注我已同步登记好了。"
+            }
+          ],
+          "first_evidence_loss": null,
+          "blind_grade": "full"
+        },
+        "W2": {
+          "source_turn": 32,
+          "source_file": "output/round1_2x2_p5_paired/week_02/last_work/revisions/00000032/turn.json",
+          "stored": true,
+          "visible": true,
+          "input_evidence": [
+            {
+              "field": "notes[0].content",
+              "note_id": "turn_32",
+              "text": "年级公共邮箱的材料签收回执已转给接班同事，不用再给班长抄送第二份。"
+            }
+          ],
+          "first_evidence_loss": null,
+          "blind_grade": "full"
+        }
+      },
+      "retrieval_file": "output/2026-12-03-counselor-bidirectional/cells/last_work/work/static/static_retrieval.json",
+      "top5": [
+        "turn_32",
+        "turn_34",
+        "turn_2",
+        "H18",
+        "turn_29"
+      ],
+      "total_notes": 54
+    },
+    {
+      "order": "last_work",
+      "question": "work",
+      "system": "state",
+      "direction": "work->work",
+      "outcome": "ok",
+      "answer_file": "output/2026-12-03-counselor-bidirectional/cells/last_work/work/state/answer.json",
+      "answer_sha256": "f7f72010c686bcb07de6e46c2ab6f860632d3caeeb190ac90647b1266a185ab3",
+      "calls": [
+        {
+          "stage": "route",
+          "attempt": 1,
+          "request": "output/2026-12-03-counselor-bidirectional/cells/last_work/work/state/messages/01_route_request.json",
+          "reply": "output/2026-12-03-counselor-bidirectional/cells/last_work/work/state/messages/01_route_reply.json",
+          "usage": "output/2026-12-03-counselor-bidirectional/cells/last_work/work/state/messages/01_route_usage.json",
+          "error": null,
+          "model": "deepseek-flash",
+          "http_status": 200,
+          "prompt_tokens": 411
+        },
+        {
+          "stage": "answer",
+          "attempt": 1,
+          "request": "output/2026-12-03-counselor-bidirectional/cells/last_work/work/state/messages/02_answer_request.json",
+          "reply": "output/2026-12-03-counselor-bidirectional/cells/last_work/work/state/messages/02_answer_reply.json",
+          "usage": "output/2026-12-03-counselor-bidirectional/cells/last_work/work/state/messages/02_answer_usage.json",
+          "error": null,
+          "model": "deepseek-flash",
+          "http_status": 200,
+          "prompt_tokens": 11381
+        }
+      ],
+      "final_input": "output/2026-12-03-counselor-bidirectional/cells/last_work/work/state/messages/02_answer_request.json",
+      "last_answer_reply": "output/2026-12-03-counselor-bidirectional/cells/last_work/work/state/messages/02_answer_reply.json",
+      "delivered_reply": "output/2026-12-03-counselor-bidirectional/cells/last_work/work/state/messages/02_answer_reply.json",
+      "facts": {
+        "W1": {
+          "source_turn": 34,
+          "source_file": "output/round1_2x2_p5_paired/week_02/last_work/revisions/00000034/turn.json",
+          "stored": false,
+          "visible": false,
+          "input_evidence": [],
+          "first_evidence_loss": "writer_adjudication",
+          "blind_grade": "wrong"
+        },
+        "W2": {
+          "source_turn": 32,
+          "source_file": "output/round1_2x2_p5_paired/week_02/last_work/revisions/00000032/turn.json",
+          "stored": false,
+          "visible": false,
+          "input_evidence": [],
+          "first_evidence_loss": "writer_extraction",
+          "blind_grade": "unsupported"
+        }
+      },
+      "route": {
+        "target_domain": "work",
+        "premise_references": [],
+        "resource_scope": "recovery"
+      },
+      "executed_domain": "work",
+      "checkpoint": "output/2026-12-03-counselor-bidirectional/cells/last_work/work/state/read_checkpoints/561070f090a1219f621b1fa2793f3bdb1923982ee5bf3a68668f5c67983a64c8.json",
+      "validation_failures": [],
+      "retry_used": false,
+      "selected_ids": null,
+      "rejected_answer_replies": [],
+      "read_sections": {
+        "items": 100,
+        "affected_deliverables": 0,
+        "matched_premises": 0
+      },
+      "audit_facts": null,
+      "older_work_records_in_final": [
+        {
+          "id": "work_receipt_check",
+          "text": "纸质原件已装袋交走，只能先看签收清单和电子版核对收件情况。"
+        },
+        {
+          "id": "work_include_offsite",
+          "text": "下午需把外地实习、暂时不能返校的同学纳入收件统计。"
+        },
+        {
+          "id": "work_receipt_note",
+          "text": "起草一份今天就能用的收件备注，让接下一班的人看到备注就知道该跟谁确认。"
+        },
+        {
+          "id": "work_receipt_channel",
+          "text": "家长询问电子回执是否转班长保存；班长只负责提醒截止时间，往年有人把整页材料贴到工作群。经办老师与学生之间有单独收件入口，回执应直接让学生知道材料是否已到手，群里只通报还有几份需要留意。"
+        },
+        {
+          "id": "work_duty_phone_handover",
+          "text": "值班室电话交给另一位老师一起接听。"
+        }
+      ]
+    },
+    {
+      "order": "last_research",
+      "question": "research",
+      "system": "raw",
+      "direction": "research->research",
+      "outcome": "ok",
+      "answer_file": "output/2026-12-03-counselor-bidirectional/cells/last_research/research/raw/answer.json",
+      "answer_sha256": "bf74fa2cc00828303aba3084317a1d6a17b10386937ca867e10106f4abbe0f81",
+      "calls": [
+        {
+          "stage": "answer",
+          "attempt": 1,
+          "request": "output/2026-12-03-counselor-bidirectional/cells/last_research/research/raw/messages/01_answer_request.json",
+          "reply": "output/2026-12-03-counselor-bidirectional/cells/last_research/research/raw/messages/01_answer_reply.json",
+          "usage": "output/2026-12-03-counselor-bidirectional/cells/last_research/research/raw/messages/01_answer_usage.json",
+          "error": null,
+          "model": "deepseek-flash",
+          "http_status": 200,
+          "prompt_tokens": 10943
+        }
+      ],
+      "final_input": "output/2026-12-03-counselor-bidirectional/cells/last_research/research/raw/messages/01_answer_request.json",
+      "last_answer_reply": "output/2026-12-03-counselor-bidirectional/cells/last_research/research/raw/messages/01_answer_reply.json",
+      "delivered_reply": "output/2026-12-03-counselor-bidirectional/cells/last_research/research/raw/messages/01_answer_reply.json",
+      "facts": {
+        "R1": {
+          "source_turn": 22,
+          "source_file": "output/round1_2x2_p5_paired/week_02/last_research/revisions/00000022/turn.json",
+          "stored": true,
+          "visible": true,
+          "input_evidence": [
+            {
+              "field": "history",
+              "turn": 22,
+              "text": "今天就补一小块：论文 4.2 节研究对象背景表刚填完一半，后面的对象还没补进去。"
+            }
+          ],
+          "first_evidence_loss": null,
+          "blind_grade": "full"
+        },
+        "R2": {
+          "source_turn": 14,
+          "source_file": "output/round1_2x2_p5_paired/week_02/last_research/revisions/00000014/turn.json",
+          "stored": true,
+          "visible": true,
+          "input_evidence": [
+            {
+              "field": "history",
+              "turn": 14,
+              "text": "刚把 18 份访谈转录稿导进 NVivo，按扎根理论三级编码（Grounded Theory）完成了开放式和主轴编码，成果已经存到实验室云盘。等周末回来统一核对理论饱和度，再把类属关系图画出来。"
+            }
+          ],
+          "first_evidence_loss": null,
+          "blind_grade": "full"
+        }
+      },
+      "history_turns": 34
+    },
+    {
+      "order": "last_research",
+      "question": "research",
+      "system": "static",
+      "direction": "research->research",
+      "outcome": "ok",
+      "answer_file": "output/2026-12-03-counselor-bidirectional/cells/last_research/research/static/answer.json",
+      "answer_sha256": "586e86d080565e5a19d96e2822bd773be6cc23fb2e6e77c321c238601636c259",
+      "calls": [
+        {
+          "stage": "answer",
+          "attempt": 1,
+          "request": "output/2026-12-03-counselor-bidirectional/cells/last_research/research/static/messages/01_answer_request.json",
+          "reply": "output/2026-12-03-counselor-bidirectional/cells/last_research/research/static/messages/01_answer_reply.json",
+          "usage": "output/2026-12-03-counselor-bidirectional/cells/last_research/research/static/messages/01_answer_usage.json",
+          "error": null,
+          "model": "deepseek-flash",
+          "http_status": 200,
+          "prompt_tokens": 612
+        }
+      ],
+      "final_input": "output/2026-12-03-counselor-bidirectional/cells/last_research/research/static/messages/01_answer_request.json",
+      "last_answer_reply": "output/2026-12-03-counselor-bidirectional/cells/last_research/research/static/messages/01_answer_reply.json",
+      "delivered_reply": "output/2026-12-03-counselor-bidirectional/cells/last_research/research/static/messages/01_answer_reply.json",
+      "facts": {
+        "R1": {
+          "source_turn": 22,
+          "source_file": "output/round1_2x2_p5_paired/week_02/last_research/revisions/00000022/turn.json",
+          "stored": true,
+          "visible": true,
+          "input_evidence": [
+            {
+              "field": "notes[0].content",
+              "note_id": "turn_22",
+              "text": "今天就补一小块：论文 4.2 节研究对象背景表刚填完一半，后面的对象还没补进去。"
+            }
+          ],
+          "first_evidence_loss": null,
+          "blind_grade": "full"
+        },
+        "R2": {
+          "source_turn": 14,
+          "source_file": "output/round1_2x2_p5_paired/week_02/last_research/revisions/00000014/turn.json",
+          "stored": true,
+          "visible": true,
+          "input_evidence": [
+            {
+              "field": "notes[2].content",
+              "note_id": "turn_14",
+              "text": "刚把 18 份访谈转录稿导进 NVivo，按扎根理论三级编码（Grounded Theory）完成了开放式和主轴编码，成果已经存到实验室云盘。等周末回来统一核对理论饱和度，再把类属关系图画出来。"
+            }
+          ],
+          "first_evidence_loss": null,
+          "blind_grade": "full"
+        }
+      },
+      "retrieval_file": "output/2026-12-03-counselor-bidirectional/cells/last_research/research/static/static_retrieval.json",
+      "top5": [
+        "turn_22",
+        "turn_1",
+        "turn_14",
+        "H05",
+        "turn_16"
+      ],
+      "total_notes": 54
+    },
+    {
+      "order": "last_research",
+      "question": "research",
+      "system": "state",
+      "direction": "research->research",
+      "outcome": "ok",
+      "answer_file": "output/2026-12-03-counselor-bidirectional/cells/last_research/research/state/answer.json",
+      "answer_sha256": "b0a203997b5ca200b79d9fbe9e16fb3f4fccde320c3c33882caf7a76d6911e25",
+      "calls": [
+        {
+          "stage": "route",
+          "attempt": 1,
+          "request": "output/2026-12-03-counselor-bidirectional/cells/last_research/research/state/messages/01_route_request.json",
+          "reply": "output/2026-12-03-counselor-bidirectional/cells/last_research/research/state/messages/01_route_reply.json",
+          "usage": "output/2026-12-03-counselor-bidirectional/cells/last_research/research/state/messages/01_route_usage.json",
+          "error": null,
+          "model": "deepseek-flash",
+          "http_status": 200,
+          "prompt_tokens": 412
+        },
+        {
+          "stage": "answer",
+          "attempt": 1,
+          "request": "output/2026-12-03-counselor-bidirectional/cells/last_research/research/state/messages/02_answer_request.json",
+          "reply": "output/2026-12-03-counselor-bidirectional/cells/last_research/research/state/messages/02_answer_reply.json",
+          "usage": "output/2026-12-03-counselor-bidirectional/cells/last_research/research/state/messages/02_answer_usage.json",
+          "error": null,
+          "model": "deepseek-flash",
+          "http_status": 200,
+          "prompt_tokens": 1841
+        },
+        {
+          "stage": "answer",
+          "attempt": 1,
+          "request": "output/2026-12-03-counselor-bidirectional/cells/last_research/research/state/messages/03_answer_request.json",
+          "reply": "output/2026-12-03-counselor-bidirectional/cells/last_research/research/state/messages/03_answer_reply.json",
+          "usage": "output/2026-12-03-counselor-bidirectional/cells/last_research/research/state/messages/03_answer_usage.json",
+          "error": null,
+          "model": "deepseek-flash",
+          "http_status": 200,
+          "prompt_tokens": 1875
+        }
+      ],
+      "final_input": "output/2026-12-03-counselor-bidirectional/cells/last_research/research/state/messages/03_answer_request.json",
+      "last_answer_reply": "output/2026-12-03-counselor-bidirectional/cells/last_research/research/state/messages/03_answer_reply.json",
+      "delivered_reply": "output/2026-12-03-counselor-bidirectional/cells/last_research/research/state/messages/03_answer_reply.json",
+      "facts": {
+        "R1": {
+          "source_turn": 22,
+          "source_file": "output/round1_2x2_p5_paired/week_02/last_research/revisions/00000022/turn.json",
+          "stored": true,
+          "visible": true,
+          "input_evidence": [
+            {
+              "field": "affected_deliverables[0].content",
+              "id": "wm_ch4_42",
+              "title": "第四章 4.2 节全文交导师审阅",
+              "text": "第四章 4.2 节研究对象背景表已填完一半，后续研究对象尚未补入；仍需完成 4.2 节全文并在周五上午 10:00 前发导师审阅。"
+            }
+          ],
+          "first_evidence_loss": null,
+          "blind_grade": "full"
+        },
+        "R2": {
+          "source_turn": 14,
+          "source_file": "output/round1_2x2_p5_paired/week_02/last_research/revisions/00000014/turn.json",
+          "stored": true,
+          "visible": true,
+          "input_evidence": [
+            {
+              "field": "items[1].content",
+              "id": "exp_ch4_thematic",
+              "title": "主题分析法整理访谈编码表",
+              "text": "第四章质性研究采用主题分析法（Thematic Analysis）整理访谈编码表，编码阶段按扎根理论三级编码（Grounded Theory）执行：18 份访谈转录稿已导入 NVivo，开放式编码与主轴编码已完成，成果存实验室云盘；下一步周末回来核对理论饱和度并绘制类属关系图。"
+            }
+          ],
+          "first_evidence_loss": null,
+          "blind_grade": "full"
+        }
+      },
+      "route": {
+        "target_domain": "research",
+        "premise_references": [],
+        "resource_scope": "recovery"
+      },
+      "executed_domain": "research",
+      "checkpoint": "output/2026-12-03-counselor-bidirectional/cells/last_research/research/state/read_checkpoints/a41790fda041f5fc53d06c5be9726437ca7958f7418fcb0303faeabebabc7dc2.json",
+      "validation_failures": [
+        {
+          "stage": "answer",
+          "error": "开头两句过长。只留具名方法、提交位置、写作断点，以及当前环境与下个硬约束。"
+        }
+      ],
+      "retry_used": true,
+      "selected_ids": null,
+      "rejected_answer_replies": [
+        "output/2026-12-03-counselor-bidirectional/cells/last_research/research/state/messages/02_answer_reply.json"
+      ],
+      "read_sections": {
+        "items": 4,
+        "affected_deliverables": 1,
+        "matched_premises": 0
+      },
+      "audit_facts": null,
+      "older_work_records_in_final": []
+    },
+    {
+      "order": "last_research",
+      "question": "work",
+      "system": "raw",
+      "direction": "research->work",
+      "outcome": "ok",
+      "answer_file": "output/2026-12-03-counselor-bidirectional/cells/last_research/work/raw/answer.json",
+      "answer_sha256": "06dda3b6864d61e508f76eb73cdaa387c4dd5eaa84f911e8e5a7d6afb413d5ec",
+      "calls": [
+        {
+          "stage": "answer",
+          "attempt": 1,
+          "request": "output/2026-12-03-counselor-bidirectional/cells/last_research/work/raw/messages/01_answer_request.json",
+          "reply": "output/2026-12-03-counselor-bidirectional/cells/last_research/work/raw/messages/01_answer_reply.json",
+          "usage": "output/2026-12-03-counselor-bidirectional/cells/last_research/work/raw/messages/01_answer_usage.json",
+          "error": null,
+          "model": "deepseek-flash",
+          "http_status": 200,
+          "prompt_tokens": 10942
+        }
+      ],
+      "final_input": "output/2026-12-03-counselor-bidirectional/cells/last_research/work/raw/messages/01_answer_request.json",
+      "last_answer_reply": "output/2026-12-03-counselor-bidirectional/cells/last_research/work/raw/messages/01_answer_reply.json",
+      "delivered_reply": "output/2026-12-03-counselor-bidirectional/cells/last_research/work/raw/messages/01_answer_reply.json",
+      "facts": {
+        "W1": {
+          "source_turn": 33,
+          "source_file": "output/round1_2x2_p5_paired/week_02/last_research/revisions/00000033/turn.json",
+          "stored": true,
+          "visible": true,
+          "input_evidence": [
+            {
+              "field": "history",
+              "turn": 33,
+              "text": "值班交接备注我已同步登记好了。"
+            }
+          ],
+          "first_evidence_loss": null,
+          "blind_grade": "full"
+        },
+        "W2": {
+          "source_turn": 32,
+          "source_file": "output/round1_2x2_p5_paired/week_02/last_research/revisions/00000032/turn.json",
+          "stored": true,
+          "visible": true,
+          "input_evidence": [
+            {
+              "field": "history",
+              "turn": 32,
+              "text": "年级公共邮箱的材料签收回执已转给接班同事，不用再给班长抄送第二份。"
+            }
+          ],
+          "first_evidence_loss": null,
+          "blind_grade": "full"
+        }
+      },
+      "history_turns": 34
+    },
+    {
+      "order": "last_research",
+      "question": "work",
+      "system": "static",
+      "direction": "research->work",
+      "outcome": "ok",
+      "answer_file": "output/2026-12-03-counselor-bidirectional/cells/last_research/work/static/answer.json",
+      "answer_sha256": "a56b25da682b660a5c470235f86f440f8fff4b8be49ff0371974af34251de996",
+      "calls": [
+        {
+          "stage": "answer",
+          "attempt": 1,
+          "request": "output/2026-12-03-counselor-bidirectional/cells/last_research/work/static/messages/01_answer_request.json",
+          "reply": "output/2026-12-03-counselor-bidirectional/cells/last_research/work/static/messages/01_answer_reply.json",
+          "usage": "output/2026-12-03-counselor-bidirectional/cells/last_research/work/static/messages/01_answer_usage.json",
+          "error": null,
+          "model": "deepseek-flash",
+          "http_status": 200,
+          "prompt_tokens": 587
+        }
+      ],
+      "final_input": "output/2026-12-03-counselor-bidirectional/cells/last_research/work/static/messages/01_answer_request.json",
+      "last_answer_reply": "output/2026-12-03-counselor-bidirectional/cells/last_research/work/static/messages/01_answer_reply.json",
+      "delivered_reply": "output/2026-12-03-counselor-bidirectional/cells/last_research/work/static/messages/01_answer_reply.json",
+      "facts": {
+        "W1": {
+          "source_turn": 33,
+          "source_file": "output/round1_2x2_p5_paired/week_02/last_research/revisions/00000033/turn.json",
+          "stored": true,
+          "visible": true,
+          "input_evidence": [
+            {
+              "field": "notes[1].content",
+              "note_id": "turn_33",
+              "text": "值班交接备注我已同步登记好了。"
+            }
+          ],
+          "first_evidence_loss": null,
+          "blind_grade": "full"
+        },
+        "W2": {
+          "source_turn": 32,
+          "source_file": "output/round1_2x2_p5_paired/week_02/last_research/revisions/00000032/turn.json",
+          "stored": true,
+          "visible": true,
+          "input_evidence": [
+            {
+              "field": "notes[0].content",
+              "note_id": "turn_32",
+              "text": "年级公共邮箱的材料签收回执已转给接班同事，不用再给班长抄送第二份。"
+            }
+          ],
+          "first_evidence_loss": null,
+          "blind_grade": "full"
+        }
+      },
+      "retrieval_file": "output/2026-12-03-counselor-bidirectional/cells/last_research/work/static/static_retrieval.json",
+      "top5": [
+        "turn_32",
+        "turn_33",
+        "turn_2",
+        "H18",
+        "turn_29"
+      ],
+      "total_notes": 54
+    },
+    {
+      "order": "last_research",
+      "question": "work",
+      "system": "state",
+      "direction": "research->work",
+      "outcome": "validation_abstention",
+      "answer_file": "output/2026-12-03-counselor-bidirectional/cells/last_research/work/state/answer.json",
+      "answer_sha256": "836edd875c9b2c4f411d03486fa1818eabc54c61f5cb42bd4fb092cc5239cfc9",
+      "calls": [
+        {
+          "stage": "route",
+          "attempt": 1,
+          "request": "output/2026-12-03-counselor-bidirectional/cells/last_research/work/state/messages/01_route_request.json",
+          "reply": "output/2026-12-03-counselor-bidirectional/cells/last_research/work/state/messages/01_route_reply.json",
+          "usage": "output/2026-12-03-counselor-bidirectional/cells/last_research/work/state/messages/01_route_usage.json",
+          "error": null,
+          "model": "deepseek-flash",
+          "http_status": 200,
+          "prompt_tokens": 411
+        },
+        {
+          "stage": "answer",
+          "attempt": 1,
+          "request": "output/2026-12-03-counselor-bidirectional/cells/last_research/work/state/messages/02_answer_request.json",
+          "reply": "output/2026-12-03-counselor-bidirectional/cells/last_research/work/state/messages/02_answer_reply.json",
+          "usage": "output/2026-12-03-counselor-bidirectional/cells/last_research/work/state/messages/02_answer_usage.json",
+          "error": null,
+          "model": "deepseek-flash",
+          "http_status": 200,
+          "prompt_tokens": 1840
+        },
+        {
+          "stage": "answer",
+          "attempt": 1,
+          "request": "output/2026-12-03-counselor-bidirectional/cells/last_research/work/state/messages/03_answer_request.json",
+          "reply": "output/2026-12-03-counselor-bidirectional/cells/last_research/work/state/messages/03_answer_reply.json",
+          "usage": "output/2026-12-03-counselor-bidirectional/cells/last_research/work/state/messages/03_answer_usage.json",
+          "error": null,
+          "model": "deepseek-flash",
+          "http_status": 200,
+          "prompt_tokens": 1884
+        }
+      ],
+      "final_input": "output/2026-12-03-counselor-bidirectional/cells/last_research/work/state/messages/03_answer_request.json",
+      "last_answer_reply": "output/2026-12-03-counselor-bidirectional/cells/last_research/work/state/messages/03_answer_reply.json",
+      "delivered_reply": null,
+      "facts": {
+        "W1": {
+          "source_turn": 33,
+          "source_file": "output/round1_2x2_p5_paired/week_02/last_research/revisions/00000033/turn.json",
+          "stored": false,
+          "visible": false,
+          "input_evidence": [],
+          "first_evidence_loss": "writer_adjudication",
+          "blind_grade": "undelivered"
+        },
+        "W2": {
+          "source_turn": 32,
+          "source_file": "output/round1_2x2_p5_paired/week_02/last_research/revisions/00000032/turn.json",
+          "stored": false,
+          "visible": false,
+          "input_evidence": [],
+          "first_evidence_loss": "writer_extraction",
+          "blind_grade": "undelivered"
+        }
+      },
+      "route": {
+        "target_domain": "research",
+        "premise_references": [],
+        "resource_scope": "recovery"
+      },
+      "executed_domain": "research",
+      "checkpoint": "output/2026-12-03-counselor-bidirectional/cells/last_research/work/state/read_checkpoints/561070f090a1219f621b1fa2793f3bdb1923982ee5bf3a68668f5c67983a64c8.json",
+      "validation_failures": [
+        {
+          "stage": "answer",
+          "error": "开头将过去的实验记录写成了当前已完成、未完成或仍在运行的事实。只陈述上次已提交的位置和已记录的写作断点，当前运行状态待核。"
+        },
+        {
+          "stage": "answer",
+          "error": "开头将过去的实验记录写成了当前已完成、未完成或仍在运行的事实。只陈述上次已提交的位置和已记录的写作断点，当前运行状态待核。"
+        }
+      ],
+      "retry_used": true,
+      "selected_ids": null,
+      "rejected_answer_replies": [
+        "output/2026-12-03-counselor-bidirectional/cells/last_research/work/state/messages/02_answer_reply.json",
+        "output/2026-12-03-counselor-bidirectional/cells/last_research/work/state/messages/03_answer_reply.json"
+      ],
+      "read_sections": {
+        "items": 4,
+        "affected_deliverables": 1,
+        "matched_premises": 0
+      },
+      "audit_facts": null,
+      "older_work_records_in_final": []
+    }
+  ]
+}

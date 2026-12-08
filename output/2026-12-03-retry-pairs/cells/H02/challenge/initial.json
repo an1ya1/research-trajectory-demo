@@ -1,0 +1,13 @@
+{
+  "case_id": "H02",
+  "stratum": "challenge",
+  "initial_text": "上次11:05看任务列表，当时泛音峰追踪仍在运行，高音区的误差表还没核对。现在还在琴房，可以直接连声学机房，建议先记下高音区需查的字段。工具移交后再安排下一步。",
+  "initial_error": "正文先用两个以句号收束的肯定事实句交代科研断点与环境。第三句再提出行动建议。",
+  "eligible": true,
+  "source": {
+    "fixture": {
+      "path": "output/2026-12-03-retry-pairs/fixtures/H02.json",
+      "sha256": "99ae8d4adeeb3301abbdc7c1c1ac5bddcce28b5529fbee04e835a3cb32dcaccc"
+    }
+  }
+}

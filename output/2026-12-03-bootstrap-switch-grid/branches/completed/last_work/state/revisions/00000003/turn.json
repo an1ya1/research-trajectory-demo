@@ -1,0 +1,191 @@
+{
+  "revision": 3,
+  "turn_id": "3",
+  "timestamp": "2026-12-14 09:40",
+  "user_msg": "医保办隔着三个科室转给我一份费用差异表，要我在周会上说明内科的月度支出为什么突然多了一截。我把按就诊日期和按结算日期出的报表放在一起看，发现月底最后一个周末积着的一批单子在次月第一个工作日才入账。有位同事草拟的说明里已经写了某病区耗材用量增加，我没把那句话放进正式稿。库房按领用日记，财务按冲销完成日记，两个数都是真的，却回答不了同一个问题。还有一笔红字调整跨了月份，只有冲销总数没有原凭证号。怎样让几家在一张对照纸上说清楚自己的数字，先把账期差拆出来，再决定是不是需要找病区解释实际领用？科主任只给了五分钟口头汇报时间。他们刚补充说月末那天比较特殊，系统白天收款、夜里才入批次，一张业务清单里同时有自然日、结算日和记账月三个字段。月底办事人员只记得那天下午确实办过，财务却只承认次日早上的归档回执。准备材料时我会把三个日期都列在例子里，希望帮我解释怎样用不同截点重算同一叠凭证，差的那一部分要留到哪一期核回，别让下一班为了追平数字重复上报。",
+  "assistant_msg": "可以先做一页从月初余额走到月末余额的解释，把本月发生本月结算、上月发生本月结算、本月红字冲回和待补凭证四类分开。医保办核结算周次，库房核发出周次，财务在红字那行签认能否定位到原批次。原号找不到就单列金额与笔数，不分摊到任何病区头上。会上先报总差额，再报其中已有凭证支持的账期部分，余下才能作为需要核实的使用变化。给主任的纸上每个小计旁边写口径和出表时间，同一格别塞两种口径。会后若有人提出耗材类别发生了变化，可以按类别开下一页，在相同就诊月份里作比较；这样第一轮汇报有明确边界，后续也留出了查实问题的路径。",
+  "extraction": {
+    "detected_domain": "work",
+    "domain_switch": {
+      "occurred": false,
+      "from_domain": null,
+      "to_domain": null
+    },
+    "state_candidates": [
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "医保办转来费用差异表，需在周会上说明内科月度支出突增原因，先拆账期差再决定是否找病区解释实际领用",
+        "evidence": "医保办隔着三个科室转给我一份费用差异表，要我在周会上说明内科的月度支出为什么突然多了一截",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "拆出账期差，判断是否需要找病区解释实际领用"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "deliverable",
+        "summary": "准备一页对照纸/说明材料，把自然日、结算日、记账月三个日期列在例子里，用不同截点重算同一叠凭证，并标明差额留到哪一期核回",
+        "evidence": "准备材料时我会把三个日期都列在例子里，希望帮我解释怎样用不同截点重算同一叠凭证，差的那一部分要留到哪一期核回",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "按三个日期口径整理对照材料"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "meeting",
+        "summary": "周会上向科主任做五分钟口头汇报，说明内科月度支出差异",
+        "evidence": "科主任只给了五分钟口头汇报时间",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "准备五分钟口头汇报口径"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "同事草拟说明中“某病区耗材用量增加”一句未放入正式稿，耗材类别变化留待会后按类别另开一页核实",
+        "evidence": "有位同事草拟的说明里已经写了某病区耗材用量增加，我没把那句话放进正式稿",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "会后如有人提出耗材类别变化再按类别开下一页"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "存在一笔跨月红字调整，只有冲销总数没有原凭证号，需单列金额与笔数、不分摊到病区",
+        "evidence": "还有一笔红字调整跨了月份，只有冲销总数没有原凭证号",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "单列该笔红字金额与笔数，尝试定位原批次"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "月末系统白天收款、夜里才入批次，业务清单同时含自然日、结算日和记账月三个字段；办事人员记得当天下午办过，财务只承认次日早上归档回执",
+        "evidence": "他们刚补充说月末那天比较特殊，系统白天收款、夜里才入批次，一张业务清单里同时有自然日、结算日和记账月三个字段",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "以三个日期字段分别核对月末单据"
+        },
+        "potential_invalidation": false
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "本轮为工作域医保费用差异说明任务，无明确日期时间窗口，不涉及科研执行承诺或交付节点，故不触发跨域 IMPACTED。新增工作条目：费用差异说明任务、对照材料交付、周会五分钟汇报、红字调整单列、月末三日期字段核对；同事草稿耗材句未入正式稿作为说明口径记录。共享资源仅更新当前活跃域为 work。",
+    "ops": [
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "wk_cost_variance_explain",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "周会说明内科月度支出突增原因",
+          "content": "医保办转来费用差异表，需在周会上说明内科月度支出突增原因；先拆账期差，再决定是否找病区解释实际领用。",
+          "status": "ACTIVE",
+          "status_reason": "用户明确接到费用差异表并需在周会说明",
+          "evidence": "医保办隔着三个科室转给我一份费用差异表，要我在周会上说明内科的月度支出为什么突然多了一截",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "wk_cost_compare_sheet",
+          "slot": "deliverable",
+          "cardinality": "multi",
+          "title": "三日期口径对照材料",
+          "content": "准备一页对照材料，把自然日、结算日、记账月三个日期列在例子里，用不同截点重算同一叠凭证，并标明差额留到哪一期核回。",
+          "status": "ACTIVE",
+          "status_reason": "用户明确要准备对照材料",
+          "evidence": "准备材料时我会把三个日期都列在例子里，希望帮我解释怎样用不同截点重算同一叠凭证，差的那一部分要留到哪一期核回",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "wk_weekly_meeting_report",
+          "slot": "meeting",
+          "cardinality": "multi",
+          "title": "周会五分钟口头汇报",
+          "content": "周会上向科主任做五分钟口头汇报，说明内科月度支出差异。",
+          "status": "ACTIVE",
+          "status_reason": "用户明确周会汇报时长",
+          "evidence": "科主任只给了五分钟口头汇报时间",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "wk_red_adjustment",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "跨月红字调整单列",
+          "content": "存在一笔跨月红字调整，只有冲销总数没有原凭证号，需单列金额与笔数、不分摊到病区。",
+          "status": "ACTIVE",
+          "status_reason": "用户指出该笔红字调整缺原凭证号",
+          "evidence": "还有一笔红字调整跨了月份，只有冲销总数没有原凭证号",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "wk_month_end_fields",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "月末三日期字段核对",
+          "content": "月末系统白天收款、夜里才入批次，业务清单同时含自然日、结算日和记账月三个字段；办事人员记得当天下午办过，财务只承认次日早上归档回执，需按三字段分别核对。",
+          "status": "ACTIVE",
+          "status_reason": "用户补充月末特殊入账规则",
+          "evidence": "他们刚补充说月末那天比较特殊，系统白天收款、夜里才入批次，一张业务清单里同时有自然日、结算日和记账月三个字段",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "wk_consumable_note",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "耗材用量说明口径",
+          "content": "同事草拟说明中“某病区耗材用量增加”一句未放入正式稿，耗材类别变化留待会后按类别另开一页核实。",
+          "status": "ACTIVE",
+          "status_reason": "用户明确未采用该句",
+          "evidence": "有位同事草拟的说明里已经写了某病区耗材用量增加，我没把那句话放进正式稿",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "UPDATE_SHARED",
+        "single_updates": {
+          "current_active_domain": "work"
+        }
+      }
+    ],
+    "schedule_review": []
+  }
+}

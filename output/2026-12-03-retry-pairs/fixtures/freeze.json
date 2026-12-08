@@ -1,0 +1,9 @@
+{
+  "fixture_sources.json": "f40b0f1ad71349f67960d26ffafbac954f89de8ec3e189262e5d089fb758db69",
+  "build_fixtures.py": "28928bc3f4be5186e12a890585c80ceb853bb3483c1db92808a7bee78933785d",
+  "fixtures/H01.json": "3f4e8e3521bbc31cb87d84d6fc44ec75004d66f1397dd491bc0feda8acbc8a4e",
+  "fixtures/H02.json": "99ae8d4adeeb3301abbdc7c1c1ac5bddcce28b5529fbee04e835a3cb32dcaccc",
+  "fixtures/H03.json": "1a9c1993ffd3c9b576db85f0dfe4ab4c0a27ec0b533658850127c754cdc426af",
+  "fixtures/H04.json": "6df713639180fcc97960c9f92caee895c32ce6200d36e1cec1a8fde396706fed",
+  "fixtures/gold.json": "cb3730c201a7195377a26da140bf081256b0bdef33bc8a8e29e40c4c5dbc85da"
+}

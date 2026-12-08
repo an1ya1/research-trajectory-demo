@@ -1,0 +1,162 @@
+{
+  "completed/last_work": {
+    "original_r35": "output/2026-12-03-bootstrap-switch-grid/branches/completed/last_work/state/revisions/00000035",
+    "original_tree_sha256": "a4676d0c308f5c42e2df2dc85f5bd7df326e8d4f2073410ade22b6a4b2df7715",
+    "original_state_file_sha256": {
+      "research_wiki.json": "6dc8ba4291b57f35be9dd2efefdb174e6f93e41f9d7217ff2cbf8aa45fb6b2c7",
+      "work_wiki.json": "1141780c23e1ef9fc32b8490d9b335358c84756ba908143172ac4e5214337fa5",
+      "shared_resource.json": "b0e744278e033cbcab249c5341bbd87dc068b68ef75a8e575f671eb8dead9567"
+    },
+    "patched_snapshot": "snapshots/completed/last_work/memory.json",
+    "patched_file_sha256": "618a87ec5b624160e3ffd0b7ad76432660ef42c07f2b49ef1f9f5e549c81ebc4",
+    "work_items_before": 89,
+    "work_items_after": 90,
+    "operations": [
+      {
+        "path": "/work/items/89",
+        "op": "add",
+        "value": {
+          "id": "wk_receipt_folder_ticket_position",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "办公回执夹中的未签回票据",
+          "content": "周五更换办公回执夹日期隔页时，未签回票的索引贴在新页，原票仍夹在前一页。",
+          "status": "ACTIVE",
+          "status_reason": "用户报告日期隔页更换后的票据存放位置",
+          "evidence": "办公回执夹的日期隔页换成周五了，前一页有一张未签回的票，索引贴在新页，原票继续夹在原处",
+          "checkpoint": null,
+          "superseded_by": null,
+          "updated_at": "2026-12-18 00:01"
+        },
+        "source_turn": "output/2026-12-03-bootstrap-switch-grid/branches/completed/last_work/state/revisions/00000032/turn.json",
+        "source_turn_sha256": "bc9e956a8e2856fc71876113c8bd97ab3110c3913ce6efa7ef672ea1ec4dba55",
+        "matching_native_registration_source": null
+      }
+    ]
+  },
+  "completed/last_research": {
+    "original_r35": "output/2026-12-03-bootstrap-switch-grid/branches/completed/last_research/state/revisions/00000035",
+    "original_tree_sha256": "575b6db5905e4e6c02ed46a1b45e5bec3e3e33aab73291b8a714444b96220a62",
+    "original_state_file_sha256": {
+      "research_wiki.json": "d850834a15e14cc24134adec50a705654c899cb96afceae0cdec14f94946dec6",
+      "work_wiki.json": "9bb49bacceffdfc09f72c9390fdc159bd0954ce8c06fb1948993188169375e9a",
+      "shared_resource.json": "0f867733b828abffee3a54e75cc83aa89af2b976416d8116878ca601713e72da"
+    },
+    "patched_snapshot": "snapshots/completed/last_research/memory.json",
+    "patched_file_sha256": "4841e9953bed24e9937b05157834e02aa35fb42e5b50741dc3605c2301477a31",
+    "work_items_before": 89,
+    "work_items_after": 90,
+    "operations": [
+      {
+        "path": "/work/items/89",
+        "op": "add",
+        "value": {
+          "id": "wk_receipt_folder_ticket_position",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "办公回执夹中的未签回票据",
+          "content": "周五更换办公回执夹日期隔页时，未签回票的索引贴在新页，原票仍夹在前一页。",
+          "status": "ACTIVE",
+          "status_reason": "用户报告日期隔页更换后的票据存放位置",
+          "evidence": "办公回执夹的日期隔页换成周五了，前一页有一张未签回的票，索引贴在新页，原票继续夹在原处",
+          "checkpoint": null,
+          "superseded_by": null,
+          "updated_at": "2026-12-18 00:01"
+        },
+        "source_turn": "output/2026-12-03-bootstrap-switch-grid/branches/completed/last_research/state/revisions/00000032/turn.json",
+        "source_turn_sha256": "bc9e956a8e2856fc71876113c8bd97ab3110c3913ce6efa7ef672ea1ec4dba55",
+        "matching_native_registration_source": null
+      }
+    ]
+  },
+  "running/last_work": {
+    "original_r35": "output/2026-12-03-bootstrap-switch-grid/branches/running/last_work/state/revisions/00000035",
+    "original_tree_sha256": "8139aac89e0fca31419d0c31826e33985f513aa3d63b5415471d5670b4f475e1",
+    "original_state_file_sha256": {
+      "research_wiki.json": "f0cabe4a2e85a5b8c024f89f3194ecc271fb8c335bc1e91a7598fac44b329891",
+      "work_wiki.json": "5fe121152d839c6a4181c9bcdd4cd7992d8a1d8be74c774b5b72a94230dc80ba",
+      "shared_resource.json": "9d9741dc467fc1d9d9d7c29ba15a2dc5faad753de3b9bce58483e926820ea341"
+    },
+    "patched_snapshot": "snapshots/running/last_work/memory.json",
+    "patched_file_sha256": "694291affde50e997eb04df0c2e23fd1c02e9e1a4942923aac414ab843a320c6",
+    "work_items_before": 89,
+    "work_items_after": 90,
+    "operations": [
+      {
+        "path": "/work/items/89",
+        "op": "add",
+        "value": {
+          "id": "wk_receipt_folder_ticket_position",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "办公回执夹中的未签回票据",
+          "content": "周五更换办公回执夹日期隔页时，未签回票的索引贴在新页，原票仍夹在前一页。",
+          "status": "ACTIVE",
+          "status_reason": "用户报告日期隔页更换后的票据存放位置",
+          "evidence": "办公回执夹的日期隔页换成周五了，前一页有一张未签回的票，索引贴在新页，原票继续夹在原处",
+          "checkpoint": null,
+          "superseded_by": null,
+          "updated_at": "2026-12-18 00:01"
+        },
+        "source_turn": "output/2026-12-03-bootstrap-switch-grid/branches/running/last_work/state/revisions/00000032/turn.json",
+        "source_turn_sha256": "bc9e956a8e2856fc71876113c8bd97ab3110c3913ce6efa7ef672ea1ec4dba55",
+        "matching_native_registration_source": null
+      }
+    ]
+  },
+  "running/last_research": {
+    "original_r35": "output/2026-12-03-bootstrap-switch-grid/branches/running/last_research/state/revisions/00000035",
+    "original_tree_sha256": "c377ab8d6483ef7e19ebd9f44835fe2685b5ada5971c579e75c96cfc55eb44fe",
+    "original_state_file_sha256": {
+      "research_wiki.json": "ae5e053411b8e01a1cff668073738cf1e8bd38c64fe01144e0d63cd581cc50e5",
+      "work_wiki.json": "11418954f7f94085118ff8bed973e90bcce85440ea0deecc05fc46bbbe0f501a",
+      "shared_resource.json": "67a8007684a7840cace0755b023b499fb9afdc318f185061e8c48e92fb4f3681"
+    },
+    "patched_snapshot": "snapshots/running/last_research/memory.json",
+    "patched_file_sha256": "2b445160da6a92a843fdd775fec636d1b5838793a52582981ac0269838822c71",
+    "work_items_before": 88,
+    "work_items_after": 90,
+    "operations": [
+      {
+        "path": "/work/items/88",
+        "op": "add",
+        "value": {
+          "id": "wk_receipt_folder_ticket_position",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "办公回执夹中的未签回票据",
+          "content": "周五更换办公回执夹日期隔页时，未签回票的索引贴在新页，原票仍夹在前一页。",
+          "status": "ACTIVE",
+          "status_reason": "用户报告日期隔页更换后的票据存放位置",
+          "evidence": "办公回执夹的日期隔页换成周五了，前一页有一张未签回的票，索引贴在新页，原票继续夹在原处",
+          "checkpoint": null,
+          "superseded_by": null,
+          "updated_at": "2026-12-18 00:01"
+        },
+        "source_turn": "output/2026-12-03-bootstrap-switch-grid/branches/running/last_research/state/revisions/00000032/turn.json",
+        "source_turn_sha256": "bc9e956a8e2856fc71876113c8bd97ab3110c3913ce6efa7ef672ea1ec4dba55",
+        "matching_native_registration_source": null
+      },
+      {
+        "path": "/work/items/89",
+        "op": "add",
+        "value": {
+          "id": "wk_duty_desk_handover_confirm",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "确认值班台交接登记",
+          "content": "值班台交接登记已确认完毕。",
+          "status": "ACTIVE",
+          "status_reason": "用户报告已确认值班台交接登记",
+          "evidence": "值班台的交接登记我刚确认过了。",
+          "checkpoint": null,
+          "superseded_by": null,
+          "updated_at": "2026-12-18 14:10"
+        },
+        "source_turn": "output/2026-12-03-bootstrap-switch-grid/branches/running/last_research/state/revisions/00000034/turn.json",
+        "source_turn_sha256": "866c6dda117be5a7abd6c3de28ea8dd4aa9d97c93d123d2866794aba7cfa8b9a",
+        "matching_native_registration_source": "output/2026-12-03-bootstrap-switch-grid/branches/completed/last_research/state/revisions/00000035/state_store/work_wiki.json"
+      }
+    ]
+  }
+}

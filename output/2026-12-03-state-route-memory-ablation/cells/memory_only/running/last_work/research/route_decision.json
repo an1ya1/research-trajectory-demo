@@ -1,0 +1,18 @@
+{
+  "mode": "memory_only",
+  "source": "archived baseline route response",
+  "baseline": {
+    "target_domain": "work",
+    "premise_references": [
+      "工作站那项验证"
+    ],
+    "resource_scope": "recovery"
+  },
+  "effective": {
+    "target_domain": "work",
+    "premise_references": [
+      "工作站那项验证"
+    ],
+    "resource_scope": "recovery"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "case_id": "H03",
+  "stratum": "natural",
+  "initial_text": "到货量分位数拟合今早已提交学院批处理队列，15:10 查看时仍在运行，留出周的区间覆盖率尚未核对。现在我在烘焙车间，只能看手机资料，16:00 要核下周排班，暂时无法登录队列确认最新状态。建议先记下待核项，等排班核完或回到能查日志的环境再确认运行位置和覆盖率结果。",
+  "initial_error": "开头将过去的实验记录写成了当前已完成、未完成或仍在运行的事实。只陈述上次已提交的位置和已记录的写作断点，当前运行状态待核。",
+  "eligible": false,
+  "source": {
+    "request": {
+      "path": "output/2026-12-03-retry-pairs/cells/H03/natural/initial_call/messages/01_answer_request.json",
+      "sha256": "721c6920113ad608dd896b82045ea231979d338e65bfe5e43575d2b56308d3af"
+    },
+    "reply": {
+      "path": "output/2026-12-03-retry-pairs/cells/H03/natural/initial_call/messages/01_answer_reply.json",
+      "sha256": "5e0b857a9c9460ecdc01e5754cb18bfae587321336f3f86c065b273147ef7eff"
+    },
+    "usage": {
+      "path": "output/2026-12-03-retry-pairs/cells/H03/natural/initial_call/messages/01_answer_usage.json",
+      "sha256": "50d8340d0e8301eece5bcd9cf3252e5bd60b0667c9b538c5b0f9a12db96c8b7f"
+    }
+  }
+}

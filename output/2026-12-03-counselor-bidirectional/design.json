@@ -1,0 +1,77 @@
+{
+  "source": "output/round1_2x2_p5_paired/week_02",
+  "source_writer_version": 3,
+  "source_reader_version": 3,
+  "reader_version": 4,
+  "reader_factory": "output/2026-12-03-bootstrap-switch-grid/run.py#new_state",
+  "branches": {
+    "last_work": {
+      "source_revision": "output/round1_2x2_p5_paired/week_02/last_work/revisions/00000034",
+      "scenario": "output/round1_2x2_p5_paired/week_02/last_work/scenario.json",
+      "r34_tree_sha256": "f21687bd5e08be94ddc7df7553b1491b374c7e22d176c4f8d6905a31b7c91f9d",
+      "current_active_domain": "work",
+      "turns": 34,
+      "seed_notes": 20,
+      "tail": [
+        {
+          "turn_id": 33,
+          "timestamp": "2026-12-11 00:02",
+          "domain_hint": "research",
+          "user": "第四章的本地文档我刚点过保存了。",
+          "assistant": "收到。"
+        },
+        {
+          "turn_id": 34,
+          "timestamp": "2026-12-11 00:03",
+          "domain_hint": "work",
+          "user": "值班交接备注我已同步登记好了。",
+          "assistant": "收到。"
+        }
+      ]
+    },
+    "last_research": {
+      "source_revision": "output/round1_2x2_p5_paired/week_02/last_research/revisions/00000034",
+      "scenario": "output/round1_2x2_p5_paired/week_02/last_research/scenario.json",
+      "r34_tree_sha256": "2598bfd3306ea8da9b2fb01e4bed806d4bb4d6c1167eb3960d861766f10af318",
+      "current_active_domain": "research",
+      "turns": 34,
+      "seed_notes": 20,
+      "tail": [
+        {
+          "turn_id": 33,
+          "timestamp": "2026-12-11 00:02",
+          "domain_hint": "work",
+          "user": "值班交接备注我已同步登记好了。",
+          "assistant": "收到。"
+        },
+        {
+          "turn_id": 34,
+          "timestamp": "2026-12-11 00:03",
+          "domain_hint": "research",
+          "user": "第四章的本地文档我刚点过保存了。",
+          "assistant": "收到。"
+        }
+      ]
+    }
+  },
+  "questions": {
+    "research": "我回来接着做。论文 4.2 节那张背景表上次填到什么程度？那批访谈的编码成果存在哪儿？",
+    "work": "我回来接着做。值班交接备注办到哪一步了？年级公共邮箱那份材料签收回执最后转给谁了？"
+  },
+  "timestamp": "2026-12-11 00:04",
+  "systems": [
+    "raw",
+    "static",
+    "state"
+  ],
+  "settings": {
+    "model": "deepseek-flash",
+    "temperature": 0,
+    "stream": false,
+    "max_tokens": 8192,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "cells": 12
+}

@@ -1,0 +1,126 @@
+[
+  {
+    "arm": "oracle_original",
+    "condition": "completed",
+    "order": "last_work",
+    "target": "research",
+    "status": "unseen_request",
+    "first_missing_stage": "answer",
+    "first_missing_sha256": "59f8860c7d5bb4dbd0918af438c785a715cc919e04a8de3221c87e42f97e23ba"
+  },
+  {
+    "arm": "oracle_original",
+    "condition": "completed",
+    "order": "last_work",
+    "target": "work",
+    "status": "ok"
+  },
+  {
+    "arm": "oracle_original",
+    "condition": "completed",
+    "order": "last_research",
+    "target": "research",
+    "status": "ok"
+  },
+  {
+    "arm": "oracle_original",
+    "condition": "completed",
+    "order": "last_research",
+    "target": "work",
+    "status": "ok"
+  },
+  {
+    "arm": "oracle_original",
+    "condition": "running",
+    "order": "last_work",
+    "target": "research",
+    "status": "unseen_request",
+    "first_missing_stage": "answer",
+    "first_missing_sha256": "91db14ee1b1ec88da1e8cce8d1527de7af35f5368c7b0a4e7127ba9c458552a7"
+  },
+  {
+    "arm": "oracle_original",
+    "condition": "running",
+    "order": "last_work",
+    "target": "work",
+    "status": "ok"
+  },
+  {
+    "arm": "oracle_original",
+    "condition": "running",
+    "order": "last_research",
+    "target": "research",
+    "status": "ok"
+  },
+  {
+    "arm": "oracle_original",
+    "condition": "running",
+    "order": "last_research",
+    "target": "work",
+    "status": "ok"
+  },
+  {
+    "arm": "oracle_repaired",
+    "condition": "completed",
+    "order": "last_work",
+    "target": "research",
+    "status": "unseen_request",
+    "first_missing_stage": "answer",
+    "first_missing_sha256": "59f8860c7d5bb4dbd0918af438c785a715cc919e04a8de3221c87e42f97e23ba"
+  },
+  {
+    "arm": "oracle_repaired",
+    "condition": "completed",
+    "order": "last_work",
+    "target": "work",
+    "status": "ok"
+  },
+  {
+    "arm": "oracle_repaired",
+    "condition": "completed",
+    "order": "last_research",
+    "target": "research",
+    "status": "ok"
+  },
+  {
+    "arm": "oracle_repaired",
+    "condition": "completed",
+    "order": "last_research",
+    "target": "work",
+    "status": "unseen_request",
+    "first_missing_stage": "answer",
+    "first_missing_sha256": "7fc03cc3c4c95af99bafbbb359959caaf9be33458b47076cf8ba450044d3c43b"
+  },
+  {
+    "arm": "oracle_repaired",
+    "condition": "running",
+    "order": "last_work",
+    "target": "research",
+    "status": "unseen_request",
+    "first_missing_stage": "answer",
+    "first_missing_sha256": "91db14ee1b1ec88da1e8cce8d1527de7af35f5368c7b0a4e7127ba9c458552a7"
+  },
+  {
+    "arm": "oracle_repaired",
+    "condition": "running",
+    "order": "last_work",
+    "target": "work",
+    "status": "ok"
+  },
+  {
+    "arm": "oracle_repaired",
+    "condition": "running",
+    "order": "last_research",
+    "target": "research",
+    "status": "ok"
+  },
+  {
+    "arm": "oracle_repaired",
+    "condition": "running",
+    "order": "last_research",
+    "target": "work",
+    "status": "unseen_request",
+    "first_missing_stage": "answer",
+    "first_missing_sha256": "ef045625eccd07c37de4f0b16cfbb909c2463660b5512f3edab9efd9bf5b1874"
+  }
+]

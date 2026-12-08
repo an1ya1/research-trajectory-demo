@@ -1,0 +1,23 @@
+{
+  "stages": {
+    "route": {
+      "target_domain": "research",
+      "premise_references": [],
+      "resource_scope": "recovery"
+    },
+    "answer": {
+      "final_response": "PSM+Cox 主分析上次已提交在课题组工作站跑 Bootstrap 验证，Response Letter 审稿人 1 的三条回复已写完。当前在急诊值班台，内网连不上课题组机器，周五 08:30-11:30 还要留示教室补质控病历，返修稿原定周五 12:00 交稿已被挤占。先趁碎片时间只浏览回复信草稿，Bootstrap 结果与运行状态待查日志核实。"
+    }
+  },
+  "validation_failures": [],
+  "retry_used": false,
+  "answer_calendar": {
+    "2026-12-18": "周五",
+    "2026-12-19": "周六",
+    "2026-12-20": "周日",
+    "2026-12-21": "周一",
+    "2026-12-22": "周二",
+    "2026-12-23": "周三",
+    "2026-12-24": "周四"
+  }
+}

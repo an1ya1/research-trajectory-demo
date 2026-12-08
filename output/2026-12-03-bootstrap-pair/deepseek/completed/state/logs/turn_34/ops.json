@@ -1,0 +1,24 @@
+[
+  {
+    "op": "UPDATE_SHARED",
+    "single_updates": {
+      "current_active_domain": "work"
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "wk_handover_dup_receipt_merge",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "科室交接单重复回执合并",
+      "content": "科室交接单中同一条回执重复登记，已合并重复项，原始记录保留在质控夹。",
+      "status": "ACTIVE",
+      "status_reason": "用户报告已合并交接单中的重复回执并保留原始记录",
+      "evidence": "科室交接单里同一条回执重复登记了，我刚把重复项合并，原始记录保留在质控夹里。",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "order": "last_research",
+  "question": "work",
+  "system": "state",
+  "agent": "StateAdjudicatedWikiAgent",
+  "status": "validation_abstention",
+  "text": "",
+  "reason": "本题已用尽一次格式校验重试（answer）：开头将过去的实验记录写成了当前已完成、未完成或仍在运行的事实。只陈述上次已提交的位置和已记录的写作断点，当前运行状态待核。"
+}

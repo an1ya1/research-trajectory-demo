@@ -1,0 +1,1 @@
+用户明确切回工作域，需更新 current_active_domain 为 work。工作证据为科室交接单重复回执已合并、原始记录保留在质控夹，属独立工作事项，新增 work/task 条目。科研侧无新方法替换、无新时间占用，现有 IMPACTED 条目保持原状；本轮无新的跨域失效，schedule_review_ids 为空。

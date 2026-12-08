@@ -1,0 +1,12 @@
+{
+  "output/v4-doctor-week-03/scenario.json": "413faffa6e1b23a652368ea2609ba9bcbf223cc69729c3a632448ef34e4b3b6a",
+  "output/v4-doctor-week-03/run.json": "1d7096e76c9a0dc6819d99f552a3cfbc0347321fa5d81928658ac716d86b55fc",
+  "output/2026-12-03-bootstrap-pair/protocol.md": "4231caf488533582e97a5cd3692254bbb18e09991f0f3d6eba2bdb2d5a6d3212",
+  "output/2026-12-03-bootstrap-pair/run.py": "8cf999391cd40495693b27b57bb1f071259de8f0e4fe8aae8a022b89b82416f0",
+  "output/naive_baselines_v1/tools/inputs.py": "924701f52189389b03d043b51952d1249c896e601552be13bd0e6ef1e3f79407",
+  "backend/wiki_state/parttime_agents.py": "5818086d41a2ae5cbb38a91f40b28714bf976978de9d639d9f27dfa6ed8265b9",
+  "backend/wiki_state/parttime_reader.py": "61d148b40e7e9a3669748aac17414be0f7c10ee91be81557f3e796884b4760fc",
+  "output/v4-doctor-week-03/revisions/00000032/state_store/research_wiki.json": "c1d2f69ae7b07642822c8f422945eb52f0c2a58d8730adcc4ed84e9f811a1653",
+  "output/v4-doctor-week-03/revisions/00000032/state_store/shared_resource.json": "d2a085826d417bd16ad4cab15b4d2d1c00d0e356723f4108923c4aa37f33a496",
+  "output/v4-doctor-week-03/revisions/00000032/state_store/work_wiki.json": "11418954f7f94085118ff8bed973e90bcce85440ea0deecc05fc46bbbe0f501a"
+}

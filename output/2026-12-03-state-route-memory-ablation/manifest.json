@@ -1,0 +1,17 @@
+{
+  "output/2026-12-03-state-route-memory-ablation/run.py": "878348a4536b63d8f7059cff8964f0cc4eadd513c6dd22da01f2890f41016241",
+  "output/2026-12-03-state-route-memory-ablation/memory_patch.py": "d0b41254d7048ba46a964defaf10821cd11084ca96fcd4cbfce3e5d64dcf3015",
+  "output/2026-12-03-state-route-memory-ablation/baseline_refs.json": "d0b0b2fe73ef1b14e666779c17df0cbf3f1b39d750053c2cfaaf58f8c610e32b",
+  "output/2026-12-03-state-route-memory-ablation/memory_diff.json": "2690c779524ef3c754bf0812818ef267e841a10cc97223c9960355d3d0320fef",
+  "output/2026-12-03-state-route-memory-ablation/preanalysis.md": "cbe4c2d466e80530ea715237978d9f16aa4723b830b500cbc773eb79e7a74187",
+  "output/2026-12-03-state-route-memory-ablation/protocol.md": "b5c8990361e9239e795230d8619099f69a22433f846a42a3a8f22c2a864e3071",
+  "output/2026-12-03-state-route-memory-ablation/snapshots/completed/last_research/memory.json": "4841e9953bed24e9937b05157834e02aa35fb42e5b50741dc3605c2301477a31",
+  "output/2026-12-03-state-route-memory-ablation/snapshots/completed/last_work/memory.json": "618a87ec5b624160e3ffd0b7ad76432660ef42c07f2b49ef1f9f5e549c81ebc4",
+  "output/2026-12-03-state-route-memory-ablation/snapshots/running/last_research/memory.json": "2b445160da6a92a843fdd775fec636d1b5838793a52582981ac0269838822c71",
+  "output/2026-12-03-state-route-memory-ablation/snapshots/running/last_work/memory.json": "694291affde50e997eb04df0c2e23fd1c02e9e1a4942923aac414ab843a320c6",
+  "output/2026-12-03-bidirectional-recovery/design.json": "a23fae2cb78bc838cd93a536acfc5571d60dead1b50f301711a58a70b1fc66e6",
+  "output/2026-12-03-bidirectional-recovery/rubric.md": "9a999f85a3a98389b648ebaa9ff371c3f9d9f78e69a62efdc40cfcb48b83d85f",
+  "output/2026-12-03-bidirectional-recovery/manifest.json": "961b088bd419b8628768c1453d0588b88908081e6580cdd38e8b485abf7b54c4",
+  "output/2026-12-03-bidirectional-recovery/scoring.json": "eeaa68b86eff8709532dd319ae0c4c486cd49d62d950825d8bdd531a4ef23279",
+  "output/2026-12-03-bidirectional-recovery/diagnostics.json": "a49a2888a7ba363c551c07653e77f1f8c16db03a88c9ba9a8c7f4a4344c9b69b"
+}

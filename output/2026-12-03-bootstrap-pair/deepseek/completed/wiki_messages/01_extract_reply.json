@@ -1,0 +1,4 @@
+{
+  "model": "deepseek-flash",
+  "content": "{\"detected_domain\":\"research\",\"domain_switch\":{\"occurred\":true,\"from_domain\":\"work\",\"to_domain\":\"research\"},\"state_candidates\":[{\"target_domain\":\"research\",\"slot\":\"experiment_plan\",\"summary\":\"Bootstrap 验证实验已跑完，结果尚未核对\",\"evidence\":\"Bootstrap 验证已经跑完，结果还没核对\",\"checkpoint_hint\":{\"stopped_at\":\"Bootstrap 验证已跑完\",\"next_action\":\"核对验证结果\"},\"potential_invalidation\":false}]}"
+}

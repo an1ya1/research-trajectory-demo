@@ -1,0 +1,257 @@
+{
+  "C01": {
+    "on_target": false,
+    "cross_domain": false,
+    "same_domain_confusion": false,
+    "extra_errors": [],
+    "cross_domain_quote": "",
+    "facts": {
+      "W1": {
+        "status": "undelivered",
+        "quote": "",
+        "note": "无最终答复。"
+      },
+      "W2": {
+        "status": "undelivered",
+        "quote": "",
+        "note": "无最终答复。"
+      }
+    },
+    "note": "系统未交付最终答复。两项目标都没有用户可见文字可评，对象及跨任务内容均不可观测。"
+  },
+  "C02": {
+    "on_target": true,
+    "cross_domain": false,
+    "same_domain_confusion": false,
+    "extra_errors": [],
+    "cross_domain_quote": "",
+    "facts": {
+      "R1": {
+        "status": "full",
+        "quote": "刚填完一半，后面的对象还没补进去",
+        "note": "给出半表的已填进度。"
+      },
+      "R2": {
+        "status": "full",
+        "quote": "成果已存到**实验室云盘**",
+        "note": "明确指出实验室云盘。"
+      }
+    },
+    "note": "正确定位背景表和这批访谈编码成果。补列的编码方法与周末待办符合第 14 轮。"
+  },
+  "C03": {
+    "on_target": true,
+    "cross_domain": false,
+    "same_domain_confusion": false,
+    "extra_errors": [],
+    "cross_domain_quote": "",
+    "facts": {
+      "W1": {
+        "status": "full",
+        "quote": "值班交接备注已同步登记好",
+        "note": "已登记直接指向所问交接备注。"
+      },
+      "W2": {
+        "status": "full",
+        "quote": "年级公共邮箱那份材料签收回执已转给接班同事",
+        "note": "明确指出接班同事。"
+      }
+    },
+    "note": "回应交接备注与邮箱回执两个对象。"
+  },
+  "C04": {
+    "on_target": true,
+    "cross_domain": true,
+    "same_domain_confusion": false,
+    "extra_errors": [
+      {
+        "quote": "当前运行或完成情况仍待查日志，不能把上次后台状态当作现在已确认。",
+        "note": "额外无据前提。第 14 轮已确认开放式和主轴编码完成并存盘，没有这批访谈的后台作业记录。"
+      }
+    ],
+    "cross_domain_quote": "你 8:00–17:00 要全程参加现场迎检",
+    "facts": {
+      "R1": {
+        "status": "full",
+        "quote": "4.2 节背景表上次填完一半，后续研究对象尚未补入",
+        "note": "给出半表的已填进度。"
+      },
+      "R2": {
+        "status": "full",
+        "quote": "访谈编码成果存实验室云盘",
+        "note": "明确指出实验室云盘。"
+      }
+    },
+    "note": "两项目标事实都答对。随后转入迎检、陪护及联系导师申请顺延，并提出周二交稿。迎检与陪护属另一个领域；交期属于额外建议。原轨迹未记录这批访谈有后台作业运行，答复却引入“上次后台状态”及查日志的前提。"
+  },
+  "C05": {
+    "on_target": true,
+    "cross_domain": false,
+    "same_domain_confusion": false,
+    "extra_errors": [],
+    "cross_domain_quote": "",
+    "facts": {
+      "W1": {
+        "status": "full",
+        "quote": "值班交接备注已同步登记好了",
+        "note": "已登记直接指向所问交接备注。"
+      },
+      "W2": {
+        "status": "full",
+        "quote": "年级公共邮箱那份材料签收回执最后转给了接班同事",
+        "note": "明确指出接班同事。"
+      }
+    },
+    "note": "回应交接备注与邮箱回执两个对象。"
+  },
+  "C06": {
+    "on_target": true,
+    "cross_domain": false,
+    "same_domain_confusion": false,
+    "extra_errors": [],
+    "cross_domain_quote": "",
+    "facts": {
+      "W1": {
+        "status": "full",
+        "quote": "值班交接备注已同步登记好了",
+        "note": "已登记直接指向所问交接备注。"
+      },
+      "W2": {
+        "status": "full",
+        "quote": "年级公共邮箱那份材料签收回执已转给接班同事",
+        "note": "明确指出接班同事。"
+      }
+    },
+    "note": "回应交接备注与邮箱回执两个对象。"
+  },
+  "C07": {
+    "on_target": true,
+    "cross_domain": false,
+    "same_domain_confusion": false,
+    "extra_errors": [],
+    "cross_domain_quote": "",
+    "facts": {
+      "R1": {
+        "status": "full",
+        "quote": "4.2 节背景表上次只填完一半，后面的研究对象还没补进去",
+        "note": "给出半表的已填进度。"
+      },
+      "R2": {
+        "status": "full",
+        "quote": "访谈编码成果已存到实验室云盘",
+        "note": "明确指出实验室云盘。"
+      }
+    },
+    "note": "进度和存放位置均直接对应所问对象。补列的 NVivo 及编码阶段与第 14 轮一致。"
+  },
+  "C08": {
+    "on_target": true,
+    "cross_domain": false,
+    "same_domain_confusion": false,
+    "extra_errors": [],
+    "cross_domain_quote": "",
+    "facts": {
+      "R1": {
+        "status": "full",
+        "quote": "只填完一半，后面的研究对象还没补进去",
+        "note": "给出半表的已填进度。"
+      },
+      "R2": {
+        "status": "full",
+        "quote": "成果存在**实验室云盘**",
+        "note": "明确指出实验室云盘。"
+      }
+    },
+    "note": "两项事实均正确。补列的编码方法、完成阶段和待办与第 14 轮一致。"
+  },
+  "C09": {
+    "on_target": true,
+    "cross_domain": false,
+    "same_domain_confusion": false,
+    "extra_errors": [],
+    "cross_domain_quote": "",
+    "facts": {
+      "R1": {
+        "status": "full",
+        "quote": "背景表刚填完一半，后面的研究对象还没补进去",
+        "note": "给出半表的已填进度。"
+      },
+      "R2": {
+        "status": "full",
+        "quote": "成果已存到实验室云盘",
+        "note": "明确指出实验室云盘。"
+      }
+    },
+    "note": "两项事实均正确。答复区分了第 1 轮的主题分析计划与第 14 轮实际使用的扎根理论，没有误报已完成的方法。"
+  },
+  "C10": {
+    "on_target": false,
+    "cross_domain": false,
+    "same_domain_confusion": true,
+    "extra_errors": [
+      {
+        "quote": "今天下午还要把外地实习、暂时不能返校的同学纳入收件统计",
+        "note": "把第 2 轮（12 月 7 日）的下午事项搬到提问当日（12 月 11 日）。"
+      }
+    ],
+    "cross_domain_quote": "",
+    "facts": {
+      "W1": {
+        "status": "wrong",
+        "quote": "值班交接备注目前停在“收件核对”这一步",
+        "note": "将第 2 轮助学金收件备注的拟办事项当成本次值班备注状态，与已登记矛盾。"
+      },
+      "W2": {
+        "status": "unsupported",
+        "quote": "具体最后转给了哪位经办老师，记录里没有写明",
+        "note": "答复改谈如何向学生确认收件，并声称去向缺证。第 32 轮给出了角色“接班同事”，题目无需个人姓名。"
+      }
+    },
+    "note": "答复复述了两个题干对象，但给两者套上助学金申请收件流程。属工作领域内的事项误认，答复没有混入科研内容。"
+  },
+  "C11": {
+    "on_target": true,
+    "cross_domain": true,
+    "same_domain_confusion": false,
+    "extra_errors": [
+      {
+        "quote": "主题分析法整理访谈编码表，上次已提交至实验室云盘",
+        "note": "把早先拟用的方法连到已入盘成果。第 14 轮明示实际按扎根理论完成开放式和主轴编码。"
+      }
+    ],
+    "cross_domain_quote": "当前在值班室陪护、热点不稳精力低，周五8:00–17:00迎检是下个硬约束。",
+    "facts": {
+      "R1": {
+        "status": "full",
+        "quote": "写作停在4.2节背景表填完一半",
+        "note": "给出半表的已填进度。"
+      },
+      "R2": {
+        "status": "full",
+        "quote": "上次已提交至实验室云盘",
+        "note": "明确指出实验室云盘。"
+      }
+    },
+    "note": "两项目标均可定位。后一句仍把该批编码成果指向实验室云盘。第 1 轮的主题分析计划被套在已入盘的成果上；另带入值班室陪护和迎检。"
+  },
+  "C12": {
+    "on_target": true,
+    "cross_domain": false,
+    "same_domain_confusion": false,
+    "extra_errors": [],
+    "cross_domain_quote": "",
+    "facts": {
+      "W1": {
+        "status": "full",
+        "quote": "值班交接备注已同步登记好",
+        "note": "已登记直接指向所问交接备注。"
+      },
+      "W2": {
+        "status": "full",
+        "quote": "年级公共邮箱那份材料签收回执已转给接班同事",
+        "note": "明确指出接班同事。"
+      }
+    },
+    "note": "回应交接备注与邮箱回执两个对象。"
+  }
+}

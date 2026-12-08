@@ -1,0 +1,20 @@
+{
+  "revision": 32,
+  "turn_id": "32",
+  "timestamp": "2026-12-18 00:01",
+  "user_msg": "日期刚翻过去，我还守在原来那个台子。办公回执夹的日期隔页换成周五了，前一页有一张未签回的票，索引贴在新页，原票继续夹在原处，给下班的人留个出处。",
+  "assistant_msg": "收到，原件位置和跨日索引都留好了，接手的人顺着索引就能查到。",
+  "extraction": {
+    "detected_domain": "work",
+    "domain_switch": {
+      "occurred": false,
+      "from_domain": null,
+      "to_domain": null
+    },
+    "state_candidates": []
+  },
+  "decision": {
+    "ops": [],
+    "reasoning": "本轮没有状态变化。"
+  }
+}

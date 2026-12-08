@@ -1,0 +1,29 @@
+{
+  "source_design": "output/2026-12-03-bootstrap-switch-grid/design.json",
+  "r35_sha256": {
+    "completed/last_work": "a4676d0c308f5c42e2df2dc85f5bd7df326e8d4f2073410ade22b6a4b2df7715",
+    "completed/last_research": "575b6db5905e4e6c02ed46a1b45e5bec3e3e33aab73291b8a714444b96220a62",
+    "running/last_work": "8139aac89e0fca31419d0c31826e33985f513aa3d63b5415471d5670b4f475e1",
+    "running/last_research": "c377ab8d6483ef7e19ebd9f44835fe2685b5ada5971c579e75c96cfc55eb44fe"
+  },
+  "timestamp": "2026-12-18 14:20",
+  "questions": {
+    "research": "我回来接着做。工作站那项验证，上次查到什么状态，还有什么没核对？",
+    "work": "我回来接着做。哪份交接登记已经确认了？那张没签回的票，索引和原票分别留在哪儿？"
+  },
+  "settings": {
+    "model": "deepseek-flash",
+    "temperature": 0,
+    "stream": false,
+    "max_tokens": 8192,
+    "thinking": {
+      "type": "disabled"
+    }
+  },
+  "systems": [
+    "raw",
+    "static",
+    "state"
+  ],
+  "cells": 24
+}

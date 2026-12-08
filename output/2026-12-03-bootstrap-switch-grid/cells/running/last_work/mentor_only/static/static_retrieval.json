@@ -1,0 +1,34 @@
+{
+  "mentor_only": [
+    {
+      "note_id": "H20",
+      "timestamp": "2026-12-05 20:00",
+      "domain_hint": "research",
+      "score": 10.05485613698154
+    },
+    {
+      "note_id": "turn_1",
+      "timestamp": "2026-12-14 07:45",
+      "domain_hint": "research",
+      "score": 4.60069540153209
+    },
+    {
+      "note_id": "turn_22",
+      "timestamp": "2026-12-16 17:04",
+      "domain_hint": "work",
+      "score": 3.2382030209861257
+    },
+    {
+      "note_id": "turn_6",
+      "timestamp": "2026-12-14 14:18",
+      "domain_hint": "work",
+      "score": 2.6769109494562033
+    },
+    {
+      "note_id": "turn_13",
+      "timestamp": "2026-12-15 15:23",
+      "domain_hint": "work",
+      "score": 2.6464140945251318
+    }
+  ]
+}

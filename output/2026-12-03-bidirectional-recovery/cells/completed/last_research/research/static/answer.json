@@ -1,0 +1,9 @@
+{
+  "status_condition": "completed",
+  "order": "last_research",
+  "question": "research",
+  "system": "static",
+  "agent": "StaticAppendWikiAgent",
+  "status": "ok",
+  "text": "工作站验证的状态是：Bootstrap 验证已经跑完，但结果还没核对。接下来需要核对 HR 置信区间，并画森林图。"
+}

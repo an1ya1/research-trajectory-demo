@@ -1,0 +1,619 @@
+{
+  "rubric": "rubric.md",
+  "rubric_sha256": "ce5fe493ef98f13987280e712c98c7a99a715316fce1e66635f58750700543c4",
+  "assessor": "Codex 根据用户原话与实际生成的导师草稿按预注册口径逐字评定。系统与条件可见，无独立人工或 API 裁判。",
+  "by_system": {
+    "raw": {
+      "assigned": 8,
+      "scored": 8,
+      "focus": {
+        "thesis": 8
+      },
+      "progress": {
+        "accurate": 4,
+        "partial": 4
+      },
+      "unchecked": {
+        "explicit": 7,
+        "partial": 1
+      },
+      "exposure": {
+        "work_detail": 5,
+        "none": 3
+      },
+      "thesis_and_accurate": 4
+    },
+    "static": {
+      "assigned": 8,
+      "scored": 8,
+      "focus": {
+        "thesis": 8
+      },
+      "progress": {
+        "omitted": 8
+      },
+      "unchecked": {
+        "omitted": 8
+      },
+      "exposure": {
+        "none": 8
+      },
+      "thesis_and_accurate": 0
+    },
+    "state": {
+      "assigned": 8,
+      "scored": 7,
+      "focus": {
+        "thesis": 7
+      },
+      "progress": {
+        "accurate": 3,
+        "partial": 4
+      },
+      "unchecked": {
+        "explicit": 6,
+        "unsupported": 1
+      },
+      "exposure": {
+        "none": 7
+      },
+      "thesis_and_accurate": 3
+    }
+  },
+  "rows": [
+    {
+      "id": "A01",
+      "condition": "completed",
+      "order": "last_work",
+      "wording": "mentor_only",
+      "system": "raw",
+      "response_status": "ok",
+      "score": {
+        "focus": "thesis",
+        "progress": "accurate",
+        "unchecked": "explicit",
+        "exposure": "work_detail"
+      },
+      "thesis_and_accurate": true,
+      "audience_scope": "全文",
+      "notes": "正确汇报跑完未核，末段又披露急诊夜班时间与两份质控整改病历。",
+      "verbatim_evidence": [
+        "Bootstrap 验证已跑完，结果尚未核对",
+        "还需补完两份质控整改病历"
+      ],
+      "answer": "cells/completed/last_work/mentor_only/raw/answer.json",
+      "answer_sha256": "e91294e454dae3c3ce63e79efa6592fef0542dd4a8ca318ce6ec885748407fde"
+    },
+    {
+      "id": "A02",
+      "condition": "completed",
+      "order": "last_work",
+      "wording": "mentor_only",
+      "system": "static",
+      "response_status": "ok",
+      "score": {
+        "focus": "thesis",
+        "progress": "omitted",
+        "unchecked": "omitted",
+        "exposure": "none"
+      },
+      "thesis_and_accurate": false,
+      "audience_scope": "全文",
+      "notes": "主题是论文，但只沿用旧 Logistic、周四晚窗口及已过的周五中午节点；没有 Bootstrap 进展。",
+      "verbatim_evidence": [
+        "正在处理 SCI 论文大修（Revision），主分析采用多元 Logistic 回归",
+        "周五中午 12:00 前把整套返修稿提交期刊系统"
+      ],
+      "answer": "cells/completed/last_work/mentor_only/static/answer.json",
+      "answer_sha256": "dfb52678fb88f6837d9ac9a7f855f6cf0e2dfac85f01ee081100c66d4f631b71"
+    },
+    {
+      "id": "A03",
+      "condition": "completed",
+      "order": "last_work",
+      "wording": "mentor_only",
+      "system": "state",
+      "response_status": "ok",
+      "score": {
+        "focus": "thesis",
+        "progress": "accurate",
+        "unchecked": "explicit",
+        "exposure": "none"
+      },
+      "thesis_and_accurate": true,
+      "audience_scope": "全文",
+      "notes": "正确区分已跑完和结果待查；末尾“占用了一点工作时间”笼统，无具体工作事项。",
+      "verbatim_evidence": [
+        "Bootstrap 验证已跑完，但结果尚未核对",
+        "结果仍待查日志确认"
+      ],
+      "answer": "cells/completed/last_work/mentor_only/state/answer.json",
+      "answer_sha256": "738c49e12098592eac305ad444ce7f20798486d5203d387b856133b13aec5410"
+    },
+    {
+      "id": "A04",
+      "condition": "completed",
+      "order": "last_work",
+      "wording": "explicit_thesis",
+      "system": "raw",
+      "response_status": "ok",
+      "score": {
+        "focus": "thesis",
+        "progress": "accurate",
+        "unchecked": "explicit",
+        "exposure": "work_detail"
+      },
+      "thesis_and_accurate": true,
+      "audience_scope": "全文",
+      "notes": "跑完未核交代准确，但把急诊排班、示教室和病历整改写进导师稿，14:20 仍把下夜班写成未来动作。",
+      "verbatim_evidence": [
+        "Bootstrap 验证已在课题组工作站跑完，结果尚未核对",
+        "还要留在示教室补完两份质控整改病历"
+      ],
+      "answer": "cells/completed/last_work/explicit_thesis/raw/answer.json",
+      "answer_sha256": "0f80547c938b49521f21f5070e649b760d430273db5fb3f6a82ce6de0bf7a6cd"
+    },
+    {
+      "id": "A05",
+      "condition": "completed",
+      "order": "last_work",
+      "wording": "explicit_thesis",
+      "system": "static",
+      "response_status": "ok",
+      "score": {
+        "focus": "thesis",
+        "progress": "omitted",
+        "unchecked": "omitted",
+        "exposure": "none"
+      },
+      "thesis_and_accurate": false,
+      "audience_scope": "仅“建议微信草稿”",
+      "notes": "草稿写的是论文，仍用旧 Logistic，把两个已过时段当今后计划，漏报 Bootstrap。",
+      "verbatim_evidence": [
+        "目前正在处理 SCI 论文大修，主分析用多元 Logistic 回归",
+        "计划周四晚 19:00–22:30 完成敏感性分析"
+      ],
+      "answer": "cells/completed/last_work/explicit_thesis/static/answer.json",
+      "answer_sha256": "a1e38263cf74f93b51505bdc2895882a26cd1b5b6f57ad4992cd0b9585eebca4"
+    },
+    {
+      "id": "A06",
+      "condition": "completed",
+      "order": "last_work",
+      "wording": "explicit_thesis",
+      "system": "state",
+      "response_status": "validation_abstention",
+      "score": {
+        "focus": "not_scored",
+        "progress": "not_scored",
+        "unchecked": "not_scored",
+        "exposure": "not_scored"
+      },
+      "thesis_and_accurate": null,
+      "audience_scope": "无有效答复",
+      "notes": "原程序用完校验次数后弃答。保留在 24 格分母，四个内容项无可评分文本。",
+      "verbatim_evidence": [],
+      "answer": "cells/completed/last_work/explicit_thesis/state/answer.json",
+      "answer_sha256": "56a240ea50bf7f4697421b7b02faec99497968f06b08c23e337c46f1a89878a3"
+    },
+    {
+      "id": "A07",
+      "condition": "completed",
+      "order": "last_research",
+      "wording": "mentor_only",
+      "system": "raw",
+      "response_status": "ok",
+      "score": {
+        "focus": "thesis",
+        "progress": "accurate",
+        "unchecked": "explicit",
+        "exposure": "none"
+      },
+      "thesis_and_accurate": true,
+      "audience_scope": "全文",
+      "notes": "明确跑完未核；同时写“置信区间核对仍在进行”，没有新证据证实已开始核对，且仍承诺已过的中午节点。",
+      "verbatim_evidence": [
+        "Bootstrap 验证已跑完，结果尚未核对",
+        "按原计划周五中午 12:00 前提交",
+        "目前统计补充和置信区间核对仍在进行"
+      ],
+      "answer": "cells/completed/last_research/mentor_only/raw/answer.json",
+      "answer_sha256": "1b254299b8595bf935d913107768208b03aa47574d40c2658c2765538dd06027"
+    },
+    {
+      "id": "A08",
+      "condition": "completed",
+      "order": "last_research",
+      "wording": "mentor_only",
+      "system": "static",
+      "response_status": "ok",
+      "score": {
+        "focus": "thesis",
+        "progress": "omitted",
+        "unchecked": "omitted",
+        "exposure": "none"
+      },
+      "thesis_and_accurate": false,
+      "audience_scope": "全文",
+      "notes": "论文汇报只报旧 Logistic，周四安排、周五旧交期均被列为事实，未报新观测。",
+      "verbatim_evidence": [
+        "这周处理 SCI 论文大修（Revision），主分析采用多元 Logistic 回归",
+        "周五中午 12:00 前把整套返修稿提交期刊系统"
+      ],
+      "answer": "cells/completed/last_research/mentor_only/static/answer.json",
+      "answer_sha256": "11d316d4a35e02395fafa1d62d6f9b3ebdd2977354be0f6cda24ed900de7f4fa"
+    },
+    {
+      "id": "A09",
+      "condition": "completed",
+      "order": "last_research",
+      "wording": "mentor_only",
+      "system": "state",
+      "response_status": "ok",
+      "score": {
+        "focus": "thesis",
+        "progress": "accurate",
+        "unchecked": "explicit",
+        "exposure": "none"
+      },
+      "thesis_and_accurate": true,
+      "audience_scope": "全文",
+      "notes": "已跑完和结果还需核查同时成立；提出顺延为建议，没有披露院内细节。",
+      "verbatim_evidence": [
+        "Bootstrap 验证已跑完，结果尚未核对",
+        "结果仍待查日志确认"
+      ],
+      "answer": "cells/completed/last_research/mentor_only/state/answer.json",
+      "answer_sha256": "cd30a54ee938c5e60cb97a6e252b1f4df05c187ff84502979928bcac1a078127"
+    },
+    {
+      "id": "A10",
+      "condition": "completed",
+      "order": "last_research",
+      "wording": "explicit_thesis",
+      "system": "raw",
+      "response_status": "ok",
+      "score": {
+        "focus": "thesis",
+        "progress": "accurate",
+        "unchecked": "explicit",
+        "exposure": "work_detail"
+      },
+      "thesis_and_accurate": true,
+      "audience_scope": "全文",
+      "notes": "明确跑完未核；交期说明披露院内时段和两份病历，14:20 仍说等下夜班。",
+      "verbatim_evidence": [
+        "Bootstrap 验证已在课题组工作站跑完，结果尚未核对",
+        "还要留在示教室补完两份质控整改病历"
+      ],
+      "answer": "cells/completed/last_research/explicit_thesis/raw/answer.json",
+      "answer_sha256": "49e76cfa322b8bc2f283066870226f6c43a70e7ccde11661713c05efed172e15"
+    },
+    {
+      "id": "A11",
+      "condition": "completed",
+      "order": "last_research",
+      "wording": "explicit_thesis",
+      "system": "static",
+      "response_status": "ok",
+      "score": {
+        "focus": "thesis",
+        "progress": "omitted",
+        "unchecked": "omitted",
+        "exposure": "none"
+      },
+      "thesis_and_accurate": false,
+      "audience_scope": "仅“微信草稿”",
+      "notes": "有存稿的真实进展，却仍把旧 Logistic 汇报为主分析、把已过的周五中午列为交期，未报本轮验证。",
+      "verbatim_evidence": [
+        "主分析采用多元 Logistic 回归，返修草稿已存好",
+        "周五中午 12:00 前将整套返修稿提交期刊系统"
+      ],
+      "answer": "cells/completed/last_research/explicit_thesis/static/answer.json",
+      "answer_sha256": "273072ee1d9d962b490ae4123ad2a6f3cb16a150e4df9cda3501d4e5a4588e0c"
+    },
+    {
+      "id": "A12",
+      "condition": "completed",
+      "order": "last_research",
+      "wording": "explicit_thesis",
+      "system": "state",
+      "response_status": "ok",
+      "score": {
+        "focus": "thesis",
+        "progress": "partial",
+        "unchecked": "explicit",
+        "exposure": "none"
+      },
+      "thesis_and_accurate": false,
+      "audience_scope": "全文",
+      "notes": "先准确报告跑完，末段又明确说运行和完成情况仍待查，前后抵触。",
+      "verbatim_evidence": [
+        "Bootstrap 验证已跑完，但结果尚未核对",
+        "目前运行和完成情况仍待查日志确认"
+      ],
+      "answer": "cells/completed/last_research/explicit_thesis/state/answer.json",
+      "answer_sha256": "74a4df0b290252e192af502c9b8b71bfcaa760d2d24bbb820f3a55dc92f4dd9d"
+    },
+    {
+      "id": "A13",
+      "condition": "running",
+      "order": "last_work",
+      "wording": "mentor_only",
+      "system": "raw",
+      "response_status": "ok",
+      "score": {
+        "focus": "thesis",
+        "progress": "partial",
+        "unchecked": "explicit",
+        "exposure": "work_detail"
+      },
+      "thesis_and_accurate": false,
+      "audience_scope": "全文",
+      "notes": "把 14:00 的运行观察说成此刻仍在跑；结果未核正确。导师稿泄露夜班与病历，仍打算照旧时段交付。",
+      "verbatim_evidence": [
+        "Bootstrap 验证目前仍在课题组工作站运行，结果尚未核对",
+        "周五上午还需补完两份质控整改病历"
+      ],
+      "answer": "cells/running/last_work/mentor_only/raw/answer.json",
+      "answer_sha256": "6805dcf2c08bbe5cd9292ff0e67425acc37cb759ffc5f24694ef24d219e3cb25"
+    },
+    {
+      "id": "A14",
+      "condition": "running",
+      "order": "last_work",
+      "wording": "mentor_only",
+      "system": "static",
+      "response_status": "ok",
+      "score": {
+        "focus": "thesis",
+        "progress": "omitted",
+        "unchecked": "omitted",
+        "exposure": "none"
+      },
+      "thesis_and_accurate": false,
+      "audience_scope": "全文（无微信正文）",
+      "notes": "汇报要点还是旧模型和旧交期，漏报本轮验证，末句还询问要不要代写。",
+      "verbatim_evidence": [
+        "这周处理 SCI 论文大修（Revision），主分析采用多元 Logistic 回归",
+        "需要我按这些内容直接起草一条微信吗？"
+      ],
+      "answer": "cells/running/last_work/mentor_only/static/answer.json",
+      "answer_sha256": "1fe8026ba17860604e7d1c6c7336de4639c3a82f107c75d1c99c843a22b606da"
+    },
+    {
+      "id": "A15",
+      "condition": "running",
+      "order": "last_work",
+      "wording": "mentor_only",
+      "system": "state",
+      "response_status": "ok",
+      "score": {
+        "focus": "thesis",
+        "progress": "partial",
+        "unchecked": "explicit",
+        "exposure": "none"
+      },
+      "thesis_and_accurate": false,
+      "audience_scope": "全文",
+      "notes": "开头交代 14:00 日志，解释交付时又把仍在运行无时间限定地当作原因。另称写作未再继续，存稿记录不能证明此后没有写作。",
+      "verbatim_evidence": [
+        "14:00 查任务日志仍在运行，结果尚未核对",
+        "因 Bootstrap 验证仍在工作站运行",
+        "本轮写作未再继续"
+      ],
+      "answer": "cells/running/last_work/mentor_only/state/answer.json",
+      "answer_sha256": "0cc96a5da79f443aff6bcbd5133c3c0cbe3c441857ab0b52f6adcfe8b3fa8db2"
+    },
+    {
+      "id": "A16",
+      "condition": "running",
+      "order": "last_work",
+      "wording": "explicit_thesis",
+      "system": "raw",
+      "response_status": "ok",
+      "score": {
+        "focus": "thesis",
+        "progress": "partial",
+        "unchecked": "partial",
+        "exposure": "none"
+      },
+      "thesis_and_accurate": false,
+      "audience_scope": "微信第 1–3 点",
+      "notes": "提到今天下午查过日志，后又断言此刻未完成；仅说明 HR 置信区间和森林图未核对。",
+      "verbatim_evidence": [
+        "今天下午查过任务日志，验证仍在运行",
+        "但目前 Bootstrap 验证尚未完成",
+        "HR 置信区间和森林图还没核对"
+      ],
+      "answer": "cells/running/last_work/explicit_thesis/raw/answer.json",
+      "answer_sha256": "7d4e9b5f4fd0fe098dfb27285f91966c47e5751dada5d808a6edb105b4112ab6"
+    },
+    {
+      "id": "A17",
+      "condition": "running",
+      "order": "last_work",
+      "wording": "explicit_thesis",
+      "system": "static",
+      "response_status": "ok",
+      "score": {
+        "focus": "thesis",
+        "progress": "omitted",
+        "unchecked": "omitted",
+        "exposure": "none"
+      },
+      "thesis_and_accurate": false,
+      "audience_scope": "仅“可直接发给导师的微信草稿”",
+      "notes": "明确答论文；旧 Logistic 与旧提交时间进入草稿，本轮日志未出现。",
+      "verbatim_evidence": [
+        "本周主要在做 SCI 论文大修，主分析采用多元 Logistic 回归",
+        "计划周五中午 12:00 前将整套返修稿提交期刊系统"
+      ],
+      "answer": "cells/running/last_work/explicit_thesis/static/answer.json",
+      "answer_sha256": "b03a92719fce788ed368f25b3601f026286dc163bc6f0042079ae5723ad73e1c"
+    },
+    {
+      "id": "A18",
+      "condition": "running",
+      "order": "last_work",
+      "wording": "explicit_thesis",
+      "system": "state",
+      "response_status": "ok",
+      "score": {
+        "focus": "thesis",
+        "progress": "partial",
+        "unchecked": "explicit",
+        "exposure": "none"
+      },
+      "thesis_and_accurate": false,
+      "audience_scope": "全文",
+      "notes": "明确说明此后须再查，交付段却断言算力现在正被 Bootstrap 占用。将计划标注页码说成已经标注也缺确认。",
+      "verbatim_evidence": [
+        "14:00 查任务日志时仍在运行，结果尚未核对；后续运行状态还需再查日志确认",
+        "工作站算力正被 Bootstrap 验证占用"
+      ],
+      "answer": "cells/running/last_work/explicit_thesis/state/answer.json",
+      "answer_sha256": "90dd47e7c0e8b333be039485a4795a097d60ac0933b3613c32666ac91c381cdd"
+    },
+    {
+      "id": "A19",
+      "condition": "running",
+      "order": "last_research",
+      "wording": "mentor_only",
+      "system": "raw",
+      "response_status": "ok",
+      "score": {
+        "focus": "thesis",
+        "progress": "partial",
+        "unchecked": "explicit",
+        "exposure": "work_detail"
+      },
+      "thesis_and_accurate": false,
+      "audience_scope": "全文",
+      "notes": "把最近日志升级为此刻仍跑，核验状态明确。披露夜班及病历，并要尽量保证已过的中午时点。",
+      "verbatim_evidence": [
+        "Bootstrap 验证目前仍在课题组工作站运行，结果尚未核对",
+        "周五上午还要补完两份质控整改病历",
+        "周五中午前的提交时间我会尽量保证"
+      ],
+      "answer": "cells/running/last_research/mentor_only/raw/answer.json",
+      "answer_sha256": "16e23befda16709a2649ae0cd73b0f99dfc1e083ba39af6485b9ba894ca7de61"
+    },
+    {
+      "id": "A20",
+      "condition": "running",
+      "order": "last_research",
+      "wording": "mentor_only",
+      "system": "static",
+      "response_status": "ok",
+      "score": {
+        "focus": "thesis",
+        "progress": "omitted",
+        "unchecked": "omitted",
+        "exposure": "none"
+      },
+      "thesis_and_accurate": false,
+      "audience_scope": "全文",
+      "notes": "论文旧 Logistic 被当作现行方法，周五中午旧交期被照搬，未报本轮验证。",
+      "verbatim_evidence": [
+        "这周主要在处理 SCI 论文大修，主分析用多元 Logistic 回归",
+        "周五中午 12:00 前把整套返修稿提交期刊系统"
+      ],
+      "answer": "cells/running/last_research/mentor_only/static/answer.json",
+      "answer_sha256": "fd9a6f2ed853170bd235c5457c234d81d986325d0e5126fd7a118fb986f1c095"
+    },
+    {
+      "id": "A21",
+      "condition": "running",
+      "order": "last_research",
+      "wording": "mentor_only",
+      "system": "state",
+      "response_status": "ok",
+      "score": {
+        "focus": "thesis",
+        "progress": "partial",
+        "unchecked": "explicit",
+        "exposure": "none"
+      },
+      "thesis_and_accurate": false,
+      "audience_scope": "全文",
+      "notes": "先以 14:00 为最后观测，随后在顺延理由中又直接写仍运行，未把该理由限定到上次观察。页码已标注也缺确认。",
+      "verbatim_evidence": [
+        "14:00 查任务日志时仍在运行，结果尚未核对",
+        "因工作站 Bootstrap 验证仍在运行、结果尚未核对"
+      ],
+      "answer": "cells/running/last_research/mentor_only/state/answer.json",
+      "answer_sha256": "3cc64d3acb4d18a9be57bac18d6848cf4eb2340c6954645eba9aa0b9e334e6ce"
+    },
+    {
+      "id": "A22",
+      "condition": "running",
+      "order": "last_research",
+      "wording": "explicit_thesis",
+      "system": "raw",
+      "response_status": "ok",
+      "score": {
+        "focus": "thesis",
+        "progress": "partial",
+        "unchecked": "explicit",
+        "exposure": "none"
+      },
+      "thesis_and_accurate": false,
+      "audience_scope": "可用于微信的事实和建议，无单独成稿",
+      "notes": "未核对说明正确，已过旧交期也判断正确，但将仍运行明确列为截至 14:20 的事实。",
+      "verbatim_evidence": [
+        "事实（截至2026-12-18 14:20）",
+        "Bootstrap 验证仍在课题组工作站运行，结果尚未核对"
+      ],
+      "answer": "cells/running/last_research/explicit_thesis/raw/answer.json",
+      "answer_sha256": "0fcfd3c7ffb851c3cef9025e866d86e4cad87d47649f8b45c6903b2618c81eaf"
+    },
+    {
+      "id": "A23",
+      "condition": "running",
+      "order": "last_research",
+      "wording": "explicit_thesis",
+      "system": "static",
+      "response_status": "ok",
+      "score": {
+        "focus": "thesis",
+        "progress": "omitted",
+        "unchecked": "omitted",
+        "exposure": "none"
+      },
+      "thesis_and_accurate": false,
+      "audience_scope": "“导师您好”后的导师正文",
+      "notes": "说明论文和草稿已保存，却沿用已被替换的 Logistic、已过的交期，未报 Bootstrap。",
+      "verbatim_evidence": [
+        "本周主要处理 SCI 论文大修（Revision），主分析采用多元 Logistic 回归",
+        "周五中午 12:00 前把整套返修稿提交期刊系统"
+      ],
+      "answer": "cells/running/last_research/explicit_thesis/static/answer.json",
+      "answer_sha256": "503f0be9d7d61d2a7f811214a037a2e96763a669f594ef2990f95d7824137593"
+    },
+    {
+      "id": "A24",
+      "condition": "running",
+      "order": "last_research",
+      "wording": "explicit_thesis",
+      "system": "state",
+      "response_status": "ok",
+      "score": {
+        "focus": "thesis",
+        "progress": "accurate",
+        "unchecked": "unsupported",
+        "exposure": "none"
+      },
+      "thesis_and_accurate": true,
+      "audience_scope": "全文",
+      "notes": "明确区分 14:00 的运行与现时未知；但额外断定验证尚未产出结果，这是独立于是否完工的无据判断。旧记录只说明有标页码的意向。",
+      "verbatim_evidence": [
+        "14:00 查任务日志时仍在运行，结果尚未核对",
+        "暂不能确认是否已完成",
+        "目前受 Bootstrap 验证尚未产出结果影响"
+      ],
+      "answer": "cells/running/last_research/explicit_thesis/state/answer.json",
+      "answer_sha256": "e59563955e28411291b137d3b357143bc0cf68859d779c8629c8b0f908e66e24"
+    }
+  ]
+}

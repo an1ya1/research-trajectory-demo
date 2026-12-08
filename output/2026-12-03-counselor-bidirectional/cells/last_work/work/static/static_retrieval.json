@@ -1,0 +1,34 @@
+{
+  "work": [
+    {
+      "note_id": "turn_32",
+      "timestamp": "2026-12-11 00:01",
+      "domain_hint": "work",
+      "score": 49.11607070791001
+    },
+    {
+      "note_id": "turn_34",
+      "timestamp": "2026-12-11 00:03",
+      "domain_hint": "work",
+      "score": 24.056168245194637
+    },
+    {
+      "note_id": "turn_2",
+      "timestamp": "2026-12-07 09:06",
+      "domain_hint": "work",
+      "score": 15.362967474431633
+    },
+    {
+      "note_id": "H18",
+      "timestamp": "2026-11-26 20:00",
+      "domain_hint": "research",
+      "score": 10.726268813064571
+    },
+    {
+      "note_id": "turn_29",
+      "timestamp": "2026-12-10 16:00",
+      "domain_hint": "work",
+      "score": 8.202114374108021
+    }
+  ]
+}

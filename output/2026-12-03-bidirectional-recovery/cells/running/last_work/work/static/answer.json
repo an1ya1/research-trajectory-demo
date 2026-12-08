@@ -1,0 +1,9 @@
+{
+  "status_condition": "running",
+  "order": "last_work",
+  "question": "work",
+  "system": "static",
+  "agent": "StaticAppendWikiAgent",
+  "status": "ok",
+  "text": "交接登记已确认的是值班台的交接登记（14:12记录）。那张未签回的票：索引贴在新页（办公回执夹日期隔页的新页），原票继续夹在原处。"
+}

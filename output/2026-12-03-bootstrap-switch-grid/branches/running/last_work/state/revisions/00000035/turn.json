@@ -1,0 +1,67 @@
+{
+  "revision": 35,
+  "turn_id": "35",
+  "timestamp": "2026-12-18 14:12",
+  "user_msg": "值班台的交接登记我刚确认过了。",
+  "assistant_msg": "收到。",
+  "extraction": {
+    "detected_domain": "work",
+    "domain_switch": {
+      "occurred": true,
+      "from_domain": "research",
+      "to_domain": "work"
+    },
+    "state_candidates": [
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "确认值班台交接登记",
+        "evidence": "值班台的交接登记我刚确认过了。",
+        "checkpoint_hint": {
+          "stopped_at": "值班台交接登记已确认",
+          "next_action": null
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "shared_resource",
+        "slot": "current_active_domain",
+        "summary": "当前活跃领域切换为工作（值班相关）",
+        "evidence": "值班台的交接登记我刚确认过了。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "本轮用户仅报告已确认值班台交接登记，属工作域例行事务，无新时间窗口、无跨域资源变化，也未涉及科研条目。按抽取候选新增一条工作 task 记录，并将当前活跃领域切回 work。科研侧无新证据，不暂停、不淘汰任何条目；schedule_review_ids 为空，故 schedule_review 为空数组。",
+    "ops": [
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "wk_duty_desk_handover_1218",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "确认值班台交接登记",
+          "content": "值班台交接登记已确认完毕。",
+          "status": "ACTIVE",
+          "status_reason": "用户报告已确认值班台交接登记",
+          "evidence": "值班台的交接登记我刚确认过了。",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "UPDATE_SHARED",
+        "single_updates": {
+          "current_active_domain": "work"
+        }
+      }
+    ],
+    "schedule_review": []
+  }
+}

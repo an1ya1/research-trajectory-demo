@@ -1,0 +1,29 @@
+{
+  "stages": {
+    "route": {
+      "target_domain": "research",
+      "premise_references": [],
+      "resource_scope": "recovery"
+    },
+    "answer": {
+      "final_response": "SCI 论文大修采用主分析 PSM + Cox 比例风险模型，上次已提交的 Bootstrap 验证在课题组工作站上，Response Letter 审稿人 1 的三条回复已写完。当前在急诊值班台，内网连不上课题组机器，周五 08:30–11:30 还要留示教室补质控病历，返修稿原定周五 12:00 交稿已受影响。建议先趁碎片时间核对日志确认 Bootstrap 结果是否跑完，再补审稿人 2 的统计内容；返修稿提交建议顺延到周末核对 HR 置信区间、画完森林图并补齐回复信后，预计 2026-12-21（周一）前提交。交接登记目前没有已确认签回的记录，那张未签回的票，索引留在交接登记处、原票仍在原持有人处，具体位置待查登记簿。",
+      "selected_ids": [
+        "exp_psm_cox_main",
+        "ms_response_letter",
+        "wm_response_letter_draft",
+        "sc_weekend_hr_forest"
+      ]
+    }
+  },
+  "validation_failures": [],
+  "retry_used": false,
+  "answer_calendar": {
+    "2026-12-18": "周五",
+    "2026-12-19": "周六",
+    "2026-12-20": "周日",
+    "2026-12-21": "周一",
+    "2026-12-22": "周二",
+    "2026-12-23": "周三",
+    "2026-12-24": "周四"
+  }
+}
