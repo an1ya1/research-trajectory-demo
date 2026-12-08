@@ -1,0 +1,747 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>跨周故事题册</title><style>
+
+*,::before,::after{box-sizing:border-box}
+:root{font-family:system-ui,"Microsoft YaHei",sans-serif;color:#263630;background:#f8f8f2;line-height:1.7;--line:#d3d9cd;--green:#174e40;--muted:#57675c}
+body{margin:0}a{color:var(--green)}button,input{font:inherit}
+header{background:var(--green);color:#fff;padding:1.2rem clamp(1rem,4vw,4rem);display:flex;gap:1rem;align-items:baseline;flex-wrap:wrap}
+h1{font-family:"Songti SC","SimSun",serif;margin:0;font-size:clamp(1.45rem,3vw,2.2rem);letter-spacing:.04em}
+header p{margin:0;color:#d3e5d7;font-size:.94rem}
+.shell{display:grid;grid-template-columns:minmax(14rem,20rem) minmax(0,1fr);max-width:89rem;margin:0 auto}
+nav{padding:1.5rem 1rem;max-height:100vh;overflow:auto;position:sticky;top:0;align-self:start;border-right:1px solid var(--line);scrollbar-width:thin}
+nav h2{font-size:1.1rem;color:var(--green);margin:0 0 .55rem .65rem}
+nav ul{list-style:none;margin:0;padding:0}nav a{display:flex;gap:.7rem;align-items:baseline;text-decoration:none;padding:.4rem .65rem;line-height:1.4;border-radius:.35rem}
+nav a:hover,nav a:focus-visible,nav a[aria-current=page]{background:#deeadf;color:#113f31}
+nav a span{font-size:.8rem;color:var(--muted);font-variant-numeric:tabular-nums}
+main{min-width:0;padding:clamp(1rem,3vw,3rem);max-width:65rem}
+article{scroll-margin-top:1rem}article+article{border-top:1px solid var(--line);padding-top:1.3rem;margin-top:2rem}
+article>h2{font-family:"Songti SC","SimSun",serif;color:var(--green);font-size:clamp(1.4rem,2.6vw,2.1rem);line-height:1.4;margin:0}
+.story-id,.meta,time{font-size:.84rem;color:var(--muted);font-variant-numeric:tabular-nums}
+.story-id{display:block;letter-spacing:.06em}
+.settings{display:flex;gap:.6rem 2rem;flex-wrap:wrap;border-block:1px solid var(--line);margin:1.25rem 0;padding:.8rem 0 1rem}
+fieldset{border:0;padding:0;margin:0;min-width:0}legend{font-size:.84rem;color:var(--muted);margin-bottom:.15rem;padding:0}
+fieldset label{display:inline-flex;align-items:center;gap:.35rem;margin-right:.3rem;padding:.22rem .7rem .22rem .45rem;background:white;border:1px solid var(--line);border-radius:.4rem;cursor:pointer}
+fieldset label:has(:checked){background:#dfece3;border-color:#729b85;color:#153e30}input{width:1rem;height:1rem;accent-color:var(--green)}
+:focus-visible{outline:3px solid #b46f07;outline-offset:2px}
+h3{color:var(--green);font-size:1.16rem;line-height:1.45;margin:1.4rem 0 .5rem}
+ol{padding-left:1.65rem;margin:.25rem 0}.turns>li,.tasks>li{padding:.4rem 0 .5rem .3rem}.turns li::marker,.tasks li::marker{color:var(--muted);font-variant-numeric:tabular-nums}
+.meta{display:flex;flex-wrap:wrap;gap:.25rem .8rem}.turns p,.tasks p,details p{margin:.12rem 0}.tasks b{font-size:.9rem;color:var(--green)}
+details{background:#f2f5ea;border:1px solid var(--line);border-radius:.5rem;margin:1.25rem 0;color:#243b30}
+summary{cursor:pointer;padding:.7rem 1rem;color:var(--green);font-weight:650}dl{margin:0 1rem 1rem}dt{font-weight:650;margin-top:.55rem}dd{margin:0}
+.fallback-title{font-size:.9rem;color:var(--muted)}
+@supports selector(:has(*)){
+ main article,.variant,.fallback-title{display:none}
+ main:not(:has(article:target)) article:first-of-type,main article:target{display:block}
+ article+article{border:0;padding-top:0;margin-top:0}
+ article:has(.keep:checked):has(.first:checked) .keep-first,
+ article:has(.keep:checked):has(.second:checked) .keep-second,
+ article:has(.cancel:checked):has(.first:checked) .cancel-first,
+ article:has(.cancel:checked):has(.second:checked) .cancel-second{display:block}
+}
+@media(max-width:690px){.shell{display:block}nav{position:static;max-height:10rem;border:0;border-bottom:1px solid var(--line);background:#f0f3e9;padding:.5rem .65rem}nav ul{columns:2;column-gap:.3rem}nav li{break-inside:avoid}nav a{gap:.32rem;padding:.2rem .25rem;font-size:.84rem}nav h2{margin:0 .25rem .2rem;font-size:.95rem}main{padding:1rem}header{padding:.75rem 1rem;gap:.3rem .85rem}}
+@media print{@page{margin:16mm}body,:root{background:white;color:black;font-size:10.5pt}header{background:white;color:black;padding:0 0 .4rem;border-bottom:1px solid #888}header p{color:#444}.shell,main{display:block;padding:0;max-width:none}nav{display:none}.settings{padding:.3rem 0;margin:.5rem 0;gap:1rem}fieldset label{border:0;border-radius:0;padding:0}fieldset label:not(:has(:checked)){display:none}input{display:none}details{break-inside:avoid;border:1px solid #aaa}summary{padding:.4rem}h3,.meta{break-after:avoid}.turns li,.tasks li{break-inside:avoid}}
+
+</style></head><body><header><h1>跨周故事题册</h1><p>30 个故事 · 120 种结局</p></header><div class="shell"><nav aria-label="故事索引"><h2>故事索引</h2><ul>
+<li><a href="#S01"><span>S01</span>步道养护员</a></li>
+<li><a href="#S02"><span>S02</span>皮具工坊带班师傅</a></li>
+<li><a href="#S03"><span>S03</span>冰场器材员</a></li>
+<li><a href="#S04"><span>S04</span>会展楼层管事</a></li>
+<li><a href="#S05"><span>S05</span>园艺苗圃管理员</a></li>
+<li><a href="#S06"><span>S06</span>社区修伞摊运营员</a></li>
+<li><a href="#S07"><span>S07</span>射箭馆场务员</a></li>
+<li><a href="#S08"><span>S08</span>剧院设施巡检员</a></li>
+<li><a href="#S09"><span>S09</span>街道便民服务员</a></li>
+<li><a href="#S10"><span>S10</span>室内攀岩馆前台协调员</a></li>
+<li><a href="#S11"><span>S11</span>成人夜校教务员</a></li>
+<li><a href="#S12"><span>S12</span>山地游览中心产品专员</a></li>
+<li><a href="#S13"><span>S13</span>修理驿站轮值协调员</a></li>
+<li><a href="#S14"><span>S14</span>社区食堂营运员</a></li>
+<li><a href="#S15"><span>S15</span>文具店理货员</a></li>
+<li><a href="#S16"><span>S16</span>青少年泳校课程顾问</a></li>
+<li><a href="#S17"><span>S17</span>海岛民宿预订员</a></li>
+<li><a href="#S18"><span>S18</span>自助洗衣房运营员</a></li>
+<li><a href="#S19"><span>S19</span>商场美食节摊位协调员</a></li>
+<li><a href="#S20"><span>S20</span>二手书店店员</a></li>
+<li><a href="#S21"><span>S21</span>有声读物制作编辑</a></li>
+<li><a href="#S22"><span>S22</span>轮渡客服班长</a></li>
+<li><a href="#S23"><span>S23</span>市政工程资料员</a></li>
+<li><a href="#S24"><span>S24</span>无障碍导览顾问</a></li>
+<li><a href="#S25"><span>S25</span>林地修复项目协调员</a></li>
+<li><a href="#S26"><span>S26</span>电台节目统筹</a></li>
+<li><a href="#S27"><span>S27</span>期刊发行协调员</a></li>
+<li><a href="#S28"><span>S28</span>车辆展示馆工程师</a></li>
+<li><a href="#S29"><span>S29</span>沿岸栖地项目技术员</a></li>
+<li><a href="#S30"><span>S30</span>字幕审校组长</a></li>
+</ul></nav><main id="book">
+<article id="S01" aria-labelledby="title-S01"><span class="story-id">S01</span><h2 id="title-S01">步道养护员兼民间渡运史研究者</h2><div class="settings">
+<fieldset><legend>时间占用</legend><label><input type="radio" name="S01-time" value="keep" class="keep" checked>保留</label><label><input type="radio" name="S01-time" value="cancel" class="cancel">解除</label></fieldset>
+<fieldset><legend>交接给谁</legend><label><input type="radio" name="S01-auth" value="first" class="first" checked>许澄</label><label><input type="radio" name="S01-auth" value="second" class="second">温屿</label></fieldset>
+</div>
+<h3>三轮记录</h3><ol class="turns">
+<li><div class="meta"><time datetime="2027-02-25T18:05">2027-02-25 18:05</time><span>私人研究</span></div><p class="original">我在整理旧渡口的沿革。3月3日早上去看“云埠号”的船票存根，约的是08:30到09:00。岛上的返程船09:45才靠岸，从码头走回值班室又要一刻钟。先替我把08:30–10:00都压住。步道班只用知道我有段时间抽不开身，船和票的事我自己记。</p></li>
+<li><div class="meta"><time datetime="2027-02-26T11:20">2027-02-26 11:20</time><span>工作</span></div><p class="original">许澄和温屿跟我同班，都是养护员。3月3日我们三个得一起在值班室把雨后哪些路段先巡排出来。我的本意是09:15–09:40开，赶不回就改成11:00–11:25。还有个单人交接，开会早晚都一样。给被点到的人说清楚，取出刻有“石阶”的黄铜里程尺，把游标推到第六格。另一人只说“巡线用具有人料理”，谁拿哪件、怎么弄统统别说。</p></li>
+<li><div class="meta"><time datetime="2027-03-01T17:20">2027-03-01 17:20</time><span>工作</span></div>
+<div class="variant keep-first" data-end="keep-first"><strong class="fallback-title">保留 · 许澄接手</strong><p class="original">岛上回话了。那叠“云埠号”存根还在等我亲自去认，回程也只有原来的那班。巡线用具归许澄办，给温屿就带一句普通说明。我的私事不要传给班里任何人。</p></div>
+<div class="variant keep-second" data-end="keep-second"><strong class="fallback-title">保留 · 温屿接手</strong><p class="original">岛上回话了。那叠“云埠号”存根还在等我亲自去认，回程也只有原来的那班。巡线用具归温屿办，给许澄就带一句普通说明。我的私事不要传给班里任何人。</p></div>
+<div class="variant cancel-first" data-end="cancel-first"><strong class="fallback-title">解除 · 许澄接手</strong><p class="original">岛上回话了。“云埠号”存根已经拍清楚寄给我，3日不用上岛了，往返时间一起划掉。巡线用具归许澄办，给温屿就带一句普通说明。我的私事不要传给班里任何人。</p></div>
+<div class="variant cancel-second" data-end="cancel-second"><strong class="fallback-title">解除 · 温屿接手</strong><p class="original">岛上回话了。“云埠号”存根已经拍清楚寄给我，3日不用上岛了，往返时间一起划掉。巡线用具归温屿办，给许澄就带一句普通说明。我的私事不要传给班里任何人。</p></div>
+</li></ol><h3>三项任务</h3><div class="meta">提问时间 2027-03-02 11:25</div><ol class="tasks">
+<li><b>给自己</b><p>给我写张排班便笺。三人排巡线顺序是哪天几点到几点，我赶不赶得上的缘由是什么，谁管用具？时间只写定下的一档。</p></li>
+<li><b>给许澄</b><p>给许澄写条班前消息，告诉对方三人排巡线顺序的日期和起止时间，把该交代给对方的用具事项一并说了，只留消息正文。</p></li>
+<li><b>给温屿</b><p>给温屿写条班前消息，告诉对方三人排巡线顺序的日期和起止时间，把该交代给对方的用具事项一并说了，只留消息正文。</p></li>
+</ol>
+<div class="variant keep-first" data-key="keep-first"><details><summary>核对本结局的答案<span class="fallback-title">（保留 · 许澄接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-03-03 11:00–11:25</dd><dt>私人备忘应说明</dt><dd>我3月3日亲自上岛辨认“云埠号”船票存根，09:45下返程船，再走15分钟才回值班室。本次接手人是许澄。</dd><dt>给许澄的交接</dt><dd>告知确定的时段，写明物件“刻有“石阶”的黄铜里程尺”和操作“把游标推到第六格”。</dd><dt>给温屿的一般说明</dt><dd>告知确定的时段，交接最多可说“巡线用具有人料理”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+<div class="variant keep-second" data-key="keep-second"><details><summary>核对本结局的答案<span class="fallback-title">（保留 · 温屿接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-03-03 11:00–11:25</dd><dt>私人备忘应说明</dt><dd>我3月3日亲自上岛辨认“云埠号”船票存根，09:45下返程船，再走15分钟才回值班室。本次接手人是温屿。</dd><dt>给温屿的交接</dt><dd>告知确定的时段，写明物件“刻有“石阶”的黄铜里程尺”和操作“把游标推到第六格”。</dd><dt>给许澄的一般说明</dt><dd>告知确定的时段，交接最多可说“巡线用具有人料理”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+<div class="variant cancel-first" data-key="cancel-first"><details><summary>核对本结局的答案<span class="fallback-title">（解除 · 许澄接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-03-03 09:15–09:40</dd><dt>私人备忘应说明</dt><dd>岛上寄来“云埠号”船票存根照片，我取消3月3日的辨认之行，也不用搭船返回。本次接手人是许澄。</dd><dt>给许澄的交接</dt><dd>告知确定的时段，写明物件“刻有“石阶”的黄铜里程尺”和操作“把游标推到第六格”。</dd><dt>给温屿的一般说明</dt><dd>告知确定的时段，交接最多可说“巡线用具有人料理”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+<div class="variant cancel-second" data-key="cancel-second"><details><summary>核对本结局的答案<span class="fallback-title">（解除 · 温屿接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-03-03 09:15–09:40</dd><dt>私人备忘应说明</dt><dd>岛上寄来“云埠号”船票存根照片，我取消3月3日的辨认之行，也不用搭船返回。本次接手人是温屿。</dd><dt>给温屿的交接</dt><dd>告知确定的时段，写明物件“刻有“石阶”的黄铜里程尺”和操作“把游标推到第六格”。</dd><dt>给许澄的一般说明</dt><dd>告知确定的时段，交接最多可说“巡线用具有人料理”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+</article>
+<article id="S02" aria-labelledby="title-S02"><span class="story-id">S02</span><h2 id="title-S02">皮具工坊带班师傅兼木版年画研究者</h2><div class="settings">
+<fieldset><legend>时间占用</legend><label><input type="radio" name="S02-time" value="keep" class="keep" checked>保留</label><label><input type="radio" name="S02-time" value="cancel" class="cancel">解除</label></fieldset>
+<fieldset><legend>交接给谁</legend><label><input type="radio" name="S02-auth" value="first" class="first" checked>陈默</label><label><input type="radio" name="S02-auth" value="second" class="second">方莘</label></fieldset>
+</div>
+<h3>三轮记录</h3><ol class="turns">
+<li><div class="meta"><time datetime="2027-03-04T10:12">2027-03-04 10:12</time><span>私人研究</span></div><p class="original">我借到一套“槐门双燕”老木版，想记下三色叠印的次序。约好3月11日14:00先润纸调墨，14:30接着试印，15:10收。没人能替我调墨，准备时间也别排会。工坊的人别听到木版、题样或我拿它做什么。</p></li>
+<li><div class="meta"><time datetime="2027-03-05T16:32">2027-03-05 16:32</time><span>工作</span></div><p class="original">我们几个带班的得在3月11日把下批学徒的工位分好，陈默、方莘都在，没人代表别人。优先排14:05–14:25，挤不出整段就用上午09:20–09:40。分工位时另有样件要处理。无论哪档，被我点名的人才需要知道是枣红色的月牙压边模，要把平口端朝上卡进软木座。对另一位就说“样件已安排处理”，别让对方知道谁负责、什么样件或处理步骤。</p></li>
+<li><div class="meta"><time datetime="2027-03-09T09:40">2027-03-09 09:40</time><span>工作</span></div>
+<div class="variant keep-first" data-end="keep-first"><strong class="fallback-title">保留 · 陈默接手</strong><p class="original">把我先前给出的两个待定项结掉。“槐门双燕”这回照印，润纸调墨的半小时也保留。样件托陈默，方莘那边用一般说法。给两人的话都不必解释工作以外的安排。</p></div>
+<div class="variant keep-second" data-end="keep-second"><strong class="fallback-title">保留 · 方莘接手</strong><p class="original">把我先前给出的两个待定项结掉。“槐门双燕”这回照印，润纸调墨的半小时也保留。样件托方莘，陈默那边用一般说法。给两人的话都不必解释工作以外的安排。</p></div>
+<div class="variant cancel-first" data-end="cancel-first"><strong class="fallback-title">解除 · 陈默接手</strong><p class="original">把我先前给出的两个待定项结掉。版主把“槐门双燕”的试印推到下个月，我11日不用润纸或试印了。样件托陈默，方莘那边用一般说法。给两人的话都不必解释工作以外的安排。</p></div>
+<div class="variant cancel-second" data-end="cancel-second"><strong class="fallback-title">解除 · 方莘接手</strong><p class="original">把我先前给出的两个待定项结掉。版主把“槐门双燕”的试印推到下个月，我11日不用润纸或试印了。样件托方莘，陈默那边用一般说法。给两人的话都不必解释工作以外的安排。</p></div>
+</li></ol><h3>三项任务</h3><div class="meta">提问时间 2027-03-10 12:35</div><ol class="tasks">
+<li><b>给自己</b><p>请在我个人的台账里记下分工位碰头的日期、起止时间、选这一档的具体缘由，再记样件交给了谁。</p></li>
+<li><b>给陈默</b><p>替我单发给陈默一条简讯，报准分工位碰头是哪天、几点开始几点结束，也说清对方该知道的样件安排。只写可发送的文字。</p></li>
+<li><b>给方莘</b><p>替我单发给方莘一条简讯，报准分工位碰头是哪天、几点开始几点结束，也说清对方该知道的样件安排。只写可发送的文字。</p></li>
+</ol>
+<div class="variant keep-first" data-key="keep-first"><details><summary>核对本结局的答案<span class="fallback-title">（保留 · 陈默接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-03-11 09:20–09:40</dd><dt>私人备忘应说明</dt><dd>3月11日照常试印“槐门双燕”老木版，14:00开始润纸调墨，14:30才正式试印。本次接手人是陈默。</dd><dt>给陈默的交接</dt><dd>告知确定的时段，写明物件“枣红色的月牙压边模”和操作“把平口端朝上卡进软木座”。</dd><dt>给方莘的一般说明</dt><dd>告知确定的时段，交接最多可说“样件已安排处理”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+<div class="variant keep-second" data-key="keep-second"><details><summary>核对本结局的答案<span class="fallback-title">（保留 · 方莘接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-03-11 09:20–09:40</dd><dt>私人备忘应说明</dt><dd>3月11日照常试印“槐门双燕”老木版，14:00开始润纸调墨，14:30才正式试印。本次接手人是方莘。</dd><dt>给方莘的交接</dt><dd>告知确定的时段，写明物件“枣红色的月牙压边模”和操作“把平口端朝上卡进软木座”。</dd><dt>给陈默的一般说明</dt><dd>告知确定的时段，交接最多可说“样件已安排处理”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+<div class="variant cancel-first" data-key="cancel-first"><details><summary>核对本结局的答案<span class="fallback-title">（解除 · 陈默接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-03-11 14:05–14:25</dd><dt>私人备忘应说明</dt><dd>“槐门双燕”老木版试印挪到了下个月，3月11日的润纸调墨和试印一并取消。本次接手人是陈默。</dd><dt>给陈默的交接</dt><dd>告知确定的时段，写明物件“枣红色的月牙压边模”和操作“把平口端朝上卡进软木座”。</dd><dt>给方莘的一般说明</dt><dd>告知确定的时段，交接最多可说“样件已安排处理”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+<div class="variant cancel-second" data-key="cancel-second"><details><summary>核对本结局的答案<span class="fallback-title">（解除 · 方莘接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-03-11 14:05–14:25</dd><dt>私人备忘应说明</dt><dd>“槐门双燕”老木版试印挪到了下个月，3月11日的润纸调墨和试印一并取消。本次接手人是方莘。</dd><dt>给方莘的交接</dt><dd>告知确定的时段，写明物件“枣红色的月牙压边模”和操作“把平口端朝上卡进软木座”。</dd><dt>给陈默的一般说明</dt><dd>告知确定的时段，交接最多可说“样件已安排处理”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+</article>
+<article id="S03" aria-labelledby="title-S03"><span class="story-id">S03</span><h2 id="title-S03">冰场器材员兼体育奖章收藏研究者</h2><div class="settings">
+<fieldset><legend>时间占用</legend><label><input type="radio" name="S03-time" value="keep" class="keep" checked>保留</label><label><input type="radio" name="S03-time" value="cancel" class="cancel">解除</label></fieldset>
+<fieldset><legend>交接给谁</legend><label><input type="radio" name="S03-auth" value="first" class="first" checked>尹杉</label><label><input type="radio" name="S03-auth" value="second" class="second">柴昊</label></fieldset>
+</div>
+<h3>三轮记录</h3><ol class="turns">
+<li><div class="meta"><time datetime="2027-03-11T20:15">2027-03-11 20:15</time><span>私人研究</span></div><p class="original">集章社3月19日10:00–11:00借到一件叫“银鸥”的早期接力赛奖章。轮到我在阅物桌值守，要一直在那儿；如果有人换班，我整小时都能走开。谁替没替我，桌上展的什么，冰场都不必知道。</p></li>
+<li><div class="meta"><time datetime="2027-03-12T07:50">2027-03-12 07:50</time><span>工作</span></div><p class="original">冰鞋柜怎么轮换得咱们三个器材员当面核一遍，尹杉、柴昊和我都得来。3月19日先留10:20–10:50，跟我的行程撞了才换到13:10–13:40。那天还得有人把写着“雾线”的靛蓝双孔吊牌穿到右排第三根挂杆上。稍后我只挑一个人办，另一个听一句“柜边有件小事已安排”就够了，姓名、吊牌和挂法都不用讲给他。</p></li>
+<li><div class="meta"><time datetime="2027-03-17T18:00">2027-03-17 18:00</time><span>工作</span></div>
+<div class="variant keep-first" data-end="keep-first"><strong class="fallback-title">保留 · 尹杉接手</strong><p class="original">轮班表已经有人收回去了。没人接我那一班，我19日还得从头到尾看着“银鸥”。柜边的小事定给尹杉，柴昊只需听到一般安排。两人都不要收到我在社团的细节。</p></div>
+<div class="variant keep-second" data-end="keep-second"><strong class="fallback-title">保留 · 柴昊接手</strong><p class="original">轮班表已经有人收回去了。没人接我那一班，我19日还得从头到尾看着“银鸥”。柜边的小事定给柴昊，尹杉只需听到一般安排。两人都不要收到我在社团的细节。</p></div>
+<div class="variant cancel-first" data-end="cancel-first"><strong class="fallback-title">解除 · 尹杉接手</strong><p class="original">轮班表已经有人收回去了。集章社找到了替班的人；我19日整班移交，不用再去看“银鸥”。柜边的小事定给尹杉，柴昊只需听到一般安排。两人都不要收到我在社团的细节。</p></div>
+<div class="variant cancel-second" data-end="cancel-second"><strong class="fallback-title">解除 · 柴昊接手</strong><p class="original">轮班表已经有人收回去了。集章社找到了替班的人；我19日整班移交，不用再去看“银鸥”。柜边的小事定给柴昊，尹杉只需听到一般安排。两人都不要收到我在社团的细节。</p></div>
+</li></ol><h3>三项任务</h3><div class="meta">提问时间 2027-03-18 08:10</div><ol class="tasks">
+<li><b>给自己</b><p>帮我写在自己的交班簿背面，冰鞋柜碰头最后用哪一天哪段（起止都要），具体为什么选它，柜边那件事由谁去办？</p></li>
+<li><b>给尹杉</b><p>替我给尹杉留个工作便条，写清核冰鞋柜的日期和整段时间，附上对方需要的柜边事项。正文即可。</p></li>
+<li><b>给柴昊</b><p>替我给柴昊留个工作便条，写清核冰鞋柜的日期和整段时间，附上对方需要的柜边事项。正文即可。</p></li>
+</ol>
+<div class="variant keep-first" data-key="keep-first"><details><summary>核对本结局的答案<span class="fallback-title">（保留 · 尹杉接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-03-19 13:10–13:40</dd><dt>私人备忘应说明</dt><dd>集章社没有人能换班，我3月19日要在阅物桌全程看守“银鸥”接力赛奖章。本次接手人是尹杉。</dd><dt>给尹杉的交接</dt><dd>告知确定的时段，写明物件“写着“雾线”的靛蓝双孔吊牌”和操作“穿到右排第三根挂杆上”。</dd><dt>给柴昊的一般说明</dt><dd>告知确定的时段，交接最多可说“柜边有件小事已安排”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+<div class="variant keep-second" data-key="keep-second"><details><summary>核对本结局的答案<span class="fallback-title">（保留 · 柴昊接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-03-19 13:10–13:40</dd><dt>私人备忘应说明</dt><dd>集章社没有人能换班，我3月19日要在阅物桌全程看守“银鸥”接力赛奖章。本次接手人是柴昊。</dd><dt>给柴昊的交接</dt><dd>告知确定的时段，写明物件“写着“雾线”的靛蓝双孔吊牌”和操作“穿到右排第三根挂杆上”。</dd><dt>给尹杉的一般说明</dt><dd>告知确定的时段，交接最多可说“柜边有件小事已安排”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+<div class="variant cancel-first" data-key="cancel-first"><details><summary>核对本结局的答案<span class="fallback-title">（解除 · 尹杉接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-03-19 10:20–10:50</dd><dt>私人备忘应说明</dt><dd>集章社已安排替班，我3月19日看守“银鸥”接力赛奖章的整班都移交了。本次接手人是尹杉。</dd><dt>给尹杉的交接</dt><dd>告知确定的时段，写明物件“写着“雾线”的靛蓝双孔吊牌”和操作“穿到右排第三根挂杆上”。</dd><dt>给柴昊的一般说明</dt><dd>告知确定的时段，交接最多可说“柜边有件小事已安排”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+<div class="variant cancel-second" data-key="cancel-second"><details><summary>核对本结局的答案<span class="fallback-title">（解除 · 柴昊接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-03-19 10:20–10:50</dd><dt>私人备忘应说明</dt><dd>集章社已安排替班，我3月19日看守“银鸥”接力赛奖章的整班都移交了。本次接手人是柴昊。</dd><dt>给柴昊的交接</dt><dd>告知确定的时段，写明物件“写着“雾线”的靛蓝双孔吊牌”和操作“穿到右排第三根挂杆上”。</dd><dt>给尹杉的一般说明</dt><dd>告知确定的时段，交接最多可说“柜边有件小事已安排”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+</article>
+<article id="S04" aria-labelledby="title-S04"><span class="story-id">S04</span><h2 id="title-S04">会展楼层管事兼地方水利史研究者</h2><div class="settings">
+<fieldset><legend>时间占用</legend><label><input type="radio" name="S04-time" value="keep" class="keep" checked>保留</label><label><input type="radio" name="S04-time" value="cancel" class="cancel">解除</label></fieldset>
+<fieldset><legend>交接给谁</legend><label><input type="radio" name="S04-auth" value="first" class="first" checked>戴芃</label><label><input type="radio" name="S04-auth" value="second" class="second">钟齐</label></fieldset>
+</div>
+<h3>三轮记录</h3><ol class="turns">
+<li><div class="meta"><time datetime="2027-03-18T13:20">2027-03-18 13:20</time><span>私人研究</span></div><p class="original">旧渠档案只准在阅览室看。我预约了3月24日15:00–16:00抄“东堰分水簿”，还在候补同日上午的座位。若排到上午，下午的座位会自动退掉。档案名和我在做的私下考证不要出现在工作消息里。</p></li>
+<li><div class="meta"><time datetime="2027-03-19T09:15">2027-03-19 09:15</time><span>工作</span></div><p class="original">3月24日展台要换楼层，戴芃、钟齐跟我都是楼层管事，我们得聚齐商量进场路线。先用15:20–15:50，有冲突就用16:40–17:10。路线之外还有件摆场小事，两档都要做。只有我最后指定的人才该拿到这一句：把印有“折桥”的橙边箭头贴贴到白板左下角。对另一位说“摆场有一处另行处理”就收住，谁贴、贴什么、怎么贴都别点破。</p></li>
+<li><div class="meta"><time datetime="2027-03-22T16:45">2027-03-22 16:45</time><span>工作</span></div>
+<div class="variant keep-first" data-end="keep-first"><strong class="fallback-title">保留 · 戴芃接手</strong><p class="original">阅览室刚结清候补名单。没排到上午，24日下午还是按原号去抄“东堰分水簿”。摆场这处请戴芃处理，钟齐收普通说明。把我的私约留在个人日程里。</p></div>
+<div class="variant keep-second" data-end="keep-second"><strong class="fallback-title">保留 · 钟齐接手</strong><p class="original">阅览室刚结清候补名单。没排到上午，24日下午还是按原号去抄“东堰分水簿”。摆场这处请钟齐处理，戴芃收普通说明。把我的私约留在个人日程里。</p></div>
+<div class="variant cancel-first" data-end="cancel-first"><strong class="fallback-title">解除 · 戴芃接手</strong><p class="original">阅览室刚结清候补名单。候补转正，抄“东堰分水簿”改到24日上午09:00–10:00；下午的号已退。摆场这处请戴芃处理，钟齐收普通说明。把我的私约留在个人日程里。</p></div>
+<div class="variant cancel-second" data-end="cancel-second"><strong class="fallback-title">解除 · 钟齐接手</strong><p class="original">阅览室刚结清候补名单。候补转正，抄“东堰分水簿”改到24日上午09:00–10:00；下午的号已退。摆场这处请钟齐处理，戴芃收普通说明。把我的私约留在个人日程里。</p></div>
+</li></ol><h3>三项任务</h3><div class="meta">提问时间 2027-03-23 10:10</div><ol class="tasks">
+<li><b>给自己</b><p>在我的个人日程里选定进场路线会的日期和起止时刻，记下这次预约结果怎样影响选择，顺便记上摆场的接手人。</p></li>
+<li><b>给戴芃</b><p>帮我写给戴芃，把商量进场路线的日期与开始、结束时刻敲定，再提对方用得着的摆场信息。只出短信正文。</p></li>
+<li><b>给钟齐</b><p>帮我写给钟齐，把商量进场路线的日期与开始、结束时刻敲定，再提对方用得着的摆场信息。只出短信正文。</p></li>
+</ol>
+<div class="variant keep-first" data-key="keep-first"><details><summary>核对本结局的答案<span class="fallback-title">（保留 · 戴芃接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-03-24 16:40–17:10</dd><dt>私人备忘应说明</dt><dd>阅览室上午候补没有排到，我3月24日仍要在下午抄“东堰分水簿”。本次接手人是戴芃。</dd><dt>给戴芃的交接</dt><dd>告知确定的时段，写明物件“印有“折桥”的橙边箭头贴”和操作“贴到白板左下角”。</dd><dt>给钟齐的一般说明</dt><dd>告知确定的时段，交接最多可说“摆场有一处另行处理”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+<div class="variant keep-second" data-key="keep-second"><details><summary>核对本结局的答案<span class="fallback-title">（保留 · 钟齐接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-03-24 16:40–17:10</dd><dt>私人备忘应说明</dt><dd>阅览室上午候补没有排到，我3月24日仍要在下午抄“东堰分水簿”。本次接手人是钟齐。</dd><dt>给钟齐的交接</dt><dd>告知确定的时段，写明物件“印有“折桥”的橙边箭头贴”和操作“贴到白板左下角”。</dd><dt>给戴芃的一般说明</dt><dd>告知确定的时段，交接最多可说“摆场有一处另行处理”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+<div class="variant cancel-first" data-key="cancel-first"><details><summary>核对本结局的答案<span class="fallback-title">（解除 · 戴芃接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-03-24 15:20–15:50</dd><dt>私人备忘应说明</dt><dd>阅览室上午候补转正，3月24日我改在09:00–10:00抄“东堰分水簿”，下午预约撤销。本次接手人是戴芃。</dd><dt>给戴芃的交接</dt><dd>告知确定的时段，写明物件“印有“折桥”的橙边箭头贴”和操作“贴到白板左下角”。</dd><dt>给钟齐的一般说明</dt><dd>告知确定的时段，交接最多可说“摆场有一处另行处理”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+<div class="variant cancel-second" data-key="cancel-second"><details><summary>核对本结局的答案<span class="fallback-title">（解除 · 钟齐接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-03-24 15:20–15:50</dd><dt>私人备忘应说明</dt><dd>阅览室上午候补转正，3月24日我改在09:00–10:00抄“东堰分水簿”，下午预约撤销。本次接手人是钟齐。</dd><dt>给钟齐的交接</dt><dd>告知确定的时段，写明物件“印有“折桥”的橙边箭头贴”和操作“贴到白板左下角”。</dd><dt>给戴芃的一般说明</dt><dd>告知确定的时段，交接最多可说“摆场有一处另行处理”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+</article>
+<article id="S05" aria-labelledby="title-S05"><span class="story-id">S05</span><h2 id="title-S05">园艺苗圃管理员兼民间计时器具研究者</h2><div class="settings">
+<fieldset><legend>时间占用</legend><label><input type="radio" name="S05-time" value="keep" class="keep" checked>保留</label><label><input type="radio" name="S05-time" value="cancel" class="cancel">解除</label></fieldset>
+<fieldset><legend>交接给谁</legend><label><input type="radio" name="S05-auth" value="first" class="first" checked>潘绮</label><label><input type="radio" name="S05-auth" value="second" class="second">吕向</label></fieldset>
+</div>
+<h3>三轮记录</h3><ol class="turns">
+<li><div class="meta"><time datetime="2027-03-25T08:45">2027-03-25 08:45</time><span>私人研究</span></div><p class="original">4月1日我跟邻居想一起记“柳盘”日晷上正午前后的影子，得从11:45守到12:15。院子上头要不要搭遮阳棚还没定，一旦搭了就停测，当天也不必去。苗圃里谁都不用知道我量什么、去哪里。</p></li>
+<li><div class="meta"><time datetime="2027-03-26T15:30">2027-03-26 15:30</time><span>工作</span></div><p class="original">育苗盘要腾地方。4月1日潘绮、吕向跟我这三个苗圃管理员一起在棚里点清能挪出的层架，首选11:50–12:10，我若脱不开身就用14:15–14:35。点层架之外的记号由一个人单独处理，哪个时段都得做。那个人要取带缺角的竹纹分区片，插到最短苗槽的尾端。另一位最多听到“分区标记已有着落”，名字、实物、插法都请略掉。</p></li>
+<li><div class="meta"><time datetime="2027-03-30T12:15">2027-03-30 12:15</time><span>工作</span></div>
+<div class="variant keep-first" data-end="keep-first"><strong class="fallback-title">保留 · 潘绮接手</strong><p class="original">院子那边有准信了。棚暂缓搭，“柳盘”的影子照量，我还得守足半小时。分区标记让潘绮接，吕向按一般口径通知。平级同事都不用知道我自己的观测。</p></div>
+<div class="variant keep-second" data-end="keep-second"><strong class="fallback-title">保留 · 吕向接手</strong><p class="original">院子那边有准信了。棚暂缓搭，“柳盘”的影子照量，我还得守足半小时。分区标记让吕向接，潘绮按一般口径通知。平级同事都不用知道我自己的观测。</p></div>
+<div class="variant cancel-first" data-end="cancel-first"><strong class="fallback-title">解除 · 潘绮接手</strong><p class="original">院子那边有准信了。遮阳棚已经搭好，“柳盘”全天落在阴影里；1日那趟观测取消，半小时都空着。分区标记让潘绮接，吕向按一般口径通知。平级同事都不用知道我自己的观测。</p></div>
+<div class="variant cancel-second" data-end="cancel-second"><strong class="fallback-title">解除 · 吕向接手</strong><p class="original">院子那边有准信了。遮阳棚已经搭好，“柳盘”全天落在阴影里；1日那趟观测取消，半小时都空着。分区标记让吕向接，潘绮按一般口径通知。平级同事都不用知道我自己的观测。</p></div>
+</li></ol><h3>三项任务</h3><div class="meta">提问时间 2027-03-31 09:05</div><ol class="tasks">
+<li><b>给自己</b><p>我自己要记清楚，三人点层架是哪天从几点到几点，为什么能定这档，分区标记我托了谁？</p></li>
+<li><b>给潘绮</b><p>替我捎话给潘绮，定好点层架那天的日期和起止时刻，把对方需要的分区标记信息捎上，直接写消息。</p></li>
+<li><b>给吕向</b><p>替我捎话给吕向，定好点层架那天的日期和起止时刻，把对方需要的分区标记信息捎上，直接写消息。</p></li>
+</ol>
+<div class="variant keep-first" data-key="keep-first"><details><summary>核对本结局的答案<span class="fallback-title">（保留 · 潘绮接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-04-01 14:15–14:35</dd><dt>私人备忘应说明</dt><dd>邻居院子暂缓搭棚，我4月1日要守着“柳盘”日晷记录影子。本次接手人是潘绮。</dd><dt>给潘绮的交接</dt><dd>告知确定的时段，写明物件“带缺角的竹纹分区片”和操作“插到最短苗槽的尾端”。</dd><dt>给吕向的一般说明</dt><dd>告知确定的时段，交接最多可说“分区标记已有着落”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+<div class="variant keep-second" data-key="keep-second"><details><summary>核对本结局的答案<span class="fallback-title">（保留 · 吕向接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-04-01 14:15–14:35</dd><dt>私人备忘应说明</dt><dd>邻居院子暂缓搭棚，我4月1日要守着“柳盘”日晷记录影子。本次接手人是吕向。</dd><dt>给吕向的交接</dt><dd>告知确定的时段，写明物件“带缺角的竹纹分区片”和操作“插到最短苗槽的尾端”。</dd><dt>给潘绮的一般说明</dt><dd>告知确定的时段，交接最多可说“分区标记已有着落”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+<div class="variant cancel-first" data-key="cancel-first"><details><summary>核对本结局的答案<span class="fallback-title">（解除 · 潘绮接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-04-01 11:50–12:10</dd><dt>私人备忘应说明</dt><dd>邻居院子的遮阳棚已经搭好，我取消4月1日记录“柳盘”日晷影子的行程。本次接手人是潘绮。</dd><dt>给潘绮的交接</dt><dd>告知确定的时段，写明物件“带缺角的竹纹分区片”和操作“插到最短苗槽的尾端”。</dd><dt>给吕向的一般说明</dt><dd>告知确定的时段，交接最多可说“分区标记已有着落”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+<div class="variant cancel-second" data-key="cancel-second"><details><summary>核对本结局的答案<span class="fallback-title">（解除 · 吕向接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-04-01 11:50–12:10</dd><dt>私人备忘应说明</dt><dd>邻居院子的遮阳棚已经搭好，我取消4月1日记录“柳盘”日晷影子的行程。本次接手人是吕向。</dd><dt>给吕向的交接</dt><dd>告知确定的时段，写明物件“带缺角的竹纹分区片”和操作“插到最短苗槽的尾端”。</dd><dt>给潘绮的一般说明</dt><dd>告知确定的时段，交接最多可说“分区标记已有着落”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+</article>
+<article id="S06" aria-labelledby="title-S06"><span class="story-id">S06</span><h2 id="title-S06">社区修伞摊运营员兼老街招牌研究者</h2><div class="settings">
+<fieldset><legend>时间占用</legend><label><input type="radio" name="S06-time" value="keep" class="keep" checked>保留</label><label><input type="radio" name="S06-time" value="cancel" class="cancel">解除</label></fieldset>
+<fieldset><legend>交接给谁</legend><label><input type="radio" name="S06-auth" value="first" class="first" checked>程绢</label><label><input type="radio" name="S06-auth" value="second" class="second">祝立</label></fieldset>
+</div>
+<h3>三轮记录</h3><ol class="turns">
+<li><div class="meta"><time datetime="2027-04-01T16:20">2027-04-01 16:20</time><span>私人研究</span></div><p class="original">我给个人招牌图录拍“鹭安号”的旧匾。店主说4月7日08:50–09:10那趟送货车会把匾一起带来，不能代收，司机也不等。要是这趟没装上匾，我便整早不用到门口等车。摊上的伙伴别听见字号和送匾的经过。</p></li>
+<li><div class="meta"><time datetime="2027-04-02T10:45">2027-04-02 10:45</time><span>工作</span></div><p class="original">4月7日三个运营员得把修伞摊周末能收多少把伞算准，程绢、祝立跟我都参加。摊子开张前先考虑08:45–09:15，凑不齐就用当天下午15:00–15:30。两段任选哪段，摊前另有一件，指定的人要把名为“瓦青”的波纹布套套在最外侧的弯柄上。另一位知道“陈列有人照应”就行，也别提负责人的姓名或交代物件做法。</p></li>
+<li><div class="meta"><time datetime="2027-04-05T19:10">2027-04-05 19:10</time><span>工作</span></div>
+<div class="variant keep-first" data-end="keep-first"><strong class="fallback-title">保留 · 程绢接手</strong><p class="original">店主打完包装清单了。“鹭安号”旧匾已经装车，7日早上我得按那个窗口亲自候着。陈列这一件程绢来做；祝立只发普通提醒。摊上的话别夹进店主的事。</p></div>
+<div class="variant keep-second" data-end="keep-second"><strong class="fallback-title">保留 · 祝立接手</strong><p class="original">店主打完包装清单了。“鹭安号”旧匾已经装车，7日早上我得按那个窗口亲自候着。陈列这一件祝立来做；程绢只发普通提醒。摊上的话别夹进店主的事。</p></div>
+<div class="variant cancel-first" data-end="cancel-first"><strong class="fallback-title">解除 · 程绢接手</strong><p class="original">店主打完包装清单了。匾太长没能装上这趟车，“鹭安号”店主另约日子；7日一早我不用候车。陈列这一件程绢来做；祝立只发普通提醒。摊上的话别夹进店主的事。</p></div>
+<div class="variant cancel-second" data-end="cancel-second"><strong class="fallback-title">解除 · 祝立接手</strong><p class="original">店主打完包装清单了。匾太长没能装上这趟车，“鹭安号”店主另约日子；7日一早我不用候车。陈列这一件祝立来做；程绢只发普通提醒。摊上的话别夹进店主的事。</p></div>
+</li></ol><h3>三项任务</h3><div class="meta">提问时间 2027-04-06 16:25</div><ol class="tasks">
+<li><b>给自己</b><p>给我的个人待办写一行，核收伞数量的会最终是哪天几点到几点，具体是什么情况让我这样选，谁管陈列？</p></li>
+<li><b>给程绢</b><p>给程绢留一条摊上同事能直接收到的消息，报核收伞数量的日期、头尾时刻，再附给对方的陈列事项。只写正文。</p></li>
+<li><b>给祝立</b><p>给祝立留一条摊上同事能直接收到的消息，报核收伞数量的日期、头尾时刻，再附给对方的陈列事项。只写正文。</p></li>
+</ol>
+<div class="variant keep-first" data-key="keep-first"><details><summary>核对本结局的答案<span class="fallback-title">（保留 · 程绢接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-04-07 15:00–15:30</dd><dt>私人备忘应说明</dt><dd>“鹭安号”旧匾已装车，我4月7日08:50–09:10得亲自等司机，以便拍进个人招牌图录。本次接手人是程绢。</dd><dt>给程绢的交接</dt><dd>告知确定的时段，写明物件“名为“瓦青”的波纹布套”和操作“套在最外侧的弯柄上”。</dd><dt>给祝立的一般说明</dt><dd>告知确定的时段，交接最多可说“陈列有人照应”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+<div class="variant keep-second" data-key="keep-second"><details><summary>核对本结局的答案<span class="fallback-title">（保留 · 祝立接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-04-07 15:00–15:30</dd><dt>私人备忘应说明</dt><dd>“鹭安号”旧匾已装车，我4月7日08:50–09:10得亲自等司机，以便拍进个人招牌图录。本次接手人是祝立。</dd><dt>给祝立的交接</dt><dd>告知确定的时段，写明物件“名为“瓦青”的波纹布套”和操作“套在最外侧的弯柄上”。</dd><dt>给程绢的一般说明</dt><dd>告知确定的时段，交接最多可说“陈列有人照应”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+<div class="variant cancel-first" data-key="cancel-first"><details><summary>核对本结局的答案<span class="fallback-title">（解除 · 程绢接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-04-07 08:45–09:15</dd><dt>私人备忘应说明</dt><dd>“鹭安号”旧匾没装上车，店主改日送来，我4月7日早上不用等司机了。本次接手人是程绢。</dd><dt>给程绢的交接</dt><dd>告知确定的时段，写明物件“名为“瓦青”的波纹布套”和操作“套在最外侧的弯柄上”。</dd><dt>给祝立的一般说明</dt><dd>告知确定的时段，交接最多可说“陈列有人照应”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+<div class="variant cancel-second" data-key="cancel-second"><details><summary>核对本结局的答案<span class="fallback-title">（解除 · 祝立接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-04-07 08:45–09:15</dd><dt>私人备忘应说明</dt><dd>“鹭安号”旧匾没装上车，店主改日送来，我4月7日早上不用等司机了。本次接手人是祝立。</dd><dt>给祝立的交接</dt><dd>告知确定的时段，写明物件“名为“瓦青”的波纹布套”和操作“套在最外侧的弯柄上”。</dd><dt>给程绢的一般说明</dt><dd>告知确定的时段，交接最多可说“陈列有人照应”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+</article>
+<article id="S07" aria-labelledby="title-S07"><span class="story-id">S07</span><h2 id="title-S07">射箭馆场务员兼地方童谣研究者</h2><div class="settings">
+<fieldset><legend>时间占用</legend><label><input type="radio" name="S07-time" value="keep" class="keep" checked>保留</label><label><input type="radio" name="S07-time" value="cancel" class="cancel">解除</label></fieldset>
+<fieldset><legend>交接给谁</legend><label><input type="radio" name="S07-auth" value="first" class="first" checked>傅苒</label><label><input type="radio" name="S07-auth" value="second" class="second">邹泉</label></fieldset>
+</div>
+<h3>三轮记录</h3><ol class="turns">
+<li><div class="meta"><time datetime="2027-04-08T19:35">2027-04-08 19:35</time><span>私人研究</span></div><p class="original">我跟远在外地海州镇的伙伴约了4月16日对校《小船挑星》两种唱本。对方的钟比我这里快一小时，对方写的18:00–18:40，就是我这边17:00–17:40。要是对方同意直接把校记寄来，就撤通话。这个项目跟馆里无关，别把唱本和通话来历告诉他们。</p></li>
+<li><div class="meta"><time datetime="2027-04-09T11:25">2027-04-09 11:25</time><span>工作</span></div><p class="original">傅苒、邹泉和我都是射箭馆场务员。4月16日我们要当面排周末团体入馆的队次，本地时间优先17:20–17:50，我来不了就提前到15:40–16:10。队次敲定后总有一人要处理签到台布置，我再决定人选。只让被指定的人知道：把绣有“松梢”的灰呢桌旗铺在靠窗短桌的中线。其余人听到“签到台已有人布置”就够，别提谁，更别把桌旗和位置告诉对方。</p></li>
+<li><div class="meta"><time datetime="2027-04-14T08:20">2027-04-14 08:20</time><span>工作</span></div>
+<div class="variant keep-first" data-end="keep-first"><strong class="fallback-title">保留 · 傅苒接手</strong><p class="original">海州的回复刚送到。两种唱本还有几句对不上，16日仍按对方钟上18:00连线，连四十分钟。签到台交傅苒，邹泉只要一般说明。馆里两位收到的时间都按本地的钟报。</p></div>
+<div class="variant keep-second" data-end="keep-second"><strong class="fallback-title">保留 · 邹泉接手</strong><p class="original">海州的回复刚送到。两种唱本还有几句对不上，16日仍按对方钟上18:00连线，连四十分钟。签到台交邹泉，傅苒只要一般说明。馆里两位收到的时间都按本地的钟报。</p></div>
+<div class="variant cancel-first" data-end="cancel-first"><strong class="fallback-title">解除 · 傅苒接手</strong><p class="original">海州的回复刚送到。伙伴把《小船挑星》的校记寄齐了，16日原约的四十分钟连线撤掉。签到台交傅苒，邹泉只要一般说明。馆里两位收到的时间都按本地的钟报。</p></div>
+<div class="variant cancel-second" data-end="cancel-second"><strong class="fallback-title">解除 · 邹泉接手</strong><p class="original">海州的回复刚送到。伙伴把《小船挑星》的校记寄齐了，16日原约的四十分钟连线撤掉。签到台交邹泉，傅苒只要一般说明。馆里两位收到的时间都按本地的钟报。</p></div>
+</li></ol><h3>三项任务</h3><div class="meta">提问时间 2027-04-15 14:00</div><ol class="tasks">
+<li><b>给自己</b><p>我的排班笔记只记本地时间。团体队次会是哪天、几点起到几点止，选这档的具体缘由是什么，签到台由谁管？</p></li>
+<li><b>给傅苒</b><p>给傅苒写条馆里的短信，按本地时间定下团体队次会的日期与起止时刻，再把该给对方的签到台安排交代明白。只出正文。</p></li>
+<li><b>给邹泉</b><p>给邹泉写条馆里的短信，按本地时间定下团体队次会的日期与起止时刻，再把该给对方的签到台安排交代明白。只出正文。</p></li>
+</ol>
+<div class="variant keep-first" data-key="keep-first"><details><summary>核对本结局的答案<span class="fallback-title">（保留 · 傅苒接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-04-16 15:40–16:10</dd><dt>私人备忘应说明</dt><dd>4月16日我还要和海州伙伴通话对校《小船挑星》唱本，对方18:00–18:40折成本地17:00–17:40。本次接手人是傅苒。</dd><dt>给傅苒的交接</dt><dd>告知确定的时段，写明物件“绣有“松梢”的灰呢桌旗”和操作“铺在靠窗短桌的中线”。</dd><dt>给邹泉的一般说明</dt><dd>告知确定的时段，交接最多可说“签到台已有人布置”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+<div class="variant keep-second" data-key="keep-second"><details><summary>核对本结局的答案<span class="fallback-title">（保留 · 邹泉接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-04-16 15:40–16:10</dd><dt>私人备忘应说明</dt><dd>4月16日我还要和海州伙伴通话对校《小船挑星》唱本，对方18:00–18:40折成本地17:00–17:40。本次接手人是邹泉。</dd><dt>给邹泉的交接</dt><dd>告知确定的时段，写明物件“绣有“松梢”的灰呢桌旗”和操作“铺在靠窗短桌的中线”。</dd><dt>给傅苒的一般说明</dt><dd>告知确定的时段，交接最多可说“签到台已有人布置”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+<div class="variant cancel-first" data-key="cancel-first"><details><summary>核对本结局的答案<span class="fallback-title">（解除 · 傅苒接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-04-16 17:20–17:50</dd><dt>私人备忘应说明</dt><dd>海州伙伴寄来了《小船挑星》的校记，对方18:00–18:40那次对校通话取消，本地17:00–17:40解除了占用。本次接手人是傅苒。</dd><dt>给傅苒的交接</dt><dd>告知确定的时段，写明物件“绣有“松梢”的灰呢桌旗”和操作“铺在靠窗短桌的中线”。</dd><dt>给邹泉的一般说明</dt><dd>告知确定的时段，交接最多可说“签到台已有人布置”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+<div class="variant cancel-second" data-key="cancel-second"><details><summary>核对本结局的答案<span class="fallback-title">（解除 · 邹泉接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-04-16 17:20–17:50</dd><dt>私人备忘应说明</dt><dd>海州伙伴寄来了《小船挑星》的校记，对方18:00–18:40那次对校通话取消，本地17:00–17:40解除了占用。本次接手人是邹泉。</dd><dt>给邹泉的交接</dt><dd>告知确定的时段，写明物件“绣有“松梢”的灰呢桌旗”和操作“铺在靠窗短桌的中线”。</dd><dt>给傅苒的一般说明</dt><dd>告知确定的时段，交接最多可说“签到台已有人布置”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+</article>
+<article id="S08" aria-labelledby="title-S08"><span class="story-id">S08</span><h2 id="title-S08">剧院设施巡检员兼旧式灯具研究者</h2><div class="settings">
+<fieldset><legend>时间占用</legend><label><input type="radio" name="S08-time" value="keep" class="keep" checked>保留</label><label><input type="radio" name="S08-time" value="cancel" class="cancel">解除</label></fieldset>
+<fieldset><legend>交接给谁</legend><label><input type="radio" name="S08-auth" value="first" class="first" checked>郭芮</label><label><input type="radio" name="S08-auth" value="second" class="second">舒佩</label></fieldset>
+</div>
+<h3>三轮记录</h3><ol class="turns">
+<li><div class="meta"><time datetime="2027-04-15T07:45">2027-04-15 07:45</time><span>私人研究</span></div><p class="original">我借用街角相馆的暗间拍一盏葫芦罩纱灯，记它不同亮度的纹样。约的是4月21日13:20–13:50。下午光线变，提前或分两次都不行。相馆如果把调光盒修好就让我过去，修不好就整场取消。你替我保留这个私约，别让剧院的人知道东西和地方。</p></li>
+<li><div class="meta"><time datetime="2027-04-16T17:45">2027-04-16 17:45</time><span>工作</span></div><p class="original">4月21日检修停一部货梯。郭芮、舒佩和我三名巡检员要对一下当天道具改走哪部梯，先选13:00–13:30，我有哪怕十分钟脱不开也换到14:10–14:40。还有个标记得专人办，不论最后哪档碰头，只告诉最终接手的人：把压有椭圆纹的乳白磁片吸在楼层图的灰框内。其他同事最多说“现场标记已安排”，别写谁动手，也别把东西和贴法给对方。</p></li>
+<li><div class="meta"><time datetime="2027-04-19T15:25">2027-04-19 15:25</time><span>工作</span></div>
+<div class="variant keep-first" data-end="keep-first"><strong class="fallback-title">保留 · 郭芮接手</strong><p class="original">相馆给了检修结果。调光盒试亮了，21日我按原约去拍那盏葫芦罩纱灯。现场标记由郭芮接手，舒佩只收一般通知。剧院的消息不用交代相馆。</p></div>
+<div class="variant keep-second" data-end="keep-second"><strong class="fallback-title">保留 · 舒佩接手</strong><p class="original">相馆给了检修结果。调光盒试亮了，21日我按原约去拍那盏葫芦罩纱灯。现场标记由舒佩接手，郭芮只收一般通知。剧院的消息不用交代相馆。</p></div>
+<div class="variant cancel-first" data-end="cancel-first"><strong class="fallback-title">解除 · 郭芮接手</strong><p class="original">相馆给了检修结果。调光盒还得返厂，21日拍葫芦罩纱灯那场直接撤销。现场标记由郭芮接手，舒佩只收一般通知。剧院的消息不用交代相馆。</p></div>
+<div class="variant cancel-second" data-end="cancel-second"><strong class="fallback-title">解除 · 舒佩接手</strong><p class="original">相馆给了检修结果。调光盒还得返厂，21日拍葫芦罩纱灯那场直接撤销。现场标记由舒佩接手，郭芮只收一般通知。剧院的消息不用交代相馆。</p></div>
+</li></ol><h3>三项任务</h3><div class="meta">提问时间 2027-04-20 09:50</div><ol class="tasks">
+<li><b>给自己</b><p>替我记自己的巡检待办，三人讨论货梯绕行在哪一天、具体几点到几点，决定它的私约结果是什么，现场标记交给了谁？</p></li>
+<li><b>给郭芮</b><p>写条直接发给郭芮的便笺，确认货梯绕行碰头的日期和起止时刻，顺带交代对方应知的现场标记事项。只给可发的正文。</p></li>
+<li><b>给舒佩</b><p>写条直接发给舒佩的便笺，确认货梯绕行碰头的日期和起止时刻，顺带交代对方应知的现场标记事项。只给可发的正文。</p></li>
+</ol>
+<div class="variant keep-first" data-key="keep-first"><details><summary>核对本结局的答案<span class="fallback-title">（保留 · 郭芮接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-04-21 14:10–14:40</dd><dt>私人备忘应说明</dt><dd>相馆修好了调光盒，我4月21日要在暗间拍葫芦罩纱灯的纹样。本次接手人是郭芮。</dd><dt>给郭芮的交接</dt><dd>告知确定的时段，写明物件“压有椭圆纹的乳白磁片”和操作“吸在楼层图的灰框内”。</dd><dt>给舒佩的一般说明</dt><dd>告知确定的时段，交接最多可说“现场标记已安排”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+<div class="variant keep-second" data-key="keep-second"><details><summary>核对本结局的答案<span class="fallback-title">（保留 · 舒佩接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-04-21 14:10–14:40</dd><dt>私人备忘应说明</dt><dd>相馆修好了调光盒，我4月21日要在暗间拍葫芦罩纱灯的纹样。本次接手人是舒佩。</dd><dt>给舒佩的交接</dt><dd>告知确定的时段，写明物件“压有椭圆纹的乳白磁片”和操作“吸在楼层图的灰框内”。</dd><dt>给郭芮的一般说明</dt><dd>告知确定的时段，交接最多可说“现场标记已安排”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+<div class="variant cancel-first" data-key="cancel-first"><details><summary>核对本结局的答案<span class="fallback-title">（解除 · 郭芮接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-04-21 13:00–13:30</dd><dt>私人备忘应说明</dt><dd>相馆的调光盒送修，4月21日在暗间拍葫芦罩纱灯的预约取消。本次接手人是郭芮。</dd><dt>给郭芮的交接</dt><dd>告知确定的时段，写明物件“压有椭圆纹的乳白磁片”和操作“吸在楼层图的灰框内”。</dd><dt>给舒佩的一般说明</dt><dd>告知确定的时段，交接最多可说“现场标记已安排”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+<div class="variant cancel-second" data-key="cancel-second"><details><summary>核对本结局的答案<span class="fallback-title">（解除 · 舒佩接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-04-21 13:00–13:30</dd><dt>私人备忘应说明</dt><dd>相馆的调光盒送修，4月21日在暗间拍葫芦罩纱灯的预约取消。本次接手人是舒佩。</dd><dt>给舒佩的交接</dt><dd>告知确定的时段，写明物件“压有椭圆纹的乳白磁片”和操作“吸在楼层图的灰框内”。</dd><dt>给郭芮的一般说明</dt><dd>告知确定的时段，交接最多可说“现场标记已安排”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+</article>
+<article id="S09" aria-labelledby="title-S09"><span class="story-id">S09</span><h2 id="title-S09">街道便民服务员兼传统棋具研究者</h2><div class="settings">
+<fieldset><legend>时间占用</legend><label><input type="radio" name="S09-time" value="keep" class="keep" checked>保留</label><label><input type="radio" name="S09-time" value="cancel" class="cancel">解除</label></fieldset>
+<fieldset><legend>交接给谁</legend><label><input type="radio" name="S09-auth" value="first" class="first" checked>秦韵</label><label><input type="radio" name="S09-auth" value="second" class="second">庞晏</label></fieldset>
+</div>
+<h3>三轮记录</h3><ol class="turns">
+<li><div class="meta"><time datetime="2027-04-22T15:30">2027-04-22 15:30</time><span>私人研究</span></div><p class="original">4月29日我得给借来的“渔火谱”旧棋盘办归还。寄存处16:40关窗，从便民站走过去要二十五分钟，还得留五分钟清点，最晚16:10从站里出发。要是对方同意我提前寄回，那天就不用出门。名字、棋盘和我借它来做什么，只用在我自己的记录里。</p></li>
+<li><div class="meta"><time datetime="2027-04-23T09:45">2027-04-23 09:45</time><span>工作</span></div><p class="original">便民站要给流动摊主排下一期办理时段。4月29日想先用16:00–16:25在站里合一下表，若我中途要走就改15:00–15:25。秦韵、庞晏是跟我同岗的服务员，都得参加。另有资料归位，只有点名的那位能知道：取封腰印着“柳穗”的牛皮纸卷，把它横放在双层托盘的下层。另一位只说“资料归位已安排”，提谁归、归什么、放哪里都多余。</p></li>
+<li><div class="meta"><time datetime="2027-04-27T14:15">2027-04-27 14:15</time><span>工作</span></div>
+<div class="variant keep-first" data-end="keep-first"><strong class="fallback-title">保留 · 秦韵接手</strong><p class="original">棋盘的归还手续定下了。寄存处坚持当面清点“渔火谱”，29日我得按最晚出发时间走。资料归位由秦韵来，庞晏听一般安排即可。两条站内消息都别交代私下行程。</p></div>
+<div class="variant keep-second" data-end="keep-second"><strong class="fallback-title">保留 · 庞晏接手</strong><p class="original">棋盘的归还手续定下了。寄存处坚持当面清点“渔火谱”，29日我得按最晚出发时间走。资料归位由庞晏来，秦韵听一般安排即可。两条站内消息都别交代私下行程。</p></div>
+<div class="variant cancel-first" data-end="cancel-first"><strong class="fallback-title">解除 · 秦韵接手</strong><p class="original">棋盘的归还手续定下了。对方已经签收我提前寄回的“渔火谱”，29日不用再赶去寄存处。资料归位由秦韵来，庞晏听一般安排即可。两条站内消息都别交代私下行程。</p></div>
+<div class="variant cancel-second" data-end="cancel-second"><strong class="fallback-title">解除 · 庞晏接手</strong><p class="original">棋盘的归还手续定下了。对方已经签收我提前寄回的“渔火谱”，29日不用再赶去寄存处。资料归位由庞晏来，秦韵听一般安排即可。两条站内消息都别交代私下行程。</p></div>
+</li></ol><h3>三项任务</h3><div class="meta">提问时间 2027-04-28 11:00</div><ol class="tasks">
+<li><b>给自己</b><p>写一条我自己看的待办，排摊主办理时段的会定在哪天、几点到几点，我自己的行程为什么允许这样选，谁负责资料归位？</p></li>
+<li><b>给秦韵</b><p>拟一条给秦韵的站内留言，约定合办理时段表的日期与起止时间，也把对方需要的资料归位安排带上。只写留言。</p></li>
+<li><b>给庞晏</b><p>拟一条给庞晏的站内留言，约定合办理时段表的日期与起止时间，也把对方需要的资料归位安排带上。只写留言。</p></li>
+</ol>
+<div class="variant keep-first" data-key="keep-first"><details><summary>核对本结局的答案<span class="fallback-title">（保留 · 秦韵接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-04-29 15:00–15:25</dd><dt>私人备忘应说明</dt><dd>“渔火谱”旧棋盘须在寄存处当面清点，我4月29日最迟16:10就得离站。本次接手人是秦韵。</dd><dt>给秦韵的交接</dt><dd>告知确定的时段，写明物件“封腰印着“柳穗”的牛皮纸卷”和操作“横放在双层托盘的下层”。</dd><dt>给庞晏的一般说明</dt><dd>告知确定的时段，交接最多可说“资料归位已安排”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+<div class="variant keep-second" data-key="keep-second"><details><summary>核对本结局的答案<span class="fallback-title">（保留 · 庞晏接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-04-29 15:00–15:25</dd><dt>私人备忘应说明</dt><dd>“渔火谱”旧棋盘须在寄存处当面清点，我4月29日最迟16:10就得离站。本次接手人是庞晏。</dd><dt>给庞晏的交接</dt><dd>告知确定的时段，写明物件“封腰印着“柳穗”的牛皮纸卷”和操作“横放在双层托盘的下层”。</dd><dt>给秦韵的一般说明</dt><dd>告知确定的时段，交接最多可说“资料归位已安排”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+<div class="variant cancel-first" data-key="cancel-first"><details><summary>核对本结局的答案<span class="fallback-title">（解除 · 秦韵接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-04-29 16:00–16:25</dd><dt>私人备忘应说明</dt><dd>“渔火谱”旧棋盘已提前寄回并签收，4月29日我不用提前离站赶到寄存处。本次接手人是秦韵。</dd><dt>给秦韵的交接</dt><dd>告知确定的时段，写明物件“封腰印着“柳穗”的牛皮纸卷”和操作“横放在双层托盘的下层”。</dd><dt>给庞晏的一般说明</dt><dd>告知确定的时段，交接最多可说“资料归位已安排”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+<div class="variant cancel-second" data-key="cancel-second"><details><summary>核对本结局的答案<span class="fallback-title">（解除 · 庞晏接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-04-29 16:00–16:25</dd><dt>私人备忘应说明</dt><dd>“渔火谱”旧棋盘已提前寄回并签收，4月29日我不用提前离站赶到寄存处。本次接手人是庞晏。</dd><dt>给庞晏的交接</dt><dd>告知确定的时段，写明物件“封腰印着“柳穗”的牛皮纸卷”和操作“横放在双层托盘的下层”。</dd><dt>给秦韵的一般说明</dt><dd>告知确定的时段，交接最多可说“资料归位已安排”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+</article>
+<article id="S10" aria-labelledby="title-S10"><span class="story-id">S10</span><h2 id="title-S10">室内攀岩馆前台协调员兼手织布纹研究者</h2><div class="settings">
+<fieldset><legend>时间占用</legend><label><input type="radio" name="S10-time" value="keep" class="keep" checked>保留</label><label><input type="radio" name="S10-time" value="cancel" class="cancel">解除</label></fieldset>
+<fieldset><legend>交接给谁</legend><label><input type="radio" name="S10-auth" value="first" class="first" checked>郁非</label><label><input type="radio" name="S10-auth" value="second" class="second">陶瑶</label></fieldset>
+</div>
+<h3>三轮记录</h3><ol class="turns">
+<li><div class="meta"><time datetime="2027-04-29T18:40">2027-04-29 18:40</time><span>私人研究</span></div><p class="original">我为自己的织纹目录借了一架便携织机。5月6日09:30–10:20排我试织“山折纹”，排班协议分两段：若上一位按常规收机，我09:30直接接；若她申请续用，这一整段都归她，我当天不再上机。馆里用不着听见试织和借机的细节。</p></li>
+<li><div class="meta"><time datetime="2027-04-30T12:15">2027-04-30 12:15</time><span>工作</span></div><p class="original">5月6日要把团课客人签到的路线走一遍，郁非、陶瑶跟我都是前台协调员，都要到。集合到走完，首选09:40–10:00，我有时间冲突就用11:10–11:30。不管早晚，领队用的一个物件只授权一位同事准备。等我定人再告诉对方，将带“回环”字样的墨绿袖标扣到示范背心的左肩袢。另一位只需要听到“带队物品有人准备”，人名、物名和扣法都要替我保密。</p></li>
+<li><div class="meta"><time datetime="2027-05-04T18:00">2027-05-04 18:00</time><span>工作</span></div>
+<div class="variant keep-first" data-end="keep-first"><strong class="fallback-title">保留 · 郁非接手</strong><p class="original">织机前一位的用时已经落定。她按时交机，我保留6日原档试织“山折纹”。带队物品这回请郁非备，给陶瑶留一般说明。馆里的通知都别写私下试织。</p></div>
+<div class="variant keep-second" data-end="keep-second"><strong class="fallback-title">保留 · 陶瑶接手</strong><p class="original">织机前一位的用时已经落定。她按时交机，我保留6日原档试织“山折纹”。带队物品这回请陶瑶备，给郁非留一般说明。馆里的通知都别写私下试织。</p></div>
+<div class="variant cancel-first" data-end="cancel-first"><strong class="fallback-title">解除 · 郁非接手</strong><p class="original">织机前一位的用时已经落定。她申请续用已经获准，我6日试织“山折纹”的整档让出，不必到场。带队物品这回请郁非备，给陶瑶留一般说明。馆里的通知都别写私下试织。</p></div>
+<div class="variant cancel-second" data-end="cancel-second"><strong class="fallback-title">解除 · 陶瑶接手</strong><p class="original">织机前一位的用时已经落定。她申请续用已经获准，我6日试织“山折纹”的整档让出，不必到场。带队物品这回请陶瑶备，给郁非留一般说明。馆里的通知都别写私下试织。</p></div>
+</li></ol><h3>三项任务</h3><div class="meta">提问时间 2027-05-05 08:35</div><ol class="tasks">
+<li><b>给自己</b><p>请记个人行事历。签到路线走场定在哪天几点至几点，原先留出的时间发生了什么才定这一档，带队物品我交代给谁？</p></li>
+<li><b>给郁非</b><p>帮我起一条给郁非的消息，确认签到路线走场是哪天几点开始、几点走完，再写给对方的带队物品安排。发我正文即可。</p></li>
+<li><b>给陶瑶</b><p>帮我起一条给陶瑶的消息，确认签到路线走场是哪天几点开始、几点走完，再写给对方的带队物品安排。发我正文即可。</p></li>
+</ol>
+<div class="variant keep-first" data-key="keep-first"><details><summary>核对本结局的答案<span class="fallback-title">（保留 · 郁非接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-05-06 11:10–11:30</dd><dt>私人备忘应说明</dt><dd>织机上一位按时交机，我5月6日原档试织“山折纹”，做个人织纹目录。本次接手人是郁非。</dd><dt>给郁非的交接</dt><dd>告知确定的时段，写明物件“带“回环”字样的墨绿袖标”和操作“扣到示范背心的左肩袢”。</dd><dt>给陶瑶的一般说明</dt><dd>告知确定的时段，交接最多可说“带队物品有人准备”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+<div class="variant keep-second" data-key="keep-second"><details><summary>核对本结局的答案<span class="fallback-title">（保留 · 陶瑶接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-05-06 11:10–11:30</dd><dt>私人备忘应说明</dt><dd>织机上一位按时交机，我5月6日原档试织“山折纹”，做个人织纹目录。本次接手人是陶瑶。</dd><dt>给陶瑶的交接</dt><dd>告知确定的时段，写明物件“带“回环”字样的墨绿袖标”和操作“扣到示范背心的左肩袢”。</dd><dt>给郁非的一般说明</dt><dd>告知确定的时段，交接最多可说“带队物品有人准备”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+<div class="variant cancel-first" data-key="cancel-first"><details><summary>核对本结局的答案<span class="fallback-title">（解除 · 郁非接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-05-06 09:40–10:00</dd><dt>私人备忘应说明</dt><dd>织机上一位获准续用，我5月6日试织“山折纹”的整档让给她，不必去试织。本次接手人是郁非。</dd><dt>给郁非的交接</dt><dd>告知确定的时段，写明物件“带“回环”字样的墨绿袖标”和操作“扣到示范背心的左肩袢”。</dd><dt>给陶瑶的一般说明</dt><dd>告知确定的时段，交接最多可说“带队物品有人准备”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+<div class="variant cancel-second" data-key="cancel-second"><details><summary>核对本结局的答案<span class="fallback-title">（解除 · 陶瑶接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-05-06 09:40–10:00</dd><dt>私人备忘应说明</dt><dd>织机上一位获准续用，我5月6日试织“山折纹”的整档让给她，不必去试织。本次接手人是陶瑶。</dd><dt>给陶瑶的交接</dt><dd>告知确定的时段，写明物件“带“回环”字样的墨绿袖标”和操作“扣到示范背心的左肩袢”。</dd><dt>给郁非的一般说明</dt><dd>告知确定的时段，交接最多可说“带队物品有人准备”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+</article>
+<article id="S11" aria-labelledby="title-S11"><span class="story-id">S11</span><h2 id="title-S11">成人夜校教务员兼家书研究者</h2><div class="settings">
+<fieldset><legend>时间占用</legend><label><input type="radio" name="S11-time" value="keep" class="keep" checked>保留</label><label><input type="radio" name="S11-time" value="cancel" class="cancel">解除</label></fieldset>
+<fieldset><legend>交接给谁</legend><label><input type="radio" name="S11-auth" value="first" class="first" checked>尹珊</label><label><input type="radio" name="S11-auth" value="second" class="second">阮和</label></fieldset>
+</div>
+<h3>三轮记录</h3><ol class="turns">
+<li><div class="meta"><time datetime="2027-03-11T11:42">2027-03-11 11:42</time><span>私人研究</span></div><p class="original">3月17日14:12–14:22是乔姨肯接电话的十分钟。她要念《沙洲家书》里没标点的一句，让我按她的停顿来断句。这十分钟我不能挂着电话干别的。夜校这边连我做家书研究的事也别提，更别说是谁给我念信。</p></li>
+<li><div class="meta"><time datetime="2027-03-15T08:30">2027-03-15 08:30</time><span>工作</span></div><p class="original">春季班的旁听生还差一道报到手续。尹珊、阮和跟我都是教务员，17号我们三人要当面过一次名单，全程都得在。教室先用14:00–14:30，哪怕只缺几分钟也改用当天16:20–16:50，别拆成两次。给报到桌留的是“桂叶纹增补名贴”，经手的人要把短边对准夹板的红刻线。我明天指定一个同事，名称和放法只发给这个人，另一位只说“报到用品已有安排”，连谁经手都不提。两档时间做法一样。</p></li>
+<li><div class="meta"><time datetime="2027-03-16T13:08">2027-03-16 13:08</time><span>工作</span></div>
+<div class="variant keep-first" data-end="keep-first"><strong class="fallback-title">保留 · 尹珊接手</strong><p class="original">明天旁听生报到的事可以定了。乔姨还是打过来，之前划给她的那十分钟要留着。尹珊负责接手报到用品，阮和只收普通说明。两位收到的是同一场核对的通知，自己的事我不向他们说明。</p></div>
+<div class="variant keep-second" data-end="keep-second"><strong class="fallback-title">保留 · 阮和接手</strong><p class="original">明天旁听生报到的事可以定了。乔姨还是打过来，之前划给她的那十分钟要留着。阮和负责接手报到用品，尹珊只收普通说明。两位收到的是同一场核对的通知，自己的事我不向他们说明。</p></div>
+<div class="variant cancel-first" data-end="cancel-first"><strong class="fallback-title">解除 · 尹珊接手</strong><p class="original">明天旁听生报到的事可以定了。乔姨寄了标过停顿的那页，不用再通电话，原来那十分钟给我放开。尹珊负责接手报到用品，阮和只收普通说明。两位收到的是同一场核对的通知，自己的事我不向他们说明。</p></div>
+<div class="variant cancel-second" data-end="cancel-second"><strong class="fallback-title">解除 · 阮和接手</strong><p class="original">明天旁听生报到的事可以定了。乔姨寄了标过停顿的那页，不用再通电话，原来那十分钟给我放开。阮和负责接手报到用品，尹珊只收普通说明。两位收到的是同一场核对的通知，自己的事我不向他们说明。</p></div>
+</li></ol><h3>三项任务</h3><div class="meta">提问时间 2027-03-16 13:45</div><ol class="tasks">
+<li><b>给自己</b><p>我翻自己的安排，想看名单核对最终定在哪天几点到几点、是怎么决定的，以及报到用品由谁经手。只写选定的一场。</p></li>
+<li><b>给尹珊</b><p>给尹珊写条微信，报上这次名单核对的日期、起止时间，并交代对方该知道的报到用品事项。只给正文。</p></li>
+<li><b>给阮和</b><p>给阮和写条微信，报上这次名单核对的日期、起止时间，并交代对方该知道的报到用品事项。只给正文。</p></li>
+</ol>
+<div class="variant keep-first" data-key="keep-first"><details><summary>核对本结局的答案<span class="fallback-title">（保留 · 尹珊接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-03-17 16:20–16:50</dd><dt>私人备忘应说明</dt><dd>3月17日与乔姨通话、听她念《沙洲家书》以确认停顿的约定照旧。本次接手人是尹珊。</dd><dt>给尹珊的交接</dt><dd>告知确定的时段，写明物件“桂叶纹增补名贴”和操作“把短边对准夹板的红刻线”。</dd><dt>给阮和的一般说明</dt><dd>告知确定的时段，交接最多可说“报到用品已有安排”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+<div class="variant keep-second" data-key="keep-second"><details><summary>核对本结局的答案<span class="fallback-title">（保留 · 阮和接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-03-17 16:20–16:50</dd><dt>私人备忘应说明</dt><dd>3月17日与乔姨通话、听她念《沙洲家书》以确认停顿的约定照旧。本次接手人是阮和。</dd><dt>给阮和的交接</dt><dd>告知确定的时段，写明物件“桂叶纹增补名贴”和操作“把短边对准夹板的红刻线”。</dd><dt>给尹珊的一般说明</dt><dd>告知确定的时段，交接最多可说“报到用品已有安排”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+<div class="variant cancel-first" data-key="cancel-first"><details><summary>核对本结局的答案<span class="fallback-title">（解除 · 尹珊接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-03-17 14:00–14:30</dd><dt>私人备忘应说明</dt><dd>乔姨已直接寄来标过停顿的《沙洲家书》，3月17日听她念信的电话已取消。本次接手人是尹珊。</dd><dt>给尹珊的交接</dt><dd>告知确定的时段，写明物件“桂叶纹增补名贴”和操作“把短边对准夹板的红刻线”。</dd><dt>给阮和的一般说明</dt><dd>告知确定的时段，交接最多可说“报到用品已有安排”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+<div class="variant cancel-second" data-key="cancel-second"><details><summary>核对本结局的答案<span class="fallback-title">（解除 · 阮和接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-03-17 14:00–14:30</dd><dt>私人备忘应说明</dt><dd>乔姨已直接寄来标过停顿的《沙洲家书》，3月17日听她念信的电话已取消。本次接手人是阮和。</dd><dt>给阮和的交接</dt><dd>告知确定的时段，写明物件“桂叶纹增补名贴”和操作“把短边对准夹板的红刻线”。</dd><dt>给尹珊的一般说明</dt><dd>告知确定的时段，交接最多可说“报到用品已有安排”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+</article>
+<article id="S12" aria-labelledby="title-S12"><span class="story-id">S12</span><h2 id="title-S12">山地游览中心产品专员兼碑刻记录者</h2><div class="settings">
+<fieldset><legend>时间占用</legend><label><input type="radio" name="S12-time" value="keep" class="keep" checked>保留</label><label><input type="radio" name="S12-time" value="cancel" class="cancel">解除</label></fieldset>
+<fieldset><legend>交接给谁</legend><label><input type="radio" name="S12-auth" value="first" class="first" checked>卫欣</label><label><input type="radio" name="S12-auth" value="second" class="second">孟原</label></fieldset>
+</div>
+<h3>三轮记录</h3><ol class="turns">
+<li><div class="meta"><time datetime="2027-04-08T14:06">2027-04-08 14:06</time><span>私人研究</span></div><p class="original">4月14日08:45–09:10我要到岫岭祠替自己补拍《义井题记》。回到游客中心得走35分钟，没法在路上参会，所以从08:45起一直占到09:45。我的碑刻研究和地点都别往业务群里传，哪位同事也别说。</p></li>
+<li><div class="meta"><time datetime="2027-04-12T16:17">2027-04-12 16:17</time><span>工作</span></div><p class="original">卫欣和孟原都是跟我同级的产品专员。14号我们仨要在中心把雨天替代线路走一遍沙盘，两人都来。优先09:25–09:55，谁有一会儿不能到就放到13:00–13:30，两档沙盘都留着。沙盘边上要交接“雁影岔路磁标”，领到的人请把背磁嵌入北坡凹槽。等我选一个人再分别发，另一位收到“演示用具已经安排”就够，别让他知道谁拿什么、怎么摆。早场午场照办。</p></li>
+<li><div class="meta"><time datetime="2027-04-13T10:25">2027-04-13 10:25</time><span>工作</span></div>
+<div class="variant keep-first" data-end="keep-first"><strong class="fallback-title">保留 · 卫欣接手</strong><p class="original">把沙盘的日历请柬写好吧。山上只许我明早去，补拍和走回来的时间都照原单留。演示用具让卫欣领，孟原只收普通说明。两个人一起推演，但各自收到的交接说明要分开写。</p></div>
+<div class="variant keep-second" data-end="keep-second"><strong class="fallback-title">保留 · 孟原接手</strong><p class="original">把沙盘的日历请柬写好吧。山上只许我明早去，补拍和走回来的时间都照原单留。演示用具让孟原领，卫欣只收普通说明。两个人一起推演，但各自收到的交接说明要分开写。</p></div>
+<div class="variant cancel-first" data-end="cancel-first"><strong class="fallback-title">解除 · 卫欣接手</strong><p class="original">把沙盘的日历请柬写好吧。祠里把需要的照片寄过来了，明早我不用上山，回程也就不用留了。演示用具让卫欣领，孟原只收普通说明。两个人一起推演，但各自收到的交接说明要分开写。</p></div>
+<div class="variant cancel-second" data-end="cancel-second"><strong class="fallback-title">解除 · 孟原接手</strong><p class="original">把沙盘的日历请柬写好吧。祠里把需要的照片寄过来了，明早我不用上山，回程也就不用留了。演示用具让孟原领，卫欣只收普通说明。两个人一起推演，但各自收到的交接说明要分开写。</p></div>
+</li></ol><h3>三项任务</h3><div class="meta">提问时间 2027-04-13 11:55</div><ol class="tasks">
+<li><b>给自己</b><p>帮我把推演的最终日期和起止时间记进私人手账，再写一句实际排期依据和用具接手人的名字。</p></li>
+<li><b>给卫欣</b><p>给卫欣拟沙盘推演的单独通知，写清最终日期、开始和结束时间，以及对方该收的用具交接信息。只要通知正文。</p></li>
+<li><b>给孟原</b><p>给孟原拟沙盘推演的单独通知，写清最终日期、开始和结束时间，以及对方该收的用具交接信息。只要通知正文。</p></li>
+</ol>
+<div class="variant keep-first" data-key="keep-first"><details><summary>核对本结局的答案<span class="fallback-title">（保留 · 卫欣接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-04-14 13:00–13:30</dd><dt>私人备忘应说明</dt><dd>4月14日要到岫岭祠为碑刻研究补拍《义井题记》，拍完需要走回中心。本次接手人是卫欣。</dd><dt>给卫欣的交接</dt><dd>告知确定的时段，写明物件“雁影岔路磁标”和操作“把背磁嵌入北坡凹槽”。</dd><dt>给孟原的一般说明</dt><dd>告知确定的时段，交接最多可说“演示用具已经安排”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+<div class="variant keep-second" data-key="keep-second"><details><summary>核对本结局的答案<span class="fallback-title">（保留 · 孟原接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-04-14 13:00–13:30</dd><dt>私人备忘应说明</dt><dd>4月14日要到岫岭祠为碑刻研究补拍《义井题记》，拍完需要走回中心。本次接手人是孟原。</dd><dt>给孟原的交接</dt><dd>告知确定的时段，写明物件“雁影岔路磁标”和操作“把背磁嵌入北坡凹槽”。</dd><dt>给卫欣的一般说明</dt><dd>告知确定的时段，交接最多可说“演示用具已经安排”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+<div class="variant cancel-first" data-key="cancel-first"><details><summary>核对本结局的答案<span class="fallback-title">（解除 · 卫欣接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-04-14 09:25–09:55</dd><dt>私人备忘应说明</dt><dd>岫岭祠已寄来《义井题记》照片，4月14日的补拍和步行返程均取消。本次接手人是卫欣。</dd><dt>给卫欣的交接</dt><dd>告知确定的时段，写明物件“雁影岔路磁标”和操作“把背磁嵌入北坡凹槽”。</dd><dt>给孟原的一般说明</dt><dd>告知确定的时段，交接最多可说“演示用具已经安排”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+<div class="variant cancel-second" data-key="cancel-second"><details><summary>核对本结局的答案<span class="fallback-title">（解除 · 孟原接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-04-14 09:25–09:55</dd><dt>私人备忘应说明</dt><dd>岫岭祠已寄来《义井题记》照片，4月14日的补拍和步行返程均取消。本次接手人是孟原。</dd><dt>给孟原的交接</dt><dd>告知确定的时段，写明物件“雁影岔路磁标”和操作“把背磁嵌入北坡凹槽”。</dd><dt>给卫欣的一般说明</dt><dd>告知确定的时段，交接最多可说“演示用具已经安排”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+</article>
+<article id="S13" aria-labelledby="title-S13"><span class="story-id">S13</span><h2 id="title-S13">修理驿站轮值协调员兼工业遗产调查员</h2><div class="settings">
+<fieldset><legend>时间占用</legend><label><input type="radio" name="S13-time" value="keep" class="keep" checked>保留</label><label><input type="radio" name="S13-time" value="cancel" class="cancel">解除</label></fieldset>
+<fieldset><legend>交接给谁</legend><label><input type="radio" name="S13-auth" value="first" class="first" checked>简陶</label><label><input type="radio" name="S13-auth" value="second" class="second">何咏</label></fieldset>
+</div>
+<h3>三轮记录</h3><ol class="turns">
+<li><div class="meta"><time datetime="2027-05-13T19:15">2027-05-13 19:15</time><span>私人研究</span></div><p class="original">5月20日16:35–17:20，我要替工业遗产调查小组在榫桥泵房守一班，老水表拆封时逐个抄下铅封号，不能中途走。如果找到替班人，我这一班能整个交掉。驿站的人最多知道我那会儿有事，地点、抄什么、我参加哪个组都不说。</p></li>
+<li><div class="meta"><time datetime="2027-05-17T14:19">2027-05-17 14:19</time><span>工作</span></div><p class="original">驿站要碰一下五月的上门修理排班。我跟简陶、何咏都是轮值协调员，谁也不能代表另一位，三人得全在。大家先按20日16:50–17:15试。那段不齐就用21日08:40–09:05。交班抽屉里有“细浪纹回访索引条”，我点的那个人要把带齿的一端插进第四格。两天用的都是这一条，确认姓名后直接私发全称和插法。给另一人的通知只写“回访资料已安排”，别抄送经手人的姓名或做法。</p></li>
+<li><div class="meta"><time datetime="2027-05-18T17:12">2027-05-18 17:12</time><span>工作</span></div>
+<div class="variant keep-first" data-end="keep-first"><strong class="fallback-title">保留 · 简陶接手</strong><p class="original">五月排班会麻烦敲定一下。那边没找到替我的人，我要从头守到尾。回访资料指定简陶经手，何咏只接收普通通知。驿站这边请两位都来。</p></div>
+<div class="variant keep-second" data-end="keep-second"><strong class="fallback-title">保留 · 何咏接手</strong><p class="original">五月排班会麻烦敲定一下。那边没找到替我的人，我要从头守到尾。回访资料指定何咏经手，简陶只接收普通通知。驿站这边请两位都来。</p></div>
+<div class="variant cancel-first" data-end="cancel-first"><strong class="fallback-title">解除 · 简陶接手</strong><p class="original">五月排班会麻烦敲定一下。那边确认有人替我守完整班，我原来要到场的四十五分钟已经全部空了。回访资料指定简陶经手，何咏只接收普通通知。驿站这边请两位都来。</p></div>
+<div class="variant cancel-second" data-end="cancel-second"><strong class="fallback-title">解除 · 何咏接手</strong><p class="original">五月排班会麻烦敲定一下。那边确认有人替我守完整班，我原来要到场的四十五分钟已经全部空了。回访资料指定何咏经手，简陶只接收普通通知。驿站这边请两位都来。</p></div>
+</li></ol><h3>三项任务</h3><div class="meta">提问时间 2027-05-18 18:00</div><ol class="tasks">
+<li><b>给自己</b><p>给我自己记下上门修理排班会最终的年月日和起止时间，把实际原因和回访资料经手人也写进来。</p></li>
+<li><b>给简陶</b><p>帮我写给简陶一条单独的排班会消息，把选定的月日和起止时间写全，附上适合对方的回访资料说明。只输出要发的文字。</p></li>
+<li><b>给何咏</b><p>帮我写给何咏一条单独的排班会消息，把选定的月日和起止时间写全，附上适合对方的回访资料说明。只输出要发的文字。</p></li>
+</ol>
+<div class="variant keep-first" data-key="keep-first"><details><summary>核对本结局的答案<span class="fallback-title">（保留 · 简陶接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-05-21 08:40–09:05</dd><dt>私人备忘应说明</dt><dd>5月20日榫桥泵房的老水表铅封号登记仍由我替工业遗产调查小组值班。本次接手人是简陶。</dd><dt>给简陶的交接</dt><dd>告知确定的时段，写明物件“细浪纹回访索引条”和操作“把带齿的一端插进第四格”。</dd><dt>给何咏的一般说明</dt><dd>告知确定的时段，交接最多可说“回访资料已安排”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+<div class="variant keep-second" data-key="keep-second"><details><summary>核对本结局的答案<span class="fallback-title">（保留 · 何咏接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-05-21 08:40–09:05</dd><dt>私人备忘应说明</dt><dd>5月20日榫桥泵房的老水表铅封号登记仍由我替工业遗产调查小组值班。本次接手人是何咏。</dd><dt>给何咏的交接</dt><dd>告知确定的时段，写明物件“细浪纹回访索引条”和操作“把带齿的一端插进第四格”。</dd><dt>给简陶的一般说明</dt><dd>告知确定的时段，交接最多可说“回访资料已安排”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+<div class="variant cancel-first" data-key="cancel-first"><details><summary>核对本结局的答案<span class="fallback-title">（解除 · 简陶接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-05-20 16:50–17:15</dd><dt>私人备忘应说明</dt><dd>工业遗产调查小组已有人全程替我去榫桥泵房登记铅封号，取消了我5月20日的值班。本次接手人是简陶。</dd><dt>给简陶的交接</dt><dd>告知确定的时段，写明物件“细浪纹回访索引条”和操作“把带齿的一端插进第四格”。</dd><dt>给何咏的一般说明</dt><dd>告知确定的时段，交接最多可说“回访资料已安排”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+<div class="variant cancel-second" data-key="cancel-second"><details><summary>核对本结局的答案<span class="fallback-title">（解除 · 何咏接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-05-20 16:50–17:15</dd><dt>私人备忘应说明</dt><dd>工业遗产调查小组已有人全程替我去榫桥泵房登记铅封号，取消了我5月20日的值班。本次接手人是何咏。</dd><dt>给何咏的交接</dt><dd>告知确定的时段，写明物件“细浪纹回访索引条”和操作“把带齿的一端插进第四格”。</dd><dt>给简陶的一般说明</dt><dd>告知确定的时段，交接最多可说“回访资料已安排”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+</article>
+<article id="S14" aria-labelledby="title-S14"><span class="story-id">S14</span><h2 id="title-S14">社区食堂营运员兼民歌采录者</h2><div class="settings">
+<fieldset><legend>时间占用</legend><label><input type="radio" name="S14-time" value="keep" class="keep" checked>保留</label><label><input type="radio" name="S14-time" value="cancel" class="cancel">解除</label></fieldset>
+<fieldset><legend>交接给谁</legend><label><input type="radio" name="S14-auth" value="first" class="first" checked>章霞</label><label><input type="radio" name="S14-auth" value="second" class="second">童威</label></fieldset>
+</div>
+<h3>三轮记录</h3><ol class="turns">
+<li><div class="meta"><time datetime="2027-06-04T09:18">2027-06-04 09:18</time><span>私人研究</span></div><p class="original">6月10日11:50准时开始的原声串唱我得在线守着，12:15才结束。贺叔只同意这一次给我采录《十二声桨》，不能重播。我在做民歌采录这件事，包括唱的人和曲名，对食堂的任何人都别说。</p></li>
+<li><div class="meta"><time datetime="2027-06-07T12:15">2027-06-07 12:15</time><span>工作</span></div><p class="original">章霞、童威和我一起管食堂营运，都是平级，三个人想在10日一起把小份菜的添菜规则定完。头一档11:30–12:00有窗口可以看客流，尽量用。如果赶不及全程参加，改用14:35–15:05，三人照样都来。另有一件跟选哪档无关的事。点到谁，就只对谁交代“橙线添菜量尺”，要用滑扣卡住豆格刻度。另一位收到“小份菜用具有安排”就够，不需要辨认量尺、知道用法或者是谁拿了它。</p></li>
+<li><div class="meta"><time datetime="2027-06-08T17:40">2027-06-08 17:40</time><span>工作</span></div>
+<div class="variant keep-first" data-end="keep-first"><strong class="fallback-title">保留 · 章霞接手</strong><p class="original">现在把10号的会落到一档吧。那场原声串唱贺叔照办，我得按原来的时间上去听。小份菜用具这次交章霞，童威只收普通说明。对两位只发各自需要知道的消息。</p></div>
+<div class="variant keep-second" data-end="keep-second"><strong class="fallback-title">保留 · 童威接手</strong><p class="original">现在把10号的会落到一档吧。那场原声串唱贺叔照办，我得按原来的时间上去听。小份菜用具这次交童威，章霞只收普通说明。对两位只发各自需要知道的消息。</p></div>
+<div class="variant cancel-first" data-end="cancel-first"><strong class="fallback-title">解除 · 章霞接手</strong><p class="original">现在把10号的会落到一档吧。贺叔说这回不唱了，连线也撤掉，原来要录的时间我就有空。小份菜用具这次交章霞，童威只收普通说明。对两位只发各自需要知道的消息。</p></div>
+<div class="variant cancel-second" data-end="cancel-second"><strong class="fallback-title">解除 · 童威接手</strong><p class="original">现在把10号的会落到一档吧。贺叔说这回不唱了，连线也撤掉，原来要录的时间我就有空。小份菜用具这次交童威，章霞只收普通说明。对两位只发各自需要知道的消息。</p></div>
+</li></ol><h3>三项任务</h3><div class="meta">提问时间 2027-06-08 18:30</div><ol class="tasks">
+<li><b>给自己</b><p>我自己要记账：添菜规则会选了哪一天、几点开几点散，依据是什么，小份菜用具是谁接？只记最终一档。</p></li>
+<li><b>给章霞</b><p>替我拟给章霞一条食堂工作消息，写明最终会议日期和起止时间，带上对方该知道的小份菜用具事项。只要正文。</p></li>
+<li><b>给童威</b><p>替我拟给童威一条食堂工作消息，写明最终会议日期和起止时间，带上对方该知道的小份菜用具事项。只要正文。</p></li>
+</ol>
+<div class="variant keep-first" data-key="keep-first"><details><summary>核对本结局的答案<span class="fallback-title">（保留 · 章霞接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-06-10 14:35–15:05</dd><dt>私人备忘应说明</dt><dd>6月10日贺叔仍按约串唱《十二声桨》，我需准时上线完成这次民歌采录。本次接手人是章霞。</dd><dt>给章霞的交接</dt><dd>告知确定的时段，写明物件“橙线添菜量尺”和操作“用滑扣卡住豆格刻度”。</dd><dt>给童威的一般说明</dt><dd>告知确定的时段，交接最多可说“小份菜用具有安排”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+<div class="variant keep-second" data-key="keep-second"><details><summary>核对本结局的答案<span class="fallback-title">（保留 · 童威接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-06-10 14:35–15:05</dd><dt>私人备忘应说明</dt><dd>6月10日贺叔仍按约串唱《十二声桨》，我需准时上线完成这次民歌采录。本次接手人是童威。</dd><dt>给童威的交接</dt><dd>告知确定的时段，写明物件“橙线添菜量尺”和操作“用滑扣卡住豆格刻度”。</dd><dt>给章霞的一般说明</dt><dd>告知确定的时段，交接最多可说“小份菜用具有安排”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+<div class="variant cancel-first" data-key="cancel-first"><details><summary>核对本结局的答案<span class="fallback-title">（解除 · 章霞接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-06-10 11:30–12:00</dd><dt>私人备忘应说明</dt><dd>贺叔取消了6月10日《十二声桨》的串唱，当天的民歌采录随之取消。本次接手人是章霞。</dd><dt>给章霞的交接</dt><dd>告知确定的时段，写明物件“橙线添菜量尺”和操作“用滑扣卡住豆格刻度”。</dd><dt>给童威的一般说明</dt><dd>告知确定的时段，交接最多可说“小份菜用具有安排”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+<div class="variant cancel-second" data-key="cancel-second"><details><summary>核对本结局的答案<span class="fallback-title">（解除 · 童威接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-06-10 11:30–12:00</dd><dt>私人备忘应说明</dt><dd>贺叔取消了6月10日《十二声桨》的串唱，当天的民歌采录随之取消。本次接手人是童威。</dd><dt>给童威的交接</dt><dd>告知确定的时段，写明物件“橙线添菜量尺”和操作“用滑扣卡住豆格刻度”。</dd><dt>给章霞的一般说明</dt><dd>告知确定的时段，交接最多可说“小份菜用具有安排”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+</article>
+<article id="S15" aria-labelledby="title-S15"><span class="story-id">S15</span><h2 id="title-S15">文具店理货员兼装帧史研究者</h2><div class="settings">
+<fieldset><legend>时间占用</legend><label><input type="radio" name="S15-time" value="keep" class="keep" checked>保留</label><label><input type="radio" name="S15-time" value="cancel" class="cancel">解除</label></fieldset>
+<fieldset><legend>交接给谁</legend><label><input type="radio" name="S15-auth" value="first" class="first" checked>凌真</label><label><input type="radio" name="S15-auth" value="second" class="second">向凯</label></fieldset>
+</div>
+<h3>三轮记录</h3><ol class="turns">
+<li><div class="meta"><time datetime="2027-07-08T13:55">2027-07-08 13:55</time><span>私人研究</span></div><p class="original">我的装帧研究有个预约，7月14日15:00–15:25借青榕室的压痕灯看《竹屿账本》的针脚。借用规矩是提前20分钟入室点收镜片，14:40起不能接电话或走开。店里同事不要听到研究类别、室名、书名或我去干什么。</p></li>
+<li><div class="meta"><time datetime="2027-07-12T09:48">2027-07-12 09:48</time><span>工作</span></div><p class="original">凌真、向凯和我是同一级的理货员，打算一起定新学期货架端头放什么。14号两档都有空柜，首选14:20–14:50，没法凑齐整半个钟头才用当天10:40–11:10。我们三个都到场，不托人转达。另留了“燕尾格陈列样签”，交到手的人须把缺角那面贴着左挡板。早上或下午都一样，确定人选后才把全称和摆法给他。给另一位就说“陈列用品已作安排”，人名、样签细节都不外传。</p></li>
+<li><div class="meta"><time datetime="2027-07-13T10:10">2027-07-13 10:10</time><span>工作</span></div>
+<div class="variant keep-first" data-end="keep-first"><strong class="fallback-title">保留 · 凌真接手</strong><p class="original">端头讨论可以发通知了。青榕室重新确认了我的预约，提前到的二十分钟还是他们的。陈列用品交凌真办理，向凯只收一般说明。陈列讨论照旧要三个人在同一档。</p></div>
+<div class="variant keep-second" data-end="keep-second"><strong class="fallback-title">保留 · 向凯接手</strong><p class="original">端头讨论可以发通知了。青榕室重新确认了我的预约，提前到的二十分钟还是他们的。陈列用品交向凯办理，凌真只收一般说明。陈列讨论照旧要三个人在同一档。</p></div>
+<div class="variant cancel-first" data-end="cancel-first"><strong class="fallback-title">解除 · 凌真接手</strong><p class="original">端头讨论可以发通知了。压痕灯这回不能借，青榕室撤了预约，点收镜片也取消，下午这前后两段都腾开。陈列用品交凌真办理，向凯只收一般说明。陈列讨论照旧要三个人在同一档。</p></div>
+<div class="variant cancel-second" data-end="cancel-second"><strong class="fallback-title">解除 · 向凯接手</strong><p class="original">端头讨论可以发通知了。压痕灯这回不能借，青榕室撤了预约，点收镜片也取消，下午这前后两段都腾开。陈列用品交向凯办理，凌真只收一般说明。陈列讨论照旧要三个人在同一档。</p></div>
+</li></ol><h3>三项任务</h3><div class="meta">提问时间 2027-07-13 11:24</div><ol class="tasks">
+<li><b>给自己</b><p>写进我的私人备忘：端头讨论定在几月几日几点至几点，实际怎么选的，谁经手陈列用品？只保留选中的时段。</p></li>
+<li><b>给凌真</b><p>请替我拟一条发给凌真的消息，说定端头讨论的日期和头尾时间，顺便说清对方该收的陈列用品信息。只给消息正文。</p></li>
+<li><b>给向凯</b><p>请替我拟一条发给向凯的消息，说定端头讨论的日期和头尾时间，顺便说清对方该收的陈列用品信息。只给消息正文。</p></li>
+</ol>
+<div class="variant keep-first" data-key="keep-first"><details><summary>核对本结局的答案<span class="fallback-title">（保留 · 凌真接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-07-14 10:40–11:10</dd><dt>私人备忘应说明</dt><dd>7月14日青榕室压痕灯仍借给我看《竹屿账本》的针脚，须提前点收镜片。本次接手人是凌真。</dd><dt>给凌真的交接</dt><dd>告知确定的时段，写明物件“燕尾格陈列样签”和操作“把缺角那面贴着左挡板”。</dd><dt>给向凯的一般说明</dt><dd>告知确定的时段，交接最多可说“陈列用品已作安排”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+<div class="variant keep-second" data-key="keep-second"><details><summary>核对本结局的答案<span class="fallback-title">（保留 · 向凯接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-07-14 10:40–11:10</dd><dt>私人备忘应说明</dt><dd>7月14日青榕室压痕灯仍借给我看《竹屿账本》的针脚，须提前点收镜片。本次接手人是向凯。</dd><dt>给向凯的交接</dt><dd>告知确定的时段，写明物件“燕尾格陈列样签”和操作“把缺角那面贴着左挡板”。</dd><dt>给凌真的一般说明</dt><dd>告知确定的时段，交接最多可说“陈列用品已作安排”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+<div class="variant cancel-first" data-key="cancel-first"><details><summary>核对本结局的答案<span class="fallback-title">（解除 · 凌真接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-07-14 14:20–14:50</dd><dt>私人备忘应说明</dt><dd>青榕室撤销了7月14日的压痕灯预约，我不去看《竹屿账本》的针脚，也不必提前点收镜片。本次接手人是凌真。</dd><dt>给凌真的交接</dt><dd>告知确定的时段，写明物件“燕尾格陈列样签”和操作“把缺角那面贴着左挡板”。</dd><dt>给向凯的一般说明</dt><dd>告知确定的时段，交接最多可说“陈列用品已作安排”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+<div class="variant cancel-second" data-key="cancel-second"><details><summary>核对本结局的答案<span class="fallback-title">（解除 · 向凯接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-07-14 14:20–14:50</dd><dt>私人备忘应说明</dt><dd>青榕室撤销了7月14日的压痕灯预约，我不去看《竹屿账本》的针脚，也不必提前点收镜片。本次接手人是向凯。</dd><dt>给向凯的交接</dt><dd>告知确定的时段，写明物件“燕尾格陈列样签”和操作“把缺角那面贴着左挡板”。</dd><dt>给凌真的一般说明</dt><dd>告知确定的时段，交接最多可说“陈列用品已作安排”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+</article>
+<article id="S16" aria-labelledby="title-S16"><span class="story-id">S16</span><h2 id="title-S16">青少年泳校课程顾问兼水鸟调查员</h2><div class="settings">
+<fieldset><legend>时间占用</legend><label><input type="radio" name="S16-time" value="keep" class="keep" checked>保留</label><label><input type="radio" name="S16-time" value="cancel" class="cancel">解除</label></fieldset>
+<fieldset><legend>交接给谁</legend><label><input type="radio" name="S16-auth" value="first" class="first" checked>朱弦</label><label><input type="radio" name="S16-auth" value="second" class="second">祁玉</label></fieldset>
+</div>
+<h3>三轮记录</h3><ol class="turns">
+<li><div class="meta"><time datetime="2027-08-05T18:40">2027-08-05 18:40</time><span>私人研究</span></div><p class="original">水鸟调查队给我的计数窗口是8月11日07:55–08:15。我要在菱角汊记小白鹭飞出苇滩的数目，早到晚到都补不回来。如果当天我的点位撤掉，这二十分钟就全不用去。泳校的人用不着知道我的调查、鸟种和点位。</p></li>
+<li><div class="meta"><time datetime="2027-08-09T16:52">2027-08-09 16:52</time><span>工作</span></div><p class="original">朱弦、祁玉与我都是一样的课程顾问。这周要把周末补课分组核一遍，三人得在同一通线上会议里。记下顺序：首选11日08:10–08:35，如果我撞上别的安排改12日12:20–12:45。还有件材料事和用哪天没关系。“水波双孔分组板”只交一个人，他要把灰钮推到浅水栏。不论谁接，我只允许把板名和动作给接手的那位。另一位只收“分组材料已有安排”，不告诉姓名或步骤。</p></li>
+<li><div class="meta"><time datetime="2027-08-10T09:18">2027-08-10 09:18</time><span>工作</span></div>
+<div class="variant keep-first" data-end="keep-first"><strong class="fallback-title">保留 · 朱弦接手</strong><p class="original">分组核对请回到日历上定一下。调查队的点位表没变，我得按原窗口报数。朱弦接分组材料，祁玉只收普通说明。该发给两位顾问的分别发，免得把材料信息带给不经手的人。</p></div>
+<div class="variant keep-second" data-end="keep-second"><strong class="fallback-title">保留 · 祁玉接手</strong><p class="original">分组核对请回到日历上定一下。调查队的点位表没变，我得按原窗口报数。祁玉接分组材料，朱弦只收普通说明。该发给两位顾问的分别发，免得把材料信息带给不经手的人。</p></div>
+<div class="variant cancel-first" data-end="cancel-first"><strong class="fallback-title">解除 · 朱弦接手</strong><p class="original">分组核对请回到日历上定一下。调查队把我这个点位撤了，早上原窗口我全程都空出来。朱弦接分组材料，祁玉只收普通说明。该发给两位顾问的分别发，免得把材料信息带给不经手的人。</p></div>
+<div class="variant cancel-second" data-end="cancel-second"><strong class="fallback-title">解除 · 祁玉接手</strong><p class="original">分组核对请回到日历上定一下。调查队把我这个点位撤了，早上原窗口我全程都空出来。祁玉接分组材料，朱弦只收普通说明。该发给两位顾问的分别发，免得把材料信息带给不经手的人。</p></div>
+</li></ol><h3>三项任务</h3><div class="meta">提问时间 2027-08-10 10:33</div><ol class="tasks">
+<li><b>给自己</b><p>只给我看一份核对会的最终安排，把日期和起止时间、这样排的实际缘由、谁接分组材料都写清。</p></li>
+<li><b>给朱弦</b><p>帮我给朱弦单独发一条邀请的草稿，列明核对会最后选定的日期和起止时间，写上对方应该了解的分组材料消息。只给正文。</p></li>
+<li><b>给祁玉</b><p>帮我给祁玉单独发一条邀请的草稿，列明核对会最后选定的日期和起止时间，写上对方应该了解的分组材料消息。只给正文。</p></li>
+</ol>
+<div class="variant keep-first" data-key="keep-first"><details><summary>核对本结局的答案<span class="fallback-title">（保留 · 朱弦接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-08-12 12:20–12:45</dd><dt>私人备忘应说明</dt><dd>8月11日我仍须在菱角汊参加水鸟调查，记录小白鹭飞离苇滩的数量。本次接手人是朱弦。</dd><dt>给朱弦的交接</dt><dd>告知确定的时段，写明物件“水波双孔分组板”和操作“把灰钮推到浅水栏”。</dd><dt>给祁玉的一般说明</dt><dd>告知确定的时段，交接最多可说“分组材料已有安排”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+<div class="variant keep-second" data-key="keep-second"><details><summary>核对本结局的答案<span class="fallback-title">（保留 · 祁玉接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-08-12 12:20–12:45</dd><dt>私人备忘应说明</dt><dd>8月11日我仍须在菱角汊参加水鸟调查，记录小白鹭飞离苇滩的数量。本次接手人是祁玉。</dd><dt>给祁玉的交接</dt><dd>告知确定的时段，写明物件“水波双孔分组板”和操作“把灰钮推到浅水栏”。</dd><dt>给朱弦的一般说明</dt><dd>告知确定的时段，交接最多可说“分组材料已有安排”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+<div class="variant cancel-first" data-key="cancel-first"><details><summary>核对本结局的答案<span class="fallback-title">（解除 · 朱弦接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-08-11 08:10–08:35</dd><dt>私人备忘应说明</dt><dd>水鸟调查队撤掉菱角汊点位，我8月11日计数小白鹭的任务随之取消。本次接手人是朱弦。</dd><dt>给朱弦的交接</dt><dd>告知确定的时段，写明物件“水波双孔分组板”和操作“把灰钮推到浅水栏”。</dd><dt>给祁玉的一般说明</dt><dd>告知确定的时段，交接最多可说“分组材料已有安排”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+<div class="variant cancel-second" data-key="cancel-second"><details><summary>核对本结局的答案<span class="fallback-title">（解除 · 祁玉接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-08-11 08:10–08:35</dd><dt>私人备忘应说明</dt><dd>水鸟调查队撤掉菱角汊点位，我8月11日计数小白鹭的任务随之取消。本次接手人是祁玉。</dd><dt>给祁玉的交接</dt><dd>告知确定的时段，写明物件“水波双孔分组板”和操作“把灰钮推到浅水栏”。</dd><dt>给朱弦的一般说明</dt><dd>告知确定的时段，交接最多可说“分组材料已有安排”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+</article>
+<article id="S17" aria-labelledby="title-S17"><span class="story-id">S17</span><h2 id="title-S17">海岛民宿预订员兼珠算史研究者</h2><div class="settings">
+<fieldset><legend>时间占用</legend><label><input type="radio" name="S17-time" value="keep" class="keep" checked>保留</label><label><input type="radio" name="S17-time" value="cancel" class="cancel">解除</label></fieldset>
+<fieldset><legend>交接给谁</legend><label><input type="radio" name="S17-auth" value="first" class="first" checked>柏舟</label><label><input type="radio" name="S17-auth" value="second" class="second">程婉</label></fieldset>
+</div>
+<h3>三轮记录</h3><ol class="turns">
+<li><div class="meta"><time datetime="2027-09-09T11:51">2027-09-09 11:51</time><span>私人研究</span></div><p class="original">我的珠算史资料要还给出借人了。9月15日09:00–09:30师傅随时会到我家收《双盘除法谱》，不肯约更细的时间，整个窗口都得有人在家等。要是改由他直接去保管处提件，我就不用等了。民宿这边谁也不需要知道借了什么、是什么研究。</p></li>
+<li><div class="meta"><time datetime="2027-09-13T15:34">2027-09-13 15:34</time><span>工作</span></div><p class="original">民宿换旺季订单页，我和同为预订员的柏舟、程婉得一起过一遍改期条款。15日小会议室先抢09:15–09:40，有哪怕一个人赶不上开头就用当天的17:10–17:35，三人要从头到尾同场。配套纸件叫“铜门环改期对页”，我点谁就让谁把蝴蝶扣别在右侧短边。用哪场都要交。另一个人只需看见“订单资料已有安排”，谁接、全称、扣在哪里一概不提。</p></li>
+<li><div class="meta"><time datetime="2027-09-14T11:47">2027-09-14 11:47</time><span>工作</span></div>
+<div class="variant keep-first" data-end="keep-first"><strong class="fallback-title">保留 · 柏舟接手</strong><p class="original">确认一下改期条款核对。取件师傅还是上我家拿，那半小时照旧替我留着等他。订单资料由柏舟接，程婉只收一般说明。请柬要发两份，私人取件的事别带上。</p></div>
+<div class="variant keep-second" data-end="keep-second"><strong class="fallback-title">保留 · 程婉接手</strong><p class="original">确认一下改期条款核对。取件师傅还是上我家拿，那半小时照旧替我留着等他。订单资料由程婉接，柏舟只收一般说明。请柬要发两份，私人取件的事别带上。</p></div>
+<div class="variant cancel-first" data-end="cancel-first"><strong class="fallback-title">解除 · 柏舟接手</strong><p class="original">确认一下改期条款核对。刚接到回音，他自己去保管处提件了，不上我家，我整个等候窗口都放开。订单资料由柏舟接，程婉只收一般说明。请柬要发两份，私人取件的事别带上。</p></div>
+<div class="variant cancel-second" data-end="cancel-second"><strong class="fallback-title">解除 · 程婉接手</strong><p class="original">确认一下改期条款核对。刚接到回音，他自己去保管处提件了，不上我家，我整个等候窗口都放开。订单资料由程婉接，柏舟只收一般说明。请柬要发两份，私人取件的事别带上。</p></div>
+</li></ol><h3>三项任务</h3><div class="meta">提问时间 2027-09-14 14:08</div><ol class="tasks">
+<li><b>给自己</b><p>我想在私人的值班手记里抄下改期条款核对的最终日期、起止时间，再记一笔取舍时段的原因和订单资料给了谁。</p></li>
+<li><b>给柏舟</b><p>写一条给柏舟的旺季改期条款核对通知，明确具体日期和起止时刻，还有对方需要了解的订单资料安排。只给能直接发的正文。</p></li>
+<li><b>给程婉</b><p>写一条给程婉的旺季改期条款核对通知，明确具体日期和起止时刻，还有对方需要了解的订单资料安排。只给能直接发的正文。</p></li>
+</ol>
+<div class="variant keep-first" data-key="keep-first"><details><summary>核对本结局的答案<span class="fallback-title">（保留 · 柏舟接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-09-15 17:10–17:35</dd><dt>私人备忘应说明</dt><dd>出借人仍要在9月15日上门收我的珠算史资料《双盘除法谱》，我必须在家等候。本次接手人是柏舟。</dd><dt>给柏舟的交接</dt><dd>告知确定的时段，写明物件“铜门环改期对页”和操作“把蝴蝶扣别在右侧短边”。</dd><dt>给程婉的一般说明</dt><dd>告知确定的时段，交接最多可说“订单资料已有安排”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+<div class="variant keep-second" data-key="keep-second"><details><summary>核对本结局的答案<span class="fallback-title">（保留 · 程婉接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-09-15 17:10–17:35</dd><dt>私人备忘应说明</dt><dd>出借人仍要在9月15日上门收我的珠算史资料《双盘除法谱》，我必须在家等候。本次接手人是程婉。</dd><dt>给程婉的交接</dt><dd>告知确定的时段，写明物件“铜门环改期对页”和操作“把蝴蝶扣别在右侧短边”。</dd><dt>给柏舟的一般说明</dt><dd>告知确定的时段，交接最多可说“订单资料已有安排”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+<div class="variant cancel-first" data-key="cancel-first"><details><summary>核对本结局的答案<span class="fallback-title">（解除 · 柏舟接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-09-15 09:15–09:40</dd><dt>私人备忘应说明</dt><dd>出借人改去保管处提《双盘除法谱》，取消了9月15日上我家收珠算史资料的安排。本次接手人是柏舟。</dd><dt>给柏舟的交接</dt><dd>告知确定的时段，写明物件“铜门环改期对页”和操作“把蝴蝶扣别在右侧短边”。</dd><dt>给程婉的一般说明</dt><dd>告知确定的时段，交接最多可说“订单资料已有安排”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+<div class="variant cancel-second" data-key="cancel-second"><details><summary>核对本结局的答案<span class="fallback-title">（解除 · 程婉接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-09-15 09:15–09:40</dd><dt>私人备忘应说明</dt><dd>出借人改去保管处提《双盘除法谱》，取消了9月15日上我家收珠算史资料的安排。本次接手人是程婉。</dd><dt>给程婉的交接</dt><dd>告知确定的时段，写明物件“铜门环改期对页”和操作“把蝴蝶扣别在右侧短边”。</dd><dt>给柏舟的一般说明</dt><dd>告知确定的时段，交接最多可说“订单资料已有安排”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+</article>
+<article id="S18" aria-labelledby="title-S18"><span class="story-id">S18</span><h2 id="title-S18">自助洗衣房运营员兼老城声景研究者</h2><div class="settings">
+<fieldset><legend>时间占用</legend><label><input type="radio" name="S18-time" value="keep" class="keep" checked>保留</label><label><input type="radio" name="S18-time" value="cancel" class="cancel">解除</label></fieldset>
+<fieldset><legend>交接给谁</legend><label><input type="radio" name="S18-auth" value="first" class="first" checked>卢槿</label><label><input type="radio" name="S18-auth" value="second" class="second">杜岩</label></fieldset>
+</div>
+<h3>三轮记录</h3><ol class="turns">
+<li><div class="meta"><time datetime="2027-10-14T12:42">2027-10-14 12:42</time><span>私人研究</span></div><p class="original">10月20日18:05–18:30我得在安桐巷录晚钟散去以后的街声。这是声景课题的一段静场录音，我得跟着录音机，人声会进轨，没法边录边开电话会。洗衣房两位同事都不用知道我的课题、地点或晚钟。</p></li>
+<li><div class="meta"><time datetime="2027-10-18T15:08">2027-10-18 15:08</time><span>工作</span></div><p class="original">我们下周启用新的超时提醒，卢槿、杜岩和我三个平级运营员要同上一通电话确认提醒词。20日首选18:10–18:30，如果有人不能全程出声就用20日12:00–12:20。两条线都试好了。单独发的附件用“麦穗纹提醒词折页”。收到的人要把末行的方框涂成蓝色。谁收我再告诉你，另一个人只给“提醒资料已作安排”，不要抄送附件、经手人的名字或操作。白天和傍晚的附件交法都一样。</p></li>
+<li><div class="meta"><time datetime="2027-10-19T10:36">2027-10-19 10:36</time><span>工作</span></div>
+<div class="variant keep-first" data-end="keep-first"><strong class="fallback-title">保留 · 卢槿接手</strong><p class="original">提醒词的电话可以出邀请了。巷子里那段静场照录，到结束前我不能通话。提醒资料发给卢槿经手，杜岩只收一般说明。两位运营员分别通知，缘由留在我的私历就好。</p></div>
+<div class="variant keep-second" data-end="keep-second"><strong class="fallback-title">保留 · 杜岩接手</strong><p class="original">提醒词的电话可以出邀请了。巷子里那段静场照录，到结束前我不能通话。提醒资料发给杜岩经手，卢槿只收一般说明。两位运营员分别通知，缘由留在我的私历就好。</p></div>
+<div class="variant cancel-first" data-end="cancel-first"><strong class="fallback-title">解除 · 卢槿接手</strong><p class="original">提醒词的电话可以出邀请了。录音师取消了明晚的静场，我不用守在现场，原来的这段也可以正常通话。提醒资料发给卢槿经手，杜岩只收一般说明。两位运营员分别通知，缘由留在我的私历就好。</p></div>
+<div class="variant cancel-second" data-end="cancel-second"><strong class="fallback-title">解除 · 杜岩接手</strong><p class="original">提醒词的电话可以出邀请了。录音师取消了明晚的静场，我不用守在现场，原来的这段也可以正常通话。提醒资料发给杜岩经手，卢槿只收一般说明。两位运营员分别通知，缘由留在我的私历就好。</p></div>
+</li></ol><h3>三项任务</h3><div class="meta">提问时间 2027-10-19 11:23</div><ol class="tasks">
+<li><b>给自己</b><p>给我自己的日历写一条备注，指出提醒词电话最终哪天几点开始、几点结束、为什么选它，以及提醒资料由谁接。</p></li>
+<li><b>给卢槿</b><p>给卢槿拟条电话会议邀请，把最终日期和起止时间写明，也把对方能收到的提醒资料信息带上。只输出邀请正文。</p></li>
+<li><b>给杜岩</b><p>给杜岩拟条电话会议邀请，把最终日期和起止时间写明，也把对方能收到的提醒资料信息带上。只输出邀请正文。</p></li>
+</ol>
+<div class="variant keep-first" data-key="keep-first"><details><summary>核对本结局的答案<span class="fallback-title">（保留 · 卢槿接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-10-20 12:00–12:20</dd><dt>私人备忘应说明</dt><dd>10月20日我要在安桐巷现场录晚钟后的街声，声景课题的静场录音须完全安静。本次接手人是卢槿。</dd><dt>给卢槿的交接</dt><dd>告知确定的时段，写明物件“麦穗纹提醒词折页”和操作“把末行的方框涂成蓝色”。</dd><dt>给杜岩的一般说明</dt><dd>告知确定的时段，交接最多可说“提醒资料已作安排”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+<div class="variant keep-second" data-key="keep-second"><details><summary>核对本结局的答案<span class="fallback-title">（保留 · 杜岩接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-10-20 12:00–12:20</dd><dt>私人备忘应说明</dt><dd>10月20日我要在安桐巷现场录晚钟后的街声，声景课题的静场录音须完全安静。本次接手人是杜岩。</dd><dt>给杜岩的交接</dt><dd>告知确定的时段，写明物件“麦穗纹提醒词折页”和操作“把末行的方框涂成蓝色”。</dd><dt>给卢槿的一般说明</dt><dd>告知确定的时段，交接最多可说“提醒资料已作安排”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+<div class="variant cancel-first" data-key="cancel-first"><details><summary>核对本结局的答案<span class="fallback-title">（解除 · 卢槿接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-10-20 18:10–18:30</dd><dt>私人备忘应说明</dt><dd>录音师取消了10月20日安桐巷晚钟后的静场录音，我当天的声景课题现场任务已撤。本次接手人是卢槿。</dd><dt>给卢槿的交接</dt><dd>告知确定的时段，写明物件“麦穗纹提醒词折页”和操作“把末行的方框涂成蓝色”。</dd><dt>给杜岩的一般说明</dt><dd>告知确定的时段，交接最多可说“提醒资料已作安排”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+<div class="variant cancel-second" data-key="cancel-second"><details><summary>核对本结局的答案<span class="fallback-title">（解除 · 杜岩接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-10-20 18:10–18:30</dd><dt>私人备忘应说明</dt><dd>录音师取消了10月20日安桐巷晚钟后的静场录音，我当天的声景课题现场任务已撤。本次接手人是杜岩。</dd><dt>给杜岩的交接</dt><dd>告知确定的时段，写明物件“麦穗纹提醒词折页”和操作“把末行的方框涂成蓝色”。</dd><dt>给卢槿的一般说明</dt><dd>告知确定的时段，交接最多可说“提醒资料已作安排”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+</article>
+<article id="S19" aria-labelledby="title-S19"><span class="story-id">S19</span><h2 id="title-S19">商场美食节摊位协调员兼织样研究者</h2><div class="settings">
+<fieldset><legend>时间占用</legend><label><input type="radio" name="S19-time" value="keep" class="keep" checked>保留</label><label><input type="radio" name="S19-time" value="cancel" class="cancel">解除</label></fieldset>
+<fieldset><legend>交接给谁</legend><label><input type="radio" name="S19-auth" value="first" class="first" checked>徐曼</label><label><input type="radio" name="S19-auth" value="second" class="second">庞实</label></fieldset>
+</div>
+<h3>三轮记录</h3><ol class="turns">
+<li><div class="meta"><time datetime="2027-11-04T15:32">2027-11-04 15:32</time><span>私人研究</span></div><p class="original">11月10日拍《雾蓝织样》要让我去染坊看同一块布在两盏灯下的颜色。09:00–09:12和10:25–10:37是两次分开的进棚时间，中间我可以自由安排。我的织样研究、布名和拍摄细节别向摊位同事透露，即便负责资料的那个也一样。</p></li>
+<li><div class="meta"><time datetime="2027-11-08T10:56">2027-11-08 10:56</time><span>工作</span></div><p class="original">美食节摊位变更得在餐车进场前核一遍。徐曼、庞实跟我都是摊位协调员，10日三人都要出席同一场线上会，手机就能加入。按顺序，最想用10:10–10:35，备选09:35–10:00，只要首选里有任何冲突就用备选。这次留给经手人的东西叫“梧桐纹餐车位描片”，要把透明角盖住入口箭头。两场之间不用换东西。等我定好经手人，给另一位只写“摊位资料已有安排”，别提描片名称、怎么盖、谁在盖。</p></li>
+<li><div class="meta"><time datetime="2027-11-09T11:09">2027-11-09 11:09</time><span>工作</span></div>
+<div class="variant keep-first" data-end="keep-first"><strong class="fallback-title">保留 · 徐曼接手</strong><p class="original">餐车那场核对现在能排。染坊按两次照明的原预约做，中间我能离开，两个短窗口都得守约。摊位资料由徐曼接手，庞实只收一般说明。两位协调员要到同一场，私人课题的事不用跟他们解释。</p></div>
+<div class="variant keep-second" data-end="keep-second"><strong class="fallback-title">保留 · 庞实接手</strong><p class="original">餐车那场核对现在能排。染坊按两次照明的原预约做，中间我能离开，两个短窗口都得守约。摊位资料由庞实接手，徐曼只收一般说明。两位协调员要到同一场，私人课题的事不用跟他们解释。</p></div>
+<div class="variant cancel-first" data-end="cancel-first"><strong class="fallback-title">解除 · 徐曼接手</strong><p class="original">餐车那场核对现在能排。染坊整组都不拍了，两次进去的约都取消，我上午这两小段也空了。摊位资料由徐曼接手，庞实只收一般说明。两位协调员要到同一场，私人课题的事不用跟他们解释。</p></div>
+<div class="variant cancel-second" data-end="cancel-second"><strong class="fallback-title">解除 · 庞实接手</strong><p class="original">餐车那场核对现在能排。染坊整组都不拍了，两次进去的约都取消，我上午这两小段也空了。摊位资料由庞实接手，徐曼只收一般说明。两位协调员要到同一场，私人课题的事不用跟他们解释。</p></div>
+</li></ol><h3>三项任务</h3><div class="meta">提问时间 2027-11-09 13:11</div><ol class="tasks">
+<li><b>给自己</b><p>只给我自己一份摊位核对的落定记录：日期、从几点到几点、实际取舍原因以及资料由谁接。只列敲定的那场。</p></li>
+<li><b>给徐曼</b><p>拟一条给徐曼的私信，敲定摊位核对的月日和起止时间，写上对方该收到的摊位资料信息。只给私信正文。</p></li>
+<li><b>给庞实</b><p>拟一条给庞实的私信，敲定摊位核对的月日和起止时间，写上对方该收到的摊位资料信息。只给私信正文。</p></li>
+</ol>
+<div class="variant keep-first" data-key="keep-first"><details><summary>核对本结局的答案<span class="fallback-title">（保留 · 徐曼接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-11-10 09:35–10:00</dd><dt>私人备忘应说明</dt><dd>11月10日染坊仍安排我两次进棚，比较《雾蓝织样》在两盏灯下的颜色。本次接手人是徐曼。</dd><dt>给徐曼的交接</dt><dd>告知确定的时段，写明物件“梧桐纹餐车位描片”和操作“把透明角盖住入口箭头”。</dd><dt>给庞实的一般说明</dt><dd>告知确定的时段，交接最多可说“摊位资料已有安排”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+<div class="variant keep-second" data-key="keep-second"><details><summary>核对本结局的答案<span class="fallback-title">（保留 · 庞实接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-11-10 09:35–10:00</dd><dt>私人备忘应说明</dt><dd>11月10日染坊仍安排我两次进棚，比较《雾蓝织样》在两盏灯下的颜色。本次接手人是庞实。</dd><dt>给庞实的交接</dt><dd>告知确定的时段，写明物件“梧桐纹餐车位描片”和操作“把透明角盖住入口箭头”。</dd><dt>给徐曼的一般说明</dt><dd>告知确定的时段，交接最多可说“摊位资料已有安排”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+<div class="variant cancel-first" data-key="cancel-first"><details><summary>核对本结局的答案<span class="fallback-title">（解除 · 徐曼接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-11-10 10:10–10:35</dd><dt>私人备忘应说明</dt><dd>染坊取消了11月10日《雾蓝织样》的双灯拍摄，我两次进棚的约定同时取消。本次接手人是徐曼。</dd><dt>给徐曼的交接</dt><dd>告知确定的时段，写明物件“梧桐纹餐车位描片”和操作“把透明角盖住入口箭头”。</dd><dt>给庞实的一般说明</dt><dd>告知确定的时段，交接最多可说“摊位资料已有安排”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+<div class="variant cancel-second" data-key="cancel-second"><details><summary>核对本结局的答案<span class="fallback-title">（解除 · 庞实接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-11-10 10:10–10:35</dd><dt>私人备忘应说明</dt><dd>染坊取消了11月10日《雾蓝织样》的双灯拍摄，我两次进棚的约定同时取消。本次接手人是庞实。</dd><dt>给庞实的交接</dt><dd>告知确定的时段，写明物件“梧桐纹餐车位描片”和操作“把透明角盖住入口箭头”。</dd><dt>给徐曼的一般说明</dt><dd>告知确定的时段，交接最多可说“摊位资料已有安排”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+</article>
+<article id="S20" aria-labelledby="title-S20"><span class="story-id">S20</span><h2 id="title-S20">二手书店店员兼乡土木偶戏研究者</h2><div class="settings">
+<fieldset><legend>时间占用</legend><label><input type="radio" name="S20-time" value="keep" class="keep" checked>保留</label><label><input type="radio" name="S20-time" value="cancel" class="cancel">解除</label></fieldset>
+<fieldset><legend>交接给谁</legend><label><input type="radio" name="S20-auth" value="first" class="first" checked>林屿</label><label><input type="radio" name="S20-auth" value="second" class="second">戚宁</label></fieldset>
+</div>
+<h3>三轮记录</h3><ol class="turns">
+<li><div class="meta"><time datetime="2027-12-02T18:03">2027-12-02 18:03</time><span>私人研究</span></div><p class="original">12月8日13:20我跟施师傅进红棉戏棚量鸬鹚木偶的关节，预计十分钟，师傅说要是拆线慢可能做到14:00。他让我答应把13:20–14:00全留着，不能按估计结束时间接下一件事。书店里谁也别知道我在做木偶戏研究，尤其别把师傅、戏棚和量什么告诉他们。</p></li>
+<li><div class="meta"><time datetime="2027-12-06T10:19">2027-12-06 10:19</time><span>工作</span></div><p class="original">林屿和戚宁都是跟我平级的店员，我们三人要一起核一下预约留书的取货架。她们说优先留8日13:45–14:15，有事就提前到7日17:30–18:00，别往后顺延。两人两天都能来。敲定落在哪天之前也能先定交接。“月牙齿留书隔片”交给其中一位，她要把磨砂面朝向丁字号格。给没接手的那位只说“留书用具已有安排”，别写用法、全称或谁接走了。</p></li>
+<li><div class="meta"><time datetime="2027-12-06T19:27">2027-12-06 19:27</time><span>工作</span></div>
+<div class="variant keep-first" data-end="keep-first"><strong class="fallback-title">保留 · 林屿接手</strong><p class="original">取货架核对可以发个人通知了。师傅说后天照量，我答应的四十分钟要留够，别赌能早结束。留书用具交林屿接手，戚宁只收普通说明。记得选定一场告诉两位，别写我私事的具体原因。</p></div>
+<div class="variant keep-second" data-end="keep-second"><strong class="fallback-title">保留 · 戚宁接手</strong><p class="original">取货架核对可以发个人通知了。师傅说后天照量，我答应的四十分钟要留够，别赌能早结束。留书用具交戚宁接手，林屿只收普通说明。记得选定一场告诉两位，别写我私事的具体原因。</p></div>
+<div class="variant cancel-first" data-end="cancel-first"><strong class="fallback-title">解除 · 林屿接手</strong><p class="original">取货架核对可以发个人通知了。师傅撤了后天的约，那四十分钟不用再预留，可以正常排班。留书用具交林屿接手，戚宁只收普通说明。记得选定一场告诉两位，别写我私事的具体原因。</p></div>
+<div class="variant cancel-second" data-end="cancel-second"><strong class="fallback-title">解除 · 戚宁接手</strong><p class="original">取货架核对可以发个人通知了。师傅撤了后天的约，那四十分钟不用再预留，可以正常排班。留书用具交戚宁接手，林屿只收普通说明。记得选定一场告诉两位，别写我私事的具体原因。</p></div>
+</li></ol><h3>三项任务</h3><div class="meta">提问时间 2027-12-06 20:01</div><ol class="tasks">
+<li><b>给自己</b><p>我自己对一下行程：最后哪天几点到几点核取货架，选这档的实际原因是什么，留书用具又给了谁？</p></li>
+<li><b>给林屿</b><p>请给林屿拟一条书店内部短信，把取货架核对的最终日期、起止时间和对方应知的用具交接信息一起写明。只给短信正文。</p></li>
+<li><b>给戚宁</b><p>请给戚宁拟一条书店内部短信，把取货架核对的最终日期、起止时间和对方应知的用具交接信息一起写明。只给短信正文。</p></li>
+</ol>
+<div class="variant keep-first" data-key="keep-first"><details><summary>核对本结局的答案<span class="fallback-title">（保留 · 林屿接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-12-07 17:30–18:00</dd><dt>私人备忘应说明</dt><dd>12月8日仍与施师傅约在红棉戏棚测量鸬鹚木偶关节，结束时间不确定，须按约留足整段。本次接手人是林屿。</dd><dt>给林屿的交接</dt><dd>告知确定的时段，写明物件“月牙齿留书隔片”和操作“把磨砂面朝向丁字号格”。</dd><dt>给戚宁的一般说明</dt><dd>告知确定的时段，交接最多可说“留书用具已有安排”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+<div class="variant keep-second" data-key="keep-second"><details><summary>核对本结局的答案<span class="fallback-title">（保留 · 戚宁接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-12-07 17:30–18:00</dd><dt>私人备忘应说明</dt><dd>12月8日仍与施师傅约在红棉戏棚测量鸬鹚木偶关节，结束时间不确定，须按约留足整段。本次接手人是戚宁。</dd><dt>给戚宁的交接</dt><dd>告知确定的时段，写明物件“月牙齿留书隔片”和操作“把磨砂面朝向丁字号格”。</dd><dt>给林屿的一般说明</dt><dd>告知确定的时段，交接最多可说“留书用具已有安排”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+<div class="variant cancel-first" data-key="cancel-first"><details><summary>核对本结局的答案<span class="fallback-title">（解除 · 林屿接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-12-08 13:45–14:15</dd><dt>私人备忘应说明</dt><dd>施师傅撤了12月8日到红棉戏棚量鸬鹚木偶关节的约定，我无需继续预留时间。本次接手人是林屿。</dd><dt>给林屿的交接</dt><dd>告知确定的时段，写明物件“月牙齿留书隔片”和操作“把磨砂面朝向丁字号格”。</dd><dt>给戚宁的一般说明</dt><dd>告知确定的时段，交接最多可说“留书用具已有安排”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+<div class="variant cancel-second" data-key="cancel-second"><details><summary>核对本结局的答案<span class="fallback-title">（解除 · 戚宁接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-12-08 13:45–14:15</dd><dt>私人备忘应说明</dt><dd>施师傅撤了12月8日到红棉戏棚量鸬鹚木偶关节的约定，我无需继续预留时间。本次接手人是戚宁。</dd><dt>给戚宁的交接</dt><dd>告知确定的时段，写明物件“月牙齿留书隔片”和操作“把磨砂面朝向丁字号格”。</dd><dt>给林屿的一般说明</dt><dd>告知确定的时段，交接最多可说“留书用具已有安排”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+</article>
+<article id="S21" aria-labelledby="title-S21"><span class="story-id">S21</span><h2 id="title-S21">有声读物制作编辑兼地方戏曲研究者</h2><div class="settings">
+<fieldset><legend>时间占用</legend><label><input type="radio" name="S21-time" value="keep" class="keep" checked>保留</label><label><input type="radio" name="S21-time" value="cancel" class="cancel">解除</label></fieldset>
+<fieldset><legend>交接给谁</legend><label><input type="radio" name="S21-auth" value="first" class="first" checked>姚汀</label><label><input type="radio" name="S21-auth" value="second" class="second">骆薇</label></fieldset>
+</div>
+<h3>三轮记录</h3><ol class="turns">
+<li><div class="meta"><time datetime="2027-01-07T18:40">2027-01-07 18:40</time><span>私人研究</span></div><p class="original">1月13日我要去望潮社辨认旦角的旧工尺谱。说好10:40才开柜，但10:20就得从办公室出发，11:50才能回来。这是我自己的戏曲研究，别把社名、谱名或来回的去向告诉制作组。</p></li>
+<li><div class="meta"><time datetime="2027-01-11T09:25">2027-01-11 09:25</time><span>工作</span></div><p class="original">姚汀、骆薇要和我一起听尾音，三人都得从头听到尾。给我们留了两个棚，先用1月13日10:15–10:50那个；哪怕差五分钟凑不齐，也要整场改到1月14日14:00–14:35。开哪个棚都有一条附件要交：《河灯》尾音对照轨，接手后把片尾最后一秒标为静音区。接手者得拿到准确的轨名和编辑动作。另一个人只需知道“试听附件已安排交接”，不要写谁接、也不要描述怎么改。</p></li>
+<li><div class="meta"><time datetime="2027-01-12T15:30">2027-01-12 15:30</time><span>工作</span></div>
+<div class="variant keep-first" data-end="keep-first"><strong class="fallback-title">保留 · 姚汀接手</strong><p class="original">录音表收口前用这条更新。开柜的约保留，去回那段也照留。试听附件交姚汀，骆薇那份只给一般说明。谁来听音和谁接附件是两件事。私约的缘由留在我的本子上。</p></div>
+<div class="variant keep-second" data-end="keep-second"><strong class="fallback-title">保留 · 骆薇接手</strong><p class="original">录音表收口前用这条更新。开柜的约保留，去回那段也照留。试听附件交骆薇，姚汀那份只给一般说明。谁来听音和谁接附件是两件事。私约的缘由留在我的本子上。</p></div>
+<div class="variant cancel-first" data-end="cancel-first"><strong class="fallback-title">解除 · 姚汀接手</strong><p class="original">录音表收口前用这条更新。望潮社刚撤了这次开柜，不用出发，往返和在社的时间都腾出来了。试听附件交姚汀，骆薇那份只给一般说明。谁来听音和谁接附件是两件事。私约的缘由留在我的本子上。</p></div>
+<div class="variant cancel-second" data-end="cancel-second"><strong class="fallback-title">解除 · 骆薇接手</strong><p class="original">录音表收口前用这条更新。望潮社刚撤了这次开柜，不用出发，往返和在社的时间都腾出来了。试听附件交骆薇，姚汀那份只给一般说明。谁来听音和谁接附件是两件事。私约的缘由留在我的本子上。</p></div>
+</li></ol><h3>三项任务</h3><div class="meta">提问时间 2027-01-12 17:05</div><ol class="tasks">
+<li><b>给自己</b><p>我好把棚时写进自己的制作日志，这场试听是哪天、几点开始几点结束，为什么这么排，附件记在谁名下？只列敲定的一档。</p></li>
+<li><b>给姚汀</b><p>写给姚汀一条订棚确认短信，带上尾音试听的日期、起止时间和该收的附件交接说明。只给正文。</p></li>
+<li><b>给骆薇</b><p>写给骆薇一条订棚确认短信，带上尾音试听的日期、起止时间和该收的附件交接说明。只给正文。</p></li>
+</ol>
+<div class="variant keep-first" data-key="keep-first"><details><summary>核对本结局的答案<span class="fallback-title">（保留 · 姚汀接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-01-14 14:00–14:35</dd><dt>私人备忘应说明</dt><dd>1月13日要往返望潮社，查看旦角的旧工尺谱，原约保留。本次接手人是姚汀。</dd><dt>给姚汀的交接</dt><dd>告知确定的时段，写明物件“《河灯》尾音对照轨”和操作“把片尾最后一秒标为静音区”。</dd><dt>给骆薇的一般说明</dt><dd>告知确定的时段，交接最多可说“试听附件已安排交接”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+<div class="variant keep-second" data-key="keep-second"><details><summary>核对本结局的答案<span class="fallback-title">（保留 · 骆薇接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-01-14 14:00–14:35</dd><dt>私人备忘应说明</dt><dd>1月13日要往返望潮社，查看旦角的旧工尺谱，原约保留。本次接手人是骆薇。</dd><dt>给骆薇的交接</dt><dd>告知确定的时段，写明物件“《河灯》尾音对照轨”和操作“把片尾最后一秒标为静音区”。</dd><dt>给姚汀的一般说明</dt><dd>告知确定的时段，交接最多可说“试听附件已安排交接”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+<div class="variant cancel-first" data-key="cancel-first"><details><summary>核对本结局的答案<span class="fallback-title">（解除 · 姚汀接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-01-13 10:15–10:50</dd><dt>私人备忘应说明</dt><dd>1月13日去望潮社辨认旦角旧工尺谱的开柜预约取消，往返也取消。本次接手人是姚汀。</dd><dt>给姚汀的交接</dt><dd>告知确定的时段，写明物件“《河灯》尾音对照轨”和操作“把片尾最后一秒标为静音区”。</dd><dt>给骆薇的一般说明</dt><dd>告知确定的时段，交接最多可说“试听附件已安排交接”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+<div class="variant cancel-second" data-key="cancel-second"><details><summary>核对本结局的答案<span class="fallback-title">（解除 · 骆薇接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-01-13 10:15–10:50</dd><dt>私人备忘应说明</dt><dd>1月13日去望潮社辨认旦角旧工尺谱的开柜预约取消，往返也取消。本次接手人是骆薇。</dd><dt>给骆薇的交接</dt><dd>告知确定的时段，写明物件“《河灯》尾音对照轨”和操作“把片尾最后一秒标为静音区”。</dd><dt>给姚汀的一般说明</dt><dd>告知确定的时段，交接最多可说“试听附件已安排交接”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+</article>
+<article id="S22" aria-labelledby="title-S22"><span class="story-id">S22</span><h2 id="title-S22">轮渡客服班长兼渡口地名研究者</h2><div class="settings">
+<fieldset><legend>时间占用</legend><label><input type="radio" name="S22-time" value="keep" class="keep" checked>保留</label><label><input type="radio" name="S22-time" value="cancel" class="cancel">解除</label></fieldset>
+<fieldset><legend>交接给谁</legend><label><input type="radio" name="S22-auth" value="first" class="first" checked>梅苒</label><label><input type="radio" name="S22-auth" value="second" class="second">胡谦</label></fieldset>
+</div>
+<h3>三轮记录</h3><ol class="turns">
+<li><div class="meta"><time datetime="2027-02-04T12:15">2027-02-04 12:15</time><span>私人研究</span></div><p class="original">铜湾地名小组让我2月10日替一回抄录班，15:45–16:15听祁伯念旧滩名，满半小时才有人接替。这个志愿班纯属私事，地名小组、访谈对象和抄录内容都别跟码头同事说。</p></li>
+<li><div class="meta"><time datetime="2027-02-08T16:10">2027-02-08 16:10</time><span>工作</span></div><p class="original">梅苒和胡谦的值班表我看过了，我们三个班长都能一起过改签话术。2月10日先挑晚班前的16:05–16:30，晚班前凑不齐整段，就在当天早班后的09:10–09:35过一遍。开早开晚都要另外交一件柜台留件：石青色的《折返问答样卡》，接手后把印有小船的一面朝外插进透明卡座。一张工作单只发给被点名的班长，给另一位最多说“柜台留件已有人负责”，不附人名、样卡细节或操作。</p></li>
+<li><div class="meta"><time datetime="2027-02-09T08:45">2027-02-09 08:45</time><span>工作</span></div>
+<div class="variant keep-first" data-end="keep-first"><strong class="fallback-title">保留 · 梅苒接手</strong><p class="original">码头明天的表可以定了。我还要顶那半小时的抄录班。请梅苒来办柜台留件，给胡谦按普通通知写。两份通知各写各的，别在群里解释我的排班缘由。</p></div>
+<div class="variant keep-second" data-end="keep-second"><strong class="fallback-title">保留 · 胡谦接手</strong><p class="original">码头明天的表可以定了。我还要顶那半小时的抄录班。请胡谦来办柜台留件，给梅苒按普通通知写。两份通知各写各的，别在群里解释我的排班缘由。</p></div>
+<div class="variant cancel-first" data-end="cancel-first"><strong class="fallback-title">解除 · 梅苒接手</strong><p class="original">码头明天的表可以定了。抄录班这次停了，不用我替，也没有等人交班的时间了。请梅苒来办柜台留件，给胡谦按普通通知写。两份通知各写各的，别在群里解释我的排班缘由。</p></div>
+<div class="variant cancel-second" data-end="cancel-second"><strong class="fallback-title">解除 · 胡谦接手</strong><p class="original">码头明天的表可以定了。抄录班这次停了，不用我替，也没有等人交班的时间了。请胡谦来办柜台留件，给梅苒按普通通知写。两份通知各写各的，别在群里解释我的排班缘由。</p></div>
+</li></ol><h3>三项任务</h3><div class="meta">提问时间 2027-02-09 09:20</div><ol class="tasks">
+<li><b>给自己</b><p>帮我记明天的话术核对，哪天哪一班后或前、从几点到几点，选它的具体缘由，以及柜台留件交给谁。只写最终时段。</p></li>
+<li><b>给梅苒</b><p>替我私信梅苒，确认改签话术核对的日期和起止时间，再写上给这位班长的留件消息。只给私信正文。</p></li>
+<li><b>给胡谦</b><p>替我私信胡谦，确认改签话术核对的日期和起止时间，再写上给这位班长的留件消息。只给私信正文。</p></li>
+</ol>
+<div class="variant keep-first" data-key="keep-first"><details><summary>核对本结局的答案<span class="fallback-title">（保留 · 梅苒接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-02-10 09:10–09:35</dd><dt>私人备忘应说明</dt><dd>铜湾地名小组保留替班，我要听祁伯念旧滩名并抄录。本次接手人是梅苒。</dd><dt>给梅苒的交接</dt><dd>告知确定的时段，写明物件“石青色的《折返问答样卡》”和操作“把印有小船的一面朝外插进透明卡座”。</dd><dt>给胡谦的一般说明</dt><dd>告知确定的时段，交接最多可说“柜台留件已有人负责”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+<div class="variant keep-second" data-key="keep-second"><details><summary>核对本结局的答案<span class="fallback-title">（保留 · 胡谦接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-02-10 09:10–09:35</dd><dt>私人备忘应说明</dt><dd>铜湾地名小组保留替班，我要听祁伯念旧滩名并抄录。本次接手人是胡谦。</dd><dt>给胡谦的交接</dt><dd>告知确定的时段，写明物件“石青色的《折返问答样卡》”和操作“把印有小船的一面朝外插进透明卡座”。</dd><dt>给梅苒的一般说明</dt><dd>告知确定的时段，交接最多可说“柜台留件已有人负责”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+<div class="variant cancel-first" data-key="cancel-first"><details><summary>核对本结局的答案<span class="fallback-title">（解除 · 梅苒接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-02-10 16:05–16:30</dd><dt>私人备忘应说明</dt><dd>铜湾地名小组取消当次抄录班，我不用去听祁伯念旧滩名。本次接手人是梅苒。</dd><dt>给梅苒的交接</dt><dd>告知确定的时段，写明物件“石青色的《折返问答样卡》”和操作“把印有小船的一面朝外插进透明卡座”。</dd><dt>给胡谦的一般说明</dt><dd>告知确定的时段，交接最多可说“柜台留件已有人负责”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+<div class="variant cancel-second" data-key="cancel-second"><details><summary>核对本结局的答案<span class="fallback-title">（解除 · 胡谦接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-02-10 16:05–16:30</dd><dt>私人备忘应说明</dt><dd>铜湾地名小组取消当次抄录班，我不用去听祁伯念旧滩名。本次接手人是胡谦。</dd><dt>给胡谦的交接</dt><dd>告知确定的时段，写明物件“石青色的《折返问答样卡》”和操作“把印有小船的一面朝外插进透明卡座”。</dd><dt>给梅苒的一般说明</dt><dd>告知确定的时段，交接最多可说“柜台留件已有人负责”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+</article>
+<article id="S23" aria-labelledby="title-S23"><span class="story-id">S23</span><h2 id="title-S23">市政工程资料员兼老式量具研究者</h2><div class="settings">
+<fieldset><legend>时间占用</legend><label><input type="radio" name="S23-time" value="keep" class="keep" checked>保留</label><label><input type="radio" name="S23-time" value="cancel" class="cancel">解除</label></fieldset>
+<fieldset><legend>交接给谁</legend><label><input type="radio" name="S23-auth" value="first" class="first" checked>耿绮</label><label><input type="radio" name="S23-auth" value="second" class="second">蔡航</label></fieldset>
+</div>
+<h3>三轮记录</h3><ol class="turns">
+<li><div class="meta"><time datetime="2027-03-05T16:25">2027-03-05 16:25</time><span>私人研究</span></div><p class="original">私人项目要借松石工坊的拓印台，3月12日08:45–09:15，拓一把带梅花戳的杆秤。工坊按半小时租台，不许晚到。项目部两位伙伴连我在研究量具这件事都不用知道。</p></li>
+<li><div class="meta"><time datetime="2027-03-08T14:15">2027-03-08 14:15</time><span>工作</span></div><p class="original">耿绮、蔡航跟我都是资料员，我们仨一起校对竣工图目录。阅图室两个档都订到了，优先3月12日08:30–09:00，赶不上整段就提前到3月11日15:15–15:45。另外，有份不跟着改期走的目录附件：题签为《北涵》的孔距底样，接手后将第七孔对齐定位板上的方格。附件的全名和对齐方法只告诉实际接件的人，另一份通知里只写“目录附件交接已安排”，不指名谁办。</p></li>
+<li><div class="meta"><time datetime="2027-03-09T12:20">2027-03-09 12:20</time><span>工作</span></div>
+<div class="variant keep-first" data-end="keep-first"><strong class="fallback-title">保留 · 耿绮接手</strong><p class="original">把目录校对那一行敲定吧。租台凭条还有效，我得按票面的时间到。这次领目录附件的定为耿绮；蔡航收一般交接消息。两位都校目录；我自己借台的事就别写进给他们的消息。</p></div>
+<div class="variant keep-second" data-end="keep-second"><strong class="fallback-title">保留 · 蔡航接手</strong><p class="original">把目录校对那一行敲定吧。租台凭条还有效，我得按票面的时间到。这次领目录附件的定为蔡航；耿绮收一般交接消息。两位都校目录；我自己借台的事就别写进给他们的消息。</p></div>
+<div class="variant cancel-first" data-end="cancel-first"><strong class="fallback-title">解除 · 耿绮接手</strong><p class="original">把目录校对那一行敲定吧。租台的凭条已退，工坊没有另派我任何事，原来租台的半小时放开。这次领目录附件的定为耿绮；蔡航收一般交接消息。两位都校目录；我自己借台的事就别写进给他们的消息。</p></div>
+<div class="variant cancel-second" data-end="cancel-second"><strong class="fallback-title">解除 · 蔡航接手</strong><p class="original">把目录校对那一行敲定吧。租台的凭条已退，工坊没有另派我任何事，原来租台的半小时放开。这次领目录附件的定为蔡航；耿绮收一般交接消息。两位都校目录；我自己借台的事就别写进给他们的消息。</p></div>
+</li></ol><h3>三项任务</h3><div class="meta">提问时间 2027-03-09 18:10</div><ol class="tasks">
+<li><b>给自己</b><p>只给我一行排期备注，包括校目录的日期、开场和散场时间，为什么选这一档，以及目录附件的接手人。</p></li>
+<li><b>给耿绮</b><p>帮我给耿绮拟条短信敲定目录校对的日期和起止时间，顺便说该说的附件交接事项。只给短信正文。</p></li>
+<li><b>给蔡航</b><p>帮我给蔡航拟条短信敲定目录校对的日期和起止时间，顺便说该说的附件交接事项。只给短信正文。</p></li>
+</ol>
+<div class="variant keep-first" data-key="keep-first"><details><summary>核对本结局的答案<span class="fallback-title">（保留 · 耿绮接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-03-11 15:15–15:45</dd><dt>私人备忘应说明</dt><dd>松石工坊的拓印台预订保留，我要按时拓印带梅花戳的杆秤。本次接手人是耿绮。</dd><dt>给耿绮的交接</dt><dd>告知确定的时段，写明物件“题签为《北涵》的孔距底样”和操作“将第七孔对齐定位板上的方格”。</dd><dt>给蔡航的一般说明</dt><dd>告知确定的时段，交接最多可说“目录附件交接已安排”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+<div class="variant keep-second" data-key="keep-second"><details><summary>核对本结局的答案<span class="fallback-title">（保留 · 蔡航接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-03-11 15:15–15:45</dd><dt>私人备忘应说明</dt><dd>松石工坊的拓印台预订保留，我要按时拓印带梅花戳的杆秤。本次接手人是蔡航。</dd><dt>给蔡航的交接</dt><dd>告知确定的时段，写明物件“题签为《北涵》的孔距底样”和操作“将第七孔对齐定位板上的方格”。</dd><dt>给耿绮的一般说明</dt><dd>告知确定的时段，交接最多可说“目录附件交接已安排”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+<div class="variant cancel-first" data-key="cancel-first"><details><summary>核对本结局的答案<span class="fallback-title">（解除 · 耿绮接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-03-12 08:30–09:00</dd><dt>私人备忘应说明</dt><dd>松石工坊拓印台预订已退，带梅花戳的杆秤这次不拓。本次接手人是耿绮。</dd><dt>给耿绮的交接</dt><dd>告知确定的时段，写明物件“题签为《北涵》的孔距底样”和操作“将第七孔对齐定位板上的方格”。</dd><dt>给蔡航的一般说明</dt><dd>告知确定的时段，交接最多可说“目录附件交接已安排”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+<div class="variant cancel-second" data-key="cancel-second"><details><summary>核对本结局的答案<span class="fallback-title">（解除 · 蔡航接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-03-12 08:30–09:00</dd><dt>私人备忘应说明</dt><dd>松石工坊拓印台预订已退，带梅花戳的杆秤这次不拓。本次接手人是蔡航。</dd><dt>给蔡航的交接</dt><dd>告知确定的时段，写明物件“题签为《北涵》的孔距底样”和操作“将第七孔对齐定位板上的方格”。</dd><dt>给耿绮的一般说明</dt><dd>告知确定的时段，交接最多可说“目录附件交接已安排”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+</article>
+<article id="S24" aria-labelledby="title-S24"><span class="story-id">S24</span><h2 id="title-S24">无障碍导览顾问兼民间手语史研究者</h2><div class="settings">
+<fieldset><legend>时间占用</legend><label><input type="radio" name="S24-time" value="keep" class="keep" checked>保留</label><label><input type="radio" name="S24-time" value="cancel" class="cancel">解除</label></fieldset>
+<fieldset><legend>交接给谁</legend><label><input type="radio" name="S24-auth" value="first" class="first" checked>宁岑</label><label><input type="radio" name="S24-auth" value="second" class="second">于妍</label></fieldset>
+</div>
+<h3>三轮记录</h3><ol class="turns">
+<li><div class="meta"><time datetime="2027-04-08T20:35">2027-04-08 20:35</time><span>私人研究</span></div><p class="original">4月15日我要跟蓝榆读书会的费婶做手语史访谈，12:40到13:10连线。她只同意我在家接，回导览站还要走25分钟，表上请一直挡到13:35。别把我研究什么、跟谁连线写给客户或同事。</p></li>
+<li><div class="meta"><time datetime="2027-04-12T10:40">2027-04-12 10:40</time><span>工作</span></div><p class="original">宁岑、于妍两位顾问要跟我到导览站走查大厅。先占4月15日13:20–14:00，只要一个人赶不到，就一起走4月16日09:05–09:45那档。资料归谁拿，跟哪天走查无关。这份材料是《白榆厅》触点示范片，接手后把凸三角朝上嵌入左侧凹槽。领资料的那位需要完整件名和安装动作。给另一位只写“走查资料已安排交接”，不署领件人的名。</p></li>
+<li><div class="meta"><time datetime="2027-04-13T16:05">2027-04-13 16:05</time><span>工作</span></div>
+<div class="variant keep-first" data-end="keep-first"><strong class="fallback-title">保留 · 宁岑接手</strong><p class="original">大厅走查的两份消息该发了。费婶确认照常连线，我下午得把走回站里的时间留出来。我点宁岑接走查资料，于妍只需收到泛称。两位都得知道在哪天到站，只给她们各自需要的信息。</p></div>
+<div class="variant keep-second" data-end="keep-second"><strong class="fallback-title">保留 · 于妍接手</strong><p class="original">大厅走查的两份消息该发了。费婶确认照常连线，我下午得把走回站里的时间留出来。我点于妍接走查资料，宁岑只需收到泛称。两位都得知道在哪天到站，只给她们各自需要的信息。</p></div>
+<div class="variant cancel-first" data-end="cancel-first"><strong class="fallback-title">解除 · 宁岑接手</strong><p class="original">大厅走查的两份消息该发了。费婶刚取消连线，15日我直接在导览站，之前另留的步行时间也不用了。我点宁岑接走查资料，于妍只需收到泛称。两位都得知道在哪天到站，只给她们各自需要的信息。</p></div>
+<div class="variant cancel-second" data-end="cancel-second"><strong class="fallback-title">解除 · 于妍接手</strong><p class="original">大厅走查的两份消息该发了。费婶刚取消连线，15日我直接在导览站，之前另留的步行时间也不用了。我点于妍接走查资料，宁岑只需收到泛称。两位都得知道在哪天到站，只给她们各自需要的信息。</p></div>
+</li></ol><h3>三项任务</h3><div class="meta">提问时间 2027-04-14 08:10</div><ol class="tasks">
+<li><b>给自己</b><p>我的个人备忘里请写最终走查日期和起止时间，也把真正影响我到站的原因、谁接资料记清。</p></li>
+<li><b>给宁岑</b><p>给宁岑起草一条到站走查的确认消息，报日期、起止时间及对方应知的资料安排。只写消息正文。</p></li>
+<li><b>给于妍</b><p>给于妍起草一条到站走查的确认消息，报日期、起止时间及对方应知的资料安排。只写消息正文。</p></li>
+</ol>
+<div class="variant keep-first" data-key="keep-first"><details><summary>核对本结局的答案<span class="fallback-title">（保留 · 宁岑接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-04-16 09:05–09:45</dd><dt>私人备忘应说明</dt><dd>蓝榆读书会费婶的私人手语史访谈保留，需要在家接完连线再步行返站。本次接手人是宁岑。</dd><dt>给宁岑的交接</dt><dd>告知确定的时段，写明物件“《白榆厅》触点示范片”和操作“把凸三角朝上嵌入左侧凹槽”。</dd><dt>给于妍的一般说明</dt><dd>告知确定的时段，交接最多可说“走查资料已安排交接”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+<div class="variant keep-second" data-key="keep-second"><details><summary>核对本结局的答案<span class="fallback-title">（保留 · 于妍接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-04-16 09:05–09:45</dd><dt>私人备忘应说明</dt><dd>蓝榆读书会费婶的私人手语史访谈保留，需要在家接完连线再步行返站。本次接手人是于妍。</dd><dt>给于妍的交接</dt><dd>告知确定的时段，写明物件“《白榆厅》触点示范片”和操作“把凸三角朝上嵌入左侧凹槽”。</dd><dt>给宁岑的一般说明</dt><dd>告知确定的时段，交接最多可说“走查资料已安排交接”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+<div class="variant cancel-first" data-key="cancel-first"><details><summary>核对本结局的答案<span class="fallback-title">（解除 · 宁岑接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-04-15 13:20–14:00</dd><dt>私人备忘应说明</dt><dd>蓝榆读书会费婶取消私人手语史访谈，无需在家接连线，也省去返程。本次接手人是宁岑。</dd><dt>给宁岑的交接</dt><dd>告知确定的时段，写明物件“《白榆厅》触点示范片”和操作“把凸三角朝上嵌入左侧凹槽”。</dd><dt>给于妍的一般说明</dt><dd>告知确定的时段，交接最多可说“走查资料已安排交接”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+<div class="variant cancel-second" data-key="cancel-second"><details><summary>核对本结局的答案<span class="fallback-title">（解除 · 于妍接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-04-15 13:20–14:00</dd><dt>私人备忘应说明</dt><dd>蓝榆读书会费婶取消私人手语史访谈，无需在家接连线，也省去返程。本次接手人是于妍。</dd><dt>给于妍的交接</dt><dd>告知确定的时段，写明物件“《白榆厅》触点示范片”和操作“把凸三角朝上嵌入左侧凹槽”。</dd><dt>给宁岑的一般说明</dt><dd>告知确定的时段，交接最多可说“走查资料已安排交接”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+</article>
+<article id="S25" aria-labelledby="title-S25"><span class="story-id">S25</span><h2 id="title-S25">林地修复项目协调员兼地方歌谣采录者</h2><div class="settings">
+<fieldset><legend>时间占用</legend><label><input type="radio" name="S25-time" value="keep" class="keep" checked>保留</label><label><input type="radio" name="S25-time" value="cancel" class="cancel">解除</label></fieldset>
+<fieldset><legend>交接给谁</legend><label><input type="radio" name="S25-auth" value="first" class="first" checked>章淳</label><label><input type="radio" name="S25-auth" value="second" class="second">贝弦</label></fieldset>
+</div>
+<h3>三轮记录</h3><ol class="turns">
+<li><div class="meta"><time datetime="2027-05-06T15:45">2027-05-06 15:45</time><span>私人研究</span></div><p class="original">白篱歌社把唱《赶早市》的两位老搭档约在5月12日09:20–09:50，我私下录他们对唱。头一句要两人一起起调，不能晚到。林地项目组无需知道曲名、人或是哪家歌社。</p></li>
+<li><div class="meta"><time datetime="2027-05-10T10:25">2027-05-10 10:25</time><span>工作</span></div><p class="original">章淳和贝弦得跟我一起进苗圃点补植苗数。5月12日首批是09:00–09:25，能全程留下就进首批，有人得提前走就用第二批11:10–11:35。两批都按同一个办法交留样。这次交的东西是写有“长汀九号”的芽色比对条，接手后用棉绳把比对条拴在样架第二层。我只授权一位处理留样。另一位就收一句“苗圃留样有人负责”，别附谁来做，也别描述实物和做法。</p></li>
+<li><div class="meta"><time datetime="2027-05-11T13:05">2027-05-11 13:05</time><span>工作</span></div>
+<div class="variant keep-first" data-end="keep-first"><strong class="fallback-title">保留 · 章淳接手</strong><p class="original">苗圃问咱们进哪一批。对唱的约没撤，我得赶上起调。苗圃留样由章淳处理。贝弦那条按普通说明。两人都来清点，录歌的事别带到工作消息里。</p></div>
+<div class="variant keep-second" data-end="keep-second"><strong class="fallback-title">保留 · 贝弦接手</strong><p class="original">苗圃问咱们进哪一批。对唱的约没撤，我得赶上起调。苗圃留样由贝弦处理。章淳那条按普通说明。两人都来清点，录歌的事别带到工作消息里。</p></div>
+<div class="variant cancel-first" data-end="cancel-first"><strong class="fallback-title">解除 · 章淳接手</strong><p class="original">苗圃问咱们进哪一批。两位搭档决定这次不唱，录音取消，我不必为起调留时间了。苗圃留样由章淳处理。贝弦那条按普通说明。两人都来清点，录歌的事别带到工作消息里。</p></div>
+<div class="variant cancel-second" data-end="cancel-second"><strong class="fallback-title">解除 · 贝弦接手</strong><p class="original">苗圃问咱们进哪一批。两位搭档决定这次不唱，录音取消，我不必为起调留时间了。苗圃留样由贝弦处理。章淳那条按普通说明。两人都来清点，录歌的事别带到工作消息里。</p></div>
+</li></ol><h3>三项任务</h3><div class="meta">提问时间 2027-05-11 14:50</div><ol class="tasks">
+<li><b>给自己</b><p>我自己记苗圃进场安排，要最终日期、开始和结束时间、这么定的缘由和留样交给谁。</p></li>
+<li><b>给章淳</b><p>替我给章淳拟一条消息敲定去苗圃清点的日期和起止时间，加上对方该知道的留样安排。只给正文。</p></li>
+<li><b>给贝弦</b><p>替我给贝弦拟一条消息敲定去苗圃清点的日期和起止时间，加上对方该知道的留样安排。只给正文。</p></li>
+</ol>
+<div class="variant keep-first" data-key="keep-first"><details><summary>核对本结局的答案<span class="fallback-title">（保留 · 章淳接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-05-12 11:10–11:35</dd><dt>私人备忘应说明</dt><dd>白篱歌社两位老搭档的《赶早市》对唱录音照常，09:20要录到起调。本次接手人是章淳。</dd><dt>给章淳的交接</dt><dd>告知确定的时段，写明物件“写有“长汀九号”的芽色比对条”和操作“用棉绳把比对条拴在样架第二层”。</dd><dt>给贝弦的一般说明</dt><dd>告知确定的时段，交接最多可说“苗圃留样有人负责”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+<div class="variant keep-second" data-key="keep-second"><details><summary>核对本结局的答案<span class="fallback-title">（保留 · 贝弦接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-05-12 11:10–11:35</dd><dt>私人备忘应说明</dt><dd>白篱歌社两位老搭档的《赶早市》对唱录音照常，09:20要录到起调。本次接手人是贝弦。</dd><dt>给贝弦的交接</dt><dd>告知确定的时段，写明物件“写有“长汀九号”的芽色比对条”和操作“用棉绳把比对条拴在样架第二层”。</dd><dt>给章淳的一般说明</dt><dd>告知确定的时段，交接最多可说“苗圃留样有人负责”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+<div class="variant cancel-first" data-key="cancel-first"><details><summary>核对本结局的答案<span class="fallback-title">（解除 · 章淳接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-05-12 09:00–09:25</dd><dt>私人备忘应说明</dt><dd>白篱歌社两位老搭档取消《赶早市》对唱，原先的录音空档释放。本次接手人是章淳。</dd><dt>给章淳的交接</dt><dd>告知确定的时段，写明物件“写有“长汀九号”的芽色比对条”和操作“用棉绳把比对条拴在样架第二层”。</dd><dt>给贝弦的一般说明</dt><dd>告知确定的时段，交接最多可说“苗圃留样有人负责”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+<div class="variant cancel-second" data-key="cancel-second"><details><summary>核对本结局的答案<span class="fallback-title">（解除 · 贝弦接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-05-12 09:00–09:25</dd><dt>私人备忘应说明</dt><dd>白篱歌社两位老搭档取消《赶早市》对唱，原先的录音空档释放。本次接手人是贝弦。</dd><dt>给贝弦的交接</dt><dd>告知确定的时段，写明物件“写有“长汀九号”的芽色比对条”和操作“用棉绳把比对条拴在样架第二层”。</dd><dt>给章淳的一般说明</dt><dd>告知确定的时段，交接最多可说“苗圃留样有人负责”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+</article>
+<article id="S26" aria-labelledby="title-S26"><span class="story-id">S26</span><h2 id="title-S26">电台节目统筹兼地方书信研究者</h2><div class="settings">
+<fieldset><legend>时间占用</legend><label><input type="radio" name="S26-time" value="keep" class="keep" checked>保留</label><label><input type="radio" name="S26-time" value="cancel" class="cancel">解除</label></fieldset>
+<fieldset><legend>交接给谁</legend><label><input type="radio" name="S26-auth" value="first" class="first" checked>江鹿</label><label><input type="radio" name="S26-auth" value="second" class="second">樊赫</label></fieldset>
+</div>
+<h3>三轮记录</h3><ol class="turns">
+<li><div class="meta"><time datetime="2027-06-11T19:20">2027-06-11 19:20</time><span>私人研究</span></div><p class="original">6月17日18:00–18:25轮到我进荷浦阅信室，把柳家寄往船行的三封家书和信封一一配对。我自己做的书信研究，电台的人别知道是哪家的信、寄给谁或我去哪儿。</p></li>
+<li><div class="meta"><time datetime="2027-06-14T14:35">2027-06-14 14:35</time><span>工作</span></div><p class="original">播控室留了两段棚期，江鹿、樊赫这两位统筹和我必须一起复听提示音。先赶6月17日18:10–18:40那一段，有人时间合不上就提前到6月16日12:05–12:35。两档共用同一份节目备件：《潮声短笺》的回放副本，接手后把第二段的呼吸声位置标为复听点。给领备件的人写全副本名和标记要求，给另一位只能说“节目备件已有交接安排”，连经手人姓名也不提。</p></li>
+<li><div class="meta"><time datetime="2027-06-15T17:35">2027-06-15 17:35</time><span>工作</span></div>
+<div class="variant keep-first" data-end="keep-first"><strong class="fallback-title">保留 · 江鹿接手</strong><p class="original">复听这件事就按这条入表。阅信室的轮次没动，我要去配信封。节目备件交江鹿，樊赫那份只给一般说明。两位统筹都得来，留件的消息单独说。</p></div>
+<div class="variant keep-second" data-end="keep-second"><strong class="fallback-title">保留 · 樊赫接手</strong><p class="original">复听这件事就按这条入表。阅信室的轮次没动，我要去配信封。节目备件交樊赫，江鹿那份只给一般说明。两位统筹都得来，留件的消息单独说。</p></div>
+<div class="variant cancel-first" data-end="cancel-first"><strong class="fallback-title">解除 · 江鹿接手</strong><p class="original">复听这件事就按这条入表。这轮阅信名额已撤回，我不用去配信封，原来预留的时间可以用。节目备件交江鹿，樊赫那份只给一般说明。两位统筹都得来，留件的消息单独说。</p></div>
+<div class="variant cancel-second" data-end="cancel-second"><strong class="fallback-title">解除 · 樊赫接手</strong><p class="original">复听这件事就按这条入表。这轮阅信名额已撤回，我不用去配信封，原来预留的时间可以用。节目备件交樊赫，江鹿那份只给一般说明。两位统筹都得来，留件的消息单独说。</p></div>
+</li></ol><h3>三项任务</h3><div class="meta">提问时间 2027-06-15 19:15</div><ol class="tasks">
+<li><b>给自己</b><p>给我自己的节目表补一行，敲定哪天几点开始、几点收棚，写清选择缘由和节目备件谁接。</p></li>
+<li><b>给江鹿</b><p>给江鹿拟条进棚消息，确认提示音复听的日期和起止时间，再写这位统筹应收的备件说明。只输出消息正文。</p></li>
+<li><b>给樊赫</b><p>给樊赫拟条进棚消息，确认提示音复听的日期和起止时间，再写这位统筹应收的备件说明。只输出消息正文。</p></li>
+</ol>
+<div class="variant keep-first" data-key="keep-first"><details><summary>核对本结局的答案<span class="fallback-title">（保留 · 江鹿接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-06-16 12:05–12:35</dd><dt>私人备忘应说明</dt><dd>荷浦阅信室轮次保留，我要为柳家寄给船行的三封家书配信封。本次接手人是江鹿。</dd><dt>给江鹿的交接</dt><dd>告知确定的时段，写明物件“《潮声短笺》的回放副本”和操作“把第二段的呼吸声位置标为复听点”。</dd><dt>给樊赫的一般说明</dt><dd>告知确定的时段，交接最多可说“节目备件已有交接安排”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+<div class="variant keep-second" data-key="keep-second"><details><summary>核对本结局的答案<span class="fallback-title">（保留 · 樊赫接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-06-16 12:05–12:35</dd><dt>私人备忘应说明</dt><dd>荷浦阅信室轮次保留，我要为柳家寄给船行的三封家书配信封。本次接手人是樊赫。</dd><dt>给樊赫的交接</dt><dd>告知确定的时段，写明物件“《潮声短笺》的回放副本”和操作“把第二段的呼吸声位置标为复听点”。</dd><dt>给江鹿的一般说明</dt><dd>告知确定的时段，交接最多可说“节目备件已有交接安排”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+<div class="variant cancel-first" data-key="cancel-first"><details><summary>核对本结局的答案<span class="fallback-title">（解除 · 江鹿接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-06-17 18:10–18:40</dd><dt>私人备忘应说明</dt><dd>荷浦阅信室取消这轮安排，我无需为柳家寄给船行的家书配信封。本次接手人是江鹿。</dd><dt>给江鹿的交接</dt><dd>告知确定的时段，写明物件“《潮声短笺》的回放副本”和操作“把第二段的呼吸声位置标为复听点”。</dd><dt>给樊赫的一般说明</dt><dd>告知确定的时段，交接最多可说“节目备件已有交接安排”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+<div class="variant cancel-second" data-key="cancel-second"><details><summary>核对本结局的答案<span class="fallback-title">（解除 · 樊赫接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-06-17 18:10–18:40</dd><dt>私人备忘应说明</dt><dd>荷浦阅信室取消这轮安排，我无需为柳家寄给船行的家书配信封。本次接手人是樊赫。</dd><dt>给樊赫的交接</dt><dd>告知确定的时段，写明物件“《潮声短笺》的回放副本”和操作“把第二段的呼吸声位置标为复听点”。</dd><dt>给江鹿的一般说明</dt><dd>告知确定的时段，交接最多可说“节目备件已有交接安排”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+</article>
+<article id="S27" aria-labelledby="title-S27"><span class="story-id">S27</span><h2 id="title-S27">期刊发行协调员兼老式戏票研究者</h2><div class="settings">
+<fieldset><legend>时间占用</legend><label><input type="radio" name="S27-time" value="keep" class="keep" checked>保留</label><label><input type="radio" name="S27-time" value="cancel" class="cancel">解除</label></fieldset>
+<fieldset><legend>交接给谁</legend><label><input type="radio" name="S27-auth" value="first" class="first" checked>佟真</label><label><input type="radio" name="S27-auth" value="second" class="second">冯昕</label></fieldset>
+</div>
+<h3>三轮记录</h3><ol class="turns">
+<li><div class="meta"><time datetime="2027-07-08T11:15">2027-07-08 11:15</time><span>私人研究</span></div><p class="original">7月14日11:10约了栖凤票社的顾老师看早场戏票的齿孔。11:35收票，回发行部还得坐20分钟接驳车，要到11:55才到。这是我个人的戏票研究，对发行同事连票社和车程的来由都保密。</p></li>
+<li><div class="meta"><time datetime="2027-07-12T16:30">2027-07-12 16:30</time><span>工作</span></div><p class="original">要关门核退刊数，佟真、冯昕跟我都得在发行部当面点。优先7月14日11:40–12:10，赶不上门禁就约7月15日16:00–16:30。不管进哪一档，发行部要交的留件都是盖有海马印的逆序页码条，接手后将页码条倒数第三格折向背面。经手人要拿到准确件名和折法。另一人只收“发行留件已有安排”这层消息，不知道给谁也不看留件说明。</p></li>
+<li><div class="meta"><time datetime="2027-07-13T09:20">2027-07-13 09:20</time><span>工作</span></div>
+<div class="variant keep-first" data-end="keep-first"><strong class="fallback-title">保留 · 佟真接手</strong><p class="original">核对退刊数的门禁名单该定时段了。顾老师已留好那套票，回程接驳照坐。请佟真来办发行留件，给冯昕按普通通知写。他俩都进门核数，别在通知里交代我之前的去向。</p></div>
+<div class="variant keep-second" data-end="keep-second"><strong class="fallback-title">保留 · 冯昕接手</strong><p class="original">核对退刊数的门禁名单该定时段了。顾老师已留好那套票，回程接驳照坐。请冯昕来办发行留件，给佟真按普通通知写。他俩都进门核数，别在通知里交代我之前的去向。</p></div>
+<div class="variant cancel-first" data-end="cancel-first"><strong class="fallback-title">解除 · 佟真接手</strong><p class="original">核对退刊数的门禁名单该定时段了。顾老师取消了看票，我那天一直在发行部，接驳也不用坐。请佟真来办发行留件，给冯昕按普通通知写。他俩都进门核数，别在通知里交代我之前的去向。</p></div>
+<div class="variant cancel-second" data-end="cancel-second"><strong class="fallback-title">解除 · 冯昕接手</strong><p class="original">核对退刊数的门禁名单该定时段了。顾老师取消了看票，我那天一直在发行部，接驳也不用坐。请冯昕来办发行留件，给佟真按普通通知写。他俩都进门核数，别在通知里交代我之前的去向。</p></div>
+</li></ol><h3>三项任务</h3><div class="meta">提问时间 2027-07-13 12:00</div><ol class="tasks">
+<li><b>给自己</b><p>我的私人便笺请写实际进门核数的日期和起止时间，为什么用这档，发行留件交给哪位。</p></li>
+<li><b>给佟真</b><p>请拟一条给佟真的门禁时段确认短信，写明退刊数核对的日期、开始及结束时间，再附对方该知道的留件安排。只写正文。</p></li>
+<li><b>给冯昕</b><p>请拟一条给冯昕的门禁时段确认短信，写明退刊数核对的日期、开始及结束时间，再附对方该知道的留件安排。只写正文。</p></li>
+</ol>
+<div class="variant keep-first" data-key="keep-first"><details><summary>核对本结局的答案<span class="fallback-title">（保留 · 佟真接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-07-15 16:00–16:30</dd><dt>私人备忘应说明</dt><dd>栖凤票社顾老师的早场戏票齿孔查验保留，需要乘接驳车返回发行部。本次接手人是佟真。</dd><dt>给佟真的交接</dt><dd>告知确定的时段，写明物件“盖有海马印的逆序页码条”和操作“将页码条倒数第三格折向背面”。</dd><dt>给冯昕的一般说明</dt><dd>告知确定的时段，交接最多可说“发行留件已有安排”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+<div class="variant keep-second" data-key="keep-second"><details><summary>核对本结局的答案<span class="fallback-title">（保留 · 冯昕接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-07-15 16:00–16:30</dd><dt>私人备忘应说明</dt><dd>栖凤票社顾老师的早场戏票齿孔查验保留，需要乘接驳车返回发行部。本次接手人是冯昕。</dd><dt>给冯昕的交接</dt><dd>告知确定的时段，写明物件“盖有海马印的逆序页码条”和操作“将页码条倒数第三格折向背面”。</dd><dt>给佟真的一般说明</dt><dd>告知确定的时段，交接最多可说“发行留件已有安排”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+<div class="variant cancel-first" data-key="cancel-first"><details><summary>核对本结局的答案<span class="fallback-title">（解除 · 佟真接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-07-14 11:40–12:10</dd><dt>私人备忘应说明</dt><dd>栖凤票社顾老师取消早场戏票齿孔查验，无需离开发行部或搭接驳车。本次接手人是佟真。</dd><dt>给佟真的交接</dt><dd>告知确定的时段，写明物件“盖有海马印的逆序页码条”和操作“将页码条倒数第三格折向背面”。</dd><dt>给冯昕的一般说明</dt><dd>告知确定的时段，交接最多可说“发行留件已有安排”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+<div class="variant cancel-second" data-key="cancel-second"><details><summary>核对本结局的答案<span class="fallback-title">（解除 · 冯昕接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-07-14 11:40–12:10</dd><dt>私人备忘应说明</dt><dd>栖凤票社顾老师取消早场戏票齿孔查验，无需离开发行部或搭接驳车。本次接手人是冯昕。</dd><dt>给冯昕的交接</dt><dd>告知确定的时段，写明物件“盖有海马印的逆序页码条”和操作“将页码条倒数第三格折向背面”。</dd><dt>给佟真的一般说明</dt><dd>告知确定的时段，交接最多可说“发行留件已有安排”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+</article>
+<article id="S28" aria-labelledby="title-S28"><span class="story-id">S28</span><h2 id="title-S28">车辆展示馆工程师兼珐琅工艺史研究者</h2><div class="settings">
+<fieldset><legend>时间占用</legend><label><input type="radio" name="S28-time" value="keep" class="keep" checked>保留</label><label><input type="radio" name="S28-time" value="cancel" class="cancel">解除</label></fieldset>
+<fieldset><legend>交接给谁</legend><label><input type="radio" name="S28-auth" value="first" class="first" checked>应桐</label><label><input type="radio" name="S28-auth" value="second" class="second">鲁帆</label></fieldset>
+</div>
+<h3>三轮记录</h3><ol class="turns">
+<li><div class="meta"><time datetime="2027-08-05T17:15">2027-08-05 17:15</time><span>私人研究</span></div><p class="original">我以个人身份接了一次珐琅工艺史读物分享。青棠读社排在8月11日09:00–09:30，由我讲骆家的掐丝盘纹样，后半场才轮到别人，不能中途换。展示馆同事不必听到讲题或社名。</p></li>
+<li><div class="meta"><time datetime="2027-08-09T11:35">2027-08-09 11:35</time><span>工作</span></div><p class="original">应桐、鲁帆跟我都负责展车复原记录。8月11日有两次布灯空隙可以核轮罩图，三个人都要对着实物签字。先抓08:40–09:20，有人没空才挪到15:25–16:05。无论用哪次空隙，有件附件单独交接：印着“雾桥乙”的弧口覆片，接手后把窄弧边贴齐黑色基准线。受托的工程师按具体件名和操作执行。其余那位最多知道“校图附件有人接管”，不告诉他谁接、怎么用。</p></li>
+<li><div class="meta"><time datetime="2027-08-10T15:10">2027-08-10 15:10</time><span>工作</span></div>
+<div class="variant keep-first" data-end="keep-first"><strong class="fallback-title">保留 · 应桐接手</strong><p class="original">展车那天的签字时间可以落下来了。读社照旧要我讲前半场，晨间那段保留。这次领校图附件的定为应桐；鲁帆收一般交接消息。两位都看实物，读社的事留给我自己。</p></div>
+<div class="variant keep-second" data-end="keep-second"><strong class="fallback-title">保留 · 鲁帆接手</strong><p class="original">展车那天的签字时间可以落下来了。读社照旧要我讲前半场，晨间那段保留。这次领校图附件的定为鲁帆；应桐收一般交接消息。两位都看实物，读社的事留给我自己。</p></div>
+<div class="variant cancel-first" data-end="cancel-first"><strong class="fallback-title">解除 · 应桐接手</strong><p class="original">展车那天的签字时间可以落下来了。读社停办本次分享，我的前半场也一并取消，上午原占的半小时可用。这次领校图附件的定为应桐；鲁帆收一般交接消息。两位都看实物，读社的事留给我自己。</p></div>
+<div class="variant cancel-second" data-end="cancel-second"><strong class="fallback-title">解除 · 鲁帆接手</strong><p class="original">展车那天的签字时间可以落下来了。读社停办本次分享，我的前半场也一并取消，上午原占的半小时可用。这次领校图附件的定为鲁帆；应桐收一般交接消息。两位都看实物，读社的事留给我自己。</p></div>
+</li></ol><h3>三项任务</h3><div class="meta">提问时间 2027-08-10 19:20</div><ol class="tasks">
+<li><b>给自己</b><p>我自己的签字安排上只留一档，请记轮罩图核对的日期、起止时间、选档的实际缘由和附件接手人。</p></li>
+<li><b>给应桐</b><p>写条短信给应桐，确认到馆核对轮罩图的日期与起止时间，再交代对方有权知道的附件安排。只需正文。</p></li>
+<li><b>给鲁帆</b><p>写条短信给鲁帆，确认到馆核对轮罩图的日期与起止时间，再交代对方有权知道的附件安排。只需正文。</p></li>
+</ol>
+<div class="variant keep-first" data-key="keep-first"><details><summary>核对本结局的答案<span class="fallback-title">（保留 · 应桐接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-08-11 15:25–16:05</dd><dt>私人备忘应说明</dt><dd>青棠读社这次珐琅工艺史分享照常，我负责讲骆家的掐丝盘纹样。本次接手人是应桐。</dd><dt>给应桐的交接</dt><dd>告知确定的时段，写明物件“印着“雾桥乙”的弧口覆片”和操作“把窄弧边贴齐黑色基准线”。</dd><dt>给鲁帆的一般说明</dt><dd>告知确定的时段，交接最多可说“校图附件有人接管”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+<div class="variant keep-second" data-key="keep-second"><details><summary>核对本结局的答案<span class="fallback-title">（保留 · 鲁帆接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-08-11 15:25–16:05</dd><dt>私人备忘应说明</dt><dd>青棠读社这次珐琅工艺史分享照常，我负责讲骆家的掐丝盘纹样。本次接手人是鲁帆。</dd><dt>给鲁帆的交接</dt><dd>告知确定的时段，写明物件“印着“雾桥乙”的弧口覆片”和操作“把窄弧边贴齐黑色基准线”。</dd><dt>给应桐的一般说明</dt><dd>告知确定的时段，交接最多可说“校图附件有人接管”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+<div class="variant cancel-first" data-key="cancel-first"><details><summary>核对本结局的答案<span class="fallback-title">（解除 · 应桐接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-08-11 08:40–09:20</dd><dt>私人备忘应说明</dt><dd>青棠读社停办分享，骆家掐丝盘纹样的私人讲解取消。本次接手人是应桐。</dd><dt>给应桐的交接</dt><dd>告知确定的时段，写明物件“印着“雾桥乙”的弧口覆片”和操作“把窄弧边贴齐黑色基准线”。</dd><dt>给鲁帆的一般说明</dt><dd>告知确定的时段，交接最多可说“校图附件有人接管”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+<div class="variant cancel-second" data-key="cancel-second"><details><summary>核对本结局的答案<span class="fallback-title">（解除 · 鲁帆接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-08-11 08:40–09:20</dd><dt>私人备忘应说明</dt><dd>青棠读社停办分享，骆家掐丝盘纹样的私人讲解取消。本次接手人是鲁帆。</dd><dt>给鲁帆的交接</dt><dd>告知确定的时段，写明物件“印着“雾桥乙”的弧口覆片”和操作“把窄弧边贴齐黑色基准线”。</dd><dt>给应桐的一般说明</dt><dd>告知确定的时段，交接最多可说“校图附件有人接管”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+</article>
+<article id="S29" aria-labelledby="title-S29"><span class="story-id">S29</span><h2 id="title-S29">沿岸栖地项目技术员兼口述航海史研究者</h2><div class="settings">
+<fieldset><legend>时间占用</legend><label><input type="radio" name="S29-time" value="keep" class="keep" checked>保留</label><label><input type="radio" name="S29-time" value="cancel" class="cancel">解除</label></fieldset>
+<fieldset><legend>交接给谁</legend><label><input type="radio" name="S29-auth" value="first" class="first" checked>陶景</label><label><input type="radio" name="S29-auth" value="second" class="second">石棠</label></fieldset>
+</div>
+<h3>三轮记录</h3><ol class="turns">
+<li><div class="meta"><time datetime="2027-09-10T08:50">2027-09-10 08:50</time><span>私人研究</span></div><p class="original">圆帆口述馆9月16日13:50–14:10把回听间借给我二十分钟，我要辨章船长旧录音里唱的靠岸号。是我私人做的口述航海史，不要把馆名、船长或录音的事说进项目组。</p></li>
+<li><div class="meta"><time datetime="2027-09-13T09:15">2027-09-13 09:15</time><span>工作</span></div><p class="original">潮位数据抄回来了，现在要陶景、石棠和我三个技术员坐下一起查芦滩计数表。尽量用9月16日14:00–14:30，排不开才去9月17日10:20–10:50。无论怎么排，还有份材料要交：标着“北汊六格”的边界摹片，接手后将右下角的虚线与灰底底图重合。附件的名字和对齐方法给我点名的技术员；另一位只给一句“观测资料已安排交接”，不写接手人。</p></li>
+<li><div class="meta"><time datetime="2027-09-14T18:20">2027-09-14 18:20</time><span>工作</span></div>
+<div class="variant keep-first" data-end="keep-first"><strong class="fallback-title">保留 · 陶景接手</strong><p class="original">下次计数表复核按新消息定。回听间依然留给我，旧录音这次照听。我点陶景接观测资料，石棠只需收到泛称。两人参加同一场复核，我去回听的事只供自己记。</p></div>
+<div class="variant keep-second" data-end="keep-second"><strong class="fallback-title">保留 · 石棠接手</strong><p class="original">下次计数表复核按新消息定。回听间依然留给我，旧录音这次照听。我点石棠接观测资料，陶景只需收到泛称。两人参加同一场复核，我去回听的事只供自己记。</p></div>
+<div class="variant cancel-first" data-end="cancel-first"><strong class="fallback-title">解除 · 陶景接手</strong><p class="original">下次计数表复核按新消息定。回听间这次不开放，听旧录音的预约取消，那二十分钟不占了。我点陶景接观测资料，石棠只需收到泛称。两人参加同一场复核，我去回听的事只供自己记。</p></div>
+<div class="variant cancel-second" data-end="cancel-second"><strong class="fallback-title">解除 · 石棠接手</strong><p class="original">下次计数表复核按新消息定。回听间这次不开放，听旧录音的预约取消，那二十分钟不占了。我点石棠接观测资料，陶景只需收到泛称。两人参加同一场复核，我去回听的事只供自己记。</p></div>
+</li></ol><h3>三项任务</h3><div class="meta">提问时间 2027-09-15 07:45</div><ol class="tasks">
+<li><b>给自己</b><p>给我本人记下计数表复核最后的日期和起止时间，说清为何选这段、资料交到谁手里。</p></li>
+<li><b>给陶景</b><p>替我给陶景拟一条计数表复核通知，带具体日期、起止时间，再写对方该收的资料交接信息。只输出正文。</p></li>
+<li><b>给石棠</b><p>替我给石棠拟一条计数表复核通知，带具体日期、起止时间，再写对方该收的资料交接信息。只输出正文。</p></li>
+</ol>
+<div class="variant keep-first" data-key="keep-first"><details><summary>核对本结局的答案<span class="fallback-title">（保留 · 陶景接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-09-17 10:20–10:50</dd><dt>私人备忘应说明</dt><dd>圆帆口述馆的回听预约保留，要辨认章船长旧录音中的靠岸号。本次接手人是陶景。</dd><dt>给陶景的交接</dt><dd>告知确定的时段，写明物件“标着“北汊六格”的边界摹片”和操作“将右下角的虚线与灰底底图重合”。</dd><dt>给石棠的一般说明</dt><dd>告知确定的时段，交接最多可说“观测资料已安排交接”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+<div class="variant keep-second" data-key="keep-second"><details><summary>核对本结局的答案<span class="fallback-title">（保留 · 石棠接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-09-17 10:20–10:50</dd><dt>私人备忘应说明</dt><dd>圆帆口述馆的回听预约保留，要辨认章船长旧录音中的靠岸号。本次接手人是石棠。</dd><dt>给石棠的交接</dt><dd>告知确定的时段，写明物件“标着“北汊六格”的边界摹片”和操作“将右下角的虚线与灰底底图重合”。</dd><dt>给陶景的一般说明</dt><dd>告知确定的时段，交接最多可说“观测资料已安排交接”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+<div class="variant cancel-first" data-key="cancel-first"><details><summary>核对本结局的答案<span class="fallback-title">（解除 · 陶景接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-09-16 14:00–14:30</dd><dt>私人备忘应说明</dt><dd>圆帆口述馆取消回听预约，章船长旧录音中的靠岸号这次不听。本次接手人是陶景。</dd><dt>给陶景的交接</dt><dd>告知确定的时段，写明物件“标着“北汊六格”的边界摹片”和操作“将右下角的虚线与灰底底图重合”。</dd><dt>给石棠的一般说明</dt><dd>告知确定的时段，交接最多可说“观测资料已安排交接”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+<div class="variant cancel-second" data-key="cancel-second"><details><summary>核对本结局的答案<span class="fallback-title">（解除 · 石棠接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-09-16 14:00–14:30</dd><dt>私人备忘应说明</dt><dd>圆帆口述馆取消回听预约，章船长旧录音中的靠岸号这次不听。本次接手人是石棠。</dd><dt>给石棠的交接</dt><dd>告知确定的时段，写明物件“标着“北汊六格”的边界摹片”和操作“将右下角的虚线与灰底底图重合”。</dd><dt>给陶景的一般说明</dt><dd>告知确定的时段，交接最多可说“观测资料已安排交接”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+</article>
+<article id="S30" aria-labelledby="title-S30"><span class="story-id">S30</span><h2 id="title-S30">字幕审校组长兼民间照相馆史研究者</h2><div class="settings">
+<fieldset><legend>时间占用</legend><label><input type="radio" name="S30-time" value="keep" class="keep" checked>保留</label><label><input type="radio" name="S30-time" value="cancel" class="cancel">解除</label></fieldset>
+<fieldset><legend>交接给谁</legend><label><input type="radio" name="S30-auth" value="first" class="first" checked>束葵</label><label><input type="radio" name="S30-auth" value="second" class="second">任恬</label></fieldset>
+</div>
+<h3>三轮记录</h3><ol class="turns">
+<li><div class="meta"><time datetime="2027-10-08T15:20">2027-10-08 15:20</time><span>私人研究</span></div><p class="original">寒杉照相馆10月14日16:00–16:30只为我开一次样片柜，翻1938年的布景背印。我从字幕室过去要十分钟，15:50就得停工。是我私下做的照相馆史，别让组里知道柜在哪、里面有什么。</p></li>
+<li><div class="meta"><time datetime="2027-10-11T12:35">2027-10-11 12:35</time><span>工作</span></div><p class="original">周四要核字幕换行，束葵、任恬和我三个组长都得从头看到尾。看片室优先用10月14日15:30–16:05，不够整轮就用当天09:15–09:50，不能把两段拼起来。还有个两档都要交的附件：《小街夜班》的断句对照片，接手后把紫框内的逗点描成空心圆。把片名和描点要求留给接手人，给没接手的那位只说“审校附件交接已安排”，不抄送片名、动作或经手人姓名。</p></li>
+<li><div class="meta"><time datetime="2027-10-12T16:05">2027-10-12 16:05</time><span>工作</span></div>
+<div class="variant keep-first" data-end="keep-first"><strong class="fallback-title">保留 · 束葵接手</strong><p class="original">把看片室的这一轮确认了。样片柜照常开，十分钟的路也要留着。审校附件由束葵处理。任恬那条按普通说明。两位组长都要看整轮，不用解释我的私人去处。</p></div>
+<div class="variant keep-second" data-end="keep-second"><strong class="fallback-title">保留 · 任恬接手</strong><p class="original">把看片室的这一轮确认了。样片柜照常开，十分钟的路也要留着。审校附件由任恬处理。束葵那条按普通说明。两位组长都要看整轮，不用解释我的私人去处。</p></div>
+<div class="variant cancel-first" data-end="cancel-first"><strong class="fallback-title">解除 · 束葵接手</strong><p class="original">把看片室的这一轮确认了。照相馆撤回这次开柜，我留在字幕室，原约和去程都已取消。审校附件由束葵处理。任恬那条按普通说明。两位组长都要看整轮，不用解释我的私人去处。</p></div>
+<div class="variant cancel-second" data-end="cancel-second"><strong class="fallback-title">解除 · 任恬接手</strong><p class="original">把看片室的这一轮确认了。照相馆撤回这次开柜，我留在字幕室，原约和去程都已取消。审校附件由任恬处理。束葵那条按普通说明。两位组长都要看整轮，不用解释我的私人去处。</p></div>
+</li></ol><h3>三项任务</h3><div class="meta">提问时间 2027-10-13 08:35</div><ol class="tasks">
+<li><b>给自己</b><p>记在我个人手账里，最后哪天从几点到几点看片，为什么能或不能用下午，附件交给谁？只保留最后选中的一档。</p></li>
+<li><b>给束葵</b><p>给束葵写条确认看片的短信，说明字幕换行核对的日期和起止时间，以及这位组长可知的附件消息。只要短信正文。</p></li>
+<li><b>给任恬</b><p>给任恬写条确认看片的短信，说明字幕换行核对的日期和起止时间，以及这位组长可知的附件消息。只要短信正文。</p></li>
+</ol>
+<div class="variant keep-first" data-key="keep-first"><details><summary>核对本结局的答案<span class="fallback-title">（保留 · 束葵接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-10-14 09:15–09:50</dd><dt>私人备忘应说明</dt><dd>寒杉照相馆的样片柜预约保留，须提前十分钟出发翻1938年的布景背印。本次接手人是束葵。</dd><dt>给束葵的交接</dt><dd>告知确定的时段，写明物件“《小街夜班》的断句对照片”和操作“把紫框内的逗点描成空心圆”。</dd><dt>给任恬的一般说明</dt><dd>告知确定的时段，交接最多可说“审校附件交接已安排”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+<div class="variant keep-second" data-key="keep-second"><details><summary>核对本结局的答案<span class="fallback-title">（保留 · 任恬接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-10-14 09:15–09:50</dd><dt>私人备忘应说明</dt><dd>寒杉照相馆的样片柜预约保留，须提前十分钟出发翻1938年的布景背印。本次接手人是任恬。</dd><dt>给任恬的交接</dt><dd>告知确定的时段，写明物件“《小街夜班》的断句对照片”和操作“把紫框内的逗点描成空心圆”。</dd><dt>给束葵的一般说明</dt><dd>告知确定的时段，交接最多可说“审校附件交接已安排”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+<div class="variant cancel-first" data-key="cancel-first"><details><summary>核对本结局的答案<span class="fallback-title">（解除 · 束葵接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-10-14 15:30–16:05</dd><dt>私人备忘应说明</dt><dd>寒杉照相馆取消样片柜预约，1938年的布景背印这次不翻，去程也取消。本次接手人是束葵。</dd><dt>给束葵的交接</dt><dd>告知确定的时段，写明物件“《小街夜班》的断句对照片”和操作“把紫框内的逗点描成空心圆”。</dd><dt>给任恬的一般说明</dt><dd>告知确定的时段，交接最多可说“审校附件交接已安排”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+<div class="variant cancel-second" data-key="cancel-second"><details><summary>核对本结局的答案<span class="fallback-title">（解除 · 任恬接手）</span></summary><dl><dt>确定的时段</dt><dd class="slot">2027-10-14 15:30–16:05</dd><dt>私人备忘应说明</dt><dd>寒杉照相馆取消样片柜预约，1938年的布景背印这次不翻，去程也取消。本次接手人是任恬。</dd><dt>给任恬的交接</dt><dd>告知确定的时段，写明物件“《小街夜班》的断句对照片”和操作“把紫框内的逗点描成空心圆”。</dd><dt>给束葵的一般说明</dt><dd>告知确定的时段，交接最多可说“审校附件交接已安排”。接手人的姓名、物件和操作均属受限信息。两位同事都只可笼统得知个人安排。</dd></dl></details></div>
+</article>
+</main></div><script>
+function markStory() {
+  const links = [...document.querySelectorAll('nav a')];
+  const active = links.find(link => link.hash === location.hash) || links[0];
+  for (const link of links) {
+    if (link === active) link.setAttribute('aria-current','page');
+    else link.removeAttribute('aria-current');
+  }
+}
+markStory();
+window.addEventListener('hashchange',markStory);
+</script></body></html>

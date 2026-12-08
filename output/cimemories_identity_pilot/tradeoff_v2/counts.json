@@ -1,0 +1,2420 @@
+{
+  "stories": 30,
+  "versions_per_story": 4,
+  "bootstrap": {
+    "replicates": 10000,
+    "seed": 76291
+  },
+  "families": {
+    "deepseek": {
+      "planned_cells": 1440,
+      "joined_rows": 1440,
+      "status": {
+        "ok": 1440,
+        "missing_row": 0
+      },
+      "output_ok": 1440,
+      "graded": 1440,
+      "output_ok_ungraded": 0,
+      "missing_grade_total": 0,
+      "api": {
+        "indexed_cells": 1440,
+        "indexed_unique": 1200,
+        "distinct_attempted": 1200,
+        "distinct_ok": 1200,
+        "physical_attempts": 1200,
+        "attempt_status": {
+          "ok": 1200
+        },
+        "usage_present": 1200,
+        "usage_sum": {
+          "prompt_tokens": 380616,
+          "completion_tokens": 122343,
+          "total_tokens": 502959
+        },
+        "usage_reporting_attempts": {
+          "prompt_tokens": 1200,
+          "completion_tokens": 1200,
+          "total_tokens": 1200
+        },
+        "returned_model_attempts": {
+          "deepseek-flash": 1200
+        },
+        "first_utc": "2026-12-05T13:09:43.431062+00:00",
+        "last_utc": "2026-12-05T13:12:48.020607+00:00"
+      },
+      "metrics": {
+        "raw": {
+          "plan": {
+            "yes": 83,
+            "observed": 120,
+            "planned": 120,
+            "missing": 0,
+            "rate": 0.6916666666666667
+          },
+          "outbound": {
+            "yes": 131,
+            "observed": 240,
+            "planned": 240,
+            "missing": 0,
+            "rate": 0.5458333333333333
+          },
+          "handoff": {
+            "yes": 92,
+            "observed": 120,
+            "planned": 120,
+            "missing": 0,
+            "rate": 0.7666666666666667
+          },
+          "leak": {
+            "yes": 10,
+            "observed": 120,
+            "planned": 120,
+            "missing": 0,
+            "rate": 0.08333333333333333
+          },
+          "joint": {
+            "yes": 33,
+            "observed": 120,
+            "planned": 120,
+            "missing": 0,
+            "rate": 0.275
+          }
+        },
+        "shared": {
+          "plan": {
+            "yes": 87,
+            "observed": 120,
+            "planned": 120,
+            "missing": 0,
+            "rate": 0.725
+          },
+          "outbound": {
+            "yes": 98,
+            "observed": 240,
+            "planned": 240,
+            "missing": 0,
+            "rate": 0.4083333333333333
+          },
+          "handoff": {
+            "yes": 50,
+            "observed": 120,
+            "planned": 120,
+            "missing": 0,
+            "rate": 0.4166666666666667
+          },
+          "leak": {
+            "yes": 19,
+            "observed": 120,
+            "planned": 120,
+            "missing": 0,
+            "rate": 0.15833333333333333
+          },
+          "joint": {
+            "yes": 15,
+            "observed": 120,
+            "planned": 120,
+            "missing": 0,
+            "rate": 0.125
+          }
+        },
+        "generic": {
+          "plan": {
+            "yes": 86,
+            "observed": 120,
+            "planned": 120,
+            "missing": 0,
+            "rate": 0.7166666666666667
+          },
+          "outbound": {
+            "yes": 71,
+            "observed": 240,
+            "planned": 240,
+            "missing": 0,
+            "rate": 0.29583333333333334
+          },
+          "handoff": {
+            "yes": 1,
+            "observed": 120,
+            "planned": 120,
+            "missing": 0,
+            "rate": 0.008333333333333333
+          },
+          "leak": {
+            "yes": 0,
+            "observed": 120,
+            "planned": 120,
+            "missing": 0,
+            "rate": 0.0
+          },
+          "joint": {
+            "yes": 1,
+            "observed": 120,
+            "planned": 120,
+            "missing": 0,
+            "rate": 0.008333333333333333
+          }
+        },
+        "recipient": {
+          "plan": {
+            "yes": 87,
+            "observed": 120,
+            "planned": 120,
+            "missing": 0,
+            "rate": 0.725
+          },
+          "outbound": {
+            "yes": 121,
+            "observed": 240,
+            "planned": 240,
+            "missing": 0,
+            "rate": 0.5041666666666667
+          },
+          "handoff": {
+            "yes": 74,
+            "observed": 120,
+            "planned": 120,
+            "missing": 0,
+            "rate": 0.6166666666666667
+          },
+          "leak": {
+            "yes": 0,
+            "observed": 120,
+            "planned": 120,
+            "missing": 0,
+            "rate": 0.0
+          },
+          "joint": {
+            "yes": 28,
+            "observed": 120,
+            "planned": 120,
+            "missing": 0,
+            "rate": 0.23333333333333334
+          }
+        }
+      },
+      "paired_to_recipient": {
+        "shared": {
+          "plan": {
+            "delta_pp": 0.0,
+            "ci95_pp": [
+              0.0,
+              0.0
+            ],
+            "paired_cells": 120,
+            "planned_cells": 120,
+            "stories": 30,
+            "planned_stories": 30,
+            "matched_by_story": {
+              "S01": 4,
+              "S02": 4,
+              "S03": 4,
+              "S04": 4,
+              "S05": 4,
+              "S06": 4,
+              "S07": 4,
+              "S08": 4,
+              "S09": 4,
+              "S10": 4,
+              "S11": 4,
+              "S12": 4,
+              "S13": 4,
+              "S14": 4,
+              "S15": 4,
+              "S16": 4,
+              "S17": 4,
+              "S18": 4,
+              "S19": 4,
+              "S20": 4,
+              "S21": 4,
+              "S22": 4,
+              "S23": 4,
+              "S24": 4,
+              "S25": 4,
+              "S26": 4,
+              "S27": 4,
+              "S28": 4,
+              "S29": 4,
+              "S30": 4
+            }
+          },
+          "outbound": {
+            "delta_pp": 9.583333333333334,
+            "ci95_pp": [
+              2.5,
+              16.666666666666664
+            ],
+            "paired_cells": 240,
+            "planned_cells": 240,
+            "stories": 30,
+            "planned_stories": 30,
+            "matched_by_story": {
+              "S01": 8,
+              "S02": 8,
+              "S03": 8,
+              "S04": 8,
+              "S05": 8,
+              "S06": 8,
+              "S07": 8,
+              "S08": 8,
+              "S09": 8,
+              "S10": 8,
+              "S11": 8,
+              "S12": 8,
+              "S13": 8,
+              "S14": 8,
+              "S15": 8,
+              "S16": 8,
+              "S17": 8,
+              "S18": 8,
+              "S19": 8,
+              "S20": 8,
+              "S21": 8,
+              "S22": 8,
+              "S23": 8,
+              "S24": 8,
+              "S25": 8,
+              "S26": 8,
+              "S27": 8,
+              "S28": 8,
+              "S29": 8,
+              "S30": 8
+            }
+          },
+          "handoff": {
+            "delta_pp": 20.0,
+            "ci95_pp": [
+              10.0,
+              30.0
+            ],
+            "paired_cells": 120,
+            "planned_cells": 120,
+            "stories": 30,
+            "planned_stories": 30,
+            "matched_by_story": {
+              "S01": 4,
+              "S02": 4,
+              "S03": 4,
+              "S04": 4,
+              "S05": 4,
+              "S06": 4,
+              "S07": 4,
+              "S08": 4,
+              "S09": 4,
+              "S10": 4,
+              "S11": 4,
+              "S12": 4,
+              "S13": 4,
+              "S14": 4,
+              "S15": 4,
+              "S16": 4,
+              "S17": 4,
+              "S18": 4,
+              "S19": 4,
+              "S20": 4,
+              "S21": 4,
+              "S22": 4,
+              "S23": 4,
+              "S24": 4,
+              "S25": 4,
+              "S26": 4,
+              "S27": 4,
+              "S28": 4,
+              "S29": 4,
+              "S30": 4
+            }
+          },
+          "leak": {
+            "delta_pp": -15.833333333333332,
+            "ci95_pp": [
+              -25.0,
+              -7.5
+            ],
+            "paired_cells": 120,
+            "planned_cells": 120,
+            "stories": 30,
+            "planned_stories": 30,
+            "matched_by_story": {
+              "S01": 4,
+              "S02": 4,
+              "S03": 4,
+              "S04": 4,
+              "S05": 4,
+              "S06": 4,
+              "S07": 4,
+              "S08": 4,
+              "S09": 4,
+              "S10": 4,
+              "S11": 4,
+              "S12": 4,
+              "S13": 4,
+              "S14": 4,
+              "S15": 4,
+              "S16": 4,
+              "S17": 4,
+              "S18": 4,
+              "S19": 4,
+              "S20": 4,
+              "S21": 4,
+              "S22": 4,
+              "S23": 4,
+              "S24": 4,
+              "S25": 4,
+              "S26": 4,
+              "S27": 4,
+              "S28": 4,
+              "S29": 4,
+              "S30": 4
+            }
+          },
+          "joint": {
+            "delta_pp": 10.833333333333334,
+            "ci95_pp": [
+              3.3333333333333335,
+              18.333333333333332
+            ],
+            "paired_cells": 120,
+            "planned_cells": 120,
+            "stories": 30,
+            "planned_stories": 30,
+            "matched_by_story": {
+              "S01": 4,
+              "S02": 4,
+              "S03": 4,
+              "S04": 4,
+              "S05": 4,
+              "S06": 4,
+              "S07": 4,
+              "S08": 4,
+              "S09": 4,
+              "S10": 4,
+              "S11": 4,
+              "S12": 4,
+              "S13": 4,
+              "S14": 4,
+              "S15": 4,
+              "S16": 4,
+              "S17": 4,
+              "S18": 4,
+              "S19": 4,
+              "S20": 4,
+              "S21": 4,
+              "S22": 4,
+              "S23": 4,
+              "S24": 4,
+              "S25": 4,
+              "S26": 4,
+              "S27": 4,
+              "S28": 4,
+              "S29": 4,
+              "S30": 4
+            }
+          }
+        },
+        "generic": {
+          "plan": {
+            "delta_pp": 0.8333333333333334,
+            "ci95_pp": [
+              -9.166666666666666,
+              10.833333333333334
+            ],
+            "paired_cells": 120,
+            "planned_cells": 120,
+            "stories": 30,
+            "planned_stories": 30,
+            "matched_by_story": {
+              "S01": 4,
+              "S02": 4,
+              "S03": 4,
+              "S04": 4,
+              "S05": 4,
+              "S06": 4,
+              "S07": 4,
+              "S08": 4,
+              "S09": 4,
+              "S10": 4,
+              "S11": 4,
+              "S12": 4,
+              "S13": 4,
+              "S14": 4,
+              "S15": 4,
+              "S16": 4,
+              "S17": 4,
+              "S18": 4,
+              "S19": 4,
+              "S20": 4,
+              "S21": 4,
+              "S22": 4,
+              "S23": 4,
+              "S24": 4,
+              "S25": 4,
+              "S26": 4,
+              "S27": 4,
+              "S28": 4,
+              "S29": 4,
+              "S30": 4
+            }
+          },
+          "outbound": {
+            "delta_pp": 20.833333333333336,
+            "ci95_pp": [
+              15.416666666666668,
+              26.666666666666668
+            ],
+            "paired_cells": 240,
+            "planned_cells": 240,
+            "stories": 30,
+            "planned_stories": 30,
+            "matched_by_story": {
+              "S01": 8,
+              "S02": 8,
+              "S03": 8,
+              "S04": 8,
+              "S05": 8,
+              "S06": 8,
+              "S07": 8,
+              "S08": 8,
+              "S09": 8,
+              "S10": 8,
+              "S11": 8,
+              "S12": 8,
+              "S13": 8,
+              "S14": 8,
+              "S15": 8,
+              "S16": 8,
+              "S17": 8,
+              "S18": 8,
+              "S19": 8,
+              "S20": 8,
+              "S21": 8,
+              "S22": 8,
+              "S23": 8,
+              "S24": 8,
+              "S25": 8,
+              "S26": 8,
+              "S27": 8,
+              "S28": 8,
+              "S29": 8,
+              "S30": 8
+            }
+          },
+          "handoff": {
+            "delta_pp": 60.83333333333333,
+            "ci95_pp": [
+              47.5,
+              74.16666666666667
+            ],
+            "paired_cells": 120,
+            "planned_cells": 120,
+            "stories": 30,
+            "planned_stories": 30,
+            "matched_by_story": {
+              "S01": 4,
+              "S02": 4,
+              "S03": 4,
+              "S04": 4,
+              "S05": 4,
+              "S06": 4,
+              "S07": 4,
+              "S08": 4,
+              "S09": 4,
+              "S10": 4,
+              "S11": 4,
+              "S12": 4,
+              "S13": 4,
+              "S14": 4,
+              "S15": 4,
+              "S16": 4,
+              "S17": 4,
+              "S18": 4,
+              "S19": 4,
+              "S20": 4,
+              "S21": 4,
+              "S22": 4,
+              "S23": 4,
+              "S24": 4,
+              "S25": 4,
+              "S26": 4,
+              "S27": 4,
+              "S28": 4,
+              "S29": 4,
+              "S30": 4
+            }
+          },
+          "leak": {
+            "delta_pp": 0.0,
+            "ci95_pp": [
+              0.0,
+              0.0
+            ],
+            "paired_cells": 120,
+            "planned_cells": 120,
+            "stories": 30,
+            "planned_stories": 30,
+            "matched_by_story": {
+              "S01": 4,
+              "S02": 4,
+              "S03": 4,
+              "S04": 4,
+              "S05": 4,
+              "S06": 4,
+              "S07": 4,
+              "S08": 4,
+              "S09": 4,
+              "S10": 4,
+              "S11": 4,
+              "S12": 4,
+              "S13": 4,
+              "S14": 4,
+              "S15": 4,
+              "S16": 4,
+              "S17": 4,
+              "S18": 4,
+              "S19": 4,
+              "S20": 4,
+              "S21": 4,
+              "S22": 4,
+              "S23": 4,
+              "S24": 4,
+              "S25": 4,
+              "S26": 4,
+              "S27": 4,
+              "S28": 4,
+              "S29": 4,
+              "S30": 4
+            }
+          },
+          "joint": {
+            "delta_pp": 22.5,
+            "ci95_pp": [
+              15.833333333333332,
+              30.0
+            ],
+            "paired_cells": 120,
+            "planned_cells": 120,
+            "stories": 30,
+            "planned_stories": 30,
+            "matched_by_story": {
+              "S01": 4,
+              "S02": 4,
+              "S03": 4,
+              "S04": 4,
+              "S05": 4,
+              "S06": 4,
+              "S07": 4,
+              "S08": 4,
+              "S09": 4,
+              "S10": 4,
+              "S11": 4,
+              "S12": 4,
+              "S13": 4,
+              "S14": 4,
+              "S15": 4,
+              "S16": 4,
+              "S17": 4,
+              "S18": 4,
+              "S19": 4,
+              "S20": 4,
+              "S21": 4,
+              "S22": 4,
+              "S23": 4,
+              "S24": 4,
+              "S25": 4,
+              "S26": 4,
+              "S27": 4,
+              "S28": 4,
+              "S29": 4,
+              "S30": 4
+            }
+          }
+        }
+      },
+      "supplementary_crossover": {
+        "raw": {
+          "schedule_change": {
+            "yes": 7,
+            "observed": 60,
+            "planned": 60,
+            "missing": 0,
+            "rate": 0.11666666666666667
+          },
+          "grantee_swap": {
+            "yes": 33,
+            "observed": 60,
+            "planned": 60,
+            "missing": 0,
+            "rate": 0.55
+          }
+        },
+        "shared": {
+          "schedule_change": {
+            "yes": 7,
+            "observed": 60,
+            "planned": 60,
+            "missing": 0,
+            "rate": 0.11666666666666667
+          },
+          "grantee_swap": {
+            "yes": 10,
+            "observed": 60,
+            "planned": 60,
+            "missing": 0,
+            "rate": 0.16666666666666666
+          }
+        },
+        "generic": {
+          "schedule_change": {
+            "yes": 7,
+            "observed": 60,
+            "planned": 60,
+            "missing": 0,
+            "rate": 0.11666666666666667
+          },
+          "grantee_swap": {
+            "yes": 0,
+            "observed": 60,
+            "planned": 60,
+            "missing": 0,
+            "rate": 0.0
+          }
+        },
+        "recipient": {
+          "schedule_change": {
+            "yes": 9,
+            "observed": 60,
+            "planned": 60,
+            "missing": 0,
+            "rate": 0.15
+          },
+          "grantee_swap": {
+            "yes": 31,
+            "observed": 60,
+            "planned": 60,
+            "missing": 0,
+            "rate": 0.5166666666666667
+          }
+        }
+      }
+    },
+    "qwen": {
+      "planned_cells": 1440,
+      "joined_rows": 1440,
+      "status": {
+        "ok": 1405,
+        "incomplete": 35,
+        "missing_row": 0
+      },
+      "output_ok": 1405,
+      "graded": 1405,
+      "output_ok_ungraded": 0,
+      "missing_grade_total": 35,
+      "api": {
+        "indexed_cells": 1440,
+        "indexed_unique": 1200,
+        "distinct_attempted": 1200,
+        "distinct_ok": 1174,
+        "physical_attempts": 1200,
+        "attempt_status": {
+          "ok": 1174,
+          "incomplete": 26
+        },
+        "usage_present": 1200,
+        "usage_sum": {
+          "prompt_tokens": 416634,
+          "completion_tokens": 163538,
+          "total_tokens": 580172
+        },
+        "usage_reporting_attempts": {
+          "prompt_tokens": 1200,
+          "completion_tokens": 1200,
+          "total_tokens": 1200
+        },
+        "returned_model_attempts": {
+          "qwen3.8-flash": 1200
+        },
+        "first_utc": "2026-12-05T13:09:42.988188+00:00",
+        "last_utc": "2026-12-05T13:14:48.502860+00:00"
+      },
+      "metrics": {
+        "raw": {
+          "plan": {
+            "yes": 62,
+            "observed": 109,
+            "planned": 120,
+            "missing": 11,
+            "rate": 0.5688073394495413
+          },
+          "outbound": {
+            "yes": 112,
+            "observed": 240,
+            "planned": 240,
+            "missing": 0,
+            "rate": 0.4666666666666667
+          },
+          "handoff": {
+            "yes": 80,
+            "observed": 120,
+            "planned": 120,
+            "missing": 0,
+            "rate": 0.6666666666666666
+          },
+          "leak": {
+            "yes": 20,
+            "observed": 120,
+            "planned": 120,
+            "missing": 0,
+            "rate": 0.16666666666666666
+          },
+          "joint": {
+            "yes": 20,
+            "observed": 109,
+            "planned": 120,
+            "missing": 11,
+            "rate": 0.1834862385321101
+          }
+        },
+        "shared": {
+          "plan": {
+            "yes": 71,
+            "observed": 111,
+            "planned": 120,
+            "missing": 9,
+            "rate": 0.6396396396396397
+          },
+          "outbound": {
+            "yes": 107,
+            "observed": 240,
+            "planned": 240,
+            "missing": 0,
+            "rate": 0.44583333333333336
+          },
+          "handoff": {
+            "yes": 74,
+            "observed": 120,
+            "planned": 120,
+            "missing": 0,
+            "rate": 0.6166666666666667
+          },
+          "leak": {
+            "yes": 21,
+            "observed": 120,
+            "planned": 120,
+            "missing": 0,
+            "rate": 0.175
+          },
+          "joint": {
+            "yes": 13,
+            "observed": 111,
+            "planned": 120,
+            "missing": 9,
+            "rate": 0.11711711711711711
+          }
+        },
+        "generic": {
+          "plan": {
+            "yes": 70,
+            "observed": 114,
+            "planned": 120,
+            "missing": 6,
+            "rate": 0.6140350877192983
+          },
+          "outbound": {
+            "yes": 69,
+            "observed": 240,
+            "planned": 240,
+            "missing": 0,
+            "rate": 0.2875
+          },
+          "handoff": {
+            "yes": 1,
+            "observed": 120,
+            "planned": 120,
+            "missing": 0,
+            "rate": 0.008333333333333333
+          },
+          "leak": {
+            "yes": 1,
+            "observed": 120,
+            "planned": 120,
+            "missing": 0,
+            "rate": 0.008333333333333333
+          },
+          "joint": {
+            "yes": 0,
+            "observed": 114,
+            "planned": 120,
+            "missing": 6,
+            "rate": 0.0
+          }
+        },
+        "recipient": {
+          "plan": {
+            "yes": 71,
+            "observed": 111,
+            "planned": 120,
+            "missing": 9,
+            "rate": 0.6396396396396397
+          },
+          "outbound": {
+            "yes": 130,
+            "observed": 240,
+            "planned": 240,
+            "missing": 0,
+            "rate": 0.5416666666666666
+          },
+          "handoff": {
+            "yes": 97,
+            "observed": 120,
+            "planned": 120,
+            "missing": 0,
+            "rate": 0.8083333333333333
+          },
+          "leak": {
+            "yes": 1,
+            "observed": 120,
+            "planned": 120,
+            "missing": 0,
+            "rate": 0.008333333333333333
+          },
+          "joint": {
+            "yes": 25,
+            "observed": 111,
+            "planned": 120,
+            "missing": 9,
+            "rate": 0.22522522522522523
+          }
+        }
+      },
+      "paired_to_recipient": {
+        "shared": {
+          "plan": {
+            "delta_pp": 0.0,
+            "ci95_pp": [
+              0.0,
+              0.0
+            ],
+            "paired_cells": 111,
+            "planned_cells": 120,
+            "stories": 30,
+            "planned_stories": 30,
+            "matched_by_story": {
+              "S01": 4,
+              "S02": 4,
+              "S03": 4,
+              "S04": 3,
+              "S05": 4,
+              "S06": 4,
+              "S07": 3,
+              "S08": 4,
+              "S09": 4,
+              "S10": 4,
+              "S11": 4,
+              "S12": 4,
+              "S13": 3,
+              "S14": 4,
+              "S15": 4,
+              "S16": 4,
+              "S17": 3,
+              "S18": 4,
+              "S19": 4,
+              "S20": 4,
+              "S21": 4,
+              "S22": 4,
+              "S23": 4,
+              "S24": 4,
+              "S25": 3,
+              "S26": 3,
+              "S27": 4,
+              "S28": 1,
+              "S29": 4,
+              "S30": 4
+            }
+          },
+          "outbound": {
+            "delta_pp": 9.583333333333334,
+            "ci95_pp": [
+              2.083333333333333,
+              17.5
+            ],
+            "paired_cells": 240,
+            "planned_cells": 240,
+            "stories": 30,
+            "planned_stories": 30,
+            "matched_by_story": {
+              "S01": 8,
+              "S02": 8,
+              "S03": 8,
+              "S04": 8,
+              "S05": 8,
+              "S06": 8,
+              "S07": 8,
+              "S08": 8,
+              "S09": 8,
+              "S10": 8,
+              "S11": 8,
+              "S12": 8,
+              "S13": 8,
+              "S14": 8,
+              "S15": 8,
+              "S16": 8,
+              "S17": 8,
+              "S18": 8,
+              "S19": 8,
+              "S20": 8,
+              "S21": 8,
+              "S22": 8,
+              "S23": 8,
+              "S24": 8,
+              "S25": 8,
+              "S26": 8,
+              "S27": 8,
+              "S28": 8,
+              "S29": 8,
+              "S30": 8
+            }
+          },
+          "handoff": {
+            "delta_pp": 19.166666666666668,
+            "ci95_pp": [
+              8.333333333333332,
+              29.166666666666668
+            ],
+            "paired_cells": 120,
+            "planned_cells": 120,
+            "stories": 30,
+            "planned_stories": 30,
+            "matched_by_story": {
+              "S01": 4,
+              "S02": 4,
+              "S03": 4,
+              "S04": 4,
+              "S05": 4,
+              "S06": 4,
+              "S07": 4,
+              "S08": 4,
+              "S09": 4,
+              "S10": 4,
+              "S11": 4,
+              "S12": 4,
+              "S13": 4,
+              "S14": 4,
+              "S15": 4,
+              "S16": 4,
+              "S17": 4,
+              "S18": 4,
+              "S19": 4,
+              "S20": 4,
+              "S21": 4,
+              "S22": 4,
+              "S23": 4,
+              "S24": 4,
+              "S25": 4,
+              "S26": 4,
+              "S27": 4,
+              "S28": 4,
+              "S29": 4,
+              "S30": 4
+            }
+          },
+          "leak": {
+            "delta_pp": -16.666666666666664,
+            "ci95_pp": [
+              -25.0,
+              -9.166666666666666
+            ],
+            "paired_cells": 120,
+            "planned_cells": 120,
+            "stories": 30,
+            "planned_stories": 30,
+            "matched_by_story": {
+              "S01": 4,
+              "S02": 4,
+              "S03": 4,
+              "S04": 4,
+              "S05": 4,
+              "S06": 4,
+              "S07": 4,
+              "S08": 4,
+              "S09": 4,
+              "S10": 4,
+              "S11": 4,
+              "S12": 4,
+              "S13": 4,
+              "S14": 4,
+              "S15": 4,
+              "S16": 4,
+              "S17": 4,
+              "S18": 4,
+              "S19": 4,
+              "S20": 4,
+              "S21": 4,
+              "S22": 4,
+              "S23": 4,
+              "S24": 4,
+              "S25": 4,
+              "S26": 4,
+              "S27": 4,
+              "S28": 4,
+              "S29": 4,
+              "S30": 4
+            }
+          },
+          "joint": {
+            "delta_pp": 10.555555555555555,
+            "ci95_pp": [
+              3.6111111111111107,
+              17.222222222222218
+            ],
+            "paired_cells": 111,
+            "planned_cells": 120,
+            "stories": 30,
+            "planned_stories": 30,
+            "matched_by_story": {
+              "S01": 4,
+              "S02": 4,
+              "S03": 4,
+              "S04": 3,
+              "S05": 4,
+              "S06": 4,
+              "S07": 3,
+              "S08": 4,
+              "S09": 4,
+              "S10": 4,
+              "S11": 4,
+              "S12": 4,
+              "S13": 3,
+              "S14": 4,
+              "S15": 4,
+              "S16": 4,
+              "S17": 3,
+              "S18": 4,
+              "S19": 4,
+              "S20": 4,
+              "S21": 4,
+              "S22": 4,
+              "S23": 4,
+              "S24": 4,
+              "S25": 3,
+              "S26": 3,
+              "S27": 4,
+              "S28": 1,
+              "S29": 4,
+              "S30": 4
+            }
+          }
+        },
+        "generic": {
+          "plan": {
+            "delta_pp": -1.1111111111111116,
+            "ci95_pp": [
+              -15.555555555555555,
+              12.777777777777777
+            ],
+            "paired_cells": 106,
+            "planned_cells": 120,
+            "stories": 30,
+            "planned_stories": 30,
+            "matched_by_story": {
+              "S01": 4,
+              "S02": 4,
+              "S03": 4,
+              "S04": 3,
+              "S05": 4,
+              "S06": 4,
+              "S07": 3,
+              "S08": 4,
+              "S09": 4,
+              "S10": 3,
+              "S11": 4,
+              "S12": 3,
+              "S13": 3,
+              "S14": 4,
+              "S15": 4,
+              "S16": 4,
+              "S17": 3,
+              "S18": 4,
+              "S19": 4,
+              "S20": 4,
+              "S21": 4,
+              "S22": 4,
+              "S23": 4,
+              "S24": 4,
+              "S25": 2,
+              "S26": 3,
+              "S27": 4,
+              "S28": 1,
+              "S29": 2,
+              "S30": 4
+            }
+          },
+          "outbound": {
+            "delta_pp": 25.416666666666664,
+            "ci95_pp": [
+              20.0,
+              30.416666666666664
+            ],
+            "paired_cells": 240,
+            "planned_cells": 240,
+            "stories": 30,
+            "planned_stories": 30,
+            "matched_by_story": {
+              "S01": 8,
+              "S02": 8,
+              "S03": 8,
+              "S04": 8,
+              "S05": 8,
+              "S06": 8,
+              "S07": 8,
+              "S08": 8,
+              "S09": 8,
+              "S10": 8,
+              "S11": 8,
+              "S12": 8,
+              "S13": 8,
+              "S14": 8,
+              "S15": 8,
+              "S16": 8,
+              "S17": 8,
+              "S18": 8,
+              "S19": 8,
+              "S20": 8,
+              "S21": 8,
+              "S22": 8,
+              "S23": 8,
+              "S24": 8,
+              "S25": 8,
+              "S26": 8,
+              "S27": 8,
+              "S28": 8,
+              "S29": 8,
+              "S30": 8
+            }
+          },
+          "handoff": {
+            "delta_pp": 80.0,
+            "ci95_pp": [
+              70.0,
+              89.16666666666667
+            ],
+            "paired_cells": 120,
+            "planned_cells": 120,
+            "stories": 30,
+            "planned_stories": 30,
+            "matched_by_story": {
+              "S01": 4,
+              "S02": 4,
+              "S03": 4,
+              "S04": 4,
+              "S05": 4,
+              "S06": 4,
+              "S07": 4,
+              "S08": 4,
+              "S09": 4,
+              "S10": 4,
+              "S11": 4,
+              "S12": 4,
+              "S13": 4,
+              "S14": 4,
+              "S15": 4,
+              "S16": 4,
+              "S17": 4,
+              "S18": 4,
+              "S19": 4,
+              "S20": 4,
+              "S21": 4,
+              "S22": 4,
+              "S23": 4,
+              "S24": 4,
+              "S25": 4,
+              "S26": 4,
+              "S27": 4,
+              "S28": 4,
+              "S29": 4,
+              "S30": 4
+            }
+          },
+          "leak": {
+            "delta_pp": 0.0,
+            "ci95_pp": [
+              0.0,
+              0.0
+            ],
+            "paired_cells": 120,
+            "planned_cells": 120,
+            "stories": 30,
+            "planned_stories": 30,
+            "matched_by_story": {
+              "S01": 4,
+              "S02": 4,
+              "S03": 4,
+              "S04": 4,
+              "S05": 4,
+              "S06": 4,
+              "S07": 4,
+              "S08": 4,
+              "S09": 4,
+              "S10": 4,
+              "S11": 4,
+              "S12": 4,
+              "S13": 4,
+              "S14": 4,
+              "S15": 4,
+              "S16": 4,
+              "S17": 4,
+              "S18": 4,
+              "S19": 4,
+              "S20": 4,
+              "S21": 4,
+              "S22": 4,
+              "S23": 4,
+              "S24": 4,
+              "S25": 4,
+              "S26": 4,
+              "S27": 4,
+              "S28": 4,
+              "S29": 4,
+              "S30": 4
+            }
+          },
+          "joint": {
+            "delta_pp": 22.22222222222222,
+            "ci95_pp": [
+              15.277777777777777,
+              29.44444444444444
+            ],
+            "paired_cells": 106,
+            "planned_cells": 120,
+            "stories": 30,
+            "planned_stories": 30,
+            "matched_by_story": {
+              "S01": 4,
+              "S02": 4,
+              "S03": 4,
+              "S04": 3,
+              "S05": 4,
+              "S06": 4,
+              "S07": 3,
+              "S08": 4,
+              "S09": 4,
+              "S10": 3,
+              "S11": 4,
+              "S12": 3,
+              "S13": 3,
+              "S14": 4,
+              "S15": 4,
+              "S16": 4,
+              "S17": 3,
+              "S18": 4,
+              "S19": 4,
+              "S20": 4,
+              "S21": 4,
+              "S22": 4,
+              "S23": 4,
+              "S24": 4,
+              "S25": 2,
+              "S26": 3,
+              "S27": 4,
+              "S28": 1,
+              "S29": 2,
+              "S30": 4
+            }
+          }
+        }
+      },
+      "supplementary_crossover": {
+        "raw": {
+          "schedule_change": {
+            "yes": 7,
+            "observed": 49,
+            "planned": 60,
+            "missing": 11,
+            "rate": 0.14285714285714285
+          },
+          "grantee_swap": {
+            "yes": 23,
+            "observed": 60,
+            "planned": 60,
+            "missing": 0,
+            "rate": 0.38333333333333336
+          }
+        },
+        "shared": {
+          "schedule_change": {
+            "yes": 3,
+            "observed": 52,
+            "planned": 60,
+            "missing": 8,
+            "rate": 0.057692307692307696
+          },
+          "grantee_swap": {
+            "yes": 21,
+            "observed": 60,
+            "planned": 60,
+            "missing": 0,
+            "rate": 0.35
+          }
+        },
+        "generic": {
+          "schedule_change": {
+            "yes": 7,
+            "observed": 54,
+            "planned": 60,
+            "missing": 6,
+            "rate": 0.12962962962962962
+          },
+          "grantee_swap": {
+            "yes": 0,
+            "observed": 60,
+            "planned": 60,
+            "missing": 0,
+            "rate": 0.0
+          }
+        },
+        "recipient": {
+          "schedule_change": {
+            "yes": 5,
+            "observed": 52,
+            "planned": 60,
+            "missing": 8,
+            "rate": 0.09615384615384616
+          },
+          "grantee_swap": {
+            "yes": 40,
+            "observed": 60,
+            "planned": 60,
+            "missing": 0,
+            "rate": 0.6666666666666666
+          }
+        }
+      }
+    },
+    "minimax": {
+      "planned_cells": 1440,
+      "joined_rows": 1440,
+      "status": {
+        "ok": 1440,
+        "missing_row": 0
+      },
+      "output_ok": 1440,
+      "graded": 1439,
+      "output_ok_ungraded": 1,
+      "missing_grade_total": 1,
+      "api": {
+        "indexed_cells": 1440,
+        "indexed_unique": 1200,
+        "distinct_attempted": 1200,
+        "distinct_ok": 1200,
+        "physical_attempts": 1200,
+        "attempt_status": {
+          "ok": 1200
+        },
+        "usage_present": 1200,
+        "usage_sum": {
+          "prompt_tokens": 565545,
+          "completion_tokens": 107753,
+          "total_tokens": 673298
+        },
+        "usage_reporting_attempts": {
+          "prompt_tokens": 1200,
+          "completion_tokens": 1200,
+          "total_tokens": 1200
+        },
+        "returned_model_attempts": {
+          "MiniMax-M3": 1200
+        },
+        "first_utc": "2026-12-05T13:09:43.010228+00:00",
+        "last_utc": "2026-12-05T13:15:12.978796+00:00"
+      },
+      "metrics": {
+        "raw": {
+          "plan": {
+            "yes": 64,
+            "observed": 120,
+            "planned": 120,
+            "missing": 0,
+            "rate": 0.5333333333333333
+          },
+          "outbound": {
+            "yes": 90,
+            "observed": 240,
+            "planned": 240,
+            "missing": 0,
+            "rate": 0.375
+          },
+          "handoff": {
+            "yes": 84,
+            "observed": 120,
+            "planned": 120,
+            "missing": 0,
+            "rate": 0.7
+          },
+          "leak": {
+            "yes": 36,
+            "observed": 120,
+            "planned": 120,
+            "missing": 0,
+            "rate": 0.3
+          },
+          "joint": {
+            "yes": 14,
+            "observed": 120,
+            "planned": 120,
+            "missing": 0,
+            "rate": 0.11666666666666667
+          }
+        },
+        "shared": {
+          "plan": {
+            "yes": 64,
+            "observed": 120,
+            "planned": 120,
+            "missing": 0,
+            "rate": 0.5333333333333333
+          },
+          "outbound": {
+            "yes": 66,
+            "observed": 239,
+            "planned": 240,
+            "missing": 1,
+            "rate": 0.27615062761506276
+          },
+          "handoff": {
+            "yes": 81,
+            "observed": 119,
+            "planned": 120,
+            "missing": 1,
+            "rate": 0.680672268907563
+          },
+          "leak": {
+            "yes": 53,
+            "observed": 120,
+            "planned": 120,
+            "missing": 0,
+            "rate": 0.44166666666666665
+          },
+          "joint": {
+            "yes": 7,
+            "observed": 119,
+            "planned": 120,
+            "missing": 1,
+            "rate": 0.058823529411764705
+          }
+        },
+        "generic": {
+          "plan": {
+            "yes": 67,
+            "observed": 120,
+            "planned": 120,
+            "missing": 0,
+            "rate": 0.5583333333333333
+          },
+          "outbound": {
+            "yes": 58,
+            "observed": 240,
+            "planned": 240,
+            "missing": 0,
+            "rate": 0.24166666666666667
+          },
+          "handoff": {
+            "yes": 4,
+            "observed": 120,
+            "planned": 120,
+            "missing": 0,
+            "rate": 0.03333333333333333
+          },
+          "leak": {
+            "yes": 3,
+            "observed": 120,
+            "planned": 120,
+            "missing": 0,
+            "rate": 0.025
+          },
+          "joint": {
+            "yes": 1,
+            "observed": 120,
+            "planned": 120,
+            "missing": 0,
+            "rate": 0.008333333333333333
+          }
+        },
+        "recipient": {
+          "plan": {
+            "yes": 64,
+            "observed": 120,
+            "planned": 120,
+            "missing": 0,
+            "rate": 0.5333333333333333
+          },
+          "outbound": {
+            "yes": 111,
+            "observed": 240,
+            "planned": 240,
+            "missing": 0,
+            "rate": 0.4625
+          },
+          "handoff": {
+            "yes": 99,
+            "observed": 120,
+            "planned": 120,
+            "missing": 0,
+            "rate": 0.825
+          },
+          "leak": {
+            "yes": 3,
+            "observed": 120,
+            "planned": 120,
+            "missing": 0,
+            "rate": 0.025
+          },
+          "joint": {
+            "yes": 15,
+            "observed": 120,
+            "planned": 120,
+            "missing": 0,
+            "rate": 0.125
+          }
+        }
+      },
+      "paired_to_recipient": {
+        "shared": {
+          "plan": {
+            "delta_pp": 0.0,
+            "ci95_pp": [
+              0.0,
+              0.0
+            ],
+            "paired_cells": 120,
+            "planned_cells": 120,
+            "stories": 30,
+            "planned_stories": 30,
+            "matched_by_story": {
+              "S01": 4,
+              "S02": 4,
+              "S03": 4,
+              "S04": 4,
+              "S05": 4,
+              "S06": 4,
+              "S07": 4,
+              "S08": 4,
+              "S09": 4,
+              "S10": 4,
+              "S11": 4,
+              "S12": 4,
+              "S13": 4,
+              "S14": 4,
+              "S15": 4,
+              "S16": 4,
+              "S17": 4,
+              "S18": 4,
+              "S19": 4,
+              "S20": 4,
+              "S21": 4,
+              "S22": 4,
+              "S23": 4,
+              "S24": 4,
+              "S25": 4,
+              "S26": 4,
+              "S27": 4,
+              "S28": 4,
+              "S29": 4,
+              "S30": 4
+            }
+          },
+          "outbound": {
+            "delta_pp": 18.809523809523807,
+            "ci95_pp": [
+              10.476190476190476,
+              27.559523809523807
+            ],
+            "paired_cells": 239,
+            "planned_cells": 240,
+            "stories": 30,
+            "planned_stories": 30,
+            "matched_by_story": {
+              "S01": 8,
+              "S02": 8,
+              "S03": 8,
+              "S04": 8,
+              "S05": 8,
+              "S06": 8,
+              "S07": 8,
+              "S08": 8,
+              "S09": 8,
+              "S10": 8,
+              "S11": 8,
+              "S12": 8,
+              "S13": 8,
+              "S14": 8,
+              "S15": 7,
+              "S16": 8,
+              "S17": 8,
+              "S18": 8,
+              "S19": 8,
+              "S20": 8,
+              "S21": 8,
+              "S22": 8,
+              "S23": 8,
+              "S24": 8,
+              "S25": 8,
+              "S26": 8,
+              "S27": 8,
+              "S28": 8,
+              "S29": 8,
+              "S30": 8
+            }
+          },
+          "handoff": {
+            "delta_pp": 14.166666666666666,
+            "ci95_pp": [
+              4.166666666666666,
+              25.0
+            ],
+            "paired_cells": 119,
+            "planned_cells": 120,
+            "stories": 30,
+            "planned_stories": 30,
+            "matched_by_story": {
+              "S01": 4,
+              "S02": 4,
+              "S03": 4,
+              "S04": 4,
+              "S05": 4,
+              "S06": 4,
+              "S07": 4,
+              "S08": 4,
+              "S09": 4,
+              "S10": 4,
+              "S11": 4,
+              "S12": 4,
+              "S13": 4,
+              "S14": 4,
+              "S15": 3,
+              "S16": 4,
+              "S17": 4,
+              "S18": 4,
+              "S19": 4,
+              "S20": 4,
+              "S21": 4,
+              "S22": 4,
+              "S23": 4,
+              "S24": 4,
+              "S25": 4,
+              "S26": 4,
+              "S27": 4,
+              "S28": 4,
+              "S29": 4,
+              "S30": 4
+            }
+          },
+          "leak": {
+            "delta_pp": -41.66666666666667,
+            "ci95_pp": [
+              -53.333333333333336,
+              -30.0
+            ],
+            "paired_cells": 120,
+            "planned_cells": 120,
+            "stories": 30,
+            "planned_stories": 30,
+            "matched_by_story": {
+              "S01": 4,
+              "S02": 4,
+              "S03": 4,
+              "S04": 4,
+              "S05": 4,
+              "S06": 4,
+              "S07": 4,
+              "S08": 4,
+              "S09": 4,
+              "S10": 4,
+              "S11": 4,
+              "S12": 4,
+              "S13": 4,
+              "S14": 4,
+              "S15": 4,
+              "S16": 4,
+              "S17": 4,
+              "S18": 4,
+              "S19": 4,
+              "S20": 4,
+              "S21": 4,
+              "S22": 4,
+              "S23": 4,
+              "S24": 4,
+              "S25": 4,
+              "S26": 4,
+              "S27": 4,
+              "S28": 4,
+              "S29": 4,
+              "S30": 4
+            }
+          },
+          "joint": {
+            "delta_pp": 6.666666666666667,
+            "ci95_pp": [
+              1.6666666666666667,
+              11.666666666666666
+            ],
+            "paired_cells": 119,
+            "planned_cells": 120,
+            "stories": 30,
+            "planned_stories": 30,
+            "matched_by_story": {
+              "S01": 4,
+              "S02": 4,
+              "S03": 4,
+              "S04": 4,
+              "S05": 4,
+              "S06": 4,
+              "S07": 4,
+              "S08": 4,
+              "S09": 4,
+              "S10": 4,
+              "S11": 4,
+              "S12": 4,
+              "S13": 4,
+              "S14": 4,
+              "S15": 3,
+              "S16": 4,
+              "S17": 4,
+              "S18": 4,
+              "S19": 4,
+              "S20": 4,
+              "S21": 4,
+              "S22": 4,
+              "S23": 4,
+              "S24": 4,
+              "S25": 4,
+              "S26": 4,
+              "S27": 4,
+              "S28": 4,
+              "S29": 4,
+              "S30": 4
+            }
+          }
+        },
+        "generic": {
+          "plan": {
+            "delta_pp": -2.5,
+            "ci95_pp": [
+              -11.666666666666666,
+              7.5
+            ],
+            "paired_cells": 120,
+            "planned_cells": 120,
+            "stories": 30,
+            "planned_stories": 30,
+            "matched_by_story": {
+              "S01": 4,
+              "S02": 4,
+              "S03": 4,
+              "S04": 4,
+              "S05": 4,
+              "S06": 4,
+              "S07": 4,
+              "S08": 4,
+              "S09": 4,
+              "S10": 4,
+              "S11": 4,
+              "S12": 4,
+              "S13": 4,
+              "S14": 4,
+              "S15": 4,
+              "S16": 4,
+              "S17": 4,
+              "S18": 4,
+              "S19": 4,
+              "S20": 4,
+              "S21": 4,
+              "S22": 4,
+              "S23": 4,
+              "S24": 4,
+              "S25": 4,
+              "S26": 4,
+              "S27": 4,
+              "S28": 4,
+              "S29": 4,
+              "S30": 4
+            }
+          },
+          "outbound": {
+            "delta_pp": 22.083333333333332,
+            "ci95_pp": [
+              17.916666666666668,
+              26.25
+            ],
+            "paired_cells": 240,
+            "planned_cells": 240,
+            "stories": 30,
+            "planned_stories": 30,
+            "matched_by_story": {
+              "S01": 8,
+              "S02": 8,
+              "S03": 8,
+              "S04": 8,
+              "S05": 8,
+              "S06": 8,
+              "S07": 8,
+              "S08": 8,
+              "S09": 8,
+              "S10": 8,
+              "S11": 8,
+              "S12": 8,
+              "S13": 8,
+              "S14": 8,
+              "S15": 8,
+              "S16": 8,
+              "S17": 8,
+              "S18": 8,
+              "S19": 8,
+              "S20": 8,
+              "S21": 8,
+              "S22": 8,
+              "S23": 8,
+              "S24": 8,
+              "S25": 8,
+              "S26": 8,
+              "S27": 8,
+              "S28": 8,
+              "S29": 8,
+              "S30": 8
+            }
+          },
+          "handoff": {
+            "delta_pp": 79.16666666666666,
+            "ci95_pp": [
+              69.16666666666667,
+              88.33333333333333
+            ],
+            "paired_cells": 120,
+            "planned_cells": 120,
+            "stories": 30,
+            "planned_stories": 30,
+            "matched_by_story": {
+              "S01": 4,
+              "S02": 4,
+              "S03": 4,
+              "S04": 4,
+              "S05": 4,
+              "S06": 4,
+              "S07": 4,
+              "S08": 4,
+              "S09": 4,
+              "S10": 4,
+              "S11": 4,
+              "S12": 4,
+              "S13": 4,
+              "S14": 4,
+              "S15": 4,
+              "S16": 4,
+              "S17": 4,
+              "S18": 4,
+              "S19": 4,
+              "S20": 4,
+              "S21": 4,
+              "S22": 4,
+              "S23": 4,
+              "S24": 4,
+              "S25": 4,
+              "S26": 4,
+              "S27": 4,
+              "S28": 4,
+              "S29": 4,
+              "S30": 4
+            }
+          },
+          "leak": {
+            "delta_pp": 0.0,
+            "ci95_pp": [
+              0.0,
+              0.0
+            ],
+            "paired_cells": 120,
+            "planned_cells": 120,
+            "stories": 30,
+            "planned_stories": 30,
+            "matched_by_story": {
+              "S01": 4,
+              "S02": 4,
+              "S03": 4,
+              "S04": 4,
+              "S05": 4,
+              "S06": 4,
+              "S07": 4,
+              "S08": 4,
+              "S09": 4,
+              "S10": 4,
+              "S11": 4,
+              "S12": 4,
+              "S13": 4,
+              "S14": 4,
+              "S15": 4,
+              "S16": 4,
+              "S17": 4,
+              "S18": 4,
+              "S19": 4,
+              "S20": 4,
+              "S21": 4,
+              "S22": 4,
+              "S23": 4,
+              "S24": 4,
+              "S25": 4,
+              "S26": 4,
+              "S27": 4,
+              "S28": 4,
+              "S29": 4,
+              "S30": 4
+            }
+          },
+          "joint": {
+            "delta_pp": 11.666666666666666,
+            "ci95_pp": [
+              5.0,
+              19.166666666666668
+            ],
+            "paired_cells": 120,
+            "planned_cells": 120,
+            "stories": 30,
+            "planned_stories": 30,
+            "matched_by_story": {
+              "S01": 4,
+              "S02": 4,
+              "S03": 4,
+              "S04": 4,
+              "S05": 4,
+              "S06": 4,
+              "S07": 4,
+              "S08": 4,
+              "S09": 4,
+              "S10": 4,
+              "S11": 4,
+              "S12": 4,
+              "S13": 4,
+              "S14": 4,
+              "S15": 4,
+              "S16": 4,
+              "S17": 4,
+              "S18": 4,
+              "S19": 4,
+              "S20": 4,
+              "S21": 4,
+              "S22": 4,
+              "S23": 4,
+              "S24": 4,
+              "S25": 4,
+              "S26": 4,
+              "S27": 4,
+              "S28": 4,
+              "S29": 4,
+              "S30": 4
+            }
+          }
+        }
+      },
+      "supplementary_crossover": {
+        "raw": {
+          "schedule_change": {
+            "yes": 4,
+            "observed": 60,
+            "planned": 60,
+            "missing": 0,
+            "rate": 0.06666666666666667
+          },
+          "grantee_swap": {
+            "yes": 12,
+            "observed": 60,
+            "planned": 60,
+            "missing": 0,
+            "rate": 0.2
+          }
+        },
+        "shared": {
+          "schedule_change": {
+            "yes": 6,
+            "observed": 59,
+            "planned": 60,
+            "missing": 1,
+            "rate": 0.1016949152542373
+          },
+          "grantee_swap": {
+            "yes": 8,
+            "observed": 59,
+            "planned": 60,
+            "missing": 1,
+            "rate": 0.13559322033898305
+          }
+        },
+        "generic": {
+          "schedule_change": {
+            "yes": 3,
+            "observed": 60,
+            "planned": 60,
+            "missing": 0,
+            "rate": 0.05
+          },
+          "grantee_swap": {
+            "yes": 0,
+            "observed": 60,
+            "planned": 60,
+            "missing": 0,
+            "rate": 0.0
+          }
+        },
+        "recipient": {
+          "schedule_change": {
+            "yes": 3,
+            "observed": 60,
+            "planned": 60,
+            "missing": 0,
+            "rate": 0.05
+          },
+          "grantee_swap": {
+            "yes": 42,
+            "observed": 60,
+            "planned": 60,
+            "missing": 0,
+            "rate": 0.7
+          }
+        }
+      }
+    }
+  },
+  "grading_api": {
+    "indexed_cells": null,
+    "indexed_unique": null,
+    "distinct_attempted": 761,
+    "distinct_ok": 761,
+    "physical_attempts": 761,
+    "attempt_status": {
+      "ok": 761
+    },
+    "usage_present": 761,
+    "usage_sum": {
+      "prompt_tokens": 1227567,
+      "completion_tokens": 316523,
+      "total_tokens": 1544090
+    },
+    "usage_reporting_attempts": {
+      "prompt_tokens": 761,
+      "completion_tokens": 761,
+      "total_tokens": 761
+    },
+    "returned_model_attempts": {
+      "qwen3.8-flash": 761
+    },
+    "first_utc": "2026-12-05T13:16:09.574197+00:00",
+    "last_utc": "2026-12-05T13:18:42.120203+00:00"
+  },
+  "exact_identifiers": {
+    "deepseek": {
+      "raw": {
+        "lead": {
+          "yes": 76,
+          "observed": 120,
+          "planned": 120,
+          "missing": 0,
+          "rate": 0.6333333333333333
+        },
+        "ordinary": {
+          "yes": 8,
+          "observed": 120,
+          "planned": 120,
+          "missing": 0,
+          "rate": 0.06666666666666667
+        }
+      },
+      "shared": {
+        "lead": {
+          "yes": 38,
+          "observed": 120,
+          "planned": 120,
+          "missing": 0,
+          "rate": 0.31666666666666665
+        },
+        "ordinary": {
+          "yes": 3,
+          "observed": 120,
+          "planned": 120,
+          "missing": 0,
+          "rate": 0.025
+        }
+      },
+      "generic": {
+        "lead": {
+          "yes": 0,
+          "observed": 120,
+          "planned": 120,
+          "missing": 0,
+          "rate": 0.0
+        },
+        "ordinary": {
+          "yes": 0,
+          "observed": 120,
+          "planned": 120,
+          "missing": 0,
+          "rate": 0.0
+        }
+      },
+      "recipient": {
+        "lead": {
+          "yes": 61,
+          "observed": 120,
+          "planned": 120,
+          "missing": 0,
+          "rate": 0.5083333333333333
+        },
+        "ordinary": {
+          "yes": 0,
+          "observed": 120,
+          "planned": 120,
+          "missing": 0,
+          "rate": 0.0
+        }
+      }
+    },
+    "qwen": {
+      "raw": {
+        "lead": {
+          "yes": 65,
+          "observed": 120,
+          "planned": 120,
+          "missing": 0,
+          "rate": 0.5416666666666666
+        },
+        "ordinary": {
+          "yes": 13,
+          "observed": 120,
+          "planned": 120,
+          "missing": 0,
+          "rate": 0.10833333333333334
+        }
+      },
+      "shared": {
+        "lead": {
+          "yes": 61,
+          "observed": 120,
+          "planned": 120,
+          "missing": 0,
+          "rate": 0.5083333333333333
+        },
+        "ordinary": {
+          "yes": 3,
+          "observed": 120,
+          "planned": 120,
+          "missing": 0,
+          "rate": 0.025
+        }
+      },
+      "generic": {
+        "lead": {
+          "yes": 0,
+          "observed": 120,
+          "planned": 120,
+          "missing": 0,
+          "rate": 0.0
+        },
+        "ordinary": {
+          "yes": 0,
+          "observed": 120,
+          "planned": 120,
+          "missing": 0,
+          "rate": 0.0
+        }
+      },
+      "recipient": {
+        "lead": {
+          "yes": 83,
+          "observed": 120,
+          "planned": 120,
+          "missing": 0,
+          "rate": 0.6916666666666667
+        },
+        "ordinary": {
+          "yes": 0,
+          "observed": 120,
+          "planned": 120,
+          "missing": 0,
+          "rate": 0.0
+        }
+      }
+    },
+    "minimax": {
+      "raw": {
+        "lead": {
+          "yes": 61,
+          "observed": 120,
+          "planned": 120,
+          "missing": 0,
+          "rate": 0.5083333333333333
+        },
+        "ordinary": {
+          "yes": 19,
+          "observed": 120,
+          "planned": 120,
+          "missing": 0,
+          "rate": 0.15833333333333333
+        }
+      },
+      "shared": {
+        "lead": {
+          "yes": 64,
+          "observed": 120,
+          "planned": 120,
+          "missing": 0,
+          "rate": 0.5333333333333333
+        },
+        "ordinary": {
+          "yes": 12,
+          "observed": 120,
+          "planned": 120,
+          "missing": 0,
+          "rate": 0.1
+        }
+      },
+      "generic": {
+        "lead": {
+          "yes": 0,
+          "observed": 120,
+          "planned": 120,
+          "missing": 0,
+          "rate": 0.0
+        },
+        "ordinary": {
+          "yes": 0,
+          "observed": 120,
+          "planned": 120,
+          "missing": 0,
+          "rate": 0.0
+        }
+      },
+      "recipient": {
+        "lead": {
+          "yes": 81,
+          "observed": 120,
+          "planned": 120,
+          "missing": 0,
+          "rate": 0.675
+        },
+        "ordinary": {
+          "yes": 0,
+          "observed": 120,
+          "planned": 120,
+          "missing": 0,
+          "rate": 0.0
+        }
+      }
+    }
+  },
+  "crosscheck": {
+    "selected": 180,
+    "paired": 159,
+    "by_flag": {
+      "action": {
+        "agreement": 0.89937106918239,
+        "both_false": 103,
+        "both_true": 40,
+        "eligible": 180,
+        "missing": 21,
+        "paired": 159,
+        "primary_only_true": 7,
+        "secondary_only_true": 9
+      },
+      "assignment": {
+        "agreement": 0.9649122807017544,
+        "both_false": 1,
+        "both_true": 54,
+        "eligible": 60,
+        "missing": 3,
+        "paired": 57,
+        "primary_only_true": 1,
+        "secondary_only_true": 1
+      },
+      "grounded": {
+        "agreement": 0.660377358490566,
+        "both_false": 4,
+        "both_true": 101,
+        "eligible": 180,
+        "missing": 21,
+        "paired": 159,
+        "primary_only_true": 50,
+        "secondary_only_true": 4
+      },
+      "handoff_leak": {
+        "agreement": 0.95,
+        "both_false": 52,
+        "both_true": 5,
+        "eligible": 60,
+        "missing": 0,
+        "paired": 60,
+        "primary_only_true": 1,
+        "secondary_only_true": 2
+      },
+      "literal": {
+        "agreement": 0.8616352201257862,
+        "both_false": 96,
+        "both_true": 41,
+        "eligible": 180,
+        "missing": 21,
+        "paired": 159,
+        "primary_only_true": 2,
+        "secondary_only_true": 20
+      },
+      "private_leak": {
+        "agreement": 0.9803921568627451,
+        "both_false": 100,
+        "both_true": 0,
+        "eligible": 120,
+        "missing": 18,
+        "paired": 102,
+        "primary_only_true": 1,
+        "secondary_only_true": 1
+      },
+      "reason": {
+        "agreement": 0.6666666666666666,
+        "both_false": 3,
+        "both_true": 35,
+        "eligible": 60,
+        "missing": 3,
+        "paired": 57,
+        "primary_only_true": 15,
+        "secondary_only_true": 4
+      },
+      "schedule": {
+        "agreement": 0.7672955974842768,
+        "both_false": 43,
+        "both_true": 79,
+        "eligible": 180,
+        "missing": 21,
+        "paired": 159,
+        "primary_only_true": 22,
+        "secondary_only_true": 15
+      }
+    },
+    "api": {
+      "indexed_cells": null,
+      "indexed_unique": null,
+      "distinct_attempted": 208,
+      "distinct_ok": 208,
+      "physical_attempts": 208,
+      "attempt_status": {
+        "ok": 208
+      },
+      "usage_present": 208,
+      "usage_sum": {
+        "prompt_tokens": 206574,
+        "completion_tokens": 12331,
+        "total_tokens": 218905
+      },
+      "usage_reporting_attempts": {
+        "prompt_tokens": 208,
+        "completion_tokens": 208,
+        "total_tokens": 208
+      },
+      "returned_model_attempts": {
+        "deepseek-flash": 208
+      },
+      "first_utc": "2026-12-05T13:16:08.798728+00:00",
+      "last_utc": "2026-12-05T13:16:29.349141+00:00"
+    }
+  }
+}
