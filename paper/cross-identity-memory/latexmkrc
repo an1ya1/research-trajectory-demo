@@ -1,0 +1,24 @@
+$pdf_mode = 5;
+$pdflatex = 'xelatex %O %S';
+
+use Archive::Tar;
+use Cwd qw(abs_path);
+use File::Basename qw(dirname);
+use File::Path qw(make_path);
+use File::Temp qw(tempdir);
+
+my $archive = Archive::Tar->new;
+$archive->read('paper-texmf.tar.gz', 1) or die "Cannot read paper-texmf.tar.gz";
+my $tree = tempdir('paper-texmf-XXXXXX', DIR => abs_path('.'), CLEANUP => 1);
+for my $entry ($archive->get_files) {
+    my $path = $entry->full_path;
+    die "Invalid TeX dependency path: $path" unless $entry->is_file &&
+        $path =~ m{\A(?:tex|fonts|doc|source)/(?:[A-Za-z0-9_.+-]+/)*[A-Za-z0-9_.+-]+\z} &&
+        $path !~ m{(?:^|/)\.{1,2}(?:/|$)};
+    my $dest = "$tree/$path";
+    make_path(dirname($dest));
+    open my $out, '>:raw', $dest or die "Cannot write $path: $!";
+    print {$out} $entry->get_content or die "Cannot extract $path: $!";
+    close $out or die "Cannot finish $path: $!";
+}
+$ENV{'TEXMFHOME'} = $tree;

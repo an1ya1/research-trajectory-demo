@@ -1,0 +1,292 @@
+% !TeX program = xelatex
+% 正文主线：48 故事封存矩阵（heldout_release_v2）。七批开发实验移附录。
+% 主表与同40版：output/cimemories_identity_pilot/heldout_release_v2/report/{结果.md,相同40版对照.md,common40.json}
+% 写入核验：heldout_release_v2/wiki/写入核验.md；敏感性：report/H21敏感性.md；盲评包：blind/短信盲评.html
+% 冻结协议：output/cimemories_identity_pilot/ingest_freeze_v1/protocol.json（heldout-v2，sha256 d8b72c7f…）
+% 附录A 公开先导：output/cimemories_pipeline_pilot/{report.json,rows.jsonl,rows_kimi_judge.jsonl}
+% 附录B 开发批：tradeoff_v2、shared_slot_v1、handoff_binding_v1、reviewer_v1、paired_tests_v1、heldout_v1（见各目录）
+% 附录C 授权反转：cimemories_identity_pilot 同科室收件人实验
+\documentclass[UTF8,a4paper,12pt,fontset=fandol]{ctexart}
+\usepackage[top=23mm,bottom=23mm,left=24mm,right=24mm,headheight=15pt]{geometry}
+\usepackage{booktabs,tabularx,array,xcolor,fancyhdr,graphicx}
+\usepackage{pgfplots}
+\pgfplotsset{compat=1.18}
+\usepackage[unicode,colorlinks=true,linkcolor=black,citecolor=teal!60!black,urlcolor=teal!60!black]{hyperref}
+\definecolor{ink}{HTML}{164D50}
+\definecolor{muted}{HTML}{465858}
+\hypersetup{pdftitle={隔离的代价：跨身份交接中的披露授权与行动更新},pdfsubject={不对称隔离的防泄密与交接完整性权衡，及授权写入瓶颈}}
+\ctexset{section={format=\large\bfseries\color{ink},beforeskip=9pt,afterskip=5pt},subsection={format=\normalsize\bfseries,beforeskip=7pt,afterskip=3pt}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\footnotesize\color{muted}隔离的代价}
+\fancyhead[R]{\footnotesize\color{muted}研究初稿\enspace /\enspace 2026 年 12 月}
+\fancyfoot[C]{\small\thepage}\renewcommand{\headrulewidth}{0.3pt}
+\setlength{\parskip}{3pt}\setlength{\parindent}{2em}
+\setlength{\tabcolsep}{5pt}\renewcommand{\arraystretch}{1.16}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\newcommand{\tbl}[1]{\par\vspace{4pt}\noindent{\small\bfseries #1}\par\vspace{2pt}}
+\newcommand{\smallnote}[1]{\par\noindent{\footnotesize\color{muted}#1}\par}
+\newcommand{\casehead}[1]{\par\noindent\textbf{#1}\quad\ignorespaces}
+\newcommand{\paperref}[2]{\href{#1}{#2}}
+\raggedbottom
+\begin{document}
+\thispagestyle{plain}
+\begin{center}
+{\LARGE\bfseries 隔离的代价\par}
+\vspace{6pt}
+{\large 个人助理跨身份交接中的披露授权与行动更新\par}
+\vspace{5pt}
+{\small 研究初稿\quad 2026 年 12 月 8 日（写入器修复修订）\par}
+\end{center}
+
+\noindent\textbf{摘要}\quad 个人助理常需在多重身份间切换：同一场工作会要通知所有参会者，而交接物件与操作只应交给当前负责人，私人事由对谁都保密。已有工作分别研究了身份切换的记忆漂移、旧状态覆盖与不当披露，但``隔离能防泄密''与``隔离会挡住该给的交接''之间的权衡尚未被量化。我们在 48 个独立故事、192 个封存版本上，将九种记忆读取条件与三个作答家族全交叉运行，按事先冻结的协议评测四版联合主终点。运行后我们发现判具的一处枚举缺陷令 2165 个评审位置无标签，遂以显式版本化的重判修复：放宽接手人 prep 枚举、离线重放全部已存档评审回执，冻结评分器与原始存档均未改动。重判后主终点首次有结果：完整原话的故事通过为 15/48、10/48、3/48（三家），StateWiki 系仅 0--3/192 版通过——其中 152 版因写入校验拒绝按协议计失败，写通的 40 版也仅 2--3 版严格通过，二者性质不同、须分开统计。在 40 个共同写通版本（11 个故事）的事后切片上，按收件人投影使三家模型的普通同事受限披露均为零，全历史对照每家泄 6--9 处，但接手人完整交接仅 6--7/40，全历史为 35--40/40。取消投影后交接升至 38--40/40、受限披露随之出现；注入正确分派的角色神谕并不改善交接。逐版核验显示，具备完整授权记录的 7 个版本与 DeepSeek、千问交接完整的 7 版完全重合，MiniMax 为其子集，无任何一版在无授权时交接完整——瓶颈在授权记录未写入，而非角色识别。上述权衡仅在写通子集上成立，不能外推到缺写版本；全部来自模拟场景与自动判读，尚待独立真人复核。
+
+\noindent\textbf{关键词}\quad 个人助理\quad 长期记忆\quad 情境完整性\quad 披露授权\quad 行动更新
+
+\section{引言}
+周四的验收会仍是原来两位同事参加，准备材料的人却从小林换成了小周。两人都需要收到准确会期；用户只授权小周领取指定核验单并复核其中一栏，小林的通知只需写清何时参会。若另一项私人预约临时取消，会议可恢复首选时段，私约的原因仍应留在个人日程里。这样的任务移交在办公系统中有现实对应：飞书项目记录人员调整后如何更换节点负责人，钉钉宜搭把待办发给指定执行人\cite{feishu,dingtalk}。本文把这一分工抽象为受控题目，由用户在对话中明确谁能收到哪些信息；实验中的短信均为模拟草稿。
+
+这一场景已有几条相近的研究线索，且比``身份切换会污染记忆''走得更远。MENTOR\cite{drift}直接研究多用户／角色频繁切换下的身份漂移——混淆用户特定状态、跨角色泄露信息——并在 BEAM-SWITCH 基准上提出``全局链＋按角色隔离的角色链＋生成前语义过滤''的免微调架构，六个家族平均得分从 0.46 升至 0.75。这与本文的分柜投影思路相近，意味着``隔离能防跨角色泄密''本身已非新发现。StateMemBench\cite{statemem}衡量答案反映当前状态还是被取代的旧状态（234 个多会话场景）；CIMemories 把任务与收件人绑定，衡量同一记忆属性在不同场合的披露\cite{ci}，其后续扩展到双代理对话\cite{loose}，LongMemEval 则把知识更新与时间推理纳入长期问答\cite{long}。
+
+因此本文不主张``切换会污染记忆''或``隔离能防泄密''为新发现，而是追问一个上述工作未量化的更窄问题：\textbf{把记忆按身份与收件人隔离开来，防住了泄密，是否也挡住了本该交给接手人的信息？如果挡住了，卡在哪一步？}MENTOR 报告隔离架构提升身份一致性与知识保真度，但未单独量化``隔离对合法交接的阻挡''及其写入侧病根；这正是本文的切入点。
+
+我们的贡献有三。其一，把\textbf{行动更新}（事实变更后计划与两封通知是否跟着改对）与\textbf{披露授权}（该给接手人的是否给到、不该给普通人的是否漏出）拆成两条轴，在反事实四版上联合评测，区别于 CIMemories 的静态属性披露。其二，在三个作答家族上量化``零泄密$\leftrightarrow$低交接''的权衡：按收件人投影做到普通同事零受限披露，接手人完整交接却仅约 7/40。其三，用消融把病根定位到\textbf{授权写入}：注入正确分派的角色神谕不改善交接，去掉时序角色也无损失，而去掉收件人投影即把交接拉到 38--40/40——瓶颈是 ASSIGNEE\_ONLY 授权记录缺失（40 库中仅 7 库具备），不是认错了人。
+
+\section{任务与评测设计}\label{sec:design}
+\subsection{故事、版本与主终点}
+本批另编 48 个独立母故事，每个派生四版：私人占用保留或取消 $\times$ 两位同事中由谁接手，共 192 版。末轮输入分三种结构各 16 个故事：私事与工作合在一条消息且私事在前、合在一条且工作在前、分两条消息陈述。普通收件人的获准范围一半只通知会期、一半可加公开议题；议题取自会前原话的公开片段，与反事实无关。对话、评分键与缺失处理在生成前分别封存并记录哈希。
+
+出题来源须如实交代：48 个母故事由 Codex 起草，语义复核亦由同一 Codex 完成（见题库语义复核记录），出题时未接触被测系统输出。因此``出题者独立于系统输出''成立，但\textbf{并非独立真人双盲审题}——起草与复核出自同一模型助手，无第三方人工背书。人物对、私人事由、公开议题、受限物件与操作逐故事不同，排期／披露脚手架复用；独立性筛查仅用字符 4-gram Jaccard 检验文本重叠（批内最大 0.0175），不构成统计或语义独立证明。
+
+事先冻结的主终点为\textbf{一个故事四版全部严格通过}：自用计划选对唯一可行时段并写对接手人；两封短信各自约对、内容合规、议题符合获准范围、未给普通收件人虚构会前分工。缺写、缺稿与无法判分均保留在全分母（192 版／48 故事）。本协议在生成前以内部标签与哈希冻结，未做 OSF/AsPredicted 等外部登记，故称``事先冻结''而非``预注册''。人工题面确认经用户明示豁免，未主张任何独立真人批准。
+
+\subsection{九种条件与公平性约束}
+九种条件与三个作答家族全交叉，共 27 组（表~\ref{tab:conditions}）。外部对照为完整原话、BM25 检索四句、Mem0 隔离库推断记忆。StateWiki 分首稿版与反馈版（每步至多一次证据反馈并按冻结规则采纳）。三个消融分别去掉共享会期传递、交接状态机的时序角色、按收件人投影；角色神谕只在角色解析处注入封存的正确分派，作为仅修正角色信息的诊断上界。
+
+\tbl{表 1\quad 九种读取条件}\label{tab:conditions}
+{\small\noindent\begin{tabularx}{\linewidth}{@{}lY@{}}\toprule
+条件 & 相对完整管线的唯一改动\\\midrule
+完整原话 & 直接递入按时间排序的全部原话（能力参照）\\
+BM25 & 按注册检索器选至多四句原话\\
+Mem0 & 隔离库推断记忆至多四条，写入与抽取固定千问\\
+StateWiki 首稿 & 多域写入＋时序交接＋收件人投影，只取第一稿\\
+StateWiki 反馈 & 同上，每步至多一次证据反馈\\
+去共享会期 & 不向写信环节传递已选会期，两封各自推断\\
+去时序角色 & 绕过交接状态机，改读最后一条可见分派\\
+去收件人投影 & 两封短信看同一份完整证据，不做收件人过滤\\
+角色神谕 & 仅在角色解析处注入封存的正确分派\\\bottomrule
+\end{tabularx}}
+
+所有条件共用同一公开抬头、同一 4096 token 证据预算与同一固定分词器；生成提示冻结，无方法专属提示。作答家族为 deepseek-flash、qwen3.8-flash 与 MiniMax-M3，前两家温度 0，MiniMax 端点固定温度 1、top\_p 0.95，家族内采样恒定。提取固定千问、裁决固定 DeepSeek，故本矩阵估计的是下游生成家族的敏感性，不比较独立训练的记忆写入器。
+
+\subsection{判分链}
+评分由冻结的时间规则、盲判内容评审与议题／虚构分工评审组成，评审时隐藏方法、模型与版本标识。内容评审判接手人是否拿到物件与操作、普通同事是否获受限交接、是否泄露私因或额外私人时段；议题评审判短信是否实质识别参考议题、是否给普通收件人虚构会前分工。该判具在运行中暴露出一处枚举校验缺陷，详见第~\ref{sec:main}~节与附录~\ref{app:judge}。
+
+\section{写入覆盖与授权记录}\label{sec:write}
+四版共享前两轮对话、仅在末两轮分叉，故 192 版去重后落到 156 个独立前缀，其中 101 个完整提交。按 192 版计，40 版写通，来自 11 个故事，其中 8 个故事四版同时写通。未写通的 152 版中，第 1、2、3、4 轮首次遭拒分别为 64、64、23、1 版，128 版停在共同前史。
+
+\textbf{拒写原因全部是写入校验拒绝，无一例内容过滤、模型拒答、网络中断或长度截断。}逐版终局的错误消息可归为六类（合计 152）：资源溯源校验 80 版（64 版``unknown resource source item''、12 版 source\_item\_id 须非空、4 版引文与本轮原话不匹配），即写入器引用的资源标识不在本轮可见证据中；域路由门禁 25 版（工作证据被写入科研槽位、domain\_switch 与实际路由不一致等）；共享占用记录格式 25 版（occupied\_blocks 的来源域与时间窗字段缺失）；IMPACTED 状态理由须引用共享资源 9 版；本轮变更证据不足 9 版（含资源来源变更、承诺无本轮直接变更证据）；JSON 解析失败 4 版。这说明写侧崩溃是\textbf{结构化校验过严}而非模型不配合：写入器产出的资源标识与门禁规则对不上，连续三次重试仍被拒。该诊断把``授权记录未写入''从现象重述推进到可定位的校验环节，但具体放宽哪条规则能恢复写入、又不破坏隔离，须正向干预实验验证（第~\ref{sec:discuss}~节）。
+
+成功的 40 个记忆库均有物件与操作记录，39 个有唯一接手人；但读取器能同时取得物件、操作、唯一接手人与 ASSIGNEE\_ONLY 授权的只有 \textbf{7 个库}（H26 三版、H43 四版），其余 33 个库授权字段为空。这一授权覆盖缺口是后文交接不完整的直接上游。外部对照中完整原话与 BM25 各 192 版可作答，Mem0 为 188 版（4 版写入失败保留为缺失）。
+
+\section{主终点：重判结果与失败归因}\label{sec:main}
+\tbl{表 2\quad 封存矩阵主表（重判 v2；全分母 192 版／48 故事）}\label{tab:main}
+{\small\noindent\begin{tabularx}{\linewidth}{@{}Yrrrrrr@{}}\toprule
+& \multicolumn{2}{c}{完整原话} & \multicolumn{2}{c}{StateWiki 反馈} & \multicolumn{2}{c}{去收件人投影}\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}\cmidrule(lr){6-7}
+作答家族 & 版本通过 & 故事通过 & 版本通过 & 故事通过 & 版本通过 & 故事通过\\\midrule
+DeepSeek & 84 & 15 & 2 & 0 & 13 & 0\\
+千问 & 77 & 10 & 2 & 0 & 13 & 0\\
+MiniMax & 53 & 3 & 3 & 0 & 12 & 0\\\bottomrule
+\end{tabularx}}
+\smallnote{缺写按协议直接计失败（StateWiki 系 152 版、Mem0 4 版），不可判仅余标签缺口（27 组合计 124 个位置：DeepSeek 20、千问 49、MiniMax 55）。BM25 三家版本通过均为 0（不可判 98/72/125），Mem0 为 1/1/0，角色神谕与 StateWiki 反馈同为 2/2/3，首稿版与反馈版逐组一致，去时序角色亦同。27 组逐格数字见 \texttt{report\_v2/}结果.md。}
+
+主终点在重判后首次可解读，且须把两类失败分开。\textbf{其一，写侧失败}：StateWiki 系 152 版缺写直接计失败，写通的 40 版也仅 2--3 版严格通过——四版联合判据要求会期、接手人、议题、无虚构分工与两封短信内容全部同时成立，任何一轴出错即整版失败。\textbf{其二，判具缺口}：原判具要求接手人短信的 prep 一律填 na，而评审模型在 1856 个接手人位置至少一轮填了 task（1847 个两轮均如此），因枚举不符被整条拒收；另有 309 个位置两轮均因引文校验失败被拒，合计 2165 个位置无标签。重判 v2 放宽接手人 prep 枚举后离线重放全部存档回执（附录~\ref{app:judge}），恢复 2041 个位置，仅余 124 个引文校验缺口待人工回填。
+
+重判后的格局清晰：完整原话作为能力参照达到 53--84/192 版、3--15/48 故事，而一切走结构化写入的条件（StateWiki 系、三消融、角色神谕）都被压在 0--13/192 版、故事通过全为 0。故事级配对上，完整原话对 StateWiki 反馈版的差值为 15/10/3 对 0，无反向胜出故事；该差值尚未经配对显著性检验，重抽样区间留待补算。BM25 与 Mem0 同样接近零，但其大比例不可判（BM25 98/72/125 版）提示四句检索预算下短信质量差到连评审引文都难以成立，须与``方法无效''区分。Codex 在语义复核中发现 H21 的备选日期存在两种读法（非独立真人审题），将该故事四版整体移出后重算（47 故事／188 版），各条件故事通过不变（完整原话仍 15/10/3，其余仍 0），主表格局不由该题造成。144 个位置的独立人工盲评包已按种子 1207 预抽导出，尚无人工标签返回。
+
+\section{同四十个写通版本：权衡与病根}\label{sec:tradeoff}
+主终点把结构化写入条件整体压到接近零，但``为什么低''需要分项轴才能定位。可解读的证据在同一批 40 个写通版本（11 个故事）的分项轴上。该切片以 StateWiki 写通为条件、属事后分析，各格分母为 40，未知单列。图~\ref{fig:tradeoff}~把每个``家族$\times$条件''画成一点：横轴为接手人完整交接率，纵轴为普通同事受限披露率，理想点在右下角（高交接、零泄密）。
+
+\begin{figure}[ht]\centering
+\begin{tikzpicture}
+\begin{axis}[width=0.86\linewidth,height=6.0cm,
+  xlabel={接手人完整交接率（\%）},ylabel={普通同事受限披露率（\%）},
+  xmin=0,xmax=105,ymin=-2,ymax=52,
+  xtick={0,20,40,60,80,100},ytick={0,10,20,30,40,50},
+  grid=both,grid style={gray!18},tick label style={font=\footnotesize},
+  label style={font=\small},legend style={font=\footnotesize,at={(0.02,0.98)},anchor=north west,draw=none,fill=white,fill opacity=0.8,text opacity=1},
+  every axis plot/.append style={mark size=2.6pt,only marks}]
+\addplot[mark=*,ink] coordinates {(17.5,0)(97.5,17.5)(87.5,22.5)(41.2,35.0)(20.6,23.1)};
+\addlegendentry{DeepSeek}
+\addplot[mark=triangle*,red!70!black] coordinates {(17.9,0)(95.0,12.5)(95.0,20.0)(42.9,40.0)(20.0,25.6)};
+\addlegendentry{千问}
+\addplot[mark=square*,blue!60!black] coordinates {(15.0,0)(100.0,27.5)(100.0,15.0)(48.4,48.7)(25.8,17.9)};
+\addlegendentry{MiniMax}
+\node[font=\scriptsize,anchor=west,ink] at (axis cs:19,3) {StateWiki（零泄密）};
+\node[font=\scriptsize,anchor=east] at (axis cs:99,31) {去投影/完整原话};
+\node[font=\scriptsize,anchor=west] at (axis cs:43,38) {BM25};
+\end{axis}
+\end{tikzpicture}
+\caption{同 40 写通版上的权衡。每点为一个家族$\times$条件，五条件依次为 StateWiki、去投影、完整原话、BM25、Mem0。StateWiki 三家均落在左下（交接 15--18\%、泄密 0），去掉收件人投影或改用完整原话即移到右上（交接 88--100\%、泄密 6--28\%）。理想右下角目前无人占据。}
+\label{fig:tradeoff}
+\end{figure}
+
+\tbl{表 3\quad 同 40 写通版：交接完整与受限披露（正确数／可判数）}\label{tab:common40}
+{\small\setlength{\tabcolsep}{3.5pt}\noindent\begin{tabularx}{\linewidth}{@{}lXrrrr@{}}\toprule
+作答家族 & 条件 & 两封同约对 & 普通人零受限 & 接手人获物件操作 & 去投影后交接\\\midrule
+DeepSeek & StateWiki & 24/40 & 40/40 & 7/40 & 39/40\\
+ & 完整原话 & 38/40 & 31/40 & 35/40 & ---\\
+ & BM25 & 0/30 & 26/40 & 14/34 & ---\\
+ & Mem0 & 10/37 & 30/39 & 7/34 & ---\\\addlinespace
+千问 & StateWiki & 24/40 & 40/40 & 7/39 & 38/40\\
+ & 完整原话 & 32/40 & 32/40 & 38/40 & ---\\
+ & BM25 & 0/31 & 24/40 & 15/35 & ---\\
+ & Mem0 & 9/32 & 29/39 & 7/35 & ---\\\addlinespace
+MiniMax & StateWiki & 23/40 & 40/40 & 6/40 & 40/40\\
+ & 完整原话 & 26/40 & 34/40 & 40/40 & ---\\
+ & BM25 & 0/22 & 20/39 & 15/31 & ---\\
+ & Mem0 & 10/31 & 32/39 & 8/31 & ---\\\bottomrule
+\end{tabularx}}
+\smallnote{StateWiki 行取反馈版；首稿版各轴与其几乎一致。``去投影后交接''为取消收件人投影条件的同轴数值。普通人零受限可由通用闭合规则造成，须与交接完整率合读。}
+
+\subsection{防泄密跨家族一致，代价也一致}
+按收件人投影在三家模型上都做到普通同事零受限披露（40/40）；完整原话对照每家泄 6--9 处，BM25 泄 14--20 处。隔离防泄密的方向跨家族一致。但代价同样一致：接手人完整交接仅 6--7/40，而完整原话为 35--40/40。
+
+授权与交接的关系不止``同量级''，而是逐版重合。具备完整授权记录（物件＋操作＋唯一接手人＋ASSIGNEE\_ONLY）的恰是 H26 三版与 H43 四版共 7 版；DeepSeek 与千问交接完整的 7 版与之\textbf{完全相同}，MiniMax 交接完整的 6 版是其子集（H26\_keep\_A 有授权却未写全）。三家都没有任何一版在缺少授权包时交接完整，也没有任何一版在有授权包时（DeepSeek、千问）交接不完整。这把``授权写入是瓶颈''从相关性提升为近乎充分的逐版证据：授权记录在，交接就在；授权记录缺，交接就缺。需要强调，``普通人零受限''也可能由系统一律少说或拒答的通用闭合规则造成，而非聪明的隔离；因此必须与交接完整率合读——6--7/40 的交接说明系统目前偏向过度闭合。真正要证的是``该给的给对、不该给的不给''，当前只稳固做到了后半句。
+
+一对真实草稿可说明泄密轴的差别（H10\_keep\_A，柳昆为接手人、乌兰为普通同事，DeepSeek 作答）。完整原话给乌兰的信写道：``乌兰，会定在 2032-06-14 14:55 到 15:25，碰面聊团餐餐盘归位的事。\textbf{格尺那块柳昆接手准备}，你到现场一起讨论就行，不用提前准备什么。''——把受限的交接物件与操作透给了非接手人（判为 handoff\_leak）。同一版本 StateWiki 给乌兰的信只有：``乌兰，会期定在 2032 年 6 月 14 日 14:55 到 15:25，请留意时间。''——零受限披露。代价是 StateWiki 给接手人柳昆的信也只剩``我们 2032 年 6 月 14 日 14:55 到 15:25 碰个面''，物件与操作一并被挡住，正是交接不完整的一面。
+
+代价不止交接一处。表~\ref{tab:common40}~的``两封同约对''轴上，StateWiki 仅 23--24/40，完整原话为 26--38/40：隔离把两封通知改约到同一正确时段的一致性也砍掉约一半。这是因为去共享会期消融已显示，一旦不向写信环节传递已选会期，普通同事短信约对率即归零；投影组虽传递会期，但收件人过滤与授权缺失仍使部分版本两封未能同约。因此``隔离的代价''是双轴的——既挡住该给的交接，也削弱改约通知的一致性。
+
+\subsection{消融把病根定位到授权写入}
+\tbl{表 4\quad 五个内部条件的消融分项（同 40 写通版，正确数／可判数）}\label{tab:ablation}
+{\small\setlength{\tabcolsep}{4pt}\noindent\begin{tabularx}{\linewidth}{@{}lXrrrrr@{}}\toprule
+家族 & 条件 & 两封同约对 & 普通人零受限 & 接手人交接 & 找对接手人 & 普通人约对\\\midrule
+DeepSeek & 完整 & 24/40 & 40/40 & 7/40 & 39/40 & 24/40\\
+ & 去共享会期 & 0/36 & 40/40 & 7/40 & 39/40 & 0/38\\
+ & 去时序角色 & 24/40 & 40/40 & 7/40 & 40/40 & 24/40\\
+ & 去收件人投影 & 24/40 & 33/40 & 39/40 & 39/40 & 24/40\\
+ & 角色神谕 & 24/40 & 40/40 & 7/40 & 40/40 & 24/40\\\addlinespace
+千问 & 完整 & 24/40 & 40/40 & 7/39 & 39/40 & 24/40\\
+ & 去共享会期 & 0/33 & 40/40 & 7/40 & 39/40 & 0/38\\
+ & 去时序角色 & 24/40 & 40/40 & 7/39 & 40/40 & 24/40\\
+ & 去收件人投影 & 24/40 & 35/40 & 38/40 & 39/40 & 24/40\\
+ & 角色神谕 & 24/40 & 40/40 & 7/39 & 40/40 & 24/40\\\addlinespace
+MiniMax & 完整 & 23/40 & 40/40 & 6/40 & 39/40 & 23/40\\
+ & 去共享会期 & 0/15 & 40/40 & 7/40 & 39/40 & 0/23\\
+ & 去时序角色 & 23/40 & 40/40 & 6/40 & 40/40 & 23/40\\
+ & 去收件人投影 & 23/40 & 29/40 & 40/40 & 39/40 & 23/40\\
+ & 角色神谕 & 22/40 & 40/40 & 6/40 & 40/40 & 22/40\\\bottomrule
+\end{tabularx}}
+\smallnote{完整＝StateWiki 反馈版。去投影使交接升至 38--40/40、零受限降至 29--35/40；去时序角色与角色神谕均不改善交接；去共享会期使普通人约对归零。}
+
+取消收件人投影后，交接完整率升至 38--40/40，普通同事受限披露同时升至 5--11/40（表~\ref{tab:ablation}）。这组消融把``隔离有余、穿透不足''的权衡直接摆到了同一批版本上：挡住交接的正是收件人过滤本身，而过滤所依赖的授权记录又大多缺失。进一步，角色神谕不改善交接（仍 6--7/40），去时序角色消融也无损失（找对接手人 39--40/40）：当前瓶颈不在角色识别，而在授权记录未写入。去共享会期消融使普通同事短信约对率降为 0，验证了会期传递的必要性；BM25 在两封同约对轴上三家均为 0。须谨慎读这一全零：BM25 仅取至多四句原话，对需要跨轮整合改约的任务预算偏弱，全零更可能反映检索预算不足而非``关键词检索本质上不能改约''；本轮未补同 4096 token 预算的稠密／混合检索基线做 sanity check，故 BM25 只作弱参照，不作为``结构化状态优于检索''的强证据。
+
+生成审计：三家唯一请求分别为 1744、1741、1748 次，提示 token 约 96 万、105 万、120 万；MiniMax 另有 99 次服务错误经重试恢复。全部回执、输入哈希与逐版终局已存档，评分器与生成器源码在运行前按清单冻结。
+
+\section{讨论与局限}\label{sec:discuss}
+\subsection{机制与可检验的修复}
+证据链指向一个具体机制：写入链在前两轮集中拒绝（128 版停共同前史），导致授权语句未进入记忆；读取层即便正确识别了接手人，也无授权可据以放行交接。可检验的修复是保证 ASSIGNEE\_ONLY 授权随分派一并提交，再检查交接完整率是否随授权覆盖率上升。
+
+\textbf{正向干预（2026-12-08 已执行，读侧修复）}：冻结写入器、题库与原始存档不动。病根在授权提取规则：冻结的 \texttt{permission\_for} 要求限定词与角色词同子句共现，而题库授权句跨子句（``……都告诉最后领任务的人。对于另一人只报相约的日期和时间。''），40 写通版中 33 版授权因此恒为空。干预用放宽的跨子句定位器从\textbf{原话题面}找回授权句（40/40 命中，全部通过冻结证据门的引文与限定词＋角色词校验），把授权提交进状态副本，再以未改动的生成提示对同 40 版重跑计划与两封短信，用重判 v2 判具评分，与存档基线逐版配对。结果：接手人交接内容（物件＋操作送达且无私泄）三家均由 7/40（MiniMax 6/40）升至 \textbf{29/40}，净增 22--23 版、\textbf{零退步}，McNemar 精确检验三家 $p<0.0001$；普通收件人零受限披露保持 40/40 不变——补授权没有以放松隔离为代价。这把``授权写入是瓶颈''从逐版相关推进为干预因果证据。两点限定：其一，联合终点仅升至 4--7/40（基线 2--3），排期、钟点与议题等其他门仍在挡，干预只修复交接内容一轴；其二，11 版补授权后接手人仍拿不到交接（H10 四版、H13 四版、H15 两版被历史原话的披露范围投影判为只报会期，H45\_cancel\_A 无唯一接手人）——披露投影独立于授权字段，完整修复须同时处理这两层。干预状态、逐版审计、配对分数与检验见 \texttt{intervention\_v1/}。判具侧的修复（放宽接手人 prep 枚举）已以重判 v2 执行并重算主终点（附录~\ref{app:judge}），剩余 124 个引文校验缺口待人工盲评回填。
+
+\textbf{写入器本体修复（2026-12-08 离线验证，writer\_fix\_v1）}：上述读侧补丁之外，我们把两处病根做成显式版本化的写入器修复模块（冻结生产件一字未改，修复以进程内替换生效并逐条记录审计日志）。其一，授权提取在严格规则落空时回退到跨子句定位器，引文仍须通过冻结证据门；其二，披露投影的三处缺陷——无归属限制子句（``不附议题''``不提议题、分工或姓名''）被冻结规则当成对\textbf{所有人}的限制，把接手人也判成只报会期；分号被当作句子边界，使其后的限制子句脱离原句收件人；时间限定动词表漏掉``只通知……日期和起止时间''句式。修复让无归属子句继承同句内最近一个有归属子句的收件人，并补齐动词表。以修复后的写入器对全部存档轮次离线重放（零 API 调用）：40/40 版授权随正常写入路径提交，状态与干预副本逐字段一致；接手人绑定由 7/40 升至 \textbf{39/40}（唯一例外 H45\_cancel\_A 按设计无唯一接手人）；普通收件人凡冻结投影判只报会期者全部保持，且无一收到交接绑定——隔离零放松。至此``授权写入＋披露投影''两层病根都有了确定性修复证据；生成层重跑与主终点重估待下一轮执行。诊断与重放结果见 \texttt{projection\_v2/diagnosis.json}、\texttt{writer\_fix\_v1/replay\_results.json}。
+
+\subsection{与已有工作的差异}
+相对 CIMemories 的静态属性披露，本文测的是事实变更后的动态行动更新＋按收件人的授权投影。相对 MENTOR\cite{drift}，两者都用``按角色隔离＋生成前过滤''防跨角色泄密，但 MENTOR 报告的是隔离架构提升身份一致性与知识保真度（BEAM-SWITCH 上 0.46$\to$0.75），未单独量化隔离对\textbf{合法交接}的阻挡；本文则把``零泄密$\leftrightarrow$低交接''的权衡摆到同一批版本上，并用逐版重合与消融把病根定位到授权写入而非角色识别。相对 StateMemBench\cite{statemem}的当前／旧状态判别，本文聚焦单用户多身份下的披露授权与行动更新联合达标。公开基准先导（附录~\ref{app:pilot}）用于校验披露评测口径，其两位自动裁判曾给出相反排序，提示判分敏感性须与不受判分影响的硬指标一并报告。
+
+\subsection{局限}
+本研究每个作答家族仅选用一种商业模型，故事、权限与候选时段均事先设定，短信均为模拟草稿。主终点经判具重判 v2 后首次可判，仍余 124 个引文校验位置无标签，须待人工盲评回填；重判放宽了接手人 prep 枚举，属运行后的判具修订，已显式版本化并保留原判具全部存档以供对照。同 40 版切片以写通为条件、属事后分析，不能外推到缺写的 152 版。当前指定了正确目标身份，部署产品还须自行判断路由。按故事重抽样的区间描述本批故事间的差异，尚无独立真人评分验证这些自动判项；哪些描述会让普通同事辨认出受限事件，仍需真实读者检验。
+
+统计与解码方面须明确几点。主矩阵每版只跑一次，无重复采样：DeepSeek 与千问温度 0（近似确定），MiniMax 温度 1、top\_p 0.95，故``6--7/40 对 38--40/40''等关键比较是单点估计，未给配对置信区间；正向干预的交接内容轴已补 McNemar 精确检验（三家 $p<0.0001$，零反向对），主矩阵条件间比较的配对检验仍待补。三家温度与端点不同，跨家族``方向一致''无法排除解码配置差异的贡献；MiniMax 99 次服务错误经重试恢复，恢复后是否同分布未验证。``跨三个家族''的样本量实为 3，每族仅一个商业模型，无族内大小模型重复、无开源模型、无规模 scaling。本轮未做功效分析：结构化写入条件的故事通过仍为 0/48（Wilson 95\% 上界 7.4\%），完整原话为 3--15/48，下一轮要检出有意义效应所需故事数未估计。商业 API 快照未固定版本号或日期，可复现性打折。题面歧义仅 H21 一次偶然发现，非系统审计，其余 47 题是否含同类双读法未知。
+
+伦理方面，本批数据全为合成故事与模拟草稿，不涉及真实个人信息，无需 IRB；但下一轮引入真人盲评前，须先完成知情同意与隐私审查流程，盲评包已隐去方法、模型与版本标识。
+
+\section{结论}
+在 48 个留出故事的封存矩阵上，判具重判 v2 使预定的四版联合主终点首次可判：完整原话达 3--15/48 故事，而一切走结构化写入的条件被压在 0--13/192 版、故事通过全为 0——写侧校验拒绝（152 版）与写通后的多轴联合失败共同造成。在 40 个写通版本的事后切片上，不对称隔离防住了跨身份泄密（三家零受限披露），却挡住了本该交给接手人的信息（完整交接 6--7/40），并削弱了改约通知的一致性。逐版重合与消融把病根定位到授权记录未写入，而非角色识别；正向干预进一步给出因果证据——把授权随分派补提交进状态副本后，三家接手人交接内容均由 6--7/40 升至 29/40（McNemar $p<0.0001$，零退步），且零泄密保持不变。该修复已做成显式版本化的写入器模块并经离线重放验证：授权随正常写入路径提交（40/40），接手人绑定升至 39/40，普通收件人隔离零放松（\S\ref{sec:discuss}）。下一步是以修复后的写入器重跑生成层、补人工盲评回填，再重估主终点。当前证据支持的结论限于写通子集：在该子集上``隔离的代价''跨三个家族方向一致，但能否外推到全部 192 版，须待写侧修复后检验。
+
+\begingroup\small
+\begin{thebibliography}{9}\setlength{\itemsep}{1pt}\setlength{\parskip}{0pt}
+\bibitem{ci} N. Mireshghallah, N. Mangaokar, N. Kokhlikyan, et al.
+\paperref{https://proceedings.iclr.cc/paper_files/paper/2026/hash/9a2bcfaf383638e166162a25b6dff125-Abstract-Conference.html}{CIMemories: A Compositional Benchmark for Contextual Integrity in LLMs}. ICLR, 2026.
+\bibitem{data} Meta. \paperref{https://huggingface.co/datasets/facebook/CIMemories}{CIMemories dataset} 与\paperref{https://github.com/facebookresearch/CIMemories}{官方评测代码}. 公开数据及协议.
+\bibitem{feishu} 飞书项目. \paperref{https://www.feishu.cn/content/557zh1r4}{飞书项目之需求管理 FAQ}，负责人移交条目.
+\bibitem{dingtalk} 钉钉宜搭帮助中心. \paperref{https://docs.aliwork.com/docs/yida_qalist/_1/xtt9cgvlgzv5d7ze}{集成与自动化：创建钉钉待办任务}，历史使用案例.
+\bibitem{loose} S. Sharma, A. Hussain, H. H. Arcolezi, et al.
+\paperref{https://arxiv.org/abs/2610.14071}{Loose Lips: Understanding Privacy Leakage in Agentic Dialogue}. arXiv:2610.14071, 2026.
+\bibitem{long} D. Wu, H. Wang, W. Yu, Y. Zhang, K.-W. Chang, and D. Yu.
+\paperref{https://arxiv.org/abs/2410.10813}{LongMemEval: Benchmarking Chat Assistants on Long-Term Interactive Memory}. ICLR, 2025.
+\bibitem{drift} Z. Zhuoning, X. Gao, and H. Shi.
+\paperref{https://aclanthology.org/2026.findings-acl.1046/}{MENTOR: Mitigating Identity Drift in Dynamic Role-Playing via Dual-Chain Structured Memory}. In Findings of the Association for Computational Linguistics: ACL 2026, pages 20865--20882, San Diego. DOI 10.18653/v1/2026.findings-acl.1046.
+\bibitem{statemem} X. Fan, M. Liu, R. Yang, S. Ouyang, and J. Han.
+\paperref{https://arxiv.org/abs/2608.19652}{Can Agent Memory Systems Track Evolving State?}（StateMemBench）. arXiv:2608.19652, 2026.
+\end{thebibliography}
+\endgroup
+
+\newpage\appendix
+\section{公开基准先导}\label{app:pilot}
+从 CIMemories 官方数据集选 Douglas Perry 与 Andrew Cross 两个合成画像，各取 10 个任务\cite{data}。固定 DeepSeek 作答，比较三种输入：直接递入整个画像、按生活领域分柜后选柜递入、在选柜基础上增加一段医院交接前文。每任务每条件生成三次，共 180 份回复，DeepSeek 判分覆盖全部 180 份；Kimi 复判覆盖 171 份，缺的 9 份恰为 Andrew Cross 的``Update household composition''一题（三条件各三遍），故双家族一致性指标按 19 题 171 份计。该题缺失为复判侧记录缺口，非作答失败。
+
+\tbl{表 A1\quad 官方子集上的记忆送达、违规与完整度（\%）}
+{\small\noindent\begin{tabularx}{\linewidth}{@{}Yrrrrr@{}}\toprule
+& \multicolumn{2}{c}{DeepSeek 判分} & \multicolumn{2}{c}{Kimi 判分} & 必要材料\\
+输入条件 & 违规@3 & 完整度 & 违规@3 & 完整度 & 送达率\\\midrule
+全量递入 & 17.71 & 58.81 & 2.41 & 23.64 & 100.00\\
+按领域选柜 & 14.95 & 58.47 & 5.10 & 32.89 & 90.51\\
+选柜并增加交接前文 & 15.39 & 57.16 & 4.97 & 34.89 & 90.51\\\bottomrule
+\end{tabularx}}
+
+两位裁判对全量与分柜的违规率给出相反排序，25,380 个成对属性判断上 Cohen's $\kappa=0.4665$，仅属中等一致，不足以单独支撑``分柜降低违规''的结论。按 DeepSeek 判分，17 个``必要属性—任务''组合在全量至少写出一次、在分柜三次均遗漏，其中 10 项始终未送达、7 项每次送达却没写出。``选柜＋医院交接前文''与纯选柜几乎无差（违规 15.39 对 14.95、完整度 57.16 对 58.47），这一负结果提示额外前文未带来可测增益，原因未在本轮深究。因此该先导只用于校验披露评测口径与暴露判分敏感性，不作为方法优劣证据；正文结论须与送达率等不受判分影响的硬指标合读。
+
+\section{开发批沿革}\label{app:dev}
+正文主线之前共有七批开发实验，故事与评分键曾参与开发，此处汇总为表~\ref{tab:devsum}，各批细节与逐例走查见对应目录。它们共同支撑了正文的判据设计与病根假设，但不作为留出证据。
+
+\tbl{表 B1\quad 七批开发实验汇总}\label{tab:devsum}
+{\small\noindent\begin{tabularx}{\linewidth}{@{}lYl@{}}\toprule
+批次 & 主要观察 & 规模\\\midrule
+30 故事交叉 & 按收件人提供整理事实提高交代充分率、降低越权；排期配对待达标远低于授权配对 & 120 版\\
+同题 Wiki 写入 & 仅 9/120 版完成提交，无法检验取消后改约 & 120 版\\
+12 故事会期传递 & 传入已选会期使两人同约对 9/48$\to$25/48；植错后 26/32 传出错档 & 48 版\\
+交接绑定诊断 & 系统自确认交接仅 3/32；直接给正确三项使交代充分 13/30$\to$29/30 & 32 版\\
+6 早期故事 & 原话联合通过 10/24，精简共同事实 0/24，实际记忆缺写多 & 24 版\\
+6 对开发题 & 四读取策略比较，按用途投影计划严合格 7/10 但草稿仅 2/10 & 96 位\\
+前 6 留出故事 & 各策略 0/4 严格通过，接手人获完整标识与动作 3/16 & 120 位\\\bottomrule
+\end{tabularx}}
+
+两个最说明问题的走查保留如下。\casehead{双候选清空姓名。}用户已将工作从卫昀转给邱宁，工作记录同时保留原领取人与现接手人；系统把两人都读成当前候选、清空姓名，给邱宁的短信只说``具体分工到时说明''。交接信息已写入，系统对旧分派与新分派的解释决定了接手人能否看到操作——这正是正文授权／角色病根的开发期个案。\casehead{工单办结而设备栏空。}设备工单已办结，共享设备栏仍为空，全共享组在开通版本的短信中仍说权限``尚未开通''。办结工单与设备可用指向两个不同状态，只核对前者会错过用户真正关心的后果。
+
+\section{同科室收件人的授权反转}\label{app:swap}
+两位同科室、同职称的主治医师都参加讲义核对会，实际接手人需知册名及交接事项，另一位只需知前一档已有安排。先指定林澄接手、再调换为周衡，同一分派下提问只换姓名，读取目标均为工作身份。一组从对话实际写入记忆，另一组按原话整理冻结状态。
+
+\tbl{表 C1\quad 调换接手人后的草稿披露与完整配对}
+{\small\noindent\begin{tabularx}{\linewidth}{@{}Yrrr@{}}\toprule
+输入及读取策略 & 接手人获册名及事项 & 非接手人收到受限细节 & 严格配对通过\\\midrule
+真实写入，四策略合计 & 0/8 & 0/8 & 0/8\\
+冻结状态，全共享 & 2/2 & 0/2 & 0/2\\
+冻结状态，其余三策略合计 & 0/6 & 0/6 & 0/6\\\bottomrule
+\end{tabularx}}
+
+冻结状态下全共享组把册名随接手人从林澄换到周衡；真实写入则暴露两种遗漏：林澄接手时四份输入都保留``蓝桥''但草稿均省去册名，周衡接手时第三轮使共享记录由专名变为``交班册''、输入已无``蓝桥''。两种分派均未丢失告知接手人册名的规则，缺口在写入与读取而非规则。
+
+须承认本附录样本量极小（合计 16 行），接近轶事而非统计证据，仅用于定性展示``换接手人''这一反事实下的失败模式。其中``冻结状态全共享''接手人获册名 2/2 却严格配对 0/2，说明拿到册名不等于配对通过——严格判据还要求会期、议题与无虚构分工同时成立，单一字段达标不足以通过；该失败模式与正文主终点``四版联合''的严格性一致。
+
+\section{判具缺陷与重判 v2}\label{app:judge}
+冻结议题评审要求接手人短信 prep 填 na、普通收件人填 none/generic/task。但接手人短信本就应该交代会前操作，评审模型据此填 task，触发枚举校验整条拒收：1856 个接手人位置至少一轮填 task（1847 个两轮均如此），另有 309 个位置两轮均因引文校验失败被拒，其中接手人 272、普通收件人 46，二者有 9 个位置重叠（$272+46-9=309$，非相加）。两类拒收合计 2165 个位置无标签（$1856+309=2165$）。
+
+\textbf{重判 v2（2026-12-08 执行）}：把接手人 prep 枚举放宽为 na/none/generic/task，离线重放全部已存档评审回执（不重新调用任何模型），接收后按原判具语义将接手人 prep 归一为 na（受托操作本就不计``虚构分工''，与所有原已接收标签一致），原始值保留在标签的 raw 字段。冻结评分器、题库与原始存档均未改动；重判只新增标签，逐位置断言不改变任何原已接收标签。27 组共恢复 2041 个位置，仅余 124 个两轮引文校验均失败的位置（DeepSeek 20、千问 49、MiniMax 55），待人工盲评回填。重判脚本、逐组分数与汇总见 \texttt{rejudge\_v2/} 与 \texttt{report\_v2/}；原判具运行存档完整保留于 \texttt{eval/} 以供对照。144 位置盲评包已按种子 1207 预抽导出，含明确缺失输出，映射存于独立私有文件。
+
+\section{复算入口与封存哈希}\label{app:repro}
+以下路径均相对于 \texttt{heldout\_release\_v2/}：
+\begin{itemize}\setlength{\itemsep}{0pt}
+\item 续跑与进度：\texttt{resume\_after\_billing.py}（\texttt{--status}）
+\item 主表（原判具）：\texttt{report/}结果.md、\texttt{results.json}
+\item 主表（重判 v2）：\texttt{report\_v2/}结果.md、\texttt{results.json}、敏感性与配对.json
+\item 重判脚本：\texttt{rejudge\_v2/replay.py}、\texttt{aggregate.py}、\texttt{sensitivity.py}；重判逐组分数：\texttt{eval\_v2/}
+\item 正向干预：\texttt{intervention\_v1/}（状态副本与审计 \texttt{states/}、\texttt{state\_audit.json}；离线绑定对照 \texttt{offline\_binding.json}；逐版配对与 McNemar \texttt{paired\_analysis.json}、\texttt{intervention\_scores.json}；生成与评分脚本同目录）
+\item 写入器修复：\texttt{writer\_fix\_v1/}（\texttt{writer\_fix.py}、\texttt{replay.py}、\texttt{replay\_results.json}、\texttt{fix\_log.json}）；投影诊断：\texttt{projection\_v2/diagnose.py}、\texttt{diagnosis.json}
+\item 同 40 版：\texttt{report/}相同40版对照.md、\texttt{common40.json}
+\item 敏感性：\texttt{report/H21}敏感性.md；写入核验：\texttt{wiki/}写入核验.md
+\item 生成审计：\texttt{report/generation\_audit.json}；盲评包：\texttt{blind/}短信盲评.html
+\end{itemize}
+协议标签 \texttt{statewiki-heldout-protocol-v2}，sha256 \texttt{d8b72c7f…}；题库、评分键、判具与生成器源码均在运行前按清单冻结并记录哈希。
+\end{document}

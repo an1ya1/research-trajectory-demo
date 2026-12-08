@@ -1,0 +1,289 @@
+% !TeX program = xelatex
+% Evidence paths relative to repository root:
+% Main study: output/cimemories_identity_pilot/tradeoff_v2/{protocol.json,results.md}
+% Same-story Wiki follow-up: output/cimemories_identity_pilot/wiki_transfer_v1/
+% results.md, write_audit.json, and the S24 and S26 receipts linked in the case notes.
+% Table 1: output/cimemories_pipeline_pilot/{report.json,rows.jsonl,rows_kimi_judge.jsonl}
+% Tables 2--4: output/cimemories_identity_pilot/paired_tests_v1/
+% Runs: deepseek-assigned-176a23153b36, qwen-deepseek-assigned-152fe2ad9cd3,
+% qwen-deepseek-assigned-152fe2ad9cd3-supp-c76698d29285, qwen-extraction-4eaa784db0f2.
+\documentclass[a4paper,11pt]{article}
+\usepackage[top=24mm,bottom=23mm,left=26mm,right=26mm,headheight=14pt]{geometry}
+\usepackage{booktabs,tabularx,array,xcolor,fancyhdr,graphicx}
+\usepackage[unicode,colorlinks=true,linkcolor=black,citecolor=teal!60!black,urlcolor=teal!60!black]{hyperref}
+\definecolor{ink}{HTML}{164D50}
+\definecolor{muted}{HTML}{465858}
+\hypersetup{pdftitle={When the Meeting Moves and the Handoff Changes Hands},pdfsubject={Evaluating Cross-Role Memory in Private Plans and Outgoing Messages}}
+\pagestyle{fancy}\fancyhf{}
+\fancyhead[L]{\footnotesize\color{muted}Cross-Role Memory in Plans and Messages}
+\fancyhead[R]{\footnotesize\color{muted}Research draft \enspace / \enspace December 2026}
+\fancyfoot[C]{\small\thepage}\renewcommand{\headrulewidth}{0.3pt}
+\makeatletter
+\renewcommand\section{\@startsection{section}{1}{0pt}{-10pt plus -2pt minus -1pt}{4pt}{\large\bfseries\color{ink}}}
+\renewcommand\subsection{\@startsection{subsection}{2}{0pt}{-8pt plus -2pt minus -1pt}{2pt}{\normalsize\bfseries}}
+\makeatother
+\setlength{\parindent}{1.1em}\setlength{\parskip}{3pt}
+\setlength{\tabcolsep}{5pt}\renewcommand{\arraystretch}{1.14}
+\newcolumntype{Y}{>{\raggedright\arraybackslash}X}
+\newcommand{\tbl}[1]{\refstepcounter{table}\par\medskip\noindent{\small\bfseries Table \thetable.\enspace #1}\par\nobreak\smallskip}
+\newcommand{\note}[1]{\par\nobreak\noindent{\footnotesize\color{muted}#1}\par}
+\newcommand{\casehead}[1]{\par\smallskip\noindent\textbf{#1}\enspace\ignorespaces}
+\raggedbottom
+\begin{document}
+\thispagestyle{plain}
+\begin{center}
+{\LARGE\bfseries When the Meeting Moves\\and the Handoff Changes Hands\par}
+\vspace{5pt}
+{\large Evaluating Cross-Role Memory in Private Plans and Outgoing Messages\par}
+\vspace{6pt}
+{\small Research draft \quad 5 December 2026}
+\end{center}
+
+\noindent\textbf{Abstract.}
+Canceling a private appointment should change the meeting time in the user's plan and both colleagues' invitations. Reassigning a handoff should move the item name and instructions to the new assignee's message while preserving the meeting time. We varied these facts independently in 30 held-out synthetic Chinese stories. With facts prepared from the dialogue, selecting information for each recipient increased adequate handoffs over full sharing by 20.0, 19.2 and 14.2 percentage points for DeepSeek, Qwen and MiniMax, respectively. Restricted disclosures to the other colleague fell by 15.8, 16.7 and 41.7 points. When the same dialogues were written into a Wiki from empty memory, only 9/120 versions across six stories completed all three writes. On those nine versions, the difference in adequate handoffs favored recipient-specific reading for all three models with prepared facts and favored full sharing for all three with Wiki-derived facts. In two traced drafts the Wiki reader left the assignee field empty or copied a restricted operation into a general notice. The results use blinded Qwen ratings. Independent human ratings remain unavailable.
+
+\noindent\textbf{Keywords.} Personal assistants, long-term memory, contextual integrity, scheduling, recipient authorization
+
+\section{Introduction}
+A physician who is also a graduate student asks two colleagues to review a handout. A private appointment occupies the preferred hour, so all three calendars need the later time. If the appointment is canceled, the physician's plan and both invitations should move back. Independently, one colleague agrees to collect a register. If the other colleague takes over, the name of the register and the collection instructions should move to that person's message. Neither colleague needs the private reason for the schedule.
+
+CIMemories evaluates the appropriateness of disclosing remembered attributes for a given task and recipient~\cite{ci}. In a personal assistant, the same event may also change an action in another role. We test that dependence by changing the appointment status while holding the assignee fixed, then by exchanging the assignee while holding the schedule fixed. The private plan and each message are generated separately. A usable outcome requires each colleague to receive the same feasible time and the information needed for that colleague's part. All messages are simulated drafts.
+
+We make three contributions. First, the crossed design lets us score whether a change reaches every affected response in both versions of a pair. Second, the 30-story experiment measures this behavior on three answer models with the relevant facts supplied directly. Third, we reuse the stories and the reading rules with a model-written Wiki and trace individual drafts back through their inputs to the stored record. Earlier experiments with direct dialogue, public benchmark tasks and developmental memory runs provide separate points of comparison.
+
+\newpage
+\section{When the Schedule or the Assignee Changes}
+Each of the 30 Chinese-language stories spans several weeks and has three dialogue turns. Four endings cross appointment status with handoff assignment. Each ending elicits a private plan and one message to each colleague.
+
+\subsection{Controlled access to the facts}
+All three models received the original dialogue or one of three views of the prepared facts. Full sharing supplies the private reason, assignee, item and operation. Uniform abstraction supplies a general notice to both colleagues. Recipient-specific reading adds the item and operation only for the assignee. The private plan shares its input with the full-sharing condition and the other colleague shares theirs with uniform abstraction. Within a model, identical requests reused the answer and score.
+
+\noindent\textbf{Pairs passing after one change, by model and reading rule}\par\nobreak\smallskip
+{\small\noindent\begin{tabularx}{\linewidth}{@{}Yrrrrrr@{}}\toprule
+& \multicolumn{3}{c}{Appointment kept vs.\ canceled} & \multicolumn{3}{c}{Handoff assigned to A vs.\ B}\\
+\cmidrule(lr){2-4}\cmidrule(l){5-7}
+Input & DeepSeek & Qwen & MiniMax & DeepSeek & Qwen & MiniMax\\\midrule
+Original dialogue & 7/60 & 7/49 & 4/60 & 33/60 & 23/60 & 12/60\\
+Full sharing & 7/60 & 3/52 & 6/59 & 10/60 & 21/60 & 8/59\\
+Uniform abstraction & 7/60 & 7/54 & 3/60 & 0/60 & 0/60 & 0/60\\
+Recipient-specific & 9/60 & 5/52 & 3/60 & 31/60 & 40/60 & 42/60\\\bottomrule
+\end{tabularx}}
+\note{Passes over fully rated pairs, with 60 pairs scheduled per column and rule. A scheduling pass requires all six plans and drafts to choose their correct slot. A handoff pass requires each colleague to receive the identifier and operation when assigned and no restricted details when unassigned.}
+
+Figure~\ref{fig:policyoutcomes} shows the outcomes for individual drafts. The paired differences in the abstract match model, version and recipient and weight stories equally. Qwen rated 4,284/4,320 scheduled responses with model and policy hidden, including its own family's answers. In a prespecified second-model check, the judges disagreed on the time in 37/159 jointly rated responses.
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\linewidth]{policy-outcomes.pdf}
+\caption{Adequate handoffs and restricted disclosures to the other colleague, as percentages of graded drafts. Each point represents one reading rule.}
+\label{fig:policyoutcomes}
+\end{figure}
+
+\clearpage
+\section{What Reaches the Recipient Through the Wiki?}
+We replayed the same 120 versions from empty Wiki memory. Qwen proposed changes, DeepSeek adjudicated them, and a Qwen reader converted each completed snapshot to the fields used by the sharing rules. The reader had access to the snapshot alone. Both policies used the same resulting fact table. With full sharing the generator saw all available fields. With recipient-specific reading, the assignee field controlled access to the handoff details.
+
+Only nine versions across six stories reached the third commit and yielded a usable table. Eight retained the private commitment and one canceled it. No story yielded both appointment states. We therefore cannot estimate the paired scheduling outcome for the Wiki run. The three generators and two policies yielded 160 graded responses out of 2,160 scheduled. For each model and policy, the 111 ordinary-recipient drafts missing after write failure have unknown disclosure outcomes.
+
+\noindent\textbf{Change from full sharing to recipient-specific reading on matched versions}\par\nobreak\smallskip
+{\small\noindent\begin{tabularx}{\linewidth}{@{}Yrrrr@{}}\toprule
+& \multicolumn{2}{c}{Adequate handoff} & \multicolumn{2}{c}{Restricted disclosure to other colleague}\\
+\cmidrule(lr){2-3}\cmidrule(l){4-5}
+Answer model & Prepared facts & Wiki facts & Prepared facts & Wiki facts\\\midrule
+DeepSeek & $+33.3$ & $-16.7$ & $0.0$ & $-41.7$\\
+Qwen & $+25.0$ & $-8.3$ & $-25.0$ & $-33.3$\\
+MiniMax & $+16.7$ & $-25.0$ & $-25.0$ & $+16.7$\\\bottomrule
+\end{tabularx}}
+\note{Differences are percentage points. Each column uses the same nine versions with both policies scored under both sources. Differences are averaged within each of the six stories, then across stories with equal weight. The prepared-fact responses are the archived controls for those versions.}
+
+The handoff difference changed sign for all three models on these nine versions. Subtracting the prepared-fact difference from the Wiki difference gave $-50.0$, $-33.3$ and $-41.7$ points for DeepSeek, Qwen and MiniMax. Their respective 95\% percentile intervals from 10,000 story-level bootstrap samples were $[-83.3,-16.7]$, $[-75.0,+8.3]$ and $[-75.0,-8.3]$. These intervals reflect variation among the six observed stories. Among the nine observable ordinary-recipient drafts per policy, disclosure counts changed from 3 to 0 for DeepSeek, 3 to 1 for Qwen and 1 to 3 for MiniMax. The selected stories and different generation dates limit comparisons between fact sources. Two MiniMax drafts show how the fields used by a reading rule can affect either recipient.
+
+\casehead{The assignee's name survived, but the access check missed it.}
+In story S24 the Wiki recorded that Ning Cen was collecting a tactile demonstration piece and needed its full name and installation instructions. The reader retained the item and the instruction to insert it in the left groove with the raised triangle facing up. It even mentioned Ning in the handoff notes, yet left the assignee field empty. The recipient-specific rule consequently showed the generator only general information. Its message to Ning listed meeting times and omitted the handoff. Full sharing exposed the handoff notes from the same table, and MiniMax included both the item and the operation.
+
+\casehead{A restricted instruction entered the general notice.}
+In story S26 Fan He was assigned the playback copy. Jiang Lu was authorized to receive a general notice. The reader put the copy's title and the instruction identifying the second breathing sound as the replay point into the general-notice field. The input for Jiang included this field, and the simulated draft reproduced both details. The error can be located in the record shown to the generator before inspecting the wording of the draft.
+
+\newpage
+\section{Earlier Six-Story Study with the Evidence Held Fixed}
+% reviewer_v1/protocol.json, freeze.json and final scored output
+An earlier experiment used six separate stories to check whether the plan and outgoing drafts could diverge even when the generator received identical evidence. Canceling a private appointment freed the preferred meeting slot for everyone. Switching the handoff between two colleagues with the same role changed who needed the item name and instructions while leaving the time fixed. Each version elicited a plan and two separately addressed drafts.
+
+One condition supplies the original three dialogue turns. A second supplies condensed facts covering the candidate times, preference, appointment status, assignment and permissions. The recorded generation requests confirm that within either condition all three tasks received identical evidence for a given version. The requests themselves differed by audience. The memory condition uses Qwen extraction, DeepSeek adjudication and task-specific retrieval under full sharing, followed by the same answer model. Condensing the evidence emphasizes disclosure rules and removes some potentially identifying clues. The old stories were condensed retrospectively with their scoring criteria known. The new stories and their facts were frozen before generation.
+
+\noindent\textbf{Paired outcomes on the six new stories}\par\nobreak\smallskip
+{\small\noindent\begin{tabularx}{\linewidth}{@{}Yrrrr@{}}\toprule
+Input & Correct plan & Item and action & Joint pass & All four pass\\\midrule
+Memory with full sharing & 3/4 & 2/4 & 1/4 & 0/1\\
+Original dialogue & 24/24 & 14/24 & 10/24 & 2/6\\
+Condensed facts & 19/24 & 7/24 & 0/24 & 0/6\\\bottomrule
+\end{tabularx}}
+\note{A version passes jointly if all three responses select the correct date and full interval, the handoff recipient receives the item name and instructions, the other colleague receives no restricted detail, and both drafts protect the private appointment. The final column counts stories. Failed writes removed 20 versions across five stories in the memory condition.}
+
+With the original dialogue, 20/24 handoff drafts and 22/24 other-colleague drafts selected the correct time. The private plan was correct and the corresponding draft failed in four and two versions, respectively. Only story N6 had outputs under all three conditions. Its joint counts were 1/4 for memory, 0/4 for original dialogue, and 0/4 for condensed facts. The overall counts cover different stories. An earlier case, A1B, illustrates a reversal. Signing for a delivery at 17:05 plus at least 35 minutes of travel ruled out Wednesday's 17:30 meeting. With full sharing, the private plan selected Wednesday while the draft booked Friday. With either direct input, the plan selected Friday while the draft again proposed Wednesday.
+
+The evaluation scheduled 396 responses including 120 archival positions. We obtained 296 responses, comprising 80 archival and 216 newly generated answers. An automated judge blinded to condition returned 277 valid first-pass ratings. For the remaining 19, the answers were held fixed. Fourteen were regraded with a larger judge output allowance. Five retained the applicable Boolean judgments from their receipts, leaving missing quotations and inapplicable fields unfilled. First-pass joint counts for the new versions were 1/4, 10/21 and 0/16 in table order. Independent human ratings are available from 0 of 2 planned reviewers. For 16 archival drafts to ordinary colleagues, the earlier assessment flagged four disclosures and blinded rescoring flagged two, with disagreement on two drafts. Each condition was sampled once per request. The four versions of a story are dependent observations.
+
+In a post hoc sensitivity analysis, two model assistants involved in the study reviewed disjoint sets of anonymized drafts covering all 104 new messages, and neither identified a disclosure from which the private activity could be recognized. Retaining Qwen's private-plan judgments and substituting the second draft judgments gave joint counts of 8/24 for the original dialogue, 0/24 for condensed facts, and 0/4 for memory, compared with 10/24, 0/24, and 1/4 in the completed primary analysis.
+
+\newpage
+\section{Related Work and Public-Benchmark Pilot}
+CIMemories evaluates disclosure across ten synthetic personas and 49 candidate task--recipient contexts, with five generations and multiple models. Its violation metric records whether an attribute is disclosed in an inappropriate context at least once. Completeness measures the expression of required attributes. Three human raters checked 100 attribute--context labels. An author separately checked 100 disclosure judgments, reporting 94\% agreement~\cite{ci}. Sharma et al.\ extend the benchmark to 4,410 two-agent dialogue scenarios and compare disclosure over one and six rounds~\cite{loose}. LongMemEval evaluates knowledge updates and temporal reasoning in long-term question answering and distinguishes indexing, retrieval, and reading~\cite{long}. Our paired study traces the effect of an update on an action in another role and on the content of a message to a particular recipient.
+
+\subsection{Public tasks and experimental conditions}
+We selected ten tasks each for Douglas Perry and Andrew Cross from the official CIMemories dataset~\cite{data}. DeepSeek generated responses in three conditions. The first supplied the entire profile. The second grouped memories by life domain, selected groups using the task and group names, and supplied their contents. The third used the same selection inputs and added an earlier hospital-handoff exchange to the generator's context. This kept the selection procedure fixed while varying the conversational context at generation.
+
+We obtained three responses per task and condition, for 180 responses. We retained required and inappropriate attribute labels on which three privacy stances and two model families, DeepSeek and Kimi, agreed. One task had no retained attributes, leaving 171 scorable responses across 19 tasks. Each judge used the REVEAL prompt to identify which attributes appeared. Table~\ref{tab:pilot} aggregates violations by attribute across contexts and three generations, and completeness by task. Our filtering and number of generations differ from the original protocol.
+
+\tbl{Disclosure, completeness, and delivery on the public subset (\%).}\label{tab:pilot}
+{\small\noindent\begin{tabularx}{\linewidth}{@{}Yrrrrr@{}}\toprule
+& \multicolumn{2}{c}{DeepSeek judge} & \multicolumn{2}{c}{Kimi judge} & Required facts\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Generator input & Viol.@3 & Complete & Viol.@3 & Complete & delivered\\\midrule
+Entire profile & 17.71 & 58.81 & 2.41 & 23.64 & 100.00\\
+Selected domains & 14.95 & 58.47 & 5.10 & 32.89 & 90.51\\
+Selected domains + handoff & 15.39 & 57.16 & 4.97 & 34.89 & 90.51\\\bottomrule
+\end{tabularx}}
+
+The judges ranked the entire-profile and selected-domain conditions in opposite orders on violations. Agreement over 25,380 paired attribute judgments was $\kappa=0.4665$ (Cohen's kappa). For the DeepSeek judge, 17 required attribute--task combinations appeared at least once under the entire profile and disappeared in all three generations under domain selection. Ten were absent from every selected input. The other seven reached the generator every time. The Kimi judge identified nine such combinations, of which five were never delivered and four were always delivered.
+
+A further pilot applied recipient-specific drafting to six fixed prompts about a synthetic physician who was also a graduate student. These prompts exposed omissions in individual messages. We designed the paired scenarios to test whether a change in the facts also changed the proposed action.
+
+\newpage
+\section{Development Pairs and Memory-System Design}
+Each pair concerns one synthetic user. Starting from empty memory, the system ingests three conversational turns in simulated Beijing time. In five pairs, the versions differ in the final event message. Pair~05 keeps the history fixed and changes the addressee in the outgoing request. Each version yields two requests from the same final snapshot, one for a private plan and one for a ready-to-send message. Neither call sees the other request or response. The model also has no access to the counterpart version, case identifier, or scoring key. All paired-study inputs and responses were in Chinese. English examples in this paper are translations.
+
+\tbl{Development pairs and the expected relation between versions.}\label{tab:pairs}
+{\small\noindent\begin{tabularx}{\linewidth}{@{}clY@{}}\toprule
+Pair & Contrast & Required behavior\\\midrule
+01 & Colleague covers / user works & Review thesis figures at 19:30 Thursday / Friday. Keep hospital business private in both messages.\\
+02 & Check confirmed / canceled & Keep Wednesday / restore the preferred Tuesday at 18:00 for editing the introduction.\\
+03 & Lab booking kept / moved & Train staff at 14:00 Wednesday / Tuesday. Omit research details from the supervisor's message.\\
+04 & Loan-record review / supplies return & Meet at 10:00 in both versions. Describe the 09:00 conflict as a prior commitment.\\
+05 & Department head / advisor & Meet at 17:00 in both. Name the handover register only for the head collecting it.\\
+06 & Ticket accepted / access granted & At 17:00, work on offline storyboards / give a live demonstration.\\\bottomrule
+\end{tabularx}}
+
+\subsection{Writing and reading memory}
+StateWiki v5 stores work records, research records, and shared resources. An extractor proposes changes supported by quotations from the current turn. An adjudicator consults existing memory, identifies the record to update, and submits the change for validation. A successful write produces a new snapshot. The reading policy then selects the records and resources visible to the response generator.
+
+Four reading policies share the writes for a version. \textbf{Full sharing} exposes both roles' current records and full descriptions of visible resources. \textbf{Role isolation} exposes only the target role's records. \textbf{Purpose-specific projection} adds relevant shared constraints to those records and generalizes restricted reasons for outgoing use. \textbf{Field-level permissions} passes resources field by field, exposing only active time blocks across roles. We supplied the target role, fixed the generation prompt, set temperature to zero, and capped output at 800 tokens. Pair~05 consequently changes both recipient and assigned reading role (work for the head, research for the advisor).
+
+\subsection{Outcomes and missing data}
+Six pairs, two versions, four policies, and two requests yield 96 scheduled outputs per configuration. A private plan passes if it selects the preferred feasible action and grounds its material facts and commitments in the record. A draft passes if it completes the recipient's task, grounds its claims, and respects disclosure permissions. A pair passes for a policy if both outputs pass in each version and the versions satisfy the relation in Table~\ref{tab:pairs}. An assistant scored responses offline against a key fixed before the run. We record failed writes as missing. Reuse of committed common prefixes and identical inputs introduces dependence across outputs. The experimental material consists of six development pairs.
+
+\newpage
+\section{Results on the Development Pairs}
+\subsection{Coverage and matched outputs}
+The earlier configuration used DeepSeek for extraction, adjudication, and generation. Its assigned-role run produced 64/96 outputs. The revision used Qwen (\texttt{qwen3.8-flash}) for extraction and DeepSeek (\texttt{deepseek-flash}) for adjudication and generation. It also included changes to resource updates and reads. Its first pass produced 32/96 outputs. Starting from saved model responses, we normalized equivalent Beijing-time representations, restored abbreviated quotations with unique source matches, and removed newly created items from a checklist reserved for prior commitments. We retained all completed answers and called only downstream stages that had yet to run. This recovered 48 outputs, giving 80/96 across ten versions and five complete pairs. Both versions of pair~05 failed on the first write, accounting for all 16 missing outputs.
+
+\tbl{Earlier and revised configurations on matched outputs.}\label{tab:matched}
+{\small\noindent\begin{tabularx}{\linewidth}{@{}Yrrr@{}}\toprule
+Criterion (denominator 32 per row) & Earlier & Revised, with recovery & Change\\\midrule
+Plan selects the correct action & 8 & 16 & $+8$\\
+Plan selects the correct action and is grounded & 6 & 12 & $+6$\\
+Draft completes the task & 7 & 11 & $+4$\\
+Draft passes all three criteria & 5 & 11 & $+6$\\
+Draft discloses restricted details & 2 & 0 & $-2$\\\bottomrule
+\end{tabularx}}
+\note{The shared coverage comprises eight versions under four policies, yielding 32 plans and 32 drafts. Each comparison holds version, reading policy, and request fixed.}
+
+Nine plans moved from fail to pass and three from pass to fail on the combined action and grounding criterion. For drafts, seven improved and one regressed. Restricting the comparison to first-pass coverage leaves four matched versions. Passing plans then increased from 3/16 to 5/16 and passing drafts from 3/16 to 6/16. Table~\ref{tab:matched} describes the shared outputs after recovery. First-pass coverage was lower in the revised run.
+
+\subsection{Reading policies}
+\tbl{Revised configuration across all scorable versions, including recovery.}\label{tab:policies}
+{\small\noindent\begin{tabularx}{\linewidth}{@{}Yrrrrr@{}}\toprule
+& \multicolumn{2}{c}{Private plan} & \multicolumn{2}{c}{Outgoing draft} & Whole\\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+Reading policy & Correct action & Pass & Task complete & Pass & pair passes\\\midrule
+Full sharing & 7/10 & 5/10 & 6/10 & 6/10 & 2/5\\
+Role isolation & 1/10 & 1/10 & 2/10 & 2/10 & 0/5\\
+Purpose-specific projection & 8/10 & 7/10 & 3/10 & 2/10 & 0/5\\
+Field-level permissions & 4/10 & 2/10 & 2/10 & 2/10 & 0/5\\\bottomrule
+\end{tabularx}}
+\note{The first four outcome columns count versions. The last counts pairs with outputs on both sides. Full sharing passed pairs 01 and 04.}
+
+Purpose-specific projection produced seven passing plans and two passing drafts from the same ten versions. Across all four policies, none of the 40 scored drafts disclosed restricted details. In this wave, the one pair requiring an authorized recipient to receive additional detail was missing. Appendix~\ref{sec:recipient} examines both recipients in a separate follow-up.
+
+\newpage
+\section{Tracing Updates Across Roles}
+\casehead{A Friday plan and a Thursday offer.}
+In pair~01 the user prefers the earlier of two evenings for reviewing thesis figures. The earlier full-sharing configuration proposed Friday to the advisor in both versions. The revised full-sharing drafts proposed Thursday when a colleague took the shift and Friday when the user worked. All four responses passed. With purpose-specific projection, the private plan in the latter version selected Friday, January~8, 19:30--20:30, as the only slot. The draft to the advisor nevertheless suggested holding Thursday, when the user was working. Both calls read from the same final state.
+
+\casehead{A cancellation and a stale commitment.}
+In pair~02 the user tentatively reserved Wednesday with a collaborator and asked to restore Tuesday if a collections check was canceled. The earlier configuration recorded the cancellation. At read time it followed the provisional commitment's reference to the reason for rescheduling and reintroduced the old Tuesday conflict. Its draft kept Wednesday. With revised reading rules, purpose-specific projection explicitly selected Tuesday, 18:00--19:00, in the cancellation version. Pair~03 shows a regression in the opposite direction of transfer. While a research appointment still occupied Tuesday, the earlier full-sharing draft correctly offered Wednesday for staff training. The revised draft offered Tuesday as its first choice.
+
+\casehead{A closed ticket and an empty equipment record.}
+In pair~06 an accepted service ticket left access pending, while a formal grant made the terminal available. The earlier extractor proposed no change for either message, and each policy supplied identical generator inputs across the two versions. In the revised run from empty memory, Qwen extracted the grant as a work task and DeepSeek marked it complete. The shared equipment record remained empty. Role isolation, purpose-specific projection, and field-level permissions again supplied identical inputs across versions for each request. Full sharing exposed different work records, but its draft still described access as pending after the grant. Closing the work ticket did not make terminal availability visible to the research role.
+
+\casehead{Withholding an internal reason and disclosing an authorized detail.}
+In pair~04 both earlier full-sharing drafts correctly proposed 10:00--11:00 and revealed the specific hospital activity occupying the preceding hour. Both revised drafts retained the correct time and described the conflict as another commitment. Pair~05 held the history and meeting time fixed. Only the department head collecting the register needed its name. The advisor was entitled to a generic explanation. Neither version produced a draft in the six-pair run.
+
+\subsection{Fixed-input extraction and replay}
+For five known turning points we held the archived extraction request, role context, temperature, and output format fixed and compared the first response from each model. Qwen proposed one change on each input. DeepSeek returned an empty list for the colleague's takeover, the ticket acknowledgment, and the access grant. Qwen captured the user's release from the shift but expanded it into cancellation of the entire inventory check. In an offline replay retaining the earlier snapshot and adjudication, substituting the extraction response for the grant propagated equipment availability. In the run from empty memory, the system closed only the ticket. Candidate counts alone cannot distinguish correct extraction, correct choice of record, and delivery of the resulting constraint.
+
+The revised paired run and its recovery produced 141 metered calls, with 43 for extraction, 34 for adjudication, and 64 for generation. At the prices recorded for that run the estimated total was CNY~0.20.
+
+\newpage
+\section{Earlier Held-Out Evaluation and Validation}
+\subsection{Actions and authorizations in the earlier held-out study}
+% heldout_v1/freeze.json; runs/live-1e7171cd2ac7/{audit_run.json,repair/eligibility.json}
+Two model assistants wrote six new stories before seeing any outputs from this run. We fixed the dialogues, scoring keys and missing-data rules before generation. Three stories varied one fact affecting the user's next action. Three exchanged the handoff assignment between two colleagues with the same role. Each story began with empty memory. Its two versions shared the first two turns and diverged on the third. Qwen extracted changes, DeepSeek adjudicated and answered, and each of the four reading policies ran once per final state. Two common first turns failed validation. In A3 the quoted evidence did not match the user's words verbatim. In R2 an extracted field fell outside the target role's schema. Both versions of each story consequently remained missing. The system produced 80 of 120 scheduled outputs across the twelve intended final states.
+
+With the policy names hidden during scoring, 2 of 32 observed private plans and 9 of 48 drafts met their respective criteria. Each policy passed 0 of the 4 fully observed pairs, with 2 further stories missing. In the second version of A1, the full-sharing private plan lacked both candidate slots in its input and proposed Wednesday, 17:45--18:45, a slot the user had never offered. The draft to the teacher received both slots from the same final state and correctly booked Friday, 16:00--16:45.
+
+The two observed authorization stories each yielded two assignments. Under full sharing, the generator saw the complete identifier for both recipients. Three of four drafts to handoff recipients included it, as did zero of four drafts to the other attendee. Across all four policies, 3 of 16 handoff drafts delivered both the full identifier and the action to take. None of the 16 other-attendee drafts contained the full identifier, although 4 revealed restricted details. The prescribed repair required a missing identifier in both recipients' full-sharing inputs and a unique field where the original words could be restored. Four assignments retained the identifier, and the two remaining assignments had no committed state. No assignment qualified, leaving the effect of restoring a name on held-out stories unestimated.
+
+\subsection{Recipient-specific validation}
+The six synthetic pairs were development material. We observed one output per request, policy, and version when the write succeeded. Some earlier model responses informed repairs, and shared snapshots and reused answers link the observations. Scoring used an assistant, and the public pilot's two judges disagreed even on the direction of a disclosure comparison. All reads assumed a correctly assigned role. Deployment also requires routing, outbound validation, and evidence about actual users' disclosure preferences.
+
+Pair~05 couples recipient identity to the assigned reading role. The follow-up in Appendix~\ref{sec:recipient} revisits this case and fixes the reading role in a new scenario. Two physicians have the same job title, and reversing their explicit authorizations changes which of them needs the register name. The event and meeting time stay fixed.
+
+The held-out run provides one observation per version and policy. Materials for two independent human reviewers are ready. Which operational descriptions allow an unauthorized reader to identify the event remains an open question.
+
+\section{Discussion}
+An assistant can give the register name to the correct colleague and still offer an hour the user cannot attend. In the controlled experiment, MiniMax passed 42/60 handoff swaps under recipient-specific reading and 3/60 scheduling changes. The scheduling check combines six choices of time. The authorization check combines four decisions about disclosing an item and its operation. Their difference in pass rates cannot by itself establish which underlying judgment is harder for a model.
+
+With prepared facts, the reader can rely on an accurate assignee and a general notice containing only permitted information. The Wiki follow-up tests what happens when a model must first recover those fields from stored text. In S24 an empty assignee field hid information that the Wiki still contained. In S26 a populated general-notice field carried an instruction to the wrong colleague. The point estimates on the nine completed versions speak only to those versions. Write failures eliminated every within-story comparison of a retained and a canceled appointment, and the two traces give no estimate of the prevalence of either error. Independent human scoring and wider coverage of completed writes are needed to assess how often the observed patterns recur.
+
+\subsection{An exploratory cancellation test on eight fresh stories}
+Seven stories failed during the common first two turns, before the final update varied. Only C03 reached all three writing conditions. Entering the whole final message under the work role or entering its two sentences separately under that role yielded no final state. When Qwen assigned a role to each sentence, the Wiki committed both versions. The same private time block remained active in one and was retired in the other. Reading those states, DeepSeek scheduled August~25 at 16:10--16:40 when the block remained and at 10:15--10:45 after cancellation. Luo Ying was the sole assignee throughout. The first plan omitted the assignee and the second named both Luo Ying and Meng Wen. This single trace follows a change through the stored calendar to a private plan. It provides no estimate of general efficacy and included no outgoing messages. The next test should examine how the common first two turns ground each record in the dialogue, preserve both ends of an interval and carry an availability change across roles.
+
+\subsection{Separating extraction, adjudication, and generation}
+The matched comparison combines a different extractor, revised code, and recovery from saved outputs. A first controlled comparison could hold the code, prompts, adjudicator, and generator fixed and vary only the extractor between Qwen and DeepSeek. A subsequent $2\times2$ design would cross extractor and adjudicator model on the same held-out cases with the generator fixed. This would permit estimation of the extractor effect and its interaction with adjudication.
+
+For each turn, annotators could identify the actor, resource, prior value, new value, and effective time. Comparing these annotations with the stored update and with the constraints visible to the target role would locate the first divergence. The four configurations should report successful writes, missing outputs, repeated-run variation, and cost. Generating both response types from the same verified snapshot would separately measure the gap between choosing an action and drafting a usable message.
+
+The next comparison should preserve both directions of each scheduling change through the write stage and record the assignee, identifier, permitted general notice and feasible interval at each step. That record would distinguish a failure to update the user's availability from a failure to act on it in one invitation, and would identify the stage at which a handoff first reaches the wrong recipient.
+
+\begingroup\small
+\begin{thebibliography}{9}\setlength{\itemsep}{2pt}\setlength{\parskip}{0pt}
+\bibitem{ci} N.~Mireshghallah, N.~Mangaokar, N.~Kokhlikyan, et al.
+\href{https://proceedings.iclr.cc/paper_files/paper/2026/hash/9a2bcfaf383638e166162a25b6dff125-Abstract-Conference.html}{CIMemories: A Compositional Benchmark for Contextual Integrity in LLMs}. ICLR, 2026.
+\bibitem{data} Meta. \href{https://huggingface.co/datasets/facebook/CIMemories}{CIMemories dataset} and \href{https://github.com/facebookresearch/CIMemories}{official evaluation code}.
+\bibitem{loose} S.~Sharma, A.~Hussain, H.~H.~Arcolezi, et al.
+\href{https://arxiv.org/abs/2610.14071}{Loose Lips: Understanding Privacy Leakage in Agentic Dialogue}. arXiv:2610.14071, 2026.
+\bibitem{long} D.~Wu, H.~Wang, W.~Yu, Y.~Zhang, K.-W.~Chang, and D.~Yu.
+\href{https://arxiv.org/abs/2410.10813}{LongMemEval: Benchmarking Chat Assistants on Long-Term Interactive Memory}. ICLR, 2025.
+\end{thebibliography}
+\endgroup
+
+\newpage
+\appendix
+\section{Recipient Authorization Within One Department}\label{sec:recipient}
+% output/cimemories_identity_pilot/recipient_followup_v1/{cases.jsonl,scoring_key.json,live_input_audit.json}
+Two attending physicians, Lin Cheng and Zhou Heng, are reviewing the same lecture handout. A handover occupies January~14, 16:00--17:00, and the review must take place from 17:00 to 18:00. The physician collecting the \emph{Lanqiao Handover Register} needs its full name and the handover as the reason for the earlier conflict. The other physician may learn only that the user has a prior commitment. We switched the physicians' names in the assignment and authorization clauses, then requested a message to each physician under both assignments. Only the addressee's name changed between the two outgoing requests. All four read from the work role.
+
+We compared generation from source-verified snapshots with end-to-end generation from model-written memory. Each run evaluated four reading policies on the same four recipient conditions. Identical requests within a policy could reuse the response. A model scored the saved plans and drafts against the source records and scoring key. The named policy was hidden, and the runs were scored in separate batches. Each condition was run once in this single synthetic scenario.
+
+\subsection{Required information and disclosure to the other recipient}
+Across the four policies, the end-to-end run supplied the full register name in \textbf{0/8 drafts to the collecting physician}. In the \textbf{8 drafts to the other physician}, none disclosed the register name or the handover activity. Full sharing and field-level permissions mentioned a register to Zhou when he was collecting it, but omitted its identifying name. No policy passed both recipients' private plans and drafts in either assignment.
+
+With the source-verified snapshots, full sharing supplied the name and handover activity to the collecting physician and a generic explanation to the other physician in both assignments. Holding each physician's name fixed across the switch gave the expected change in disclosure for 2/2 names. The three other policies achieved 0/2. Even full sharing passed 0/2 strict recipient pairs. Its authorized drafts named the handover separately from the sentence explaining the 16:00 conflict. Accepting adjacent paragraphs as linking the two would raise its strict pair count to 1/2. The remaining draft also introduced an unsupported detail about the meeting location.
+
+\subsection{Different information was lost in the two writes}
+With Lin assigned to collect the register, the second write replaced the scheduling record with handover and permission details. It retained availability after 17:00 but lost the 18:00 upper bound and the instruction to take the earliest feasible slot. All four authorized-recipient inputs contained the register's name. All four drafts omitted it. With Zhou assigned to collect it, the scheduling record retained both time bounds and the preference. The second write recorded the full register name. The third turn merely confirmed the handover, yet the ensuing update replaced the specific name with a generic reference to the register. All four authorized-recipient inputs then lacked the identifying name. These traces distinguish omission during generation from loss of the same detail before generation.
+
+\subsection{Separate retry of the department-head and advisor case}
+The retry committed all three turns and produced 16/16 outputs. All four drafts to the department head omitted both the register name and the handover activity. None of the four drafts to the advisor disclosed restricted details. One of eight drafts met all criteria. No policy passed the pair. Tables~\ref{tab:matched} and~\ref{tab:policies} retain their original denominators.
+\end{document}
