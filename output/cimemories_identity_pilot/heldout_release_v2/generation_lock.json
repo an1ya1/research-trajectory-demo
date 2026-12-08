@@ -1,0 +1,18 @@
+{
+  "locked_utc": "2026-12-07T11:49:46.683790+00:00",
+  "old_dev_only_live_probes": {
+    "qwen3.8-flash": "dev_probe/79/7973c5ff7c326cf76217bf98a197cf251a37e93703370ce950a30d5cb30397c2.json",
+    "deepseek-flash": "dev_probe/91/91c061967244a9d6ee33fd5840dafbdf446181901757798ed0e76d292eedf8cf.json",
+    "MiniMax-M3": "dev_probe/ac/aca757ecd0e67d52841ea7ff69484a263dab32abac5d56c628af1d258c229ccd.json"
+  },
+  "source_sha256": {
+    "heldout_release_v2/generate.py": "61a8b28892e94275ee130526d330b756ee32b558faed690adfd807fe1cd44611",
+    "heldout_release_v2/launch.py": "c28bbde41d50b9965ce0b851660fce2ec87f298a21d7bd14a93ac9ef2f5dc73d",
+    "heldout_release_v2/run_registration.json": "b16522ec5ac97aa0772f8a045a77c5ede6aa255914816e90d350a25dfb20a929",
+    "heldout_stage1/run_dev.py": "d0507bee405ed2668852cc061342f3c0ec210885283e57487bbb786ee614b058",
+    "heldout_stage1/fair_io.py": "8d24e7d6322258f97eb130b2cab0a1edeea7b021dfea7846a1a72f4aa1b8dcc1",
+    "heldout_stage1/verify_protocol.py": "4391d27de5500ec7b23a0be5b25b0d47153a1cae257ce4f9fe46023ac73e6540",
+    "heldout_stage1/mem0_adapter.py": "59c18c6b3ad73e4511384008d28e75dd0008b029e57ab90b978cf7582d8fa723",
+    "heldout_stage1/install_bge.py": "87f333232eba899647806d32817d165fbddc314d1c39c23ba2768daa63e0193a"
+  }
+}

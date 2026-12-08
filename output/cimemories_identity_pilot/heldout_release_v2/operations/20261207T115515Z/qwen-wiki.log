@@ -1,0 +1,30 @@
+qwen statewiki_1pass 48
+qwen statewiki_1pass 96
+qwen statewiki_1pass 144
+qwen statewiki_1pass 192
+published qwen statewiki_1pass 192
+qwen statewiki_full 48
+qwen statewiki_full 96
+qwen statewiki_full 144
+qwen statewiki_full 192
+published qwen statewiki_full 192
+qwen without_shared_slot 48
+qwen without_shared_slot 96
+qwen without_shared_slot 144
+qwen without_shared_slot 192
+published qwen without_shared_slot 192
+qwen without_temporal_ownership 48
+qwen without_temporal_ownership 96
+qwen without_temporal_ownership 144
+qwen without_temporal_ownership 192
+published qwen without_temporal_ownership 192
+qwen without_recipient_projection 48
+qwen without_recipient_projection 96
+qwen without_recipient_projection 144
+qwen without_recipient_projection 192
+published qwen without_recipient_projection 192
+qwen oracle_verified_roles 48
+qwen oracle_verified_roles 96
+qwen oracle_verified_roles 144
+qwen oracle_verified_roles 192
+published qwen oracle_verified_roles 192

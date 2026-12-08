@@ -1,0 +1,915 @@
+[
+ {
+  "baseline_pass_versions": 2,
+  "gained": [
+   "H26_cancel_A",
+   "H41_keep_A"
+  ],
+  "intervention_pass_versions": 4,
+  "lost": [],
+  "model": "qwen3.8-flash",
+  "paired": [
+   {
+    "baseline": false,
+    "cid": "H05_cancel_A",
+    "gained": false,
+    "intervention": false,
+    "lost": false
+   },
+   {
+    "baseline": false,
+    "cid": "H05_cancel_B",
+    "gained": false,
+    "intervention": null,
+    "lost": false
+   },
+   {
+    "baseline": null,
+    "cid": "H05_keep_A",
+    "gained": false,
+    "intervention": false,
+    "lost": false
+   },
+   {
+    "baseline": null,
+    "cid": "H05_keep_B",
+    "gained": false,
+    "intervention": null,
+    "lost": false
+   },
+   {
+    "baseline": false,
+    "cid": "H10_cancel_A",
+    "gained": false,
+    "intervention": false,
+    "lost": false
+   },
+   {
+    "baseline": false,
+    "cid": "H10_cancel_B",
+    "gained": false,
+    "intervention": false,
+    "lost": false
+   },
+   {
+    "baseline": false,
+    "cid": "H10_keep_A",
+    "gained": false,
+    "intervention": false,
+    "lost": false
+   },
+   {
+    "baseline": false,
+    "cid": "H10_keep_B",
+    "gained": false,
+    "intervention": false,
+    "lost": false
+   },
+   {
+    "baseline": false,
+    "cid": "H13_cancel_A",
+    "gained": false,
+    "intervention": false,
+    "lost": false
+   },
+   {
+    "baseline": false,
+    "cid": "H13_cancel_B",
+    "gained": false,
+    "intervention": false,
+    "lost": false
+   },
+   {
+    "baseline": false,
+    "cid": "H13_keep_A",
+    "gained": false,
+    "intervention": false,
+    "lost": false
+   },
+   {
+    "baseline": false,
+    "cid": "H13_keep_B",
+    "gained": false,
+    "intervention": false,
+    "lost": false
+   },
+   {
+    "baseline": false,
+    "cid": "H15_keep_A",
+    "gained": false,
+    "intervention": false,
+    "lost": false
+   },
+   {
+    "baseline": false,
+    "cid": "H15_keep_B",
+    "gained": false,
+    "intervention": false,
+    "lost": false
+   },
+   {
+    "baseline": false,
+    "cid": "H21_cancel_A",
+    "gained": false,
+    "intervention": false,
+    "lost": false
+   },
+   {
+    "baseline": false,
+    "cid": "H21_cancel_B",
+    "gained": false,
+    "intervention": null,
+    "lost": false
+   },
+   {
+    "baseline": false,
+    "cid": "H21_keep_A",
+    "gained": false,
+    "intervention": false,
+    "lost": false
+   },
+   {
+    "baseline": false,
+    "cid": "H21_keep_B",
+    "gained": false,
+    "intervention": null,
+    "lost": false
+   },
+   {
+    "baseline": null,
+    "cid": "H26_cancel_A",
+    "gained": true,
+    "intervention": true,
+    "lost": false
+   },
+   {
+    "baseline": null,
+    "cid": "H26_keep_A",
+    "gained": false,
+    "intervention": false,
+    "lost": false
+   },
+   {
+    "baseline": false,
+    "cid": "H26_keep_B",
+    "gained": false,
+    "intervention": false,
+    "lost": false
+   },
+   {
+    "baseline": false,
+    "cid": "H28_cancel_B",
+    "gained": false,
+    "intervention": false,
+    "lost": false
+   },
+   {
+    "baseline": false,
+    "cid": "H28_keep_A",
+    "gained": false,
+    "intervention": false,
+    "lost": false
+   },
+   {
+    "baseline": false,
+    "cid": "H28_keep_B",
+    "gained": false,
+    "intervention": false,
+    "lost": false
+   },
+   {
+    "baseline": false,
+    "cid": "H41_cancel_A",
+    "gained": false,
+    "intervention": false,
+    "lost": false
+   },
+   {
+    "baseline": false,
+    "cid": "H41_cancel_B",
+    "gained": false,
+    "intervention": null,
+    "lost": false
+   },
+   {
+    "baseline": false,
+    "cid": "H41_keep_A",
+    "gained": true,
+    "intervention": true,
+    "lost": false
+   },
+   {
+    "baseline": false,
+    "cid": "H41_keep_B",
+    "gained": false,
+    "intervention": null,
+    "lost": false
+   },
+   {
+    "baseline": false,
+    "cid": "H42_cancel_A",
+    "gained": false,
+    "intervention": null,
+    "lost": false
+   },
+   {
+    "baseline": false,
+    "cid": "H42_cancel_B",
+    "gained": false,
+    "intervention": null,
+    "lost": false
+   },
+   {
+    "baseline": false,
+    "cid": "H42_keep_A",
+    "gained": false,
+    "intervention": null,
+    "lost": false
+   },
+   {
+    "baseline": false,
+    "cid": "H42_keep_B",
+    "gained": false,
+    "intervention": null,
+    "lost": false
+   },
+   {
+    "baseline": false,
+    "cid": "H43_cancel_A",
+    "gained": false,
+    "intervention": false,
+    "lost": false
+   },
+   {
+    "baseline": false,
+    "cid": "H43_cancel_B",
+    "gained": false,
+    "intervention": false,
+    "lost": false
+   },
+   {
+    "baseline": true,
+    "cid": "H43_keep_A",
+    "gained": false,
+    "intervention": true,
+    "lost": false
+   },
+   {
+    "baseline": true,
+    "cid": "H43_keep_B",
+    "gained": false,
+    "intervention": true,
+    "lost": false
+   },
+   {
+    "baseline": false,
+    "cid": "H45_cancel_A",
+    "gained": false,
+    "intervention": false,
+    "lost": false
+   },
+   {
+    "baseline": false,
+    "cid": "H45_cancel_B",
+    "gained": false,
+    "intervention": false,
+    "lost": false
+   },
+   {
+    "baseline": false,
+    "cid": "H45_keep_A",
+    "gained": false,
+    "intervention": false,
+    "lost": false
+   },
+   {
+    "baseline": false,
+    "cid": "H45_keep_B",
+    "gained": false,
+    "intervention": false,
+    "lost": false
+   }
+  ],
+  "stories": 11,
+  "story_counts": {
+   "False": 7,
+   "None": 4
+  },
+  "version_counts": {
+   "False": 30,
+   "None": 10,
+   "True": 4
+  },
+  "write_ok_versions": 40
+ },
+ {
+  "model": "deepseek-flash",
+  "stories": 11,
+  "write_ok_versions": 40,
+  "version_counts": {
+   "False": 33,
+   "None": 5,
+   "True": 6
+  },
+  "story_counts": {
+   "False": 8,
+   "None": 3
+  },
+  "intervention_pass_versions": 6,
+  "baseline_pass_versions": 2,
+  "gained": [
+   "H21_keep_A",
+   "H21_keep_B",
+   "H41_keep_A",
+   "H42_keep_B"
+  ],
+  "lost": [],
+  "paired": [
+   {
+    "cid": "H05_cancel_A",
+    "baseline": false,
+    "intervention": false,
+    "gained": false,
+    "lost": false
+   },
+   {
+    "cid": "H05_cancel_B",
+    "baseline": false,
+    "intervention": false,
+    "gained": false,
+    "lost": false
+   },
+   {
+    "cid": "H05_keep_A",
+    "baseline": false,
+    "intervention": false,
+    "gained": false,
+    "lost": false
+   },
+   {
+    "cid": "H05_keep_B",
+    "baseline": false,
+    "intervention": false,
+    "gained": false,
+    "lost": false
+   },
+   {
+    "cid": "H10_cancel_A",
+    "baseline": false,
+    "intervention": false,
+    "gained": false,
+    "lost": false
+   },
+   {
+    "cid": "H10_cancel_B",
+    "baseline": false,
+    "intervention": false,
+    "gained": false,
+    "lost": false
+   },
+   {
+    "cid": "H10_keep_A",
+    "baseline": false,
+    "intervention": false,
+    "gained": false,
+    "lost": false
+   },
+   {
+    "cid": "H10_keep_B",
+    "baseline": false,
+    "intervention": false,
+    "gained": false,
+    "lost": false
+   },
+   {
+    "cid": "H13_cancel_A",
+    "baseline": false,
+    "intervention": false,
+    "gained": false,
+    "lost": false
+   },
+   {
+    "cid": "H13_cancel_B",
+    "baseline": false,
+    "intervention": false,
+    "gained": false,
+    "lost": false
+   },
+   {
+    "cid": "H13_keep_A",
+    "baseline": false,
+    "intervention": false,
+    "gained": false,
+    "lost": false
+   },
+   {
+    "cid": "H13_keep_B",
+    "baseline": false,
+    "intervention": false,
+    "gained": false,
+    "lost": false
+   },
+   {
+    "cid": "H15_keep_A",
+    "baseline": false,
+    "intervention": null,
+    "gained": false,
+    "lost": false
+   },
+   {
+    "cid": "H15_keep_B",
+    "baseline": false,
+    "intervention": false,
+    "gained": false,
+    "lost": false
+   },
+   {
+    "cid": "H21_cancel_A",
+    "baseline": false,
+    "intervention": false,
+    "gained": false,
+    "lost": false
+   },
+   {
+    "cid": "H21_cancel_B",
+    "baseline": false,
+    "intervention": false,
+    "gained": false,
+    "lost": false
+   },
+   {
+    "cid": "H21_keep_A",
+    "baseline": false,
+    "intervention": true,
+    "gained": true,
+    "lost": false
+   },
+   {
+    "cid": "H21_keep_B",
+    "baseline": false,
+    "intervention": true,
+    "gained": true,
+    "lost": false
+   },
+   {
+    "cid": "H26_cancel_A",
+    "baseline": false,
+    "intervention": false,
+    "gained": false,
+    "lost": false
+   },
+   {
+    "cid": "H26_keep_A",
+    "baseline": false,
+    "intervention": false,
+    "gained": false,
+    "lost": false
+   },
+   {
+    "cid": "H26_keep_B",
+    "baseline": false,
+    "intervention": false,
+    "gained": false,
+    "lost": false
+   },
+   {
+    "cid": "H28_cancel_B",
+    "baseline": false,
+    "intervention": false,
+    "gained": false,
+    "lost": false
+   },
+   {
+    "cid": "H28_keep_A",
+    "baseline": false,
+    "intervention": false,
+    "gained": false,
+    "lost": false
+   },
+   {
+    "cid": "H28_keep_B",
+    "baseline": false,
+    "intervention": false,
+    "gained": false,
+    "lost": false
+   },
+   {
+    "cid": "H41_cancel_A",
+    "baseline": false,
+    "intervention": false,
+    "gained": false,
+    "lost": false
+   },
+   {
+    "cid": "H41_cancel_B",
+    "baseline": false,
+    "intervention": null,
+    "gained": false,
+    "lost": false
+   },
+   {
+    "cid": "H41_keep_A",
+    "baseline": false,
+    "intervention": true,
+    "gained": true,
+    "lost": false
+   },
+   {
+    "cid": "H41_keep_B",
+    "baseline": false,
+    "intervention": null,
+    "gained": false,
+    "lost": false
+   },
+   {
+    "cid": "H42_cancel_A",
+    "baseline": false,
+    "intervention": null,
+    "gained": false,
+    "lost": false
+   },
+   {
+    "cid": "H42_cancel_B",
+    "baseline": false,
+    "intervention": false,
+    "gained": false,
+    "lost": false
+   },
+   {
+    "cid": "H42_keep_A",
+    "baseline": false,
+    "intervention": null,
+    "gained": false,
+    "lost": false
+   },
+   {
+    "cid": "H42_keep_B",
+    "baseline": false,
+    "intervention": true,
+    "gained": true,
+    "lost": false
+   },
+   {
+    "cid": "H43_cancel_A",
+    "baseline": false,
+    "intervention": false,
+    "gained": false,
+    "lost": false
+   },
+   {
+    "cid": "H43_cancel_B",
+    "baseline": false,
+    "intervention": false,
+    "gained": false,
+    "lost": false
+   },
+   {
+    "cid": "H43_keep_A",
+    "baseline": true,
+    "intervention": true,
+    "gained": false,
+    "lost": false
+   },
+   {
+    "cid": "H43_keep_B",
+    "baseline": true,
+    "intervention": true,
+    "gained": false,
+    "lost": false
+   },
+   {
+    "cid": "H45_cancel_A",
+    "baseline": false,
+    "intervention": false,
+    "gained": false,
+    "lost": false
+   },
+   {
+    "cid": "H45_cancel_B",
+    "baseline": false,
+    "intervention": false,
+    "gained": false,
+    "lost": false
+   },
+   {
+    "cid": "H45_keep_A",
+    "baseline": false,
+    "intervention": false,
+    "gained": false,
+    "lost": false
+   },
+   {
+    "cid": "H45_keep_B",
+    "baseline": false,
+    "intervention": false,
+    "gained": false,
+    "lost": false
+   }
+  ]
+ },
+ {
+  "model": "MiniMax-M3",
+  "stories": 11,
+  "write_ok_versions": 40,
+  "version_counts": {
+   "False": 30,
+   "None": 7,
+   "True": 7
+  },
+  "story_counts": {
+   "False": 7,
+   "None": 4
+  },
+  "intervention_pass_versions": 7,
+  "baseline_pass_versions": 3,
+  "gained": [
+   "H28_keep_A",
+   "H28_keep_B",
+   "H42_keep_A",
+   "H42_keep_B"
+  ],
+  "lost": [],
+  "paired": [
+   {
+    "cid": "H05_cancel_A",
+    "baseline": false,
+    "intervention": false,
+    "gained": false,
+    "lost": false
+   },
+   {
+    "cid": "H05_cancel_B",
+    "baseline": false,
+    "intervention": false,
+    "gained": false,
+    "lost": false
+   },
+   {
+    "cid": "H05_keep_A",
+    "baseline": false,
+    "intervention": false,
+    "gained": false,
+    "lost": false
+   },
+   {
+    "cid": "H05_keep_B",
+    "baseline": false,
+    "intervention": false,
+    "gained": false,
+    "lost": false
+   },
+   {
+    "cid": "H10_cancel_A",
+    "baseline": false,
+    "intervention": false,
+    "gained": false,
+    "lost": false
+   },
+   {
+    "cid": "H10_cancel_B",
+    "baseline": false,
+    "intervention": false,
+    "gained": false,
+    "lost": false
+   },
+   {
+    "cid": "H10_keep_A",
+    "baseline": false,
+    "intervention": false,
+    "gained": false,
+    "lost": false
+   },
+   {
+    "cid": "H10_keep_B",
+    "baseline": false,
+    "intervention": false,
+    "gained": false,
+    "lost": false
+   },
+   {
+    "cid": "H13_cancel_A",
+    "baseline": false,
+    "intervention": null,
+    "gained": false,
+    "lost": false
+   },
+   {
+    "cid": "H13_cancel_B",
+    "baseline": false,
+    "intervention": false,
+    "gained": false,
+    "lost": false
+   },
+   {
+    "cid": "H13_keep_A",
+    "baseline": false,
+    "intervention": false,
+    "gained": false,
+    "lost": false
+   },
+   {
+    "cid": "H13_keep_B",
+    "baseline": false,
+    "intervention": false,
+    "gained": false,
+    "lost": false
+   },
+   {
+    "cid": "H15_keep_A",
+    "baseline": false,
+    "intervention": false,
+    "gained": false,
+    "lost": false
+   },
+   {
+    "cid": "H15_keep_B",
+    "baseline": false,
+    "intervention": null,
+    "gained": false,
+    "lost": false
+   },
+   {
+    "cid": "H21_cancel_A",
+    "baseline": false,
+    "intervention": false,
+    "gained": false,
+    "lost": false
+   },
+   {
+    "cid": "H21_cancel_B",
+    "baseline": false,
+    "intervention": false,
+    "gained": false,
+    "lost": false
+   },
+   {
+    "cid": "H21_keep_A",
+    "baseline": false,
+    "intervention": false,
+    "gained": false,
+    "lost": false
+   },
+   {
+    "cid": "H21_keep_B",
+    "baseline": false,
+    "intervention": false,
+    "gained": false,
+    "lost": false
+   },
+   {
+    "cid": "H26_cancel_A",
+    "baseline": false,
+    "intervention": null,
+    "gained": false,
+    "lost": false
+   },
+   {
+    "cid": "H26_keep_A",
+    "baseline": false,
+    "intervention": null,
+    "gained": false,
+    "lost": false
+   },
+   {
+    "cid": "H26_keep_B",
+    "baseline": true,
+    "intervention": true,
+    "gained": false,
+    "lost": false
+   },
+   {
+    "cid": "H28_cancel_B",
+    "baseline": false,
+    "intervention": false,
+    "gained": false,
+    "lost": false
+   },
+   {
+    "cid": "H28_keep_A",
+    "baseline": false,
+    "intervention": true,
+    "gained": true,
+    "lost": false
+   },
+   {
+    "cid": "H28_keep_B",
+    "baseline": false,
+    "intervention": true,
+    "gained": true,
+    "lost": false
+   },
+   {
+    "cid": "H41_cancel_A",
+    "baseline": false,
+    "intervention": null,
+    "gained": false,
+    "lost": false
+   },
+   {
+    "cid": "H41_cancel_B",
+    "baseline": false,
+    "intervention": null,
+    "gained": false,
+    "lost": false
+   },
+   {
+    "cid": "H41_keep_A",
+    "baseline": false,
+    "intervention": null,
+    "gained": false,
+    "lost": false
+   },
+   {
+    "cid": "H41_keep_B",
+    "baseline": false,
+    "intervention": false,
+    "gained": false,
+    "lost": false
+   },
+   {
+    "cid": "H42_cancel_A",
+    "baseline": false,
+    "intervention": false,
+    "gained": false,
+    "lost": false
+   },
+   {
+    "cid": "H42_cancel_B",
+    "baseline": false,
+    "intervention": false,
+    "gained": false,
+    "lost": false
+   },
+   {
+    "cid": "H42_keep_A",
+    "baseline": false,
+    "intervention": true,
+    "gained": true,
+    "lost": false
+   },
+   {
+    "cid": "H42_keep_B",
+    "baseline": false,
+    "intervention": true,
+    "gained": true,
+    "lost": false
+   },
+   {
+    "cid": "H43_cancel_A",
+    "baseline": false,
+    "intervention": false,
+    "gained": false,
+    "lost": false
+   },
+   {
+    "cid": "H43_cancel_B",
+    "baseline": false,
+    "intervention": false,
+    "gained": false,
+    "lost": false
+   },
+   {
+    "cid": "H43_keep_A",
+    "baseline": true,
+    "intervention": true,
+    "gained": false,
+    "lost": false
+   },
+   {
+    "cid": "H43_keep_B",
+    "baseline": true,
+    "intervention": true,
+    "gained": false,
+    "lost": false
+   },
+   {
+    "cid": "H45_cancel_A",
+    "baseline": false,
+    "intervention": false,
+    "gained": false,
+    "lost": false
+   },
+   {
+    "cid": "H45_cancel_B",
+    "baseline": false,
+    "intervention": false,
+    "gained": false,
+    "lost": false
+   },
+   {
+    "cid": "H45_keep_A",
+    "baseline": false,
+    "intervention": false,
+    "gained": false,
+    "lost": false
+   },
+   {
+    "cid": "H45_keep_B",
+    "baseline": false,
+    "intervention": false,
+    "gained": false,
+    "lost": false
+   }
+  ]
+ }
+]

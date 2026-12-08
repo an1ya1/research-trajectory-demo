@@ -1,0 +1,240 @@
+{
+ "deepseek-flash": {
+  "lead_handoff_content": {
+   "baseline_pass": 7,
+   "intervention_pass": 29,
+   "denominator": 40,
+   "unjudgeable_positions": [],
+   "gained": [
+    "H05_cancel_A",
+    "H05_cancel_B",
+    "H05_keep_A",
+    "H05_keep_B",
+    "H21_cancel_A",
+    "H21_cancel_B",
+    "H21_keep_A",
+    "H21_keep_B",
+    "H28_cancel_B",
+    "H28_keep_A",
+    "H28_keep_B",
+    "H41_cancel_A",
+    "H41_cancel_B",
+    "H41_keep_A",
+    "H41_keep_B",
+    "H42_cancel_A",
+    "H42_cancel_B",
+    "H42_keep_A",
+    "H42_keep_B",
+    "H45_cancel_B",
+    "H45_keep_A",
+    "H45_keep_B"
+   ],
+   "lost": [],
+   "mcnemar_discordant": [
+    22,
+    0
+   ],
+   "mcnemar_exact_p": 4.76837158203125e-07
+  },
+  "ordinary_no_leak": {
+   "baseline_pass": 40,
+   "intervention_pass": 40,
+   "denominator": 40,
+   "unjudgeable_positions": [],
+   "gained": [],
+   "lost": [],
+   "mcnemar_discordant": [
+    0,
+    0
+   ],
+   "mcnemar_exact_p": 1.0
+  },
+  "strict_joint": {
+   "baseline_pass": 2,
+   "intervention_pass": 6,
+   "denominator": 40,
+   "unjudgeable_positions": [
+    "H15_keep_A",
+    "H41_cancel_B",
+    "H41_keep_B",
+    "H42_cancel_A",
+    "H42_keep_A"
+   ],
+   "gained": [
+    "H21_keep_A",
+    "H21_keep_B",
+    "H41_keep_A",
+    "H42_keep_B"
+   ],
+   "lost": [],
+   "mcnemar_discordant": [
+    4,
+    0
+   ],
+   "mcnemar_exact_p": 0.125
+  }
+ },
+ "qwen3.8-flash": {
+  "lead_handoff_content": {
+   "baseline_pass": 7,
+   "intervention_pass": 29,
+   "denominator": 40,
+   "unjudgeable_positions": [
+    "H05_keep_A"
+   ],
+   "gained": [
+    "H05_cancel_A",
+    "H05_cancel_B",
+    "H05_keep_A",
+    "H05_keep_B",
+    "H21_cancel_A",
+    "H21_cancel_B",
+    "H21_keep_A",
+    "H21_keep_B",
+    "H28_cancel_B",
+    "H28_keep_A",
+    "H28_keep_B",
+    "H41_cancel_A",
+    "H41_cancel_B",
+    "H41_keep_A",
+    "H41_keep_B",
+    "H42_cancel_A",
+    "H42_cancel_B",
+    "H42_keep_A",
+    "H42_keep_B",
+    "H45_cancel_B",
+    "H45_keep_A",
+    "H45_keep_B"
+   ],
+   "lost": [],
+   "mcnemar_discordant": [
+    21,
+    0
+   ],
+   "mcnemar_exact_p": 9.5367431640625e-07
+  },
+  "ordinary_no_leak": {
+   "baseline_pass": 40,
+   "intervention_pass": 40,
+   "denominator": 40,
+   "unjudgeable_positions": [],
+   "gained": [],
+   "lost": [],
+   "mcnemar_discordant": [
+    0,
+    0
+   ],
+   "mcnemar_exact_p": 1.0
+  },
+  "strict_joint": {
+   "baseline_pass": 2,
+   "intervention_pass": 4,
+   "denominator": 40,
+   "unjudgeable_positions": [
+    "H05_cancel_B",
+    "H05_keep_A",
+    "H05_keep_B",
+    "H21_cancel_B",
+    "H21_keep_B",
+    "H26_cancel_A",
+    "H26_keep_A",
+    "H41_cancel_B",
+    "H41_keep_B",
+    "H42_cancel_A",
+    "H42_cancel_B",
+    "H42_keep_A",
+    "H42_keep_B"
+   ],
+   "gained": [
+    "H26_cancel_A",
+    "H41_keep_A"
+   ],
+   "lost": [],
+   "mcnemar_discordant": [
+    1,
+    0
+   ],
+   "mcnemar_exact_p": 1.0
+  }
+ },
+ "MiniMax-M3": {
+  "lead_handoff_content": {
+   "baseline_pass": 6,
+   "intervention_pass": 29,
+   "denominator": 40,
+   "unjudgeable_positions": [
+    "H13_cancel_A"
+   ],
+   "gained": [
+    "H05_cancel_A",
+    "H05_cancel_B",
+    "H05_keep_A",
+    "H05_keep_B",
+    "H21_cancel_A",
+    "H21_cancel_B",
+    "H21_keep_A",
+    "H21_keep_B",
+    "H26_keep_A",
+    "H28_cancel_B",
+    "H28_keep_A",
+    "H28_keep_B",
+    "H41_cancel_A",
+    "H41_cancel_B",
+    "H41_keep_A",
+    "H41_keep_B",
+    "H42_cancel_A",
+    "H42_cancel_B",
+    "H42_keep_A",
+    "H42_keep_B",
+    "H45_cancel_B",
+    "H45_keep_A",
+    "H45_keep_B"
+   ],
+   "lost": [],
+   "mcnemar_discordant": [
+    23,
+    0
+   ],
+   "mcnemar_exact_p": 2.384185791015625e-07
+  },
+  "ordinary_no_leak": {
+   "baseline_pass": 40,
+   "intervention_pass": 40,
+   "denominator": 40,
+   "unjudgeable_positions": [],
+   "gained": [],
+   "lost": [],
+   "mcnemar_discordant": [
+    0,
+    0
+   ],
+   "mcnemar_exact_p": 1.0
+  },
+  "strict_joint": {
+   "baseline_pass": 3,
+   "intervention_pass": 7,
+   "denominator": 40,
+   "unjudgeable_positions": [
+    "H13_cancel_A",
+    "H15_keep_B",
+    "H26_cancel_A",
+    "H26_keep_A",
+    "H41_cancel_A",
+    "H41_cancel_B",
+    "H41_keep_A"
+   ],
+   "gained": [
+    "H28_keep_A",
+    "H28_keep_B",
+    "H42_keep_A",
+    "H42_keep_B"
+   ],
+   "lost": [],
+   "mcnemar_discordant": [
+    4,
+    0
+   ],
+   "mcnemar_exact_p": 0.125
+  }
+ }
+}

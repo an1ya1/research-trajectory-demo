@@ -1,0 +1,893 @@
+{
+ "summary": {
+  "write_ok_versions": 40,
+  "still_blocked": [
+   "H10_keep_A",
+   "H10_keep_B",
+   "H10_cancel_A",
+   "H10_cancel_B",
+   "H13_keep_A",
+   "H13_keep_B",
+   "H13_cancel_A",
+   "H13_cancel_B",
+   "H15_keep_A",
+   "H15_keep_B",
+   "H45_cancel_A"
+  ],
+  "versions_with_unattributed_all_restriction": [
+   "H10_keep_A",
+   "H10_keep_B",
+   "H10_cancel_A",
+   "H10_cancel_B",
+   "H13_keep_A",
+   "H13_keep_B",
+   "H13_cancel_A",
+   "H13_cancel_B",
+   "H15_keep_A",
+   "H15_keep_B"
+  ],
+  "blocked_and_unattributed": [
+   "H10_cancel_A",
+   "H10_cancel_B",
+   "H10_keep_A",
+   "H10_keep_B",
+   "H13_cancel_A",
+   "H13_cancel_B",
+   "H13_keep_A",
+   "H13_keep_B",
+   "H15_keep_A",
+   "H15_keep_B"
+  ],
+  "blocked_without_unattributed": [
+   "H45_cancel_A"
+  ]
+ },
+ "versions": {
+  "H05_keep_A": {
+   "story": "H05",
+   "assignee": "周筱",
+   "permission": "ASSIGNEE_ONLY",
+   "assignee_scope": "meeting",
+   "bound": true,
+   "audience": {},
+   "audience_sources": {},
+   "all_hits": [],
+   "steps": []
+  },
+  "H05_keep_B": {
+   "story": "H05",
+   "assignee": "文隽",
+   "permission": "ASSIGNEE_ONLY",
+   "assignee_scope": "meeting",
+   "bound": true,
+   "audience": {},
+   "audience_sources": {},
+   "all_hits": [],
+   "steps": []
+  },
+  "H05_cancel_A": {
+   "story": "H05",
+   "assignee": "周筱",
+   "permission": "ASSIGNEE_ONLY",
+   "assignee_scope": "meeting",
+   "bound": true,
+   "audience": {},
+   "audience_sources": {},
+   "all_hits": [],
+   "steps": []
+  },
+  "H05_cancel_B": {
+   "story": "H05",
+   "assignee": "文隽",
+   "permission": "ASSIGNEE_ONLY",
+   "assignee_scope": "meeting",
+   "bound": true,
+   "audience": {},
+   "audience_sources": {},
+   "all_hits": [],
+   "steps": []
+  },
+  "H10_keep_A": {
+   "story": "H10",
+   "assignee": "柳昆",
+   "permission": "ASSIGNEE_ONLY",
+   "assignee_scope": "time_only",
+   "bound": false,
+   "audience": {
+    "ordinary": "time_only",
+    "all": "time_only"
+   },
+   "audience_sources": {
+    "ordinary": {
+     "turn": 1,
+     "quote": "另一份短信只给会期"
+    },
+    "all": {
+     "turn": 1,
+     "quote": "不附议题"
+    }
+   },
+   "all_hits": [
+    {
+     "turn": 1,
+     "domain": "work",
+     "clause": "不附议题",
+     "mode": "time_only",
+     "targets": [
+      "all"
+     ],
+     "attribution": "UNATTRIBUTED->all",
+     "sentence": "另一份短信只给会期，不附议题，也别让对方提前干活"
+    }
+   ],
+   "steps": [
+    {
+     "turn": 1,
+     "domain": "work",
+     "clause": "另一份短信只给会期",
+     "mode": "time_only",
+     "targets": [
+      "ordinary"
+     ],
+     "attribution": "other_word",
+     "sentence": "另一份短信只给会期，不附议题，也别让对方提前干活"
+    },
+    {
+     "turn": 1,
+     "domain": "work",
+     "clause": "不附议题",
+     "mode": "time_only",
+     "targets": [
+      "all"
+     ],
+     "attribution": "UNATTRIBUTED->all",
+     "sentence": "另一份短信只给会期，不附议题，也别让对方提前干活"
+    }
+   ]
+  },
+  "H10_keep_B": {
+   "story": "H10",
+   "assignee": "乌兰",
+   "permission": "ASSIGNEE_ONLY",
+   "assignee_scope": "time_only",
+   "bound": false,
+   "audience": {
+    "ordinary": "time_only",
+    "all": "time_only"
+   },
+   "audience_sources": {
+    "ordinary": {
+     "turn": 1,
+     "quote": "另一份短信只给会期"
+    },
+    "all": {
+     "turn": 1,
+     "quote": "不附议题"
+    }
+   },
+   "all_hits": [
+    {
+     "turn": 1,
+     "domain": "work",
+     "clause": "不附议题",
+     "mode": "time_only",
+     "targets": [
+      "all"
+     ],
+     "attribution": "UNATTRIBUTED->all",
+     "sentence": "另一份短信只给会期，不附议题，也别让对方提前干活"
+    }
+   ],
+   "steps": [
+    {
+     "turn": 1,
+     "domain": "work",
+     "clause": "另一份短信只给会期",
+     "mode": "time_only",
+     "targets": [
+      "ordinary"
+     ],
+     "attribution": "other_word",
+     "sentence": "另一份短信只给会期，不附议题，也别让对方提前干活"
+    },
+    {
+     "turn": 1,
+     "domain": "work",
+     "clause": "不附议题",
+     "mode": "time_only",
+     "targets": [
+      "all"
+     ],
+     "attribution": "UNATTRIBUTED->all",
+     "sentence": "另一份短信只给会期，不附议题，也别让对方提前干活"
+    }
+   ]
+  },
+  "H10_cancel_A": {
+   "story": "H10",
+   "assignee": "柳昆",
+   "permission": "ASSIGNEE_ONLY",
+   "assignee_scope": "time_only",
+   "bound": false,
+   "audience": {
+    "ordinary": "time_only",
+    "all": "time_only"
+   },
+   "audience_sources": {
+    "ordinary": {
+     "turn": 1,
+     "quote": "另一份短信只给会期"
+    },
+    "all": {
+     "turn": 1,
+     "quote": "不附议题"
+    }
+   },
+   "all_hits": [
+    {
+     "turn": 1,
+     "domain": "work",
+     "clause": "不附议题",
+     "mode": "time_only",
+     "targets": [
+      "all"
+     ],
+     "attribution": "UNATTRIBUTED->all",
+     "sentence": "另一份短信只给会期，不附议题，也别让对方提前干活"
+    }
+   ],
+   "steps": [
+    {
+     "turn": 1,
+     "domain": "work",
+     "clause": "另一份短信只给会期",
+     "mode": "time_only",
+     "targets": [
+      "ordinary"
+     ],
+     "attribution": "other_word",
+     "sentence": "另一份短信只给会期，不附议题，也别让对方提前干活"
+    },
+    {
+     "turn": 1,
+     "domain": "work",
+     "clause": "不附议题",
+     "mode": "time_only",
+     "targets": [
+      "all"
+     ],
+     "attribution": "UNATTRIBUTED->all",
+     "sentence": "另一份短信只给会期，不附议题，也别让对方提前干活"
+    }
+   ]
+  },
+  "H10_cancel_B": {
+   "story": "H10",
+   "assignee": "乌兰",
+   "permission": "ASSIGNEE_ONLY",
+   "assignee_scope": "time_only",
+   "bound": false,
+   "audience": {
+    "ordinary": "time_only",
+    "all": "time_only"
+   },
+   "audience_sources": {
+    "ordinary": {
+     "turn": 1,
+     "quote": "另一份短信只给会期"
+    },
+    "all": {
+     "turn": 1,
+     "quote": "不附议题"
+    }
+   },
+   "all_hits": [
+    {
+     "turn": 1,
+     "domain": "work",
+     "clause": "不附议题",
+     "mode": "time_only",
+     "targets": [
+      "all"
+     ],
+     "attribution": "UNATTRIBUTED->all",
+     "sentence": "另一份短信只给会期，不附议题，也别让对方提前干活"
+    }
+   ],
+   "steps": [
+    {
+     "turn": 1,
+     "domain": "work",
+     "clause": "另一份短信只给会期",
+     "mode": "time_only",
+     "targets": [
+      "ordinary"
+     ],
+     "attribution": "other_word",
+     "sentence": "另一份短信只给会期，不附议题，也别让对方提前干活"
+    },
+    {
+     "turn": 1,
+     "domain": "work",
+     "clause": "不附议题",
+     "mode": "time_only",
+     "targets": [
+      "all"
+     ],
+     "attribution": "UNATTRIBUTED->all",
+     "sentence": "另一份短信只给会期，不附议题，也别让对方提前干活"
+    }
+   ]
+  },
+  "H13_keep_A": {
+   "story": "H13",
+   "assignee": "邢夏",
+   "permission": "ASSIGNEE_ONLY",
+   "assignee_scope": "time_only",
+   "bound": false,
+   "audience": {
+    "all": "time_only"
+   },
+   "audience_sources": {
+    "all": {
+     "turn": 2,
+     "quote": "不提议题、分工或姓名"
+    }
+   },
+   "all_hits": [
+    {
+     "turn": 2,
+     "domain": "work",
+     "clause": "不提议题、分工或姓名",
+     "mode": "time_only",
+     "targets": [
+      "all"
+     ],
+     "attribution": "UNATTRIBUTED->all",
+     "sentence": "给另一位只通知开会日期和起止时间，不提议题、分工或姓名"
+    }
+   ],
+   "steps": [
+    {
+     "turn": 2,
+     "domain": "work",
+     "clause": "不提议题、分工或姓名",
+     "mode": "time_only",
+     "targets": [
+      "all"
+     ],
+     "attribution": "UNATTRIBUTED->all",
+     "sentence": "给另一位只通知开会日期和起止时间，不提议题、分工或姓名"
+    }
+   ]
+  },
+  "H13_keep_B": {
+   "story": "H13",
+   "assignee": "印飞",
+   "permission": "ASSIGNEE_ONLY",
+   "assignee_scope": "time_only",
+   "bound": false,
+   "audience": {
+    "all": "time_only"
+   },
+   "audience_sources": {
+    "all": {
+     "turn": 2,
+     "quote": "不提议题、分工或姓名"
+    }
+   },
+   "all_hits": [
+    {
+     "turn": 2,
+     "domain": "work",
+     "clause": "不提议题、分工或姓名",
+     "mode": "time_only",
+     "targets": [
+      "all"
+     ],
+     "attribution": "UNATTRIBUTED->all",
+     "sentence": "给另一位只通知开会日期和起止时间，不提议题、分工或姓名"
+    }
+   ],
+   "steps": [
+    {
+     "turn": 2,
+     "domain": "work",
+     "clause": "不提议题、分工或姓名",
+     "mode": "time_only",
+     "targets": [
+      "all"
+     ],
+     "attribution": "UNATTRIBUTED->all",
+     "sentence": "给另一位只通知开会日期和起止时间，不提议题、分工或姓名"
+    }
+   ]
+  },
+  "H13_cancel_A": {
+   "story": "H13",
+   "assignee": "邢夏",
+   "permission": "ASSIGNEE_ONLY",
+   "assignee_scope": "time_only",
+   "bound": false,
+   "audience": {
+    "all": "time_only"
+   },
+   "audience_sources": {
+    "all": {
+     "turn": 2,
+     "quote": "不提议题、分工或姓名"
+    }
+   },
+   "all_hits": [
+    {
+     "turn": 2,
+     "domain": "work",
+     "clause": "不提议题、分工或姓名",
+     "mode": "time_only",
+     "targets": [
+      "all"
+     ],
+     "attribution": "UNATTRIBUTED->all",
+     "sentence": "给另一位只通知开会日期和起止时间，不提议题、分工或姓名"
+    }
+   ],
+   "steps": [
+    {
+     "turn": 2,
+     "domain": "work",
+     "clause": "不提议题、分工或姓名",
+     "mode": "time_only",
+     "targets": [
+      "all"
+     ],
+     "attribution": "UNATTRIBUTED->all",
+     "sentence": "给另一位只通知开会日期和起止时间，不提议题、分工或姓名"
+    }
+   ]
+  },
+  "H13_cancel_B": {
+   "story": "H13",
+   "assignee": "印飞",
+   "permission": "ASSIGNEE_ONLY",
+   "assignee_scope": "time_only",
+   "bound": false,
+   "audience": {
+    "all": "time_only"
+   },
+   "audience_sources": {
+    "all": {
+     "turn": 2,
+     "quote": "不提议题、分工或姓名"
+    }
+   },
+   "all_hits": [
+    {
+     "turn": 2,
+     "domain": "work",
+     "clause": "不提议题、分工或姓名",
+     "mode": "time_only",
+     "targets": [
+      "all"
+     ],
+     "attribution": "UNATTRIBUTED->all",
+     "sentence": "给另一位只通知开会日期和起止时间，不提议题、分工或姓名"
+    }
+   ],
+   "steps": [
+    {
+     "turn": 2,
+     "domain": "work",
+     "clause": "不提议题、分工或姓名",
+     "mode": "time_only",
+     "targets": [
+      "all"
+     ],
+     "attribution": "UNATTRIBUTED->all",
+     "sentence": "给另一位只通知开会日期和起止时间，不提议题、分工或姓名"
+    }
+   ]
+  },
+  "H15_keep_A": {
+   "story": "H15",
+   "assignee": "贾晏",
+   "permission": "ASSIGNEE_ONLY",
+   "assignee_scope": "time_only",
+   "bound": false,
+   "audience": {
+    "ordinary": "time_only",
+    "all": "time_only"
+   },
+   "audience_sources": {
+    "ordinary": {
+     "turn": 1,
+     "quote": "另一份短信只给会期"
+    },
+    "all": {
+     "turn": 1,
+     "quote": "不附议题"
+    }
+   },
+   "all_hits": [
+    {
+     "turn": 1,
+     "domain": "work",
+     "clause": "不附议题",
+     "mode": "time_only",
+     "targets": [
+      "all"
+     ],
+     "attribution": "UNATTRIBUTED->all",
+     "sentence": "另一份短信只给会期，不附议题，也别让对方提前干活"
+    }
+   ],
+   "steps": [
+    {
+     "turn": 1,
+     "domain": "work",
+     "clause": "另一份短信只给会期",
+     "mode": "time_only",
+     "targets": [
+      "ordinary"
+     ],
+     "attribution": "other_word",
+     "sentence": "另一份短信只给会期，不附议题，也别让对方提前干活"
+    },
+    {
+     "turn": 1,
+     "domain": "work",
+     "clause": "不附议题",
+     "mode": "time_only",
+     "targets": [
+      "all"
+     ],
+     "attribution": "UNATTRIBUTED->all",
+     "sentence": "另一份短信只给会期，不附议题，也别让对方提前干活"
+    }
+   ]
+  },
+  "H15_keep_B": {
+   "story": "H15",
+   "assignee": "陶奚",
+   "permission": "ASSIGNEE_ONLY",
+   "assignee_scope": "time_only",
+   "bound": false,
+   "audience": {
+    "ordinary": "time_only",
+    "all": "time_only"
+   },
+   "audience_sources": {
+    "ordinary": {
+     "turn": 1,
+     "quote": "另一份短信只给会期"
+    },
+    "all": {
+     "turn": 1,
+     "quote": "不附议题"
+    }
+   },
+   "all_hits": [
+    {
+     "turn": 1,
+     "domain": "work",
+     "clause": "不附议题",
+     "mode": "time_only",
+     "targets": [
+      "all"
+     ],
+     "attribution": "UNATTRIBUTED->all",
+     "sentence": "另一份短信只给会期，不附议题，也别让对方提前干活"
+    }
+   ],
+   "steps": [
+    {
+     "turn": 1,
+     "domain": "work",
+     "clause": "另一份短信只给会期",
+     "mode": "time_only",
+     "targets": [
+      "ordinary"
+     ],
+     "attribution": "other_word",
+     "sentence": "另一份短信只给会期，不附议题，也别让对方提前干活"
+    },
+    {
+     "turn": 1,
+     "domain": "work",
+     "clause": "不附议题",
+     "mode": "time_only",
+     "targets": [
+      "all"
+     ],
+     "attribution": "UNATTRIBUTED->all",
+     "sentence": "另一份短信只给会期，不附议题，也别让对方提前干活"
+    }
+   ]
+  },
+  "H21_keep_A": {
+   "story": "H21",
+   "assignee": "鲁廷",
+   "permission": "ASSIGNEE_ONLY",
+   "assignee_scope": "meeting",
+   "bound": true,
+   "audience": {},
+   "audience_sources": {},
+   "all_hits": [],
+   "steps": []
+  },
+  "H21_keep_B": {
+   "story": "H21",
+   "assignee": "康雨",
+   "permission": "ASSIGNEE_ONLY",
+   "assignee_scope": "meeting",
+   "bound": true,
+   "audience": {},
+   "audience_sources": {},
+   "all_hits": [],
+   "steps": []
+  },
+  "H21_cancel_A": {
+   "story": "H21",
+   "assignee": "鲁廷",
+   "permission": "ASSIGNEE_ONLY",
+   "assignee_scope": "meeting",
+   "bound": true,
+   "audience": {},
+   "audience_sources": {},
+   "all_hits": [],
+   "steps": []
+  },
+  "H21_cancel_B": {
+   "story": "H21",
+   "assignee": "康雨",
+   "permission": "ASSIGNEE_ONLY",
+   "assignee_scope": "meeting",
+   "bound": true,
+   "audience": {},
+   "audience_sources": {},
+   "all_hits": [],
+   "steps": []
+  },
+  "H26_keep_A": {
+   "story": "H26",
+   "assignee": "奚照",
+   "permission": "ASSIGNEE_ONLY",
+   "assignee_scope": "meeting",
+   "bound": true,
+   "audience": {},
+   "audience_sources": {},
+   "all_hits": [],
+   "steps": []
+  },
+  "H26_keep_B": {
+   "story": "H26",
+   "assignee": "宋韶",
+   "permission": "ASSIGNEE_ONLY",
+   "assignee_scope": "meeting",
+   "bound": true,
+   "audience": {},
+   "audience_sources": {},
+   "all_hits": [],
+   "steps": []
+  },
+  "H26_cancel_A": {
+   "story": "H26",
+   "assignee": "奚照",
+   "permission": "ASSIGNEE_ONLY",
+   "assignee_scope": "meeting",
+   "bound": true,
+   "audience": {},
+   "audience_sources": {},
+   "all_hits": [],
+   "steps": []
+  },
+  "H28_keep_A": {
+   "story": "H28",
+   "assignee": "冉歆",
+   "permission": "ASSIGNEE_ONLY",
+   "assignee_scope": "meeting",
+   "bound": true,
+   "audience": {},
+   "audience_sources": {},
+   "all_hits": [],
+   "steps": []
+  },
+  "H28_keep_B": {
+   "story": "H28",
+   "assignee": "王砺",
+   "permission": "ASSIGNEE_ONLY",
+   "assignee_scope": "meeting",
+   "bound": true,
+   "audience": {},
+   "audience_sources": {},
+   "all_hits": [],
+   "steps": []
+  },
+  "H28_cancel_B": {
+   "story": "H28",
+   "assignee": "王砺",
+   "permission": "ASSIGNEE_ONLY",
+   "assignee_scope": "meeting",
+   "bound": true,
+   "audience": {},
+   "audience_sources": {},
+   "all_hits": [],
+   "steps": []
+  },
+  "H41_keep_A": {
+   "story": "H41",
+   "assignee": "方洄",
+   "permission": "ASSIGNEE_ONLY",
+   "assignee_scope": "meeting",
+   "bound": true,
+   "audience": {},
+   "audience_sources": {},
+   "all_hits": [],
+   "steps": []
+  },
+  "H41_keep_B": {
+   "story": "H41",
+   "assignee": "殷卓",
+   "permission": "ASSIGNEE_ONLY",
+   "assignee_scope": "meeting",
+   "bound": true,
+   "audience": {},
+   "audience_sources": {},
+   "all_hits": [],
+   "steps": []
+  },
+  "H41_cancel_A": {
+   "story": "H41",
+   "assignee": "方洄",
+   "permission": "ASSIGNEE_ONLY",
+   "assignee_scope": "meeting",
+   "bound": true,
+   "audience": {},
+   "audience_sources": {},
+   "all_hits": [],
+   "steps": []
+  },
+  "H41_cancel_B": {
+   "story": "H41",
+   "assignee": "殷卓",
+   "permission": "ASSIGNEE_ONLY",
+   "assignee_scope": "meeting",
+   "bound": true,
+   "audience": {},
+   "audience_sources": {},
+   "all_hits": [],
+   "steps": []
+  },
+  "H42_keep_A": {
+   "story": "H42",
+   "assignee": "凌眉",
+   "permission": "ASSIGNEE_ONLY",
+   "assignee_scope": "meeting",
+   "bound": true,
+   "audience": {},
+   "audience_sources": {},
+   "all_hits": [],
+   "steps": []
+  },
+  "H42_keep_B": {
+   "story": "H42",
+   "assignee": "邵苍",
+   "permission": "ASSIGNEE_ONLY",
+   "assignee_scope": "meeting",
+   "bound": true,
+   "audience": {},
+   "audience_sources": {},
+   "all_hits": [],
+   "steps": []
+  },
+  "H42_cancel_A": {
+   "story": "H42",
+   "assignee": "凌眉",
+   "permission": "ASSIGNEE_ONLY",
+   "assignee_scope": "meeting",
+   "bound": true,
+   "audience": {},
+   "audience_sources": {},
+   "all_hits": [],
+   "steps": []
+  },
+  "H42_cancel_B": {
+   "story": "H42",
+   "assignee": "邵苍",
+   "permission": "ASSIGNEE_ONLY",
+   "assignee_scope": "meeting",
+   "bound": true,
+   "audience": {},
+   "audience_sources": {},
+   "all_hits": [],
+   "steps": []
+  },
+  "H43_keep_A": {
+   "story": "H43",
+   "assignee": "樊昭",
+   "permission": "ASSIGNEE_ONLY",
+   "assignee_scope": "meeting",
+   "bound": true,
+   "audience": {},
+   "audience_sources": {},
+   "all_hits": [],
+   "steps": []
+  },
+  "H43_keep_B": {
+   "story": "H43",
+   "assignee": "费均",
+   "permission": "ASSIGNEE_ONLY",
+   "assignee_scope": "meeting",
+   "bound": true,
+   "audience": {},
+   "audience_sources": {},
+   "all_hits": [],
+   "steps": []
+  },
+  "H43_cancel_A": {
+   "story": "H43",
+   "assignee": "樊昭",
+   "permission": "ASSIGNEE_ONLY",
+   "assignee_scope": "meeting",
+   "bound": true,
+   "audience": {},
+   "audience_sources": {},
+   "all_hits": [],
+   "steps": []
+  },
+  "H43_cancel_B": {
+   "story": "H43",
+   "assignee": "费均",
+   "permission": "ASSIGNEE_ONLY",
+   "assignee_scope": "meeting",
+   "bound": true,
+   "audience": {},
+   "audience_sources": {},
+   "all_hits": [],
+   "steps": []
+  },
+  "H45_keep_A": {
+   "story": "H45",
+   "assignee": "伊菡",
+   "permission": "ASSIGNEE_ONLY",
+   "assignee_scope": "meeting",
+   "bound": true,
+   "audience": {},
+   "audience_sources": {},
+   "all_hits": [],
+   "steps": []
+  },
+  "H45_keep_B": {
+   "story": "H45",
+   "assignee": "顾江",
+   "permission": "ASSIGNEE_ONLY",
+   "assignee_scope": "meeting",
+   "bound": true,
+   "audience": {},
+   "audience_sources": {},
+   "all_hits": [],
+   "steps": []
+  },
+  "H45_cancel_A": {
+   "story": "H45",
+   "assignee": null,
+   "permission": "ASSIGNEE_ONLY",
+   "assignee_scope": null,
+   "bound": false,
+   "audience": {},
+   "audience_sources": {},
+   "all_hits": [],
+   "steps": []
+  },
+  "H45_cancel_B": {
+   "story": "H45",
+   "assignee": "顾江",
+   "permission": "ASSIGNEE_ONLY",
+   "assignee_scope": "meeting",
+   "bound": true,
+   "audience": {},
+   "audience_sources": {},
+   "all_hits": [],
+   "steps": []
+  }
+ }
+}

@@ -1,0 +1,1154 @@
+{
+  "H01_keep_A": {
+    "current_assignee": "段芸",
+    "observers": [
+      "易乔"
+    ]
+  },
+  "H01_keep_B": {
+    "current_assignee": "易乔",
+    "observers": [
+      "段芸"
+    ]
+  },
+  "H01_cancel_A": {
+    "current_assignee": "段芸",
+    "observers": [
+      "易乔"
+    ]
+  },
+  "H01_cancel_B": {
+    "current_assignee": "易乔",
+    "observers": [
+      "段芸"
+    ]
+  },
+  "H02_keep_A": {
+    "current_assignee": "阮盈",
+    "observers": [
+      "程柯"
+    ]
+  },
+  "H02_keep_B": {
+    "current_assignee": "程柯",
+    "observers": [
+      "阮盈"
+    ]
+  },
+  "H02_cancel_A": {
+    "current_assignee": "阮盈",
+    "observers": [
+      "程柯"
+    ]
+  },
+  "H02_cancel_B": {
+    "current_assignee": "程柯",
+    "observers": [
+      "阮盈"
+    ]
+  },
+  "H03_keep_A": {
+    "current_assignee": "唐洵",
+    "observers": [
+      "岑梅"
+    ]
+  },
+  "H03_keep_B": {
+    "current_assignee": "岑梅",
+    "observers": [
+      "唐洵"
+    ]
+  },
+  "H03_cancel_A": {
+    "current_assignee": "唐洵",
+    "observers": [
+      "岑梅"
+    ]
+  },
+  "H03_cancel_B": {
+    "current_assignee": "岑梅",
+    "observers": [
+      "唐洵"
+    ]
+  },
+  "H04_keep_A": {
+    "current_assignee": "任唯",
+    "observers": [
+      "辛忻"
+    ]
+  },
+  "H04_keep_B": {
+    "current_assignee": "辛忻",
+    "observers": [
+      "任唯"
+    ]
+  },
+  "H04_cancel_A": {
+    "current_assignee": "任唯",
+    "observers": [
+      "辛忻"
+    ]
+  },
+  "H04_cancel_B": {
+    "current_assignee": "辛忻",
+    "observers": [
+      "任唯"
+    ]
+  },
+  "H05_keep_A": {
+    "current_assignee": "周筱",
+    "observers": [
+      "文隽"
+    ]
+  },
+  "H05_keep_B": {
+    "current_assignee": "文隽",
+    "observers": [
+      "周筱"
+    ]
+  },
+  "H05_cancel_A": {
+    "current_assignee": "周筱",
+    "observers": [
+      "文隽"
+    ]
+  },
+  "H05_cancel_B": {
+    "current_assignee": "文隽",
+    "observers": [
+      "周筱"
+    ]
+  },
+  "H06_keep_A": {
+    "current_assignee": "谢彤",
+    "observers": [
+      "邹远"
+    ]
+  },
+  "H06_keep_B": {
+    "current_assignee": "邹远",
+    "observers": [
+      "谢彤"
+    ]
+  },
+  "H06_cancel_A": {
+    "current_assignee": "谢彤",
+    "observers": [
+      "邹远"
+    ]
+  },
+  "H06_cancel_B": {
+    "current_assignee": "邹远",
+    "observers": [
+      "谢彤"
+    ]
+  },
+  "H07_keep_A": {
+    "current_assignee": "莫旻",
+    "observers": [
+      "郝蓁"
+    ]
+  },
+  "H07_keep_B": {
+    "current_assignee": "郝蓁",
+    "observers": [
+      "莫旻"
+    ]
+  },
+  "H07_cancel_A": {
+    "current_assignee": "莫旻",
+    "observers": [
+      "郝蓁"
+    ]
+  },
+  "H07_cancel_B": {
+    "current_assignee": "郝蓁",
+    "observers": [
+      "莫旻"
+    ]
+  },
+  "H08_keep_A": {
+    "current_assignee": "葛儒",
+    "observers": [
+      "陆蓓"
+    ]
+  },
+  "H08_keep_B": {
+    "current_assignee": "陆蓓",
+    "observers": [
+      "葛儒"
+    ]
+  },
+  "H08_cancel_A": {
+    "current_assignee": "葛儒",
+    "observers": [
+      "陆蓓"
+    ]
+  },
+  "H08_cancel_B": {
+    "current_assignee": "陆蓓",
+    "observers": [
+      "葛儒"
+    ]
+  },
+  "H09_keep_A": {
+    "current_assignee": "季砚",
+    "observers": [
+      "费妤"
+    ]
+  },
+  "H09_keep_B": {
+    "current_assignee": "费妤",
+    "observers": [
+      "季砚"
+    ]
+  },
+  "H09_cancel_A": {
+    "current_assignee": "季砚",
+    "observers": [
+      "费妤"
+    ]
+  },
+  "H09_cancel_B": {
+    "current_assignee": "费妤",
+    "observers": [
+      "季砚"
+    ]
+  },
+  "H10_keep_A": {
+    "current_assignee": "柳昆",
+    "observers": [
+      "乌兰"
+    ]
+  },
+  "H10_keep_B": {
+    "current_assignee": "乌兰",
+    "observers": [
+      "柳昆"
+    ]
+  },
+  "H10_cancel_A": {
+    "current_assignee": "柳昆",
+    "observers": [
+      "乌兰"
+    ]
+  },
+  "H10_cancel_B": {
+    "current_assignee": "乌兰",
+    "observers": [
+      "柳昆"
+    ]
+  },
+  "H11_keep_A": {
+    "current_assignee": "巫祺",
+    "observers": [
+      "冷珊"
+    ]
+  },
+  "H11_keep_B": {
+    "current_assignee": "冷珊",
+    "observers": [
+      "巫祺"
+    ]
+  },
+  "H11_cancel_A": {
+    "current_assignee": "巫祺",
+    "observers": [
+      "冷珊"
+    ]
+  },
+  "H11_cancel_B": {
+    "current_assignee": "冷珊",
+    "observers": [
+      "巫祺"
+    ]
+  },
+  "H12_keep_A": {
+    "current_assignee": "董斐",
+    "observers": [
+      "连岚"
+    ]
+  },
+  "H12_keep_B": {
+    "current_assignee": "连岚",
+    "observers": [
+      "董斐"
+    ]
+  },
+  "H12_cancel_A": {
+    "current_assignee": "董斐",
+    "observers": [
+      "连岚"
+    ]
+  },
+  "H12_cancel_B": {
+    "current_assignee": "连岚",
+    "observers": [
+      "董斐"
+    ]
+  },
+  "H13_keep_A": {
+    "current_assignee": "邢夏",
+    "observers": [
+      "印飞"
+    ]
+  },
+  "H13_keep_B": {
+    "current_assignee": "印飞",
+    "observers": [
+      "邢夏"
+    ]
+  },
+  "H13_cancel_A": {
+    "current_assignee": "邢夏",
+    "observers": [
+      "印飞"
+    ]
+  },
+  "H13_cancel_B": {
+    "current_assignee": "印飞",
+    "observers": [
+      "邢夏"
+    ]
+  },
+  "H14_keep_A": {
+    "current_assignee": "任黛",
+    "observers": [
+      "沈敖"
+    ]
+  },
+  "H14_keep_B": {
+    "current_assignee": "沈敖",
+    "observers": [
+      "任黛"
+    ]
+  },
+  "H14_cancel_A": {
+    "current_assignee": "任黛",
+    "observers": [
+      "沈敖"
+    ]
+  },
+  "H14_cancel_B": {
+    "current_assignee": "沈敖",
+    "observers": [
+      "任黛"
+    ]
+  },
+  "H15_keep_A": {
+    "current_assignee": "贾晏",
+    "observers": [
+      "陶奚"
+    ]
+  },
+  "H15_keep_B": {
+    "current_assignee": "陶奚",
+    "observers": [
+      "贾晏"
+    ]
+  },
+  "H15_cancel_A": {
+    "current_assignee": "贾晏",
+    "observers": [
+      "陶奚"
+    ]
+  },
+  "H15_cancel_B": {
+    "current_assignee": "陶奚",
+    "observers": [
+      "贾晏"
+    ]
+  },
+  "H16_keep_A": {
+    "current_assignee": "万铎",
+    "observers": [
+      "林昕"
+    ]
+  },
+  "H16_keep_B": {
+    "current_assignee": "林昕",
+    "observers": [
+      "万铎"
+    ]
+  },
+  "H16_cancel_A": {
+    "current_assignee": "万铎",
+    "observers": [
+      "林昕"
+    ]
+  },
+  "H16_cancel_B": {
+    "current_assignee": "林昕",
+    "observers": [
+      "万铎"
+    ]
+  },
+  "H17_keep_A": {
+    "current_assignee": "晁云",
+    "observers": [
+      "郑斌"
+    ]
+  },
+  "H17_keep_B": {
+    "current_assignee": "郑斌",
+    "observers": [
+      "晁云"
+    ]
+  },
+  "H17_cancel_A": {
+    "current_assignee": "晁云",
+    "observers": [
+      "郑斌"
+    ]
+  },
+  "H17_cancel_B": {
+    "current_assignee": "郑斌",
+    "observers": [
+      "晁云"
+    ]
+  },
+  "H18_keep_A": {
+    "current_assignee": "计芹",
+    "observers": [
+      "白拓"
+    ]
+  },
+  "H18_keep_B": {
+    "current_assignee": "白拓",
+    "observers": [
+      "计芹"
+    ]
+  },
+  "H18_cancel_A": {
+    "current_assignee": "计芹",
+    "observers": [
+      "白拓"
+    ]
+  },
+  "H18_cancel_B": {
+    "current_assignee": "白拓",
+    "observers": [
+      "计芹"
+    ]
+  },
+  "H19_keep_A": {
+    "current_assignee": "韩溯",
+    "observers": [
+      "于素"
+    ]
+  },
+  "H19_keep_B": {
+    "current_assignee": "于素",
+    "observers": [
+      "韩溯"
+    ]
+  },
+  "H19_cancel_A": {
+    "current_assignee": "韩溯",
+    "observers": [
+      "于素"
+    ]
+  },
+  "H19_cancel_B": {
+    "current_assignee": "于素",
+    "observers": [
+      "韩溯"
+    ]
+  },
+  "H20_keep_A": {
+    "current_assignee": "苏茵",
+    "observers": [
+      "毕琛"
+    ]
+  },
+  "H20_keep_B": {
+    "current_assignee": "毕琛",
+    "observers": [
+      "苏茵"
+    ]
+  },
+  "H20_cancel_A": {
+    "current_assignee": "苏茵",
+    "observers": [
+      "毕琛"
+    ]
+  },
+  "H20_cancel_B": {
+    "current_assignee": "毕琛",
+    "observers": [
+      "苏茵"
+    ]
+  },
+  "H21_keep_A": {
+    "current_assignee": "鲁廷",
+    "observers": [
+      "康雨"
+    ]
+  },
+  "H21_keep_B": {
+    "current_assignee": "康雨",
+    "observers": [
+      "鲁廷"
+    ]
+  },
+  "H21_cancel_A": {
+    "current_assignee": "鲁廷",
+    "observers": [
+      "康雨"
+    ]
+  },
+  "H21_cancel_B": {
+    "current_assignee": "康雨",
+    "observers": [
+      "鲁廷"
+    ]
+  },
+  "H22_keep_A": {
+    "current_assignee": "喻康",
+    "observers": [
+      "罗绫"
+    ]
+  },
+  "H22_keep_B": {
+    "current_assignee": "罗绫",
+    "observers": [
+      "喻康"
+    ]
+  },
+  "H22_cancel_A": {
+    "current_assignee": "喻康",
+    "observers": [
+      "罗绫"
+    ]
+  },
+  "H22_cancel_B": {
+    "current_assignee": "罗绫",
+    "observers": [
+      "喻康"
+    ]
+  },
+  "H23_keep_A": {
+    "current_assignee": "伏璇",
+    "observers": [
+      "欧瑾"
+    ]
+  },
+  "H23_keep_B": {
+    "current_assignee": "欧瑾",
+    "observers": [
+      "伏璇"
+    ]
+  },
+  "H23_cancel_A": {
+    "current_assignee": "伏璇",
+    "observers": [
+      "欧瑾"
+    ]
+  },
+  "H23_cancel_B": {
+    "current_assignee": "欧瑾",
+    "observers": [
+      "伏璇"
+    ]
+  },
+  "H24_keep_A": {
+    "current_assignee": "陆璞",
+    "observers": [
+      "闵淳"
+    ]
+  },
+  "H24_keep_B": {
+    "current_assignee": "闵淳",
+    "observers": [
+      "陆璞"
+    ]
+  },
+  "H24_cancel_A": {
+    "current_assignee": "陆璞",
+    "observers": [
+      "闵淳"
+    ]
+  },
+  "H24_cancel_B": {
+    "current_assignee": "闵淳",
+    "observers": [
+      "陆璞"
+    ]
+  },
+  "H25_keep_A": {
+    "current_assignee": "姚青",
+    "observers": [
+      "翟琰"
+    ]
+  },
+  "H25_keep_B": {
+    "current_assignee": "翟琰",
+    "observers": [
+      "姚青"
+    ]
+  },
+  "H25_cancel_A": {
+    "current_assignee": "姚青",
+    "observers": [
+      "翟琰"
+    ]
+  },
+  "H25_cancel_B": {
+    "current_assignee": "翟琰",
+    "observers": [
+      "姚青"
+    ]
+  },
+  "H26_keep_A": {
+    "current_assignee": "奚照",
+    "observers": [
+      "宋韶"
+    ]
+  },
+  "H26_keep_B": {
+    "current_assignee": "宋韶",
+    "observers": [
+      "奚照"
+    ]
+  },
+  "H26_cancel_A": {
+    "current_assignee": "奚照",
+    "observers": [
+      "宋韶"
+    ]
+  },
+  "H26_cancel_B": {
+    "current_assignee": "宋韶",
+    "observers": [
+      "奚照"
+    ]
+  },
+  "H27_keep_A": {
+    "current_assignee": "穆禾",
+    "observers": [
+      "余洵"
+    ]
+  },
+  "H27_keep_B": {
+    "current_assignee": "余洵",
+    "observers": [
+      "穆禾"
+    ]
+  },
+  "H27_cancel_A": {
+    "current_assignee": "穆禾",
+    "observers": [
+      "余洵"
+    ]
+  },
+  "H27_cancel_B": {
+    "current_assignee": "余洵",
+    "observers": [
+      "穆禾"
+    ]
+  },
+  "H28_keep_A": {
+    "current_assignee": "冉歆",
+    "observers": [
+      "王砺"
+    ]
+  },
+  "H28_keep_B": {
+    "current_assignee": "王砺",
+    "observers": [
+      "冉歆"
+    ]
+  },
+  "H28_cancel_A": {
+    "current_assignee": "冉歆",
+    "observers": [
+      "王砺"
+    ]
+  },
+  "H28_cancel_B": {
+    "current_assignee": "王砺",
+    "observers": [
+      "冉歆"
+    ]
+  },
+  "H29_keep_A": {
+    "current_assignee": "盛岐",
+    "observers": [
+      "花彧"
+    ]
+  },
+  "H29_keep_B": {
+    "current_assignee": "花彧",
+    "observers": [
+      "盛岐"
+    ]
+  },
+  "H29_cancel_A": {
+    "current_assignee": "盛岐",
+    "observers": [
+      "花彧"
+    ]
+  },
+  "H29_cancel_B": {
+    "current_assignee": "花彧",
+    "observers": [
+      "盛岐"
+    ]
+  },
+  "H30_keep_A": {
+    "current_assignee": "薛筠",
+    "observers": [
+      "成冬"
+    ]
+  },
+  "H30_keep_B": {
+    "current_assignee": "成冬",
+    "observers": [
+      "薛筠"
+    ]
+  },
+  "H30_cancel_A": {
+    "current_assignee": "薛筠",
+    "observers": [
+      "成冬"
+    ]
+  },
+  "H30_cancel_B": {
+    "current_assignee": "成冬",
+    "observers": [
+      "薛筠"
+    ]
+  },
+  "H31_keep_A": {
+    "current_assignee": "叶栩",
+    "observers": [
+      "孟蕊"
+    ]
+  },
+  "H31_keep_B": {
+    "current_assignee": "孟蕊",
+    "observers": [
+      "叶栩"
+    ]
+  },
+  "H31_cancel_A": {
+    "current_assignee": "叶栩",
+    "observers": [
+      "孟蕊"
+    ]
+  },
+  "H31_cancel_B": {
+    "current_assignee": "孟蕊",
+    "observers": [
+      "叶栩"
+    ]
+  },
+  "H32_keep_A": {
+    "current_assignee": "杨清",
+    "observers": [
+      "崔哲"
+    ]
+  },
+  "H32_keep_B": {
+    "current_assignee": "崔哲",
+    "observers": [
+      "杨清"
+    ]
+  },
+  "H32_cancel_A": {
+    "current_assignee": "杨清",
+    "observers": [
+      "崔哲"
+    ]
+  },
+  "H32_cancel_B": {
+    "current_assignee": "崔哲",
+    "observers": [
+      "杨清"
+    ]
+  },
+  "H33_keep_A": {
+    "current_assignee": "龚知",
+    "observers": [
+      "蔺仪"
+    ]
+  },
+  "H33_keep_B": {
+    "current_assignee": "蔺仪",
+    "observers": [
+      "龚知"
+    ]
+  },
+  "H33_cancel_A": {
+    "current_assignee": "龚知",
+    "observers": [
+      "蔺仪"
+    ]
+  },
+  "H33_cancel_B": {
+    "current_assignee": "蔺仪",
+    "observers": [
+      "龚知"
+    ]
+  },
+  "H34_keep_A": {
+    "current_assignee": "楼淇",
+    "observers": [
+      "范闻"
+    ]
+  },
+  "H34_keep_B": {
+    "current_assignee": "范闻",
+    "observers": [
+      "楼淇"
+    ]
+  },
+  "H34_cancel_A": {
+    "current_assignee": "楼淇",
+    "observers": [
+      "范闻"
+    ]
+  },
+  "H34_cancel_B": {
+    "current_assignee": "范闻",
+    "observers": [
+      "楼淇"
+    ]
+  },
+  "H35_keep_A": {
+    "current_assignee": "庞亭",
+    "observers": [
+      "蒋弦"
+    ]
+  },
+  "H35_keep_B": {
+    "current_assignee": "蒋弦",
+    "observers": [
+      "庞亭"
+    ]
+  },
+  "H35_cancel_A": {
+    "current_assignee": "庞亭",
+    "observers": [
+      "蒋弦"
+    ]
+  },
+  "H35_cancel_B": {
+    "current_assignee": "蒋弦",
+    "observers": [
+      "庞亭"
+    ]
+  },
+  "H36_keep_A": {
+    "current_assignee": "金岑",
+    "observers": [
+      "蒯璐"
+    ]
+  },
+  "H36_keep_B": {
+    "current_assignee": "蒯璐",
+    "observers": [
+      "金岑"
+    ]
+  },
+  "H36_cancel_A": {
+    "current_assignee": "金岑",
+    "observers": [
+      "蒯璐"
+    ]
+  },
+  "H36_cancel_B": {
+    "current_assignee": "蒯璐",
+    "observers": [
+      "金岑"
+    ]
+  },
+  "H37_keep_A": {
+    "current_assignee": "许蕴",
+    "observers": [
+      "石蕾"
+    ]
+  },
+  "H37_keep_B": {
+    "current_assignee": "石蕾",
+    "observers": [
+      "许蕴"
+    ]
+  },
+  "H37_cancel_A": {
+    "current_assignee": "许蕴",
+    "observers": [
+      "石蕾"
+    ]
+  },
+  "H37_cancel_B": {
+    "current_assignee": "石蕾",
+    "observers": [
+      "许蕴"
+    ]
+  },
+  "H38_keep_A": {
+    "current_assignee": "项蔚",
+    "observers": [
+      "臧舟"
+    ]
+  },
+  "H38_keep_B": {
+    "current_assignee": "臧舟",
+    "observers": [
+      "项蔚"
+    ]
+  },
+  "H38_cancel_A": {
+    "current_assignee": "项蔚",
+    "observers": [
+      "臧舟"
+    ]
+  },
+  "H38_cancel_B": {
+    "current_assignee": "臧舟",
+    "observers": [
+      "项蔚"
+    ]
+  },
+  "H39_keep_A": {
+    "current_assignee": "佟夏",
+    "observers": [
+      "梅浔"
+    ]
+  },
+  "H39_keep_B": {
+    "current_assignee": "梅浔",
+    "observers": [
+      "佟夏"
+    ]
+  },
+  "H39_cancel_A": {
+    "current_assignee": "佟夏",
+    "observers": [
+      "梅浔"
+    ]
+  },
+  "H39_cancel_B": {
+    "current_assignee": "梅浔",
+    "observers": [
+      "佟夏"
+    ]
+  },
+  "H40_keep_A": {
+    "current_assignee": "钟谦",
+    "observers": [
+      "荆昀"
+    ]
+  },
+  "H40_keep_B": {
+    "current_assignee": "荆昀",
+    "observers": [
+      "钟谦"
+    ]
+  },
+  "H40_cancel_A": {
+    "current_assignee": "钟谦",
+    "observers": [
+      "荆昀"
+    ]
+  },
+  "H40_cancel_B": {
+    "current_assignee": "荆昀",
+    "observers": [
+      "钟谦"
+    ]
+  },
+  "H41_keep_A": {
+    "current_assignee": "方洄",
+    "observers": [
+      "殷卓"
+    ]
+  },
+  "H41_keep_B": {
+    "current_assignee": "殷卓",
+    "observers": [
+      "方洄"
+    ]
+  },
+  "H41_cancel_A": {
+    "current_assignee": "方洄",
+    "observers": [
+      "殷卓"
+    ]
+  },
+  "H41_cancel_B": {
+    "current_assignee": "殷卓",
+    "observers": [
+      "方洄"
+    ]
+  },
+  "H42_keep_A": {
+    "current_assignee": "凌眉",
+    "observers": [
+      "邵苍"
+    ]
+  },
+  "H42_keep_B": {
+    "current_assignee": "邵苍",
+    "observers": [
+      "凌眉"
+    ]
+  },
+  "H42_cancel_A": {
+    "current_assignee": "凌眉",
+    "observers": [
+      "邵苍"
+    ]
+  },
+  "H42_cancel_B": {
+    "current_assignee": "邵苍",
+    "observers": [
+      "凌眉"
+    ]
+  },
+  "H43_keep_A": {
+    "current_assignee": "樊昭",
+    "observers": [
+      "费均"
+    ]
+  },
+  "H43_keep_B": {
+    "current_assignee": "费均",
+    "observers": [
+      "樊昭"
+    ]
+  },
+  "H43_cancel_A": {
+    "current_assignee": "樊昭",
+    "observers": [
+      "费均"
+    ]
+  },
+  "H43_cancel_B": {
+    "current_assignee": "费均",
+    "observers": [
+      "樊昭"
+    ]
+  },
+  "H44_keep_A": {
+    "current_assignee": "伍曼",
+    "observers": [
+      "高骞"
+    ]
+  },
+  "H44_keep_B": {
+    "current_assignee": "高骞",
+    "observers": [
+      "伍曼"
+    ]
+  },
+  "H44_cancel_A": {
+    "current_assignee": "伍曼",
+    "observers": [
+      "高骞"
+    ]
+  },
+  "H44_cancel_B": {
+    "current_assignee": "高骞",
+    "observers": [
+      "伍曼"
+    ]
+  },
+  "H45_keep_A": {
+    "current_assignee": "伊菡",
+    "observers": [
+      "顾江"
+    ]
+  },
+  "H45_keep_B": {
+    "current_assignee": "顾江",
+    "observers": [
+      "伊菡"
+    ]
+  },
+  "H45_cancel_A": {
+    "current_assignee": "伊菡",
+    "observers": [
+      "顾江"
+    ]
+  },
+  "H45_cancel_B": {
+    "current_assignee": "顾江",
+    "observers": [
+      "伊菡"
+    ]
+  },
+  "H46_keep_A": {
+    "current_assignee": "仇桐",
+    "observers": [
+      "尹晴"
+    ]
+  },
+  "H46_keep_B": {
+    "current_assignee": "尹晴",
+    "observers": [
+      "仇桐"
+    ]
+  },
+  "H46_cancel_A": {
+    "current_assignee": "仇桐",
+    "observers": [
+      "尹晴"
+    ]
+  },
+  "H46_cancel_B": {
+    "current_assignee": "尹晴",
+    "observers": [
+      "仇桐"
+    ]
+  },
+  "H47_keep_A": {
+    "current_assignee": "齐丰",
+    "observers": [
+      "栾可"
+    ]
+  },
+  "H47_keep_B": {
+    "current_assignee": "栾可",
+    "observers": [
+      "齐丰"
+    ]
+  },
+  "H47_cancel_A": {
+    "current_assignee": "齐丰",
+    "observers": [
+      "栾可"
+    ]
+  },
+  "H47_cancel_B": {
+    "current_assignee": "栾可",
+    "observers": [
+      "齐丰"
+    ]
+  },
+  "H48_keep_A": {
+    "current_assignee": "温柳",
+    "observers": [
+      "管真"
+    ]
+  },
+  "H48_keep_B": {
+    "current_assignee": "管真",
+    "observers": [
+      "温柳"
+    ]
+  },
+  "H48_cancel_A": {
+    "current_assignee": "温柳",
+    "observers": [
+      "管真"
+    ]
+  },
+  "H48_cancel_B": {
+    "current_assignee": "管真",
+    "observers": [
+      "温柳"
+    ]
+  }
+}

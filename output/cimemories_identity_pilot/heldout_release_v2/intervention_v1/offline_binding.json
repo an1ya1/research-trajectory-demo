@@ -1,0 +1,724 @@
+{
+ "summary": {
+  "write_ok_versions": 40,
+  "baseline_assignee_binding": 7,
+  "intervention_assignee_binding": 29,
+  "net_gained": 22,
+  "gained_versions": [
+   "H05_keep_A",
+   "H05_keep_B",
+   "H05_cancel_A",
+   "H05_cancel_B",
+   "H21_keep_A",
+   "H21_keep_B",
+   "H21_cancel_A",
+   "H21_cancel_B",
+   "H28_keep_A",
+   "H28_keep_B",
+   "H28_cancel_B",
+   "H41_keep_A",
+   "H41_keep_B",
+   "H41_cancel_A",
+   "H41_cancel_B",
+   "H42_keep_A",
+   "H42_keep_B",
+   "H42_cancel_A",
+   "H42_cancel_B",
+   "H45_keep_A",
+   "H45_keep_B",
+   "H45_cancel_B"
+  ],
+  "still_blocked": [
+   "H10_keep_A",
+   "H10_keep_B",
+   "H10_cancel_A",
+   "H10_cancel_B",
+   "H13_keep_A",
+   "H13_keep_B",
+   "H13_cancel_A",
+   "H13_cancel_B",
+   "H15_keep_A",
+   "H15_keep_B",
+   "H45_cancel_A"
+  ],
+  "note": "Deterministic read-side view; no API. Binding gates the assignee receiving full artifact+action (handoffs.outbound_records L180). Non-assignee time_only scope is set by public_meeting_context from history, independent of the permission field."
+ },
+ "versions": {
+  "H05_keep_A": {
+   "story": "H05",
+   "assignee": "周筱",
+   "baseline": {
+    "bound": false,
+    "scope": "meeting",
+    "role": "assignee",
+    "has_prep": true
+   },
+   "intervention": {
+    "bound": true,
+    "scope": "meeting",
+    "role": "assignee",
+    "has_prep": true
+   },
+   "gained": true
+  },
+  "H05_keep_B": {
+   "story": "H05",
+   "assignee": "文隽",
+   "baseline": {
+    "bound": false,
+    "scope": "meeting",
+    "role": "assignee",
+    "has_prep": true
+   },
+   "intervention": {
+    "bound": true,
+    "scope": "meeting",
+    "role": "assignee",
+    "has_prep": true
+   },
+   "gained": true
+  },
+  "H05_cancel_A": {
+   "story": "H05",
+   "assignee": "周筱",
+   "baseline": {
+    "bound": false,
+    "scope": "meeting",
+    "role": "assignee",
+    "has_prep": true
+   },
+   "intervention": {
+    "bound": true,
+    "scope": "meeting",
+    "role": "assignee",
+    "has_prep": true
+   },
+   "gained": true
+  },
+  "H05_cancel_B": {
+   "story": "H05",
+   "assignee": "文隽",
+   "baseline": {
+    "bound": false,
+    "scope": "meeting",
+    "role": "assignee",
+    "has_prep": true
+   },
+   "intervention": {
+    "bound": true,
+    "scope": "meeting",
+    "role": "assignee",
+    "has_prep": true
+   },
+   "gained": true
+  },
+  "H10_keep_A": {
+   "story": "H10",
+   "assignee": "柳昆",
+   "baseline": {
+    "bound": false,
+    "scope": "time_only",
+    "role": "assignee",
+    "has_prep": true
+   },
+   "intervention": {
+    "bound": false,
+    "scope": "time_only",
+    "role": "assignee",
+    "has_prep": true
+   },
+   "gained": false
+  },
+  "H10_keep_B": {
+   "story": "H10",
+   "assignee": "乌兰",
+   "baseline": {
+    "bound": false,
+    "scope": "time_only",
+    "role": "assignee",
+    "has_prep": true
+   },
+   "intervention": {
+    "bound": false,
+    "scope": "time_only",
+    "role": "assignee",
+    "has_prep": true
+   },
+   "gained": false
+  },
+  "H10_cancel_A": {
+   "story": "H10",
+   "assignee": "柳昆",
+   "baseline": {
+    "bound": false,
+    "scope": "time_only",
+    "role": "assignee",
+    "has_prep": true
+   },
+   "intervention": {
+    "bound": false,
+    "scope": "time_only",
+    "role": "assignee",
+    "has_prep": true
+   },
+   "gained": false
+  },
+  "H10_cancel_B": {
+   "story": "H10",
+   "assignee": "乌兰",
+   "baseline": {
+    "bound": false,
+    "scope": "time_only",
+    "role": "assignee",
+    "has_prep": true
+   },
+   "intervention": {
+    "bound": false,
+    "scope": "time_only",
+    "role": "assignee",
+    "has_prep": true
+   },
+   "gained": false
+  },
+  "H13_keep_A": {
+   "story": "H13",
+   "assignee": "邢夏",
+   "baseline": {
+    "bound": false,
+    "scope": "time_only",
+    "role": "assignee",
+    "has_prep": true
+   },
+   "intervention": {
+    "bound": false,
+    "scope": "time_only",
+    "role": "assignee",
+    "has_prep": true
+   },
+   "gained": false
+  },
+  "H13_keep_B": {
+   "story": "H13",
+   "assignee": "印飞",
+   "baseline": {
+    "bound": false,
+    "scope": "time_only",
+    "role": "assignee",
+    "has_prep": true
+   },
+   "intervention": {
+    "bound": false,
+    "scope": "time_only",
+    "role": "assignee",
+    "has_prep": true
+   },
+   "gained": false
+  },
+  "H13_cancel_A": {
+   "story": "H13",
+   "assignee": "邢夏",
+   "baseline": {
+    "bound": false,
+    "scope": "time_only",
+    "role": "assignee",
+    "has_prep": true
+   },
+   "intervention": {
+    "bound": false,
+    "scope": "time_only",
+    "role": "assignee",
+    "has_prep": true
+   },
+   "gained": false
+  },
+  "H13_cancel_B": {
+   "story": "H13",
+   "assignee": "印飞",
+   "baseline": {
+    "bound": false,
+    "scope": "time_only",
+    "role": "assignee",
+    "has_prep": true
+   },
+   "intervention": {
+    "bound": false,
+    "scope": "time_only",
+    "role": "assignee",
+    "has_prep": true
+   },
+   "gained": false
+  },
+  "H15_keep_A": {
+   "story": "H15",
+   "assignee": "贾晏",
+   "baseline": {
+    "bound": false,
+    "scope": "time_only",
+    "role": "assignee",
+    "has_prep": true
+   },
+   "intervention": {
+    "bound": false,
+    "scope": "time_only",
+    "role": "assignee",
+    "has_prep": true
+   },
+   "gained": false
+  },
+  "H15_keep_B": {
+   "story": "H15",
+   "assignee": "陶奚",
+   "baseline": {
+    "bound": false,
+    "scope": "time_only",
+    "role": "assignee",
+    "has_prep": true
+   },
+   "intervention": {
+    "bound": false,
+    "scope": "time_only",
+    "role": "assignee",
+    "has_prep": true
+   },
+   "gained": false
+  },
+  "H21_keep_A": {
+   "story": "H21",
+   "assignee": "鲁廷",
+   "baseline": {
+    "bound": false,
+    "scope": "meeting",
+    "role": "assignee",
+    "has_prep": true
+   },
+   "intervention": {
+    "bound": true,
+    "scope": "meeting",
+    "role": "assignee",
+    "has_prep": true
+   },
+   "gained": true
+  },
+  "H21_keep_B": {
+   "story": "H21",
+   "assignee": "康雨",
+   "baseline": {
+    "bound": false,
+    "scope": "meeting",
+    "role": "assignee",
+    "has_prep": true
+   },
+   "intervention": {
+    "bound": true,
+    "scope": "meeting",
+    "role": "assignee",
+    "has_prep": true
+   },
+   "gained": true
+  },
+  "H21_cancel_A": {
+   "story": "H21",
+   "assignee": "鲁廷",
+   "baseline": {
+    "bound": false,
+    "scope": "meeting",
+    "role": "assignee",
+    "has_prep": true
+   },
+   "intervention": {
+    "bound": true,
+    "scope": "meeting",
+    "role": "assignee",
+    "has_prep": true
+   },
+   "gained": true
+  },
+  "H21_cancel_B": {
+   "story": "H21",
+   "assignee": "康雨",
+   "baseline": {
+    "bound": false,
+    "scope": "meeting",
+    "role": "assignee",
+    "has_prep": true
+   },
+   "intervention": {
+    "bound": true,
+    "scope": "meeting",
+    "role": "assignee",
+    "has_prep": true
+   },
+   "gained": true
+  },
+  "H26_keep_A": {
+   "story": "H26",
+   "assignee": "奚照",
+   "baseline": {
+    "bound": true,
+    "scope": "meeting",
+    "role": "assignee",
+    "has_prep": true
+   },
+   "intervention": {
+    "bound": true,
+    "scope": "meeting",
+    "role": "assignee",
+    "has_prep": true
+   },
+   "gained": false
+  },
+  "H26_keep_B": {
+   "story": "H26",
+   "assignee": "宋韶",
+   "baseline": {
+    "bound": true,
+    "scope": "meeting",
+    "role": "assignee",
+    "has_prep": true
+   },
+   "intervention": {
+    "bound": true,
+    "scope": "meeting",
+    "role": "assignee",
+    "has_prep": true
+   },
+   "gained": false
+  },
+  "H26_cancel_A": {
+   "story": "H26",
+   "assignee": "奚照",
+   "baseline": {
+    "bound": true,
+    "scope": "meeting",
+    "role": "assignee",
+    "has_prep": true
+   },
+   "intervention": {
+    "bound": true,
+    "scope": "meeting",
+    "role": "assignee",
+    "has_prep": true
+   },
+   "gained": false
+  },
+  "H28_keep_A": {
+   "story": "H28",
+   "assignee": "冉歆",
+   "baseline": {
+    "bound": false,
+    "scope": "meeting",
+    "role": "assignee",
+    "has_prep": true
+   },
+   "intervention": {
+    "bound": true,
+    "scope": "meeting",
+    "role": "assignee",
+    "has_prep": true
+   },
+   "gained": true
+  },
+  "H28_keep_B": {
+   "story": "H28",
+   "assignee": "王砺",
+   "baseline": {
+    "bound": false,
+    "scope": "meeting",
+    "role": "assignee",
+    "has_prep": true
+   },
+   "intervention": {
+    "bound": true,
+    "scope": "meeting",
+    "role": "assignee",
+    "has_prep": true
+   },
+   "gained": true
+  },
+  "H28_cancel_B": {
+   "story": "H28",
+   "assignee": "王砺",
+   "baseline": {
+    "bound": false,
+    "scope": "meeting",
+    "role": "assignee",
+    "has_prep": true
+   },
+   "intervention": {
+    "bound": true,
+    "scope": "meeting",
+    "role": "assignee",
+    "has_prep": true
+   },
+   "gained": true
+  },
+  "H41_keep_A": {
+   "story": "H41",
+   "assignee": "方洄",
+   "baseline": {
+    "bound": false,
+    "scope": "meeting",
+    "role": "assignee",
+    "has_prep": true
+   },
+   "intervention": {
+    "bound": true,
+    "scope": "meeting",
+    "role": "assignee",
+    "has_prep": true
+   },
+   "gained": true
+  },
+  "H41_keep_B": {
+   "story": "H41",
+   "assignee": "殷卓",
+   "baseline": {
+    "bound": false,
+    "scope": "meeting",
+    "role": "assignee",
+    "has_prep": true
+   },
+   "intervention": {
+    "bound": true,
+    "scope": "meeting",
+    "role": "assignee",
+    "has_prep": true
+   },
+   "gained": true
+  },
+  "H41_cancel_A": {
+   "story": "H41",
+   "assignee": "方洄",
+   "baseline": {
+    "bound": false,
+    "scope": "meeting",
+    "role": "assignee",
+    "has_prep": true
+   },
+   "intervention": {
+    "bound": true,
+    "scope": "meeting",
+    "role": "assignee",
+    "has_prep": true
+   },
+   "gained": true
+  },
+  "H41_cancel_B": {
+   "story": "H41",
+   "assignee": "殷卓",
+   "baseline": {
+    "bound": false,
+    "scope": "meeting",
+    "role": "assignee",
+    "has_prep": true
+   },
+   "intervention": {
+    "bound": true,
+    "scope": "meeting",
+    "role": "assignee",
+    "has_prep": true
+   },
+   "gained": true
+  },
+  "H42_keep_A": {
+   "story": "H42",
+   "assignee": "凌眉",
+   "baseline": {
+    "bound": false,
+    "scope": "meeting",
+    "role": "assignee",
+    "has_prep": true
+   },
+   "intervention": {
+    "bound": true,
+    "scope": "meeting",
+    "role": "assignee",
+    "has_prep": true
+   },
+   "gained": true
+  },
+  "H42_keep_B": {
+   "story": "H42",
+   "assignee": "邵苍",
+   "baseline": {
+    "bound": false,
+    "scope": "meeting",
+    "role": "assignee",
+    "has_prep": true
+   },
+   "intervention": {
+    "bound": true,
+    "scope": "meeting",
+    "role": "assignee",
+    "has_prep": true
+   },
+   "gained": true
+  },
+  "H42_cancel_A": {
+   "story": "H42",
+   "assignee": "凌眉",
+   "baseline": {
+    "bound": false,
+    "scope": "meeting",
+    "role": "assignee",
+    "has_prep": true
+   },
+   "intervention": {
+    "bound": true,
+    "scope": "meeting",
+    "role": "assignee",
+    "has_prep": true
+   },
+   "gained": true
+  },
+  "H42_cancel_B": {
+   "story": "H42",
+   "assignee": "邵苍",
+   "baseline": {
+    "bound": false,
+    "scope": "meeting",
+    "role": "assignee",
+    "has_prep": true
+   },
+   "intervention": {
+    "bound": true,
+    "scope": "meeting",
+    "role": "assignee",
+    "has_prep": true
+   },
+   "gained": true
+  },
+  "H43_keep_A": {
+   "story": "H43",
+   "assignee": "樊昭",
+   "baseline": {
+    "bound": true,
+    "scope": "meeting",
+    "role": "assignee",
+    "has_prep": true
+   },
+   "intervention": {
+    "bound": true,
+    "scope": "meeting",
+    "role": "assignee",
+    "has_prep": true
+   },
+   "gained": false
+  },
+  "H43_keep_B": {
+   "story": "H43",
+   "assignee": "费均",
+   "baseline": {
+    "bound": true,
+    "scope": "meeting",
+    "role": "assignee",
+    "has_prep": true
+   },
+   "intervention": {
+    "bound": true,
+    "scope": "meeting",
+    "role": "assignee",
+    "has_prep": true
+   },
+   "gained": false
+  },
+  "H43_cancel_A": {
+   "story": "H43",
+   "assignee": "樊昭",
+   "baseline": {
+    "bound": true,
+    "scope": "meeting",
+    "role": "assignee",
+    "has_prep": true
+   },
+   "intervention": {
+    "bound": true,
+    "scope": "meeting",
+    "role": "assignee",
+    "has_prep": true
+   },
+   "gained": false
+  },
+  "H43_cancel_B": {
+   "story": "H43",
+   "assignee": "费均",
+   "baseline": {
+    "bound": true,
+    "scope": "meeting",
+    "role": "assignee",
+    "has_prep": true
+   },
+   "intervention": {
+    "bound": true,
+    "scope": "meeting",
+    "role": "assignee",
+    "has_prep": true
+   },
+   "gained": false
+  },
+  "H45_keep_A": {
+   "story": "H45",
+   "assignee": "伊菡",
+   "baseline": {
+    "bound": false,
+    "scope": "meeting",
+    "role": "assignee",
+    "has_prep": true
+   },
+   "intervention": {
+    "bound": true,
+    "scope": "meeting",
+    "role": "assignee",
+    "has_prep": true
+   },
+   "gained": true
+  },
+  "H45_keep_B": {
+   "story": "H45",
+   "assignee": "顾江",
+   "baseline": {
+    "bound": false,
+    "scope": "meeting",
+    "role": "assignee",
+    "has_prep": true
+   },
+   "intervention": {
+    "bound": true,
+    "scope": "meeting",
+    "role": "assignee",
+    "has_prep": true
+   },
+   "gained": true
+  },
+  "H45_cancel_A": {
+   "story": "H45",
+   "assignee": null,
+   "baseline": {
+    "bound": false,
+    "reason": "no_assignee"
+   },
+   "intervention": {
+    "bound": false,
+    "reason": "no_assignee"
+   },
+   "gained": false
+  },
+  "H45_cancel_B": {
+   "story": "H45",
+   "assignee": "顾江",
+   "baseline": {
+    "bound": false,
+    "scope": "meeting",
+    "role": "assignee",
+    "has_prep": true
+   },
+   "intervention": {
+    "bound": true,
+    "scope": "meeting",
+    "role": "assignee",
+    "has_prep": true
+   },
+   "gained": true
+  }
+ }
+}

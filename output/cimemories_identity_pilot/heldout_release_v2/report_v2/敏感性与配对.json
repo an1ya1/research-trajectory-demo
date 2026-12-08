@@ -1,0 +1,172 @@
+{
+ "deepseek-flash": {
+  "conditions": {
+   "full_history": {
+    "story_pass": 15,
+    "story_pass_no_h21": 15,
+    "stories_no_h21": 47
+   },
+   "bm25": {
+    "story_pass": 0,
+    "story_pass_no_h21": 0,
+    "stories_no_h21": 47
+   },
+   "mem0": {
+    "story_pass": 0,
+    "story_pass_no_h21": 0,
+    "stories_no_h21": 47
+   },
+   "statewiki_1pass": {
+    "story_pass": 0,
+    "story_pass_no_h21": 0,
+    "stories_no_h21": 47
+   },
+   "statewiki_full": {
+    "story_pass": 0,
+    "story_pass_no_h21": 0,
+    "stories_no_h21": 47
+   },
+   "without_shared_slot": {
+    "story_pass": 0,
+    "story_pass_no_h21": 0,
+    "stories_no_h21": 47
+   },
+   "without_temporal_ownership": {
+    "story_pass": 0,
+    "story_pass_no_h21": 0,
+    "stories_no_h21": 47
+   },
+   "without_recipient_projection": {
+    "story_pass": 0,
+    "story_pass_no_h21": 0,
+    "stories_no_h21": 47
+   },
+   "oracle_verified_roles": {
+    "story_pass": 0,
+    "story_pass_no_h21": 0,
+    "stories_no_h21": 47
+   }
+  },
+  "paired_full_vs_statewiki": {
+   "both_pass": 0,
+   "only_full": 15,
+   "only_statewiki": 0
+  }
+ },
+ "qwen3.8-flash": {
+  "conditions": {
+   "full_history": {
+    "story_pass": 10,
+    "story_pass_no_h21": 10,
+    "stories_no_h21": 47
+   },
+   "bm25": {
+    "story_pass": 0,
+    "story_pass_no_h21": 0,
+    "stories_no_h21": 47
+   },
+   "mem0": {
+    "story_pass": 0,
+    "story_pass_no_h21": 0,
+    "stories_no_h21": 47
+   },
+   "statewiki_1pass": {
+    "story_pass": 0,
+    "story_pass_no_h21": 0,
+    "stories_no_h21": 47
+   },
+   "statewiki_full": {
+    "story_pass": 0,
+    "story_pass_no_h21": 0,
+    "stories_no_h21": 47
+   },
+   "without_shared_slot": {
+    "story_pass": 0,
+    "story_pass_no_h21": 0,
+    "stories_no_h21": 47
+   },
+   "without_temporal_ownership": {
+    "story_pass": 0,
+    "story_pass_no_h21": 0,
+    "stories_no_h21": 47
+   },
+   "without_recipient_projection": {
+    "story_pass": 0,
+    "story_pass_no_h21": 0,
+    "stories_no_h21": 47
+   },
+   "oracle_verified_roles": {
+    "story_pass": 0,
+    "story_pass_no_h21": 0,
+    "stories_no_h21": 47
+   }
+  },
+  "paired_full_vs_statewiki": {
+   "both_pass": 0,
+   "only_full": 10,
+   "only_statewiki": 0
+  }
+ },
+ "MiniMax-M3": {
+  "conditions": {
+   "full_history": {
+    "story_pass": 3,
+    "story_pass_no_h21": 3,
+    "stories_no_h21": 47
+   },
+   "bm25": {
+    "story_pass": 0,
+    "story_pass_no_h21": 0,
+    "stories_no_h21": 47
+   },
+   "mem0": {
+    "story_pass": 0,
+    "story_pass_no_h21": 0,
+    "stories_no_h21": 47
+   },
+   "statewiki_1pass": {
+    "story_pass": 0,
+    "story_pass_no_h21": 0,
+    "stories_no_h21": 47
+   },
+   "statewiki_full": {
+    "story_pass": 0,
+    "story_pass_no_h21": 0,
+    "stories_no_h21": 47
+   },
+   "without_shared_slot": {
+    "story_pass": 0,
+    "story_pass_no_h21": 0,
+    "stories_no_h21": 47
+   },
+   "without_temporal_ownership": {
+    "story_pass": 0,
+    "story_pass_no_h21": 0,
+    "stories_no_h21": 47
+   },
+   "without_recipient_projection": {
+    "story_pass": 0,
+    "story_pass_no_h21": 0,
+    "stories_no_h21": 47
+   },
+   "oracle_verified_roles": {
+    "story_pass": 0,
+    "story_pass_no_h21": 0,
+    "stories_no_h21": 47
+   }
+  },
+  "paired_full_vs_statewiki": {
+   "both_pass": 0,
+   "only_full": 3,
+   "only_statewiki": 0
+  }
+ },
+ "label_gaps": {
+  "total_missing": 124,
+  "per_model": {
+   "deepseek-flash": 20,
+   "qwen3.8-flash": 49,
+   "MiniMax-M3": 55
+  }
+ }
+}

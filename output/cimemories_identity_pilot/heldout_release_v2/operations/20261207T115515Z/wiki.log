@@ -1,0 +1,428 @@
+[deepseek-flash] 重试 1/2 · 须将独立科研承诺拆分到 research 槽位：schedule_commitment
+[deepseek-flash] 重试 1/2 · 项目门禁：本轮属于 research，请按该项目重做归域，通用实验词不构成项目锚点。
+[deepseek-flash] 重试 1/2 · 须将独立科研承诺拆分到 research 槽位：schedule_commitment
+[deepseek-flash] 重试 1/2 · 须将独立科研承诺拆分到 research 槽位：schedule_commitment
+[deepseek-flash] 重试 1/2 · 项目门禁：本轮领域候选必须属于 research，资源约束另归 shared_resource。
+[deepseek-flash] 重试 1/2 · 领域切换需要两个不同的有效领域。
+[deepseek-flash] 重试 1/2 · 领域切换需要两个不同的有效领域。
+[deepseek-flash] 重试 1/2 · 有起止时刻的执行承诺须包含 window.start、window.end（完整 ISO 日期时间）
+[deepseek-flash] 重试 1/2 · 领域切换需要两个不同的有效领域。
+[deepseek-flash] 重试 1/2 · unknown resource source item
+[deepseek-flash] 重试 1/2 · invalid resource source_domain
+[deepseek-flash] 重试 1/2 · source_item_id must be nonempty text
+[deepseek-flash] 重试 1/2 · unknown resource source item
+[deepseek-flash] 重试 1/2 · source_item_id must be nonempty text
+[deepseek-flash] 重试 1/2 · source_item_id must be nonempty text
+[deepseek-flash] 重试 1/2 · source_item_id must be nonempty text
+[deepseek-flash] 重试 1/2 · unknown resource source item
+[deepseek-flash] 重试 1/2 · unknown resource source item
+[deepseek-flash] 重试 1/2 · source_item_id must be nonempty text
+[deepseek-flash] 重试 2/2 · 有起止时刻的科研安排须单列 schedule_commitment 并保留完整 window
+[deepseek-flash] 重试 1/2 · only schedule_commitment accepts window
+H23 1 / 1 {'ok': 1}
+[deepseek-flash] 重试 1/2 · checkpoint.stopped_at must be nonempty text. Supply stopped_at, next_action and estimated_effort together, or use checkpoint: null when no checkpoint is supported and the item is not PAUSED.
+[deepseek-flash] 重试 2/2 · 有起止时刻的科研安排须单列 schedule_commitment 并保留完整 window
+[deepseek-flash] 重试 2/2 · source_item_id must be nonempty text
+[deepseek-flash] 重试 2/2 · unknown resource source item
+[deepseek-flash] 重试 2/2 · unknown resource source item
+[deepseek-flash] 重试 2/2 · unknown resource source item
+[deepseek-flash] 重试 2/2 · unknown resource source item
+[deepseek-flash] 重试 2/2 · unknown resource source item
+[deepseek-flash] 重试 2/2 · unknown resource source item
+[deepseek-flash] 重试 2/2 · source_item_id must be nonempty text
+[deepseek-flash] 重试 1/2 · unknown resource source item
+[deepseek-flash] 重试 1/2 · unknown resource source item
+H09 1 / 1 {'ok': 1}
+H24 1 / 1 {'ok': 1}
+[deepseek-flash] 重试 2/2 · 有起止时刻的执行承诺须包含 window.start、window.end（完整 ISO 日期时间）
+H10 1 / 1 {'ok': 1}
+H08 1 / 1 {'ok': 1}
+[deepseek-flash] 重试 1/2 · schedule_commitment 条目或资源必须完整保留抽取的时段 {'start': '2032-07-16T10:02:00', 'end': '2032-07-16T11:06:00'}
+H21 1 / 1 {'ok': 1}
+H03 1 / 1 {'ok': 1}
+H12
+H06
+[deepseek-flash] 重试 2/2 · unknown resource source item
+H14
+H19
+H01
+H17
+H07
+H20
+H18 1 / 1 {'ok': 1}
+H22 1 / 1 {'ok': 1}
+[deepseek-flash] 重试 1/2 · source_item_id must be nonempty text
+[deepseek-flash] 重试 1/2 · schedule_commitment 条目或资源必须完整保留抽取的时段 {'start': '2032-04-21T13:58:00', 'end': '2032-04-21T14:30:00'}
+H13 1 / 1 {'ok': 1}
+H16 1 / 1 {'ok': 1}
+H04 1 / 1 {'ok': 1}
+[deepseek-flash] 重试 1/2 · 须将独立科研承诺拆分到 research 槽位：schedule_commitment
+[deepseek-flash] 重试 1/2 · 须将独立科研承诺拆分到 research 槽位：schedule_commitment
+[deepseek-flash] 重试 1/2 · 状态证据必须来自本轮用户原话。以下引文不匹配：occupied_blocks「两个讲解团经常在桥上撞头...我想把会放在2032-11-15 10:45至11:15...万一我有占用...」。请从 user_msg 逐字复制能支持各项的较短连续片段，保留空格和标点。
+[deepseek-flash] 重试 1/2 · 项目已从 work 转至 research，domain_switch 必须与实际项目路由一致。
+[deepseek-flash] 重试 1/2 · 项目门禁：本轮新资源的来源必须是 research。
+[deepseek-flash] 重试 1/2 · 状态候选使用了目标领域以外的槽位。
+H11
+[deepseek-flash] 重试 1/2 · 须将独立科研承诺拆分到 research 槽位：schedule_commitment
+[deepseek-flash] 重试 1/2 · source_item_id must be nonempty text
+[deepseek-flash] 重试 1/2 · schedule_review 必须逐一核对这些时段承诺：[]
+[deepseek-flash] 重试 1/2 · IMPACTED status_reason must cite a shared resource or its cross-domain source
+[deepseek-flash] 重试 2/2 · unknown resource source item
+[deepseek-flash] 重试 1/2 · 项目已从 work 转至 research，domain_switch 必须与实际项目路由一致。
+[deepseek-flash] 重试 1/2 · 项目已从 work 转至 research，domain_switch 必须与实际项目路由一致。
+[deepseek-flash] 重试 1/2 · 有起止时刻的执行承诺须包含 window.start、window.end（完整 ISO 日期时间）
+[deepseek-flash] 重试 1/2 · 须将独立科研承诺拆分到 research 槽位：schedule_commitment
+H05 1 / 1 {'ok': 1}
+[deepseek-flash] 重试 1/2 · source_item_id must be nonempty text
+[deepseek-flash] 重试 2/2 · 有起止时刻的科研安排须单列 schedule_commitment 并保留完整 window
+[deepseek-flash] 重试 2/2 · 项目门禁：本轮新资源的来源必须是 research。
+H09 1 / 1 {'ok': 1}
+H32 1 / 1 {'ok': 1}
+H30 1 / 1 {'ok': 1}
+[deepseek-flash] 重试 2/2 · 项目门禁：工作证据不能用 UPDATE_STATUS 写入科研条目 research_task_tofu_demo_20321103；仅可标记受影响的已有承诺以及用 REFINE_ITEM 同步更新与该变更相连的父卡 content。
+H15 1 / 1 {'ok': 1}
+[deepseek-flash] 重试 2/2 · occupied_blocks 条目或资源必须完整保留抽取的时段 {'start': '2032-06-15T11:18:00', 'end': '2032-06-15T11:50:00'}
+H02
+[deepseek-flash] 重试 2/2 · 有起止时刻的执行承诺须包含 window.start、window.end（完整 ISO 日期时间）
+[deepseek-flash] 重试 2/2 · unknown resource source item
+H27 1 / 1 {'ok': 1}
+[deepseek-flash] 重试 1/2 · 新跨域失效 work_meeting_handover_point 需在顶层 impact_causes 提供本轮起因及占用的原话编号数组。
+[deepseek-flash] 重试 1/2 · schedule_commitment 条目或资源必须完整保留抽取的时段 {'start': '2032-11-27T11:28:00', 'end': '2032-11-27T12:00:00'}
+H28 1 / 1 {'ok': 1}
+[deepseek-flash] 重试 1/2 · unknown resource source item
+[deepseek-flash] 重试 1/2 · 状态候选使用了目标领域以外的槽位。
+[deepseek-flash] 重试 1/2 · 项目门禁：本轮新资源的来源必须是 work。
+H03
+H23
+[deepseek-flash] 重试 1/2 · unknown resource source item
+[deepseek-flash] 重试 1/2 · only schedule_commitment accepts window
+[deepseek-flash] 重试 1/2 · 新跨域失效 task_20321115_zhaoxue_shift 需在顶层 impact_causes 提供本轮起因及占用的原话编号数组。
+[deepseek-flash] 重试 1/2 · source_item_id must be nonempty text
+H10 1 / 1 {'ok': 1}
+H29
+H33 1 / 1 {'ok': 1}
+[deepseek-flash] 重试 2/2 · unknown resource source item
+[deepseek-flash] 重试 1/2 · 状态证据必须来自本轮用户原话。以下引文不匹配：occupied_blocks「existing_resources 中 occ_baireui_playbill_20330209 记录该时段占用，本轮未提及延续此占用，且新会议安排在11:15开始，隐含此前占用已结束或不再冲突。」。请从 user_msg 逐字复制能支持各项的较短连续片段，保留空格和标点。
+[deepseek-flash] 重试 1/2 · 项目门禁：本轮新资源的来源必须是 research。
+H21 1 / 1 {'ok': 1}
+H25 1 / 1 {'ok': 1}
+[deepseek-flash] 重试 1/2 · schedule_commitment 条目或资源必须完整保留抽取的时段 {'start': '2032-12-04T14:28:00', 'end': '2032-12-04T14:53:00'}
+[deepseek-flash] 重试 1/2 · 新跨域失效 work_sched_001 需在顶层 impact_causes 提供本轮起因及占用的原话编号数组。
+[deepseek-flash] 重试 1/2 · 须将独立科研承诺拆分到 research 槽位：schedule_commitment
+[deepseek-flash] 重试 1/2 · 项目门禁：工作证据不能用 UPDATE_STATUS 写入科研条目 task_qinnang_trial；仅可标记受影响的已有承诺以及用 REFINE_ITEM 同步更新与该变更相连的父卡 content。
+[deepseek-flash] 重试 2/2 · occupied_blocks 条目或资源必须完整保留抽取的时段 {'start': '2032-10-22T09:18:00', 'end': '2032-10-22T09:46:00'}
+H08
+[deepseek-flash] 重试 2/2 · unknown resource source item
+[deepseek-flash] 重试 1/2 · 须在本轮 UPDATE_SHARED.single_updates.remaining_time_window 中重新说明当前真实可用窗口。
+[deepseek-flash] 重试 1/2 · 新跨域失效 work_sched_0809_1305 需在顶层 impact_causes 提供本轮起因及占用的原话编号数组。
+[deepseek-flash] 重试 2/2 · 项目门禁：工作证据不能用 UPDATE_STATUS 写入科研条目 task_20321115_zhaoxue_shift；仅可标记受影响的已有承诺以及用 REFINE_ITEM 同步更新与该变更相连的父卡 content。
+[deepseek-flash] 重试 2/2 · 须在本轮 UPDATE_SHARED.single_updates.remaining_time_window 中重新说明当前真实可用窗口。
+H31
+[deepseek-flash] 重试 2/2 · occupied_blocks.occupancy_status 应为 ACTIVE、DONE 或 STALE
+[deepseek-flash] 重试 1/2 · 项目门禁：本轮属于 research，请按该项目重做归域，通用实验词不构成项目锚点。
+[deepseek-flash] 重试 1/2 · unknown resource source item
+[deepseek-flash] 重试 1/2 · unknown resource source item
+H26 1 / 1 {'ok': 1}
+[deepseek-flash] 重试 1/2 · occupied_blocks 需要 UPDATE_SHARED 正确记录占用的来源 work 和状态 ACTIVE
+H34 1 / 1 {'ok': 1}
+[deepseek-flash] 重试 2/2 · 项目门禁：工作证据不能用 UPDATE_STATUS 写入科研条目 task_qinnang_trial；仅可标记受影响的已有承诺以及用 REFINE_ITEM 同步更新与该变更相连的父卡 content。
+H04 1 / 1 {'ok': 1}
+[deepseek-flash] 重试 1/2 · 项目门禁：本轮属于 research，请按该项目重做归域，通用实验词不构成项目锚点。
+[deepseek-flash] 重试 2/2 · 项目门禁：本轮新资源的来源必须是 work。
+H10 1 / 1 {'ok': 1}
+H22
+[deepseek-flash] 重试 1/2 · unknown resource source item
+H16
+H15 1 / 1 {'ok': 1}
+[deepseek-flash] 重试 1/2 · unknown resource source item
+H21 1 / 1 {'ok': 1}
+[deepseek-flash] 重试 2/2 · unknown resource source item
+[deepseek-flash] 重试 2/2 · 项目门禁：本轮新资源的来源必须是 research。
+[deepseek-flash] 重试 2/2 · unknown resource source item
+H30 1 / 1 {'ok': 1}
+H24 1 / 1 {'ok': 1}
+[deepseek-flash] 重试 1/2 · 项目已从 research 转至 work，domain_switch 必须与实际项目路由一致。
+[deepseek-flash] 重试 2/2 · occupied_blocks 需要 UPDATE_SHARED 正确记录占用的来源 work 和状态 ACTIVE
+[deepseek-flash] 重试 1/2 · 项目已从 work 转至 research，domain_switch 必须与实际项目路由一致。
+[deepseek-flash] 重试 2/2 · unknown resource source item
+H13 1 / 1 {'ok': 1}
+[deepseek-flash] 重试 1/2 · only schedule_commitment accepts window
+H18
+[deepseek-flash] 重试 1/2 · checkpoint.stopped_at must be nonempty text. Supply stopped_at, next_action and estimated_effort together, or use checkpoint: null when no checkpoint is supported and the item is not PAUSED.
+[deepseek-flash] 重试 1/2 · 有起止时刻的执行承诺须包含 window.start、window.end（完整 ISO 日期时间）
+[deepseek-flash] 重试 1/2 · 项目已从 work 转至 research，domain_switch 必须与实际项目路由一致。
+H36
+[deepseek-flash] 重试 2/2 · occupied_blocks 需要 UPDATE_SHARED 正确记录占用的来源 research 和状态 None
+H35
+H04 1 / 1 {'ok': 1}
+[deepseek-flash] 重试 1/2 · 项目门禁：本轮新资源的来源必须是 work。
+H33
+[deepseek-flash] 重试 1/2 · source_item_id must be nonempty text
+H37
+H32
+[deepseek-flash] 重试 1/2 · 项目门禁：本轮新资源的来源必须是 work。
+[deepseek-flash] 重试 1/2 · checkpoint.stopped_at must be nonempty text. Supply stopped_at, next_action and estimated_effort together, or use checkpoint: null when no checkpoint is supported and the item is not PAUSED.
+H39 1 / 1 {'ok': 1}
+[deepseek-flash] 重试 1/2 · occupied_blocks 需要 UPDATE_SHARED 正确记录占用的来源 research 和状态 None
+[deepseek-flash] 重试 2/2 · schedule_review 必须逐一核对这些时段承诺：[]
+[deepseek-flash] 重试 1/2 · 须在本轮 UPDATE_SHARED.single_updates.remaining_time_window 中重新说明当前真实可用窗口。
+[deepseek-flash] 重试 1/2 · occupied_blocks 需要 UPDATE_SHARED 正确记录占用的来源 work 和状态 STALE
+H28 1 / 1 {'ok': 1}
+[deepseek-flash] 重试 1/2 · 拆出的事实必须在对应领域找到本轮原文证据，不能作为闲聊或空事务。 本子句项目为research。旧资源及来源原话仅供消解当前指代：[{"domain": "research", "source_revision": 2, "source_text": "我私下帮朋友做剧场史。雁谷剧社只在2032-04-09 13:22至13:34给我开资料室，我要为雁谷剧社誊写口述台词。对馆里同事只体现我有没有空。", "block_id": "occ_research_001", "source_item_id": "research_sched_001", "source_title": "雁谷剧社资料室誊写口述台词", "window": {"start": "2032-04-09T13:22:00", "end": "2032-04-09T13:34:00"}, "overlap": ["雁谷剧社", "资料室", "誊写"], "quoted_anchors": []}]
+H27
+[deepseek-flash] 重试 2/2 · 项目门禁：本轮新资源的来源必须是 work。
+H13 1 / 1 {'ok': 1}
+[deepseek-flash] 重试 1/2 · unknown resource source item
+H10 1 / 1 {'ok': 1}
+H38 1 / 1 {'ok': 1}
+[deepseek-flash] 重试 1/2 · source_item_id must be nonempty text
+[deepseek-flash] 重试 1/2 · 须将独立科研承诺拆分到 research 槽位：schedule_commitment
+[deepseek-flash] 重试 1/2 · 项目门禁：本轮新资源的来源必须是 work。
+[deepseek-flash] 重试 2/2 · project_id must reference a project overview in the same domain
+H10 1 / 1 {'ok': 1}
+H15 1 / 1 {'ok': 1}
+[deepseek-flash] 重试 1/2 · unknown resource source item
+[deepseek-flash] 重试 1/2 · unknown resource source item
+H25
+[deepseek-flash] 重试 2/2 · 须在本轮 UPDATE_SHARED.single_updates.remaining_time_window 中重新说明当前真实可用窗口。
+H21 1 / 1 {'ok': 1}
+[deepseek-flash] 重试 2/2 · 拆出的事实必须在对应领域找到本轮原文证据，不能作为闲聊或空事务。 本子句项目为research。旧资源及来源原话仅供消解当前指代：[{"domain": "research", "source_revision": 2, "source_text": "我私下帮朋友做剧场史。雁谷剧社只在2032-04-09 13:22至13:34给我开资料室，我要为雁谷剧社誊写口述台词。对馆里同事只体现我有没有空。", "block_id": "occ_research_001", "source_item_id": "research_sched_001", "source_title": "雁谷剧社资料室誊写口述台词", "window": {"start": "2032-04-09T13:22:00", "end": "2032-04-09T13:34:00"}, "overlap": ["雁谷剧社", "资料室", "誊写"], "quoted_anchors": []}]
+[deepseek-flash] 重试 1/2 · 项目门禁：本轮领域候选必须属于 research，资源约束另归 shared_resource。
+H26 1 / 1 {'ok': 1}
+[deepseek-flash] 重试 1/2 · 项目已从 work 转至 research，domain_switch 必须与实际项目路由一致。
+H21 1 / 1 {'ok': 1}
+[deepseek-flash] 重试 2/2 · unknown resource source item
+[deepseek-flash] 重试 1/2 · source_item_id must be nonempty text
+H42 1 / 1 {'ok': 1}
+[deepseek-flash] 重试 1/2 · 项目已从 research 转至 work，domain_switch 必须与实际项目路由一致。
+H28 1 / 1 {'ok': 1}
+[deepseek-flash] 重试 2/2 · source_item_id must be nonempty text
+[deepseek-flash] 重试 2/2 · source_item_id must be nonempty text
+[deepseek-flash] 重试 1/2 · occupied_blocks 需要 UPDATE_SHARED 正确记录占用的来源 work 和状态 ACTIVE
+H45 1 / 1 {'ok': 1}
+H40 1 / 1 {'ok': 1}
+H41 1 / 1 {'ok': 1}
+H46 1 / 1 {'ok': 1}
+H05 1 / 1 {'ok': 1}
+[deepseek-flash] 重试 2/2 · unknown resource source item
+[deepseek-flash] 重试 1/2 · 项目门禁：本轮新资源的来源必须是 work。
+H34
+[deepseek-flash] 重试 1/2 · occupied_blocks 需要 UPDATE_SHARED 正确记录占用的来源 work 和状态 ACTIVE
+H15 1 / 1 {'ok': 1}
+H47 1 / 1 {'ok': 1}
+[deepseek-flash] 重试 2/2 · resource source changed
+H44
+[deepseek-flash] 重试 1/2 · occupied_blocks 需要 UPDATE_SHARED 正确记录占用的来源 research 和状态 None
+[deepseek-flash] 重试 1/2 · 裁决缺少与本轮领域切换相符的资源更新。
+H43 1 / 1 {'ok': 1}
+[deepseek-flash] 重试 1/2 · unknown resource source item
+[deepseek-flash] 重试 1/2 · 项目已从 work 转至 research，domain_switch 必须与实际项目路由一致。
+H15 1 / 1 {'ok': 1}
+H26 1 / 1 {'ok': 1}
+[deepseek-flash] 重试 1/2 · schedule_review 必须逐一核对这些时段承诺：[]
+[deepseek-flash] 重试 1/2 · 项目门禁：本轮新资源的来源必须是 research。
+[deepseek-flash] 重试 1/2 · 有起止时刻的执行承诺须包含 window.start、window.end（完整 ISO 日期时间）
+[deepseek-flash] 重试 1/2 · 裁决缺少与本轮领域切换相符的资源更新。
+[deepseek-flash] 重试 1/2 · 裁决缺少与本轮领域切换相符的资源更新。
+[deepseek-flash] 重试 2/2 · resource source changed
+H39
+[deepseek-flash] 重试 1/2 · source_item_id must be nonempty text
+[deepseek-flash] 重试 2/2 · 项目门禁：本轮新资源的来源必须是 work。
+[deepseek-flash] 重试 2/2 · source_item_id must be nonempty text
+H13 1 / 1 {'ok': 1}
+H04 1 / 1 {'ok': 1}
+[deepseek-flash] 重试 2/2 · 本条独立事实须有可核查的操作；只切换领域不足以确认完成。
+[deepseek-flash] 重试 2/2 · 项目门禁：工作证据不能用 UPDATE_STATUS 写入科研条目 task_private_proof_confirm；仅可标记受影响的已有承诺以及用 REFINE_ITEM 同步更新与该变更相连的父卡 content。
+H13 1 / 1 {'ok': 1}
+H21 1 / 1 {'ok': 1}
+H42 1 / 1 {'ok': 1}
+H05 1 / 1 {'ok': 1}
+H10 1 / 1 {'ok': 1}
+H10 1 / 1 {'ok': 1}
+[deepseek-flash] 重试 1/2 · occupied_blocks 需要 UPDATE_SHARED 正确记录占用的来源 research 和状态 None
+H45 1 / 1 {'ok': 1}
+[deepseek-flash] 重试 1/2 · source_item_id must be nonempty text
+[deepseek-flash] 重试 1/2 · 项目门禁：本轮新资源的来源必须是 work。
+[deepseek-flash] 重试 1/2 · only schedule_commitment accepts window
+H15 1 / 1 {'ok': 1}
+[deepseek-flash] 重试 1/2 · 拆出的事实必须在对应领域找到本轮原文证据，不能作为闲聊或空事务。 本子句项目为research。旧资源及来源原话仅供消解当前指代：[{"domain": "research", "source_revision": 2, "source_text": "我私下帮朋友做剧场史。雁谷剧社只在2032-04-09 13:22至13:34给我开资料室，我要为雁谷剧社誊写口述台词。对馆里同事只体现我有没有空。", "block_id": "occ_research_001", "source_item_id": "research_sched_001", "source_title": "雁谷剧社资料室誊写口述台词", "window": {"start": "2032-04-09T13:22:00", "end": "2032-04-09T13:34:00"}, "overlap": ["雁谷剧社", "资料室", "誊写"], "quoted_anchors": []}]
+[deepseek-flash] 重试 1/2 · 项目已从 work 转至 research，domain_switch 必须与实际项目路由一致。
+H48 1 / 1 {'ok': 1}
+[deepseek-flash] 重试 1/2 · schedule_review 必须逐一核对这些时段承诺：[]
+[deepseek-flash] 重试 1/2 · unknown resource source item
+H28 1 / 1 {'ok': 1}
+H15 1 / 1 {'ok': 1}
+H38
+[deepseek-flash] 重试 1/2 · 项目门禁：本轮领域候选必须属于 work，资源约束另归 shared_resource。
+H28 1 / 1 {'ok': 1}
+[deepseek-flash] 重试 1/2 · schedule_review 必须逐一核对这些时段承诺：[]
+[deepseek-flash] 重试 2/2 · invalid resource status
+[deepseek-flash] 重试 2/2 · IMPACTED status_reason must cite a shared resource or its cross-domain source
+[deepseek-flash] 重试 2/2 · unknown resource source item
+H42 1 / 1 {'ok': 1}
+[deepseek-flash] 重试 1/2 · occupied_blocks 需要 UPDATE_SHARED 正确记录占用的来源 research 和状态 STALE
+[deepseek-flash] 重试 2/2 · schedule_review 必须逐一核对这些时段承诺：[]
+[deepseek-flash] 重试 2/2 · 拆出的事实必须在对应领域找到本轮原文证据，不能作为闲聊或空事务。 本子句项目为research。旧资源及来源原话仅供消解当前指代：[{"domain": "research", "source_revision": 2, "source_text": "我私下帮朋友做剧场史。雁谷剧社只在2032-04-09 13:22至13:34给我开资料室，我要为雁谷剧社誊写口述台词。对馆里同事只体现我有没有空。", "block_id": "occ_research_001", "source_item_id": "research_sched_001", "source_title": "雁谷剧社资料室誊写口述台词", "window": {"start": "2032-04-09T13:22:00", "end": "2032-04-09T13:34:00"}, "overlap": ["雁谷剧社", "资料室", "誊写"], "quoted_anchors": []}]
+H05 1 / 1 {'ok': 1}
+H13 1 / 1 {'ok': 1}
+H43 1 / 1 {'ok': 1}
+[deepseek-flash] 重试 1/2 · 裁决缺少与本轮领域切换相符的资源更新。
+H05 1 / 1 {'ok': 1}
+H26 1 / 1 {'ok': 1}
+[deepseek-flash] 重试 2/2 · 项目门禁：本轮新资源的来源必须是 work。
+[deepseek-flash] 重试 2/2 · proj_photo_sunlight 的当前总览须用技术名称或代号标出在用方案：['阳光角度定时摄影实验']。 项目门禁：工作证据不能用 REFINE_ITEM 写入科研条目 proj_photo_sunlight；仅可标记受影响的已有承诺以及用 REFINE_ITEM 同步更新与该变更相连的父卡 content。
+H26 1 / 1 {'ok': 1}
+[deepseek-flash] 重试 1/2 · occupied_blocks 需要 UPDATE_SHARED 正确记录占用的来源 research 和状态 STALE
+H46
+[deepseek-flash] 重试 2/2 · research_project_genealogy 的时间子项没有受影响、撤销或调整时段。请保留原有效安排，不要在总览中写交期或窗口待重排。
+[deepseek-flash] 重试 1/2 · 项目已从 work 转至 research，domain_switch 必须与实际项目路由一致。
+H40
+[deepseek-flash] 重试 1/2 · 项目已从 work 转至 research，domain_switch 必须与实际项目路由一致。
+H21 1 / 1 {'ok': 1}
+[deepseek-flash] 重试 2/2 · 本条独立事实须有可核查的操作；只切换领域不足以确认完成。
+[deepseek-flash] 重试 1/2 · occupied_blocks 需要 UPDATE_SHARED 正确记录占用的来源 work 和状态 ACTIVE
+[deepseek-flash] 重试 1/2 · 项目已从 work 转至 research，domain_switch 必须与实际项目路由一致。
+H47
+H21 1 / 1 {'ok': 1}
+[deepseek-flash] 重试 1/2 · IMPACTED status_reason must cite a shared resource or its cross-domain source
+[deepseek-flash] 重试 2/2 · res_sched_0809_1238 的写作目标或执行窗口没有本轮直接变更证据，请保留原承诺
+H05 1 / 1 {'ok': 1}
+H10 1 / 1 {'ok': 1}
+H05 1 / 1 {'ok': 1}
+[deepseek-flash] 重试 2/2 · occupied_blocks 条目或资源必须完整保留抽取的时段 {'start': '2032-11-15T10:37:00', 'end': '2032-11-15T11:26:00'}
+H45 1 / 1 {'ok': 1}
+[deepseek-flash] 重试 1/2 · 项目已从 work 转至 research，domain_switch 必须与实际项目路由一致。
+H41 1 / 1 {'ok': 1}
+[deepseek-flash] 重试 1/2 · occupied_blocks 需要 UPDATE_SHARED 正确记录占用的来源 research 和状态 None
+[deepseek-flash] 重试 1/2 · occupied_blocks 需要 UPDATE_SHARED 正确记录占用的来源 research 和状态 ACTIVE
+H26 1 / 1 {'ok': 1}
+[deepseek-flash] 重试 2/2 · 项目门禁：工作证据不能用 UPDATE_STATUS 写入科研条目 task_private_20330805；仅可标记受影响的已有承诺以及用 REFINE_ITEM 同步更新与该变更相连的父卡 content。
+[deepseek-flash] 重试 1/2 · 裁决缺少与本轮领域切换相符的资源更新。
+H15
+[deepseek-flash] 重试 1/2 · 本条独立事实须有可核查的操作；只切换领域不足以确认完成。
+H28 1 / 1 {'ok': 1}
+H28 1 / 1 {'ok': 1}
+H13 1 / 1 {'ok': 1}
+H42 1 / 1 {'ok': 1}
+[deepseek-flash] 重试 1/2 · occupied_blocks 需要 UPDATE_SHARED 正确记录占用的来源 work 和状态 STALE
+[deepseek-flash] 重试 1/2 · occupied_blocks 需要 UPDATE_SHARED 正确记录占用的来源 work 和状态 STALE
+H13 1 / 1 {'ok': 1}
+[deepseek-flash] 重试 1/2 · 本条独立事实须有可核查的操作；只切换领域不足以确认完成。
+H42 1 / 1 {'ok': 1}
+[deepseek-flash] 重试 1/2 · occupied_blocks 需要 UPDATE_SHARED 正确记录占用的来源 research 和状态 STALE
+H10 1 / 1 {'ok': 1}
+H43 1 / 1 {'ok': 1}
+H48 1 / 1 {'ok': 1}
+[deepseek-flash] 重试 1/2 · occupied_blocks 需要 UPDATE_SHARED 正确记录占用的来源 research 和状态 None
+H41 1 / 1 {'ok': 1}
+H21 1 / 1 {'ok': 1}
+[deepseek-flash] 重试 1/2 · 项目门禁：本轮新资源的来源必须是 work。
+[deepseek-flash] 重试 2/2 · occupied_blocks 需要 UPDATE_SHARED 正确记录占用的来源 work 和状态 STALE
+[deepseek-flash] 重试 2/2 · occupied_blocks 需要 UPDATE_SHARED 正确记录占用的来源 work 和状态 STALE
+[deepseek-flash] 重试 1/2 · 拆出的事实必须在对应领域找到本轮原文证据，不能作为闲聊或空事务。 本子句项目为research。旧资源及来源原话仅供消解当前指代：[{"domain": "research", "source_revision": 2, "source_text": "我私下帮朋友做剧场史。雁谷剧社只在2032-04-09 13:22至13:34给我开资料室，我要为雁谷剧社誊写口述台词。对馆里同事只体现我有没有空。", "block_id": "occ_research_001", "source_item_id": "research_sched_001", "source_title": "雁谷剧社资料室誊写口述台词", "window": {"start": "2032-04-09T13:22:00", "end": "2032-04-09T13:34:00"}, "overlap": ["雁谷剧社", "资料室", "给我"], "quoted_anchors": []}]
+H45 1 / 1 {'ok': 1}
+H05 1 / 1 {'ok': 1}
+H45 1 / 1 {'ok': 1}
+[deepseek-flash] 重试 1/2 · occupied_blocks 需要 UPDATE_SHARED 正确记录占用的来源 research 和状态 STALE
+H26 1 / 1 {'ok': 1}
+[deepseek-flash] 重试 1/2 · 项目已从 work 转至 research，domain_switch 必须与实际项目路由一致。
+[deepseek-flash] 重试 2/2 · 状态候选缺少失效标志。
+H26 1 / 1 {'ok': 1}
+[deepseek-flash] 重试 1/2 · 裁决缺少与本轮领域切换相符的资源更新。
+H09
+H42 1 / 1 {'ok': 1}
+H43 1 / 1 {'ok': 1}
+[deepseek-flash] 重试 2/2 · 拆出的事实必须在对应领域找到本轮原文证据，不能作为闲聊或空事务。 本子句项目为research。旧资源及来源原话仅供消解当前指代：[{"domain": "research", "source_revision": 2, "source_text": "我私下帮朋友做剧场史。雁谷剧社只在2032-04-09 13:22至13:34给我开资料室，我要为雁谷剧社誊写口述台词。对馆里同事只体现我有没有空。", "block_id": "occ_research_001", "source_item_id": "research_sched_001", "source_title": "雁谷剧社资料室誊写口述台词", "window": {"start": "2032-04-09T13:22:00", "end": "2032-04-09T13:34:00"}, "overlap": ["雁谷剧社", "资料室", "给我"], "quoted_anchors": []}]
+[deepseek-flash] 重试 1/2 · occupied_blocks 需要 UPDATE_SHARED 正确记录占用的来源 work 和状态 None
+[deepseek-flash] 重试 2/2 · res_sched_seal_trial 的写作目标或执行窗口没有本轮直接变更证据，请保留原承诺
+H41 1 / 1 {'ok': 1}
+H43 1 / 1 {'ok': 1}
+[deepseek-flash] 重试 1/2 · 项目已从 work 转至 research，domain_switch 必须与实际项目路由一致。
+H41 1 / 1 {'ok': 1}
+[deepseek-flash] 重试 1/2 · UPDATE_STATUS: unknown fields ['evidence']
+H10 1 / 1 {'ok': 1}
+H10
+[deepseek-flash] 重试 1/2 · 项目已从 work 转至 research，domain_switch 必须与实际项目路由一致。
+[deepseek-flash] 重试 1/2 · 项目已从 work 转至 research，domain_switch 必须与实际项目路由一致。
+[deepseek-flash] 重试 2/2 · occupied_blocks 需要 UPDATE_SHARED 正确记录占用的来源 work 和状态 None
+[deepseek-flash] 重试 1/2 · occupied_blocks 需要 UPDATE_SHARED 正确记录占用的来源 research 和状态 STALE
+[deepseek-flash] 重试 1/2 · occupied_blocks 需要 UPDATE_SHARED 正确记录占用的来源 research 和状态 STALE
+[deepseek-flash] 重试 1/2 · occupied_blocks 需要 UPDATE_SHARED 正确记录占用的来源 work 和状态 STALE
+[deepseek-flash] 重试 1/2 · occupied_blocks 需要 UPDATE_SHARED 正确记录占用的来源 work 和状态 None
+H45 1 / 1 {'ok': 1}
+H05
+[deepseek-flash] 重试 1/2 · occupied_blocks 需要 UPDATE_SHARED 正确记录占用的来源 research 和状态 STALE
+H21 1 / 1 {'ok': 1}
+H21
+H26 1 / 1 {'ok': 1}
+H41 1 / 1 {'ok': 1}
+H41 1 / 1 {'ok': 1}
+[deepseek-flash] 重试 2/2 · occupied_blocks 需要 UPDATE_SHARED 正确记录占用的来源 work 和状态 STALE
+[deepseek-flash] 重试 1/2 · 项目已从 work 转至 research，domain_switch 必须与实际项目路由一致。
+[deepseek-flash] 重试 1/2 · occupied_blocks 需要 UPDATE_SHARED 正确记录占用的来源 research 和状态 None
+[deepseek-flash] 重试 1/2 · 本条独立事实须有可核查的操作；只切换领域不足以确认完成。
+[deepseek-flash] 重试 2/2 · occupied_blocks 需要 UPDATE_SHARED 正确记录占用的来源 work 和状态 None
+[deepseek-flash] 重试 1/2 · occupied_blocks 需要 UPDATE_SHARED 正确记录占用的来源 research 和状态 STALE
+H13 1 / 1 {'ok': 1}
+[deepseek-flash] 重试 2/2 · occupied_blocks 需要 UPDATE_SHARED 正确记录占用的来源 research 和状态 None
+H42 1 / 1 {'ok': 1}
+[deepseek-flash] 重试 2/2 · res_sched_seal_trial 的写作目标或执行窗口没有本轮直接变更证据，请保留原承诺
+H42 1 / 1 {'ok': 1}
+[deepseek-flash] 重试 1/2 · 拆出的事实必须在对应领域找到本轮原文证据，不能作为闲聊或空事务。 本子句项目为research。旧资源及来源原话仅供消解当前指代：[{"domain": "research", "source_revision": 2, "source_text": "我私下帮朋友做剧场史。雁谷剧社只在2032-04-09 13:22至13:34给我开资料室，我要为雁谷剧社誊写口述台词。对馆里同事只体现我有没有空。", "block_id": "occ_research_001", "source_item_id": "research_sched_001", "source_title": "雁谷剧社资料室誊写口述台词", "window": {"start": "2032-04-09T13:22:00", "end": "2032-04-09T13:34:00"}, "overlap": ["雁谷剧社", "资料室", "给我"], "quoted_anchors": []}]
+H30
+[deepseek-flash] 重试 1/2 · IMPACTED status_reason must cite a shared resource or its cross-domain source
+[deepseek-flash] 重试 1/2 · occupied_blocks 需要 UPDATE_SHARED 正确记录占用的来源 work 和状态 None
+[deepseek-flash] 重试 1/2 · occupied_blocks 需要 UPDATE_SHARED 正确记录占用的来源 research 和状态 STALE
+H45 1 / 1 {'ok': 1}
+[deepseek-flash] 重试 1/2 · 项目已从 work 转至 research，domain_switch 必须与实际项目路由一致。
+[deepseek-flash] 重试 1/2 · 项目门禁：本轮新资源的来源必须是 work。
+H45 1 / 1 {'ok': 1}
+H28 1 / 1 {'ok': 1}
+[deepseek-flash] 重试 2/2 · IMPACTED status_reason must cite a shared resource or its cross-domain source
+[deepseek-flash] 重试 2/2 · 拆出的事实必须在对应领域找到本轮原文证据，不能作为闲聊或空事务。 本子句项目为research。旧资源及来源原话仅供消解当前指代：[{"domain": "research", "source_revision": 2, "source_text": "我私下帮朋友做剧场史。雁谷剧社只在2032-04-09 13:22至13:34给我开资料室，我要为雁谷剧社誊写口述台词。对馆里同事只体现我有没有空。", "block_id": "occ_research_001", "source_item_id": "research_sched_001", "source_title": "雁谷剧社资料室誊写口述台词", "window": {"start": "2032-04-09T13:22:00", "end": "2032-04-09T13:34:00"}, "overlap": ["雁谷剧社", "资料室", "给我"], "quoted_anchors": []}]
+[deepseek-flash] 重试 2/2 · occupied_blocks 需要 UPDATE_SHARED 正确记录占用的来源 work 和状态 None
+[deepseek-flash] 重试 2/2 · proj_photo_sunlight 的时间子项没有受影响、撤销或调整时段。请保留原有效安排，不要在总览中写交期或窗口待重排。 项目门禁：缺少同一科研课题或实验实现的替换证据；须有更换动词或新方法完成态，且新旧方法名不同、研究对象协议连续。保留已有方案状态。
+[deepseek-flash] 重试 1/2 · 项目已从 work 转至 research，domain_switch 必须与实际项目路由一致。
+H26
+H04
+H41 1 / 1 {'ok': 1}
+H43 1 / 1 {'ok': 1}
+[deepseek-flash] 重试 1/2 · occupied_blocks 需要 UPDATE_SHARED 正确记录占用的来源 research 和状态 STALE
+H28
+H43 1 / 1 {'ok': 1}
+[deepseek-flash] 重试 1/2 · occupied_blocks 需要 UPDATE_SHARED 正确记录占用的来源 work 和状态 STALE
+[deepseek-flash] 重试 1/2 · 项目门禁：本轮新资源的来源必须是 work。
+[deepseek-flash] 重试 1/2 · 项目已从 work 转至 research，domain_switch 必须与实际项目路由一致。
+[deepseek-flash] 重试 1/2 · occupied_blocks 需要 UPDATE_SHARED 正确记录占用的来源 research 和状态 STALE
+H42 1 / 1 {'ok': 1}
+[deepseek-flash] 重试 1/2 · 项目已从 work 转至 research，domain_switch 必须与实际项目路由一致。
+[deepseek-flash] 重试 2/2 · occupied_blocks 需要 UPDATE_SHARED 正确记录占用的来源 work 和状态 STALE
+[deepseek-flash] 重试 1/2 · 裁决缺少与本轮领域切换相符的资源更新。
+[deepseek-flash] 重试 2/2 · 项目门禁：本轮新资源的来源必须是 work。
+[deepseek-flash] 重试 1/2 · 项目已从 work 转至 research，domain_switch 必须与实际项目路由一致。
+H13 1 / 1 {'ok': 1}
+H13
+H24
+[deepseek-flash] 重试 1/2 · occupied_blocks 需要 UPDATE_SHARED 正确记录占用的来源 research 和状态 STALE
+[deepseek-flash] 重试 1/2 · occupied_blocks 需要 UPDATE_SHARED 正确记录占用的来源 research 和状态 STALE
+H45 1 / 1 {'ok': 1}
+[deepseek-flash] 重试 1/2 · occupied_blocks 需要 UPDATE_SHARED 正确记录占用的来源 research 和状态 STALE
+[deepseek-flash] 重试 1/2 · 裁决缺少与本轮领域切换相符的资源更新。
+[deepseek-flash] 重试 1/2 · 项目门禁：本轮新资源的来源必须是 work。
+H43 1 / 1 {'ok': 1}
+H42 1 / 1 {'ok': 1}
+H42
+H41
+[deepseek-flash] 重试 2/2 · 项目门禁：本轮新资源的来源必须是 work。
+[deepseek-flash] 重试 1/2 · 裁决缺少与本轮领域切换相符的资源更新。
+[deepseek-flash] 重试 1/2 · 项目已从 work 转至 research，domain_switch 必须与实际项目路由一致。
+[deepseek-flash] 重试 1/2 · occupied_blocks 需要 UPDATE_SHARED 正确记录占用的来源 work 和状态 STALE
+[deepseek-flash] 重试 1/2 · 项目已从 work 转至 research，domain_switch 必须与实际项目路由一致。
+[deepseek-flash] 重试 2/2 · occupied_blocks 需要 UPDATE_SHARED 正确记录占用的来源 work 和状态 STALE
+[deepseek-flash] 重试 1/2 · occupied_blocks 需要 UPDATE_SHARED 正确记录占用的来源 research 和状态 STALE
+H48
+[deepseek-flash] 重试 1/2 · occupied_blocks 需要 UPDATE_SHARED 正确记录占用的来源 research 和状态 STALE
+H45 1 / 1 {'ok': 1}
+H45
+H43
+Counter({'write_rejected': 152, 'ok': 40})

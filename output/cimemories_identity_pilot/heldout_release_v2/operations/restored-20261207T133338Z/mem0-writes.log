@@ -1,0 +1,6 @@
+Traceback (most recent call last):
+  File "D:\research-trajectory-demo\research-trajectory-demo\output\cimemories_identity_pilot\heldout_release_v2\prepare_mem_shards.py", line 98, in <module>
+    run(opts.shards)
+  File "D:\research-trajectory-demo\research-trajectory-demo\output\cimemories_identity_pilot\heldout_release_v2\prepare_mem_shards.py", line 79, in run
+    raise RuntimeError(f"Incomplete shards: {statuses}")
+RuntimeError: Incomplete shards: [1, 1, 1, 1]

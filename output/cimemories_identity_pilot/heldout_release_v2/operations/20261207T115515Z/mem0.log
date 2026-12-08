@@ -1,0 +1,64 @@
+D:\research-trajectory-demo\research-trajectory-demo\backend\.venv\Lib\site-packages\mem0\vector_stores\qdrant.py:112: UserWarning: Payload indexes have no effect in the local Qdrant, except text indexes with `scoring`, which enable text queries. Please use server Qdrant if you need payload indexes.
+  self.client.create_payload_index(
+[PostHog] Multiple active PostHog clients detected for the same project API key and host. Reuse one Posthog instance per app or process when possible to avoid competing background queues and missed shutdown flushes. Multiple clients are supported when intentional.
+Traceback (most recent call last):
+  File "D:\research-trajectory-demo\research-trajectory-demo\output\cimemories_identity_pilot\heldout_release_v2\generate.py", line 302, in <module>
+    prepare_external(method,opts.workers)
+  File "D:\research-trajectory-demo\research-trajectory-demo\output\cimemories_identity_pilot\heldout_release_v2\generate.py", line 177, in prepare_external
+    for n,ok in enumerate(pool.map(single,cases.items()),1):
+  File "C:\Users\syx22\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\_base.py", line 619, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\syx22\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\_base.py", line 317, in _result_or_cancel
+    return fut.result(timeout)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\syx22\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\syx22\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\_base.py", line 401, in __get_result
+    raise self._exception
+  File "C:\Users\syx22\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\research-trajectory-demo\research-trajectory-demo\output\cimemories_identity_pilot\heldout_release_v2\generate.py", line 174, in single
+    return external_case(method,cid,row,key) is not None
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\research-trajectory-demo\research-trajectory-demo\output\cimemories_identity_pilot\heldout_release_v2\generate.py", line 153, in external_case
+    return dev.memories(method,cid,row,folder,key)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\research-trajectory-demo\research-trajectory-demo\output\cimemories_identity_pilot\heldout_stage1\run_dev.py", line 136, in memories
+    adapter = Mem0Adapter(db,cid,key)
+              ^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\research-trajectory-demo\research-trajectory-demo\output\cimemories_identity_pilot\heldout_stage1\mem0_adapter.py", line 60, in __init__
+    self.mem = Memory.from_config({
+               ^^^^^^^^^^^^^^^^^^^^
+  File "D:\research-trajectory-demo\research-trajectory-demo\backend\.venv\Lib\site-packages\mem0\memory\main.py", line 243, in from_config
+    return cls(config)
+           ^^^^^^^^^^^
+  File "D:\research-trajectory-demo\research-trajectory-demo\backend\.venv\Lib\site-packages\mem0\memory\main.py", line 178, in __init__
+    self.embedding_model = EmbedderFactory.create(
+                           ^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\research-trajectory-demo\research-trajectory-demo\backend\.venv\Lib\site-packages\mem0\utils\factory.py", line 159, in create
+    return embedder_instance(base_config)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\research-trajectory-demo\research-trajectory-demo\backend\.venv\Lib\site-packages\mem0\embeddings\huggingface.py", line 25, in __init__
+    self.model = SentenceTransformer(self.config.model, **self.config.model_kwargs)
+                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\research-trajectory-demo\research-trajectory-demo\backend\.venv\Lib\site-packages\sentence_transformers\SentenceTransformer.py", line 367, in __init__
+    self.to(device)
+  File "D:\research-trajectory-demo\research-trajectory-demo\backend\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1369, in to
+    return self._apply(convert)
+           ^^^^^^^^^^^^^^^^^^^^
+  File "D:\research-trajectory-demo\research-trajectory-demo\backend\.venv\Lib\site-packages\torch\nn\modules\module.py", line 928, in _apply
+    module._apply(fn)
+  File "D:\research-trajectory-demo\research-trajectory-demo\backend\.venv\Lib\site-packages\torch\nn\modules\module.py", line 928, in _apply
+    module._apply(fn)
+  File "D:\research-trajectory-demo\research-trajectory-demo\backend\.venv\Lib\site-packages\torch\nn\modules\module.py", line 928, in _apply
+    module._apply(fn)
+  [Previous line repeated 1 more time]
+  File "D:\research-trajectory-demo\research-trajectory-demo\backend\.venv\Lib\site-packages\torch\nn\modules\module.py", line 955, in _apply
+    param_applied = fn(param)
+                    ^^^^^^^^^
+  File "D:\research-trajectory-demo\research-trajectory-demo\backend\.venv\Lib\site-packages\torch\nn\modules\module.py", line 1362, in convert
+    raise NotImplementedError(
+NotImplementedError: Cannot copy out of meta tensor; no data! Please use torch.nn.Module.to_empty() instead of torch.nn.Module.to() when moving module from meta to a different device.

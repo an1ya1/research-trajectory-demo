@@ -1,0 +1,30 @@
+minimax statewiki_1pass 48
+minimax statewiki_1pass 96
+minimax statewiki_1pass 144
+minimax statewiki_1pass 192
+published minimax statewiki_1pass 192
+minimax statewiki_full 48
+minimax statewiki_full 96
+minimax statewiki_full 144
+minimax statewiki_full 192
+published minimax statewiki_full 192
+minimax without_shared_slot 48
+minimax without_shared_slot 96
+minimax without_shared_slot 144
+minimax without_shared_slot 192
+published minimax without_shared_slot 192
+minimax without_temporal_ownership 48
+minimax without_temporal_ownership 96
+minimax without_temporal_ownership 144
+minimax without_temporal_ownership 192
+published minimax without_temporal_ownership 192
+minimax without_recipient_projection 48
+minimax without_recipient_projection 96
+minimax without_recipient_projection 144
+minimax without_recipient_projection 192
+published minimax without_recipient_projection 192
+minimax oracle_verified_roles 48
+minimax oracle_verified_roles 96
+minimax oracle_verified_roles 144
+minimax oracle_verified_roles 192
+published minimax oracle_verified_roles 192

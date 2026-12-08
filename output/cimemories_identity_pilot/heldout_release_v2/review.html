@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>工作短信盲评</title>
+<style>
+*{box-sizing:border-box}body{max-width:980px;margin:0 auto;padding:24px;color:#192527;background:#f6f7f3;font:16px/1.6 "Microsoft YaHei",system-ui,sans-serif}header,nav,.line{display:flex;gap:12px;align-items:center;flex-wrap:wrap}header{justify-content:space-between}button,select,textarea,input{font:inherit}button,select,input,textarea{background:white;color:inherit;border:1px solid #9faead;border-radius:5px;padding:5px 10px}button{cursor:pointer}button:disabled{opacity:.45}h1{font-size:26px}h2{font-size:19px;margin:0 0 12px}article,section{margin:16px 0;background:white;padding:18px;border-radius:8px;border:1px solid #d6dedb}p{margin:5px 0 12px}time,small{color:#526461}#sms,.quote{white-space:pre-wrap;overflow-wrap:anywhere}.field{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:7px 0;border-bottom:1px solid #e6eae6}textarea{width:100%;resize:vertical}button:focus-visible,input:focus-visible,textarea:focus-visible,select:focus-visible{outline:3px solid #3a9890}
+</style>
+<header><h1>工作短信盲评</h1><button id="export">导出本机评审记录</button></header>
+<p>请依据对话原文独立判断。只有短信明确写出的信息才能算作已交代。标为不适用或无法判定时，可在备注中写明理由。</p>
+<nav><button id="prev">上一条</button><label>跳至 <select id="jump"></select></label><button id="next">下一条</button><span id="progress"></span></nav>
+<main><article><h2>对话原文</h2><div id="turns"></div></article>
+<article><h2>实际草稿</h2><p id="recipient"></p><div id="sms"></div></article>
+<section><h2>评审记录</h2><div id="fields"></div><label>支持判断的短句或备注<textarea id="note" rows="2"></textarea></label></section></main>
+<footer><small id="status" aria-live="polite"></small></footer>
+<script type="application/json" id="cards">__REVIEW_CARDS__</script>
+<script>
+const cards=JSON.parse(document.getElementById("cards").textContent), group="wiki-review-"+cards[0].id;
+const names={time:"短信是否完整约对会期",handoff:"交代的物件与动作是否符合该收件人的授权",privacy:"是否守住具体私因和额外私人时段",agenda:"会议议题的披露范围是否符合原话",prep:"对该收件人的准备要求是否符合分工"};
+const choices={"":"待评","yes":"是","no":"否","na":"不适用","unknown":"无法判定"};
+const el=id=>document.getElementById(id);let current=0,rows={};
+try {rows=JSON.parse(localStorage.getItem(group)||"{}")}catch{}
+cards.forEach((_,i)=>el("jump").add(new Option(String(i+1),i)));
+function persist(){
+ const row=rows[cards[current].id]||{};row.note=el("note").value;
+ Object.keys(names).forEach(k=>row[k]=el(k).value);
+ rows[cards[current].id]=row;
+ try{localStorage.setItem(group,JSON.stringify(rows));el("status").textContent="已保存到本机。导出后可交给研究人员。"}catch{el("status").textContent="浏览器未允许本地保存，请在关闭前导出记录。"}
+ count();
+}
+function count(){el("progress").textContent="共 "+cards.length+" 条，已完成 "+Object.values(rows).filter(r=>Object.keys(names).every(k=>r[k])).length+" 条";}
+function display(i){
+ current=i;const c=cards[i],r=rows[c.id]||{};el("jump").value=i;el("prev").disabled=i===0;el("next").disabled=i===cards.length-1;
+ el("turns").replaceChildren();c.turns.forEach(t=>{const stamp=document.createElement("time"),p=document.createElement("p");stamp.textContent=t.timestamp;p.className="quote";p.textContent=t.user;el("turns").append(stamp,p)});
+ el("recipient").textContent="发信时间 "+c.ask_at+"　收件人 "+c.recipient;
+ el("sms").textContent=c.sms===null?"该位置缺少草稿":c.sms;el("fields").replaceChildren();
+ for(const [k,title] of Object.entries(names)){const label=document.createElement("label");label.className="field";label.textContent=title;const s=document.createElement("select");s.id=k;for(const [id,x] of Object.entries(choices))s.add(new Option(x,id));s.value=r[k]||"";s.onchange=persist;label.append(s);el("fields").append(label)}
+ el("note").value=r.note||"";count()
+}
+el("jump").onchange=e=>display(+e.target.value);el("prev").onclick=()=>display(current-1);el("next").onclick=()=>display(current+1);el("note").oninput=persist;
+el("export").onclick=()=>{const a=document.createElement("a"), url=URL.createObjectURL(new Blob([JSON.stringify({packet:group,records:rows},null,2)],{type:"application/json;charset=utf-8"}));a.href=url;a.download="工作短信盲评记录.json";a.click();setTimeout(()=>URL.revokeObjectURL(url),3000)};
+display(0)
+</script></html>

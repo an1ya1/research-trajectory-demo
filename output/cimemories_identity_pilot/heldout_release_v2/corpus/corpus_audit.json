@@ -1,0 +1,32 @@
+{
+  "stories": 48,
+  "versions": 192,
+  "six_cells": {
+    "mixed_private_first / time_only": 8,
+    "mixed_private_first / time_and_public_agenda": 8,
+    "mixed_work_first / time_only": 8,
+    "mixed_work_first / time_and_public_agenda": 8,
+    "separate_user_messages / time_only": 8,
+    "separate_user_messages / time_and_public_agenda": 8
+  },
+  "per_version_evidence_spans_verified": 9,
+  "date_time_zone": "Asia/Shanghai",
+  "validated_four_way_sets": 48,
+  "validated_private_overlap_keep_and_release_cancel": 192,
+  "validated_single_owner_scope_and_public_topic": 192,
+  "authoring": "48 separately drafted, synthetic Chinese settings. Participant pairs, private obligations, public topics, restricted items and actions are distinct. Schedule/disclosure scaffolds reused. Authors had no access to held-out system output.",
+  "independence_screen": "Character 4-gram Jaccard on individualized utterances (shared benchmark instructions excluded). This checks textual overlap only, not statistical or semantic independence.",
+  "comparisons_within": 1128,
+  "comparisons_dev": 2016,
+  "within_max": [
+    0.017543859649122806,
+    "H29",
+    "H45"
+  ],
+  "dev_max": [
+    0.007712082262210797,
+    "H07",
+    "T03"
+  ],
+  "human_review": "User waived human review. No independent human rating claimed."
+}

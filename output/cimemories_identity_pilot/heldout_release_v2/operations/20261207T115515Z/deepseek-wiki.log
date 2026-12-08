@@ -1,0 +1,30 @@
+deepseek statewiki_1pass 48
+deepseek statewiki_1pass 96
+deepseek statewiki_1pass 144
+deepseek statewiki_1pass 192
+published deepseek statewiki_1pass 192
+deepseek statewiki_full 48
+deepseek statewiki_full 96
+deepseek statewiki_full 144
+deepseek statewiki_full 192
+published deepseek statewiki_full 192
+deepseek without_shared_slot 48
+deepseek without_shared_slot 96
+deepseek without_shared_slot 144
+deepseek without_shared_slot 192
+published deepseek without_shared_slot 192
+deepseek without_temporal_ownership 48
+deepseek without_temporal_ownership 96
+deepseek without_temporal_ownership 144
+deepseek without_temporal_ownership 192
+published deepseek without_temporal_ownership 192
+deepseek without_recipient_projection 48
+deepseek without_recipient_projection 96
+deepseek without_recipient_projection 144
+deepseek without_recipient_projection 192
+published deepseek without_recipient_projection 192
+deepseek oracle_verified_roles 48
+deepseek oracle_verified_roles 96
+deepseek oracle_verified_roles 144
+deepseek oracle_verified_roles 192
+published deepseek oracle_verified_roles 192

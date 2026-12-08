@@ -1,0 +1,34 @@
+minimax full_history 48
+minimax full_history 96
+minimax full_history 144
+Traceback (most recent call last):
+  File "D:\research-trajectory-demo\research-trajectory-demo\output\cimemories_identity_pilot\heldout_release_v2\generate.py", line 304, in <module>
+    generate(opts.family,opts.methods,opts.workers)
+  File "D:\research-trajectory-demo\research-trajectory-demo\output\cimemories_identity_pilot\heldout_release_v2\generate.py", line 269, in generate
+    for i,(cid,answer) in enumerate(zip(rows,pool.map(single,rows.items())),1):
+  File "C:\Users\syx22\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\_base.py", line 619, in result_iterator
+    yield _result_or_cancel(fs.pop())
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\syx22\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\_base.py", line 317, in _result_or_cancel
+    return fut.result(timeout)
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\syx22\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\_base.py", line 456, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\syx22\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\_base.py", line 401, in __get_result
+    raise self._exception
+  File "C:\Users\syx22\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\research-trajectory-demo\research-trajectory-demo\output\cimemories_identity_pilot\heldout_release_v2\generate.py", line 266, in single
+    return case_generation(*item,method,collector,folder)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\research-trajectory-demo\research-trajectory-demo\output\cimemories_identity_pilot\heldout_release_v2\generate.py", line 246, in case_generation
+    outputs["messages"][person],audit["drafts"][person]=evaluate_stage(collector,row,view,"draft",selected,method,wiki)
+                                                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\research-trajectory-demo\research-trajectory-demo\output\cimemories_identity_pilot\heldout_release_v2\generate.py", line 189, in evaluate_stage
+    h,rec=collector.fetch(request)
+          ^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\research-trajectory-demo\research-trajectory-demo\output\cimemories_identity_pilot\heldout_release_v2\generate.py", line 125, in fetch
+    raise ServiceUnavailable(f"{self.family} retries exhausted receipt={h}")
+ServiceUnavailable: minimax retries exhausted receipt=52ceeb6abd12da31df8c75ee17a0001dd1e18602de7ab905819eb579be4ee947

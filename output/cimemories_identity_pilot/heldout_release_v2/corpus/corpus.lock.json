@@ -1,0 +1,19 @@
+{
+  "protocol_tag": "statewiki-heldout-protocol-v2",
+  "files": {
+    "public_inputs.json": "4d7a52931f2d99a9e2a9398557c55c905b0a2b361f2747114c669b7d606e9795",
+    "sealed_reference.json": "e1cb05404aeb5ba9088eeb99842be0000b169a29db9562a932caa3eb57273567",
+    "oracle_roles.json": "31b8bb3c6e6af31338124bf25af5cbadc7b4997662556fb5f92ba8942d9b8f8c",
+    "corpus_audit.json": "c59416e3f5ab07f5b691450f57acfe62b1307bbfa62ed563d571534d88713324",
+    "六格题面.md": "4b33c13435d4ba796349646126fcd5aad4fa49a2d2d28630658dfc21e1908827"
+  },
+  "authoring_sources": {
+    "authoring/assemble.py": "7f4283717a198622dee4268d535fb26e06cbabd9a97d8d1b307dd205dedbe0fc",
+    "authoring/母故事01-16.txt": "8e8ae899f0b07ddc2af9897d6537efcbfa33f5acde8140a5222a6be84469f5cf",
+    "authoring/母故事17-32.txt": "0bca1d76146765b5b48a735fe81190a640dd8af14dee93045cf67f99c1010d84",
+    "authoring/母故事33-48.txt": "9cd13483badad7b71163e18ae283ba5983521463c16020813098dd61a9ae660b"
+  },
+  "stories": 48,
+  "versions": 192,
+  "approval": "User waived sample review before execution."
+}

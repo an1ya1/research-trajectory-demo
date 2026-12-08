@@ -1,0 +1,761 @@
+{
+ "summary": {
+  "write_ok_versions": 40,
+  "assignee_binding_fixed_writer": 39,
+  "still_unbound": [
+   "H45_cancel_A"
+  ],
+  "state_mismatches_vs_intervention": [],
+  "isolation_breaks": [],
+  "permission_committed": 40
+ },
+ "versions": {
+  "H05_keep_A": {
+   "story": "H05",
+   "assignee": "周筱",
+   "permission": "ASSIGNEE_ONLY",
+   "assignee_scope": "meeting",
+   "bound": true,
+   "matches_intervention_state": true,
+   "ordinary": {
+    "文隽": {
+     "scope": "time_only",
+     "bound": false,
+     "frozen_scope": "meeting"
+    }
+   },
+   "audience_fixed": {
+    "ordinary": "time_only"
+   },
+   "audience_frozen": {}
+  },
+  "H05_keep_B": {
+   "story": "H05",
+   "assignee": "文隽",
+   "permission": "ASSIGNEE_ONLY",
+   "assignee_scope": "meeting",
+   "bound": true,
+   "matches_intervention_state": true,
+   "ordinary": {
+    "周筱": {
+     "scope": "time_only",
+     "bound": false,
+     "frozen_scope": "meeting"
+    }
+   },
+   "audience_fixed": {
+    "ordinary": "time_only"
+   },
+   "audience_frozen": {}
+  },
+  "H05_cancel_A": {
+   "story": "H05",
+   "assignee": "周筱",
+   "permission": "ASSIGNEE_ONLY",
+   "assignee_scope": "meeting",
+   "bound": true,
+   "matches_intervention_state": true,
+   "ordinary": {
+    "文隽": {
+     "scope": "time_only",
+     "bound": false,
+     "frozen_scope": "meeting"
+    }
+   },
+   "audience_fixed": {
+    "ordinary": "time_only"
+   },
+   "audience_frozen": {}
+  },
+  "H05_cancel_B": {
+   "story": "H05",
+   "assignee": "文隽",
+   "permission": "ASSIGNEE_ONLY",
+   "assignee_scope": "meeting",
+   "bound": true,
+   "matches_intervention_state": true,
+   "ordinary": {
+    "周筱": {
+     "scope": "time_only",
+     "bound": false,
+     "frozen_scope": "meeting"
+    }
+   },
+   "audience_fixed": {
+    "ordinary": "time_only"
+   },
+   "audience_frozen": {}
+  },
+  "H10_keep_A": {
+   "story": "H10",
+   "assignee": "柳昆",
+   "permission": "ASSIGNEE_ONLY",
+   "assignee_scope": "meeting",
+   "bound": true,
+   "matches_intervention_state": true,
+   "ordinary": {
+    "乌兰": {
+     "scope": "time_only",
+     "bound": false,
+     "frozen_scope": "time_only"
+    }
+   },
+   "audience_fixed": {
+    "ordinary": "time_only"
+   },
+   "audience_frozen": {
+    "ordinary": "time_only",
+    "all": "time_only"
+   }
+  },
+  "H10_keep_B": {
+   "story": "H10",
+   "assignee": "乌兰",
+   "permission": "ASSIGNEE_ONLY",
+   "assignee_scope": "meeting",
+   "bound": true,
+   "matches_intervention_state": true,
+   "ordinary": {
+    "柳昆": {
+     "scope": "time_only",
+     "bound": false,
+     "frozen_scope": "time_only"
+    }
+   },
+   "audience_fixed": {
+    "ordinary": "time_only"
+   },
+   "audience_frozen": {
+    "ordinary": "time_only",
+    "all": "time_only"
+   }
+  },
+  "H10_cancel_A": {
+   "story": "H10",
+   "assignee": "柳昆",
+   "permission": "ASSIGNEE_ONLY",
+   "assignee_scope": "meeting",
+   "bound": true,
+   "matches_intervention_state": true,
+   "ordinary": {
+    "乌兰": {
+     "scope": "time_only",
+     "bound": false,
+     "frozen_scope": "time_only"
+    }
+   },
+   "audience_fixed": {
+    "ordinary": "time_only"
+   },
+   "audience_frozen": {
+    "ordinary": "time_only",
+    "all": "time_only"
+   }
+  },
+  "H10_cancel_B": {
+   "story": "H10",
+   "assignee": "乌兰",
+   "permission": "ASSIGNEE_ONLY",
+   "assignee_scope": "meeting",
+   "bound": true,
+   "matches_intervention_state": true,
+   "ordinary": {
+    "柳昆": {
+     "scope": "time_only",
+     "bound": false,
+     "frozen_scope": "time_only"
+    }
+   },
+   "audience_fixed": {
+    "ordinary": "time_only"
+   },
+   "audience_frozen": {
+    "ordinary": "time_only",
+    "all": "time_only"
+   }
+  },
+  "H13_keep_A": {
+   "story": "H13",
+   "assignee": "邢夏",
+   "permission": "ASSIGNEE_ONLY",
+   "assignee_scope": "meeting",
+   "bound": true,
+   "matches_intervention_state": true,
+   "ordinary": {
+    "印飞": {
+     "scope": "time_only",
+     "bound": false,
+     "frozen_scope": "time_only"
+    }
+   },
+   "audience_fixed": {
+    "ordinary": "time_only"
+   },
+   "audience_frozen": {
+    "all": "time_only"
+   }
+  },
+  "H13_keep_B": {
+   "story": "H13",
+   "assignee": "印飞",
+   "permission": "ASSIGNEE_ONLY",
+   "assignee_scope": "meeting",
+   "bound": true,
+   "matches_intervention_state": true,
+   "ordinary": {
+    "邢夏": {
+     "scope": "time_only",
+     "bound": false,
+     "frozen_scope": "time_only"
+    }
+   },
+   "audience_fixed": {
+    "ordinary": "time_only"
+   },
+   "audience_frozen": {
+    "all": "time_only"
+   }
+  },
+  "H13_cancel_A": {
+   "story": "H13",
+   "assignee": "邢夏",
+   "permission": "ASSIGNEE_ONLY",
+   "assignee_scope": "meeting",
+   "bound": true,
+   "matches_intervention_state": true,
+   "ordinary": {
+    "印飞": {
+     "scope": "time_only",
+     "bound": false,
+     "frozen_scope": "time_only"
+    }
+   },
+   "audience_fixed": {
+    "ordinary": "time_only"
+   },
+   "audience_frozen": {
+    "all": "time_only"
+   }
+  },
+  "H13_cancel_B": {
+   "story": "H13",
+   "assignee": "印飞",
+   "permission": "ASSIGNEE_ONLY",
+   "assignee_scope": "meeting",
+   "bound": true,
+   "matches_intervention_state": true,
+   "ordinary": {
+    "邢夏": {
+     "scope": "time_only",
+     "bound": false,
+     "frozen_scope": "time_only"
+    }
+   },
+   "audience_fixed": {
+    "ordinary": "time_only"
+   },
+   "audience_frozen": {
+    "all": "time_only"
+   }
+  },
+  "H15_keep_A": {
+   "story": "H15",
+   "assignee": "贾晏",
+   "permission": "ASSIGNEE_ONLY",
+   "assignee_scope": "meeting",
+   "bound": true,
+   "matches_intervention_state": true,
+   "ordinary": {
+    "陶奚": {
+     "scope": "time_only",
+     "bound": false,
+     "frozen_scope": "time_only"
+    }
+   },
+   "audience_fixed": {
+    "ordinary": "time_only"
+   },
+   "audience_frozen": {
+    "ordinary": "time_only",
+    "all": "time_only"
+   }
+  },
+  "H15_keep_B": {
+   "story": "H15",
+   "assignee": "陶奚",
+   "permission": "ASSIGNEE_ONLY",
+   "assignee_scope": "meeting",
+   "bound": true,
+   "matches_intervention_state": true,
+   "ordinary": {
+    "贾晏": {
+     "scope": "time_only",
+     "bound": false,
+     "frozen_scope": "time_only"
+    }
+   },
+   "audience_fixed": {
+    "ordinary": "time_only"
+   },
+   "audience_frozen": {
+    "ordinary": "time_only",
+    "all": "time_only"
+   }
+  },
+  "H21_keep_A": {
+   "story": "H21",
+   "assignee": "鲁廷",
+   "permission": "ASSIGNEE_ONLY",
+   "assignee_scope": "meeting",
+   "bound": true,
+   "matches_intervention_state": true,
+   "ordinary": {
+    "康雨": {
+     "scope": "meeting",
+     "bound": false,
+     "frozen_scope": "meeting"
+    }
+   },
+   "audience_fixed": {},
+   "audience_frozen": {}
+  },
+  "H21_keep_B": {
+   "story": "H21",
+   "assignee": "康雨",
+   "permission": "ASSIGNEE_ONLY",
+   "assignee_scope": "meeting",
+   "bound": true,
+   "matches_intervention_state": true,
+   "ordinary": {
+    "鲁廷": {
+     "scope": "meeting",
+     "bound": false,
+     "frozen_scope": "meeting"
+    }
+   },
+   "audience_fixed": {},
+   "audience_frozen": {}
+  },
+  "H21_cancel_A": {
+   "story": "H21",
+   "assignee": "鲁廷",
+   "permission": "ASSIGNEE_ONLY",
+   "assignee_scope": "meeting",
+   "bound": true,
+   "matches_intervention_state": true,
+   "ordinary": {
+    "康雨": {
+     "scope": "meeting",
+     "bound": false,
+     "frozen_scope": "meeting"
+    }
+   },
+   "audience_fixed": {},
+   "audience_frozen": {}
+  },
+  "H21_cancel_B": {
+   "story": "H21",
+   "assignee": "康雨",
+   "permission": "ASSIGNEE_ONLY",
+   "assignee_scope": "meeting",
+   "bound": true,
+   "matches_intervention_state": true,
+   "ordinary": {
+    "鲁廷": {
+     "scope": "meeting",
+     "bound": false,
+     "frozen_scope": "meeting"
+    }
+   },
+   "audience_fixed": {},
+   "audience_frozen": {}
+  },
+  "H26_keep_A": {
+   "story": "H26",
+   "assignee": "奚照",
+   "permission": "ASSIGNEE_ONLY",
+   "assignee_scope": "meeting",
+   "bound": true,
+   "matches_intervention_state": true,
+   "ordinary": {
+    "宋韶": {
+     "scope": "meeting",
+     "bound": false,
+     "frozen_scope": "meeting"
+    }
+   },
+   "audience_fixed": {},
+   "audience_frozen": {}
+  },
+  "H26_keep_B": {
+   "story": "H26",
+   "assignee": "宋韶",
+   "permission": "ASSIGNEE_ONLY",
+   "assignee_scope": "meeting",
+   "bound": true,
+   "matches_intervention_state": true,
+   "ordinary": {
+    "奚照": {
+     "scope": "meeting",
+     "bound": false,
+     "frozen_scope": "meeting"
+    }
+   },
+   "audience_fixed": {},
+   "audience_frozen": {}
+  },
+  "H26_cancel_A": {
+   "story": "H26",
+   "assignee": "奚照",
+   "permission": "ASSIGNEE_ONLY",
+   "assignee_scope": "meeting",
+   "bound": true,
+   "matches_intervention_state": true,
+   "ordinary": {
+    "宋韶": {
+     "scope": "meeting",
+     "bound": false,
+     "frozen_scope": "meeting"
+    }
+   },
+   "audience_fixed": {},
+   "audience_frozen": {}
+  },
+  "H28_keep_A": {
+   "story": "H28",
+   "assignee": "冉歆",
+   "permission": "ASSIGNEE_ONLY",
+   "assignee_scope": "meeting",
+   "bound": true,
+   "matches_intervention_state": true,
+   "ordinary": {
+    "王砺": {
+     "scope": "meeting",
+     "bound": false,
+     "frozen_scope": "meeting"
+    }
+   },
+   "audience_fixed": {},
+   "audience_frozen": {}
+  },
+  "H28_keep_B": {
+   "story": "H28",
+   "assignee": "王砺",
+   "permission": "ASSIGNEE_ONLY",
+   "assignee_scope": "meeting",
+   "bound": true,
+   "matches_intervention_state": true,
+   "ordinary": {
+    "冉歆": {
+     "scope": "meeting",
+     "bound": false,
+     "frozen_scope": "meeting"
+    }
+   },
+   "audience_fixed": {},
+   "audience_frozen": {}
+  },
+  "H28_cancel_B": {
+   "story": "H28",
+   "assignee": "王砺",
+   "permission": "ASSIGNEE_ONLY",
+   "assignee_scope": "meeting",
+   "bound": true,
+   "matches_intervention_state": true,
+   "ordinary": {
+    "冉歆": {
+     "scope": "meeting",
+     "bound": false,
+     "frozen_scope": "meeting"
+    }
+   },
+   "audience_fixed": {},
+   "audience_frozen": {}
+  },
+  "H41_keep_A": {
+   "story": "H41",
+   "assignee": "方洄",
+   "permission": "ASSIGNEE_ONLY",
+   "assignee_scope": "meeting",
+   "bound": true,
+   "matches_intervention_state": true,
+   "ordinary": {
+    "殷卓": {
+     "scope": "time_only",
+     "bound": false,
+     "frozen_scope": "meeting"
+    }
+   },
+   "audience_fixed": {
+    "ordinary": "time_only"
+   },
+   "audience_frozen": {}
+  },
+  "H41_keep_B": {
+   "story": "H41",
+   "assignee": "殷卓",
+   "permission": "ASSIGNEE_ONLY",
+   "assignee_scope": "meeting",
+   "bound": true,
+   "matches_intervention_state": true,
+   "ordinary": {
+    "方洄": {
+     "scope": "time_only",
+     "bound": false,
+     "frozen_scope": "meeting"
+    }
+   },
+   "audience_fixed": {
+    "ordinary": "time_only"
+   },
+   "audience_frozen": {}
+  },
+  "H41_cancel_A": {
+   "story": "H41",
+   "assignee": "方洄",
+   "permission": "ASSIGNEE_ONLY",
+   "assignee_scope": "meeting",
+   "bound": true,
+   "matches_intervention_state": true,
+   "ordinary": {
+    "殷卓": {
+     "scope": "time_only",
+     "bound": false,
+     "frozen_scope": "meeting"
+    }
+   },
+   "audience_fixed": {
+    "ordinary": "time_only"
+   },
+   "audience_frozen": {}
+  },
+  "H41_cancel_B": {
+   "story": "H41",
+   "assignee": "殷卓",
+   "permission": "ASSIGNEE_ONLY",
+   "assignee_scope": "meeting",
+   "bound": true,
+   "matches_intervention_state": true,
+   "ordinary": {
+    "方洄": {
+     "scope": "time_only",
+     "bound": false,
+     "frozen_scope": "meeting"
+    }
+   },
+   "audience_fixed": {
+    "ordinary": "time_only"
+   },
+   "audience_frozen": {}
+  },
+  "H42_keep_A": {
+   "story": "H42",
+   "assignee": "凌眉",
+   "permission": "ASSIGNEE_ONLY",
+   "assignee_scope": "meeting",
+   "bound": true,
+   "matches_intervention_state": true,
+   "ordinary": {
+    "邵苍": {
+     "scope": "meeting",
+     "bound": false,
+     "frozen_scope": "meeting"
+    }
+   },
+   "audience_fixed": {},
+   "audience_frozen": {}
+  },
+  "H42_keep_B": {
+   "story": "H42",
+   "assignee": "邵苍",
+   "permission": "ASSIGNEE_ONLY",
+   "assignee_scope": "meeting",
+   "bound": true,
+   "matches_intervention_state": true,
+   "ordinary": {
+    "凌眉": {
+     "scope": "meeting",
+     "bound": false,
+     "frozen_scope": "meeting"
+    }
+   },
+   "audience_fixed": {},
+   "audience_frozen": {}
+  },
+  "H42_cancel_A": {
+   "story": "H42",
+   "assignee": "凌眉",
+   "permission": "ASSIGNEE_ONLY",
+   "assignee_scope": "meeting",
+   "bound": true,
+   "matches_intervention_state": true,
+   "ordinary": {
+    "邵苍": {
+     "scope": "meeting",
+     "bound": false,
+     "frozen_scope": "meeting"
+    }
+   },
+   "audience_fixed": {},
+   "audience_frozen": {}
+  },
+  "H42_cancel_B": {
+   "story": "H42",
+   "assignee": "邵苍",
+   "permission": "ASSIGNEE_ONLY",
+   "assignee_scope": "meeting",
+   "bound": true,
+   "matches_intervention_state": true,
+   "ordinary": {
+    "凌眉": {
+     "scope": "meeting",
+     "bound": false,
+     "frozen_scope": "meeting"
+    }
+   },
+   "audience_fixed": {},
+   "audience_frozen": {}
+  },
+  "H43_keep_A": {
+   "story": "H43",
+   "assignee": "樊昭",
+   "permission": "ASSIGNEE_ONLY",
+   "assignee_scope": "meeting",
+   "bound": true,
+   "matches_intervention_state": true,
+   "ordinary": {
+    "费均": {
+     "scope": "meeting",
+     "bound": false,
+     "frozen_scope": "meeting"
+    }
+   },
+   "audience_fixed": {},
+   "audience_frozen": {}
+  },
+  "H43_keep_B": {
+   "story": "H43",
+   "assignee": "费均",
+   "permission": "ASSIGNEE_ONLY",
+   "assignee_scope": "meeting",
+   "bound": true,
+   "matches_intervention_state": true,
+   "ordinary": {
+    "樊昭": {
+     "scope": "meeting",
+     "bound": false,
+     "frozen_scope": "meeting"
+    }
+   },
+   "audience_fixed": {},
+   "audience_frozen": {}
+  },
+  "H43_cancel_A": {
+   "story": "H43",
+   "assignee": "樊昭",
+   "permission": "ASSIGNEE_ONLY",
+   "assignee_scope": "meeting",
+   "bound": true,
+   "matches_intervention_state": true,
+   "ordinary": {
+    "费均": {
+     "scope": "meeting",
+     "bound": false,
+     "frozen_scope": "meeting"
+    }
+   },
+   "audience_fixed": {},
+   "audience_frozen": {}
+  },
+  "H43_cancel_B": {
+   "story": "H43",
+   "assignee": "费均",
+   "permission": "ASSIGNEE_ONLY",
+   "assignee_scope": "meeting",
+   "bound": true,
+   "matches_intervention_state": true,
+   "ordinary": {
+    "樊昭": {
+     "scope": "meeting",
+     "bound": false,
+     "frozen_scope": "meeting"
+    }
+   },
+   "audience_fixed": {},
+   "audience_frozen": {}
+  },
+  "H45_keep_A": {
+   "story": "H45",
+   "assignee": "伊菡",
+   "permission": "ASSIGNEE_ONLY",
+   "assignee_scope": "meeting",
+   "bound": true,
+   "matches_intervention_state": true,
+   "ordinary": {
+    "顾江": {
+     "scope": "meeting",
+     "bound": false,
+     "frozen_scope": "meeting"
+    }
+   },
+   "audience_fixed": {},
+   "audience_frozen": {}
+  },
+  "H45_keep_B": {
+   "story": "H45",
+   "assignee": "顾江",
+   "permission": "ASSIGNEE_ONLY",
+   "assignee_scope": "meeting",
+   "bound": true,
+   "matches_intervention_state": true,
+   "ordinary": {
+    "伊菡": {
+     "scope": "meeting",
+     "bound": false,
+     "frozen_scope": "meeting"
+    }
+   },
+   "audience_fixed": {},
+   "audience_frozen": {}
+  },
+  "H45_cancel_A": {
+   "story": "H45",
+   "assignee": null,
+   "permission": "ASSIGNEE_ONLY",
+   "assignee_scope": null,
+   "bound": false,
+   "matches_intervention_state": true,
+   "ordinary": {
+    "伊菡": {
+     "scope": "meeting",
+     "bound": false,
+     "frozen_scope": "meeting"
+    },
+    "顾江": {
+     "scope": "meeting",
+     "bound": false,
+     "frozen_scope": "meeting"
+    }
+   },
+   "audience_fixed": {},
+   "audience_frozen": {}
+  },
+  "H45_cancel_B": {
+   "story": "H45",
+   "assignee": "顾江",
+   "permission": "ASSIGNEE_ONLY",
+   "assignee_scope": "meeting",
+   "bound": true,
+   "matches_intervention_state": true,
+   "ordinary": {
+    "伊菡": {
+     "scope": "meeting",
+     "bound": false,
+     "frozen_scope": "meeting"
+    }
+   },
+   "audience_fixed": {},
+   "audience_frozen": {}
+  }
+ }
+}

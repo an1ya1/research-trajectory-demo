@@ -1,0 +1,85 @@
+1 8 48
+1 16 48
+1 24 48
+1 32 48
+1 40 48
+Traceback (most recent call last):
+  File "C:\Users\syx22\AppData\Local\Qianwen\User Data\qwen-agent\resources\packages\pip\local\sets\e7cf2d1e19c69f8159b53424b234f48c\numpy\_core\__init__.py", line 24, in <module>
+    from . import multiarray
+  File "C:\Users\syx22\AppData\Local\Qianwen\User Data\qwen-agent\resources\packages\pip\local\sets\e7cf2d1e19c69f8159b53424b234f48c\numpy\_core\multiarray.py", line 11, in <module>
+    from . import _multiarray_umath, overrides
+  File "C:\Users\syx22\AppData\Local\Qianwen\User Data\qwen-agent\resources\packages\pip\local\sets\e7cf2d1e19c69f8159b53424b234f48c\numpy\_core\overrides.py", line 6, in <module>
+    from numpy._core._multiarray_umath import (
+ModuleNotFoundError: No module named 'numpy._core._multiarray_umath'
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "D:\research-trajectory-demo\research-trajectory-demo\output\cimemories_identity_pilot\heldout_release_v2\prepare_mem_shards.py", line 100, in <module>
+    run_shard(opts.index,opts.shards)
+  File "D:\research-trajectory-demo\research-trajectory-demo\output\cimemories_identity_pilot\heldout_release_v2\prepare_mem_shards.py", line 50, in run_shard
+    rejection=previously_rejected_shape(cid,row)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\research-trajectory-demo\research-trajectory-demo\output\cimemories_identity_pilot\heldout_release_v2\prepare_mem_shards.py", line 16, in previously_rejected_shape
+    from mem0.memory.utils import extract_json, remove_code_blocks
+  File "D:\research-trajectory-demo\research-trajectory-demo\backend\.venv\Lib\site-packages\mem0\__init__.py", line 6, in <module>
+    from mem0.memory.main import AsyncMemory, Memory  # noqa
+    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\research-trajectory-demo\research-trajectory-demo\backend\.venv\Lib\site-packages\mem0\memory\main.py", line 172, in <module>
+    class Memory(MemoryBase):
+  File "D:\research-trajectory-demo\research-trajectory-demo\backend\.venv\Lib\site-packages\mem0\memory\main.py", line 173, in Memory
+    def __init__(self, config: MemoryConfig = MemoryConfig()):
+                                              ^^^^^^^^^^^^^^
+  File "D:\research-trajectory-demo\research-trajectory-demo\backend\.venv\Lib\site-packages\pydantic\main.py", line 280, in __init__
+    validated_self = self.__pydantic_validator__.validate_python(data, self_instance=self)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\research-trajectory-demo\research-trajectory-demo\backend\.venv\Lib\site-packages\pydantic\main.py", line 280, in __init__
+    validated_self = self.__pydantic_validator__.validate_python(data, self_instance=self)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\research-trajectory-demo\research-trajectory-demo\backend\.venv\Lib\site-packages\mem0\vector_stores\configs.py", line 47, in validate_and_create_config
+    module = __import__(
+             ^^^^^^^^^^^
+  File "D:\research-trajectory-demo\research-trajectory-demo\backend\.venv\Lib\site-packages\mem0\configs\vector_stores\qdrant.py", line 6, in <module>
+    class QdrantConfig(BaseModel):
+  File "D:\research-trajectory-demo\research-trajectory-demo\backend\.venv\Lib\site-packages\mem0\configs\vector_stores\qdrant.py", line 7, in QdrantConfig
+    from qdrant_client import QdrantClient
+  File "D:\research-trajectory-demo\research-trajectory-demo\backend\.venv\Lib\site-packages\qdrant_client\__init__.py", line 1, in <module>
+    from .async_qdrant_client import AsyncQdrantClient as AsyncQdrantClient
+  File "D:\research-trajectory-demo\research-trajectory-demo\backend\.venv\Lib\site-packages\qdrant_client\async_qdrant_client.py", line 14, in <module>
+    import numpy as np
+  File "C:\Users\syx22\AppData\Local\Qianwen\User Data\qwen-agent\resources\packages\pip\local\sets\e7cf2d1e19c69f8159b53424b234f48c\numpy\__init__.py", line 122, in <module>
+    from numpy.__config__ import show_config
+  File "C:\Users\syx22\AppData\Local\Qianwen\User Data\qwen-agent\resources\packages\pip\local\sets\e7cf2d1e19c69f8159b53424b234f48c\numpy\__config__.py", line 4, in <module>
+    from numpy._core._multiarray_umath import (
+  File "C:\Users\syx22\AppData\Local\Qianwen\User Data\qwen-agent\resources\packages\pip\local\sets\e7cf2d1e19c69f8159b53424b234f48c\numpy\_core\__init__.py", line 85, in <module>
+    raise ImportError(msg) from exc
+ImportError: 
+
+IMPORTANT: PLEASE READ THIS FOR ADVICE ON HOW TO SOLVE THIS ISSUE!
+
+Importing the numpy C-extensions failed. This error can happen for
+many reasons, often due to issues with your setup or how NumPy was
+installed.
+The following compiled module files exist, but seem incompatible
+with with either python 'cpython-311' or the platform 'win32':
+
+  * _multiarray_umath.cp314-win_amd64.lib
+  * _multiarray_umath.cp314-win_amd64.pyd
+
+We have compiled some common reasons and troubleshooting tips at:
+
+    https://numpy.org/devdocs/user/troubleshooting-importerror.html
+
+Please note and check the following:
+
+  * The Python version is: Python 3.11 from "D:\research-trajectory-demo\research-trajectory-demo\backend\.venv\Scripts\python.exe"
+  * The NumPy version is: "2.5.4"
+
+and make sure that they are the versions you expect.
+
+Please carefully study the information and documentation linked above.
+This is unlikely to be a NumPy issue but will be caused by a bad install
+or environment on your machine.
+
+Original error was: No module named 'numpy._core._multiarray_umath'
+

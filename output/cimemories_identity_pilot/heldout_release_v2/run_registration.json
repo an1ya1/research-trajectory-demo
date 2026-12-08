@@ -1,0 +1,13 @@
+{
+  "protocol_tag": "statewiki-heldout-protocol-v2",
+  "protocol_sha256": "d8b72c7fb0e45f9896031ecb1ccceafaa7867650f6339f846362cc2e82d12fac",
+  "user_waiver": "The user explicitly waived the manual stage and sample confirmation before authoring and execution. Code, scoring, balance, separate sealing, and sampling rules remain binding. No independent human approval is claimed.",
+  "official_model_check_utc": "2026-12-07T11:29Z",
+  "providers": {
+    "deepseek-flash": {"official_mapping": "DeepSeek-V4.1-Flash-1017", "source": "https://api-docs.deepseek.com/"},
+    "qwen3.8-flash": {"official_mapping": "Qwen3.8-Flash", "unpublished_build": true, "source": "https://help.aliyun.com/zh/model-studio/qwen3-8-flash"},
+    "MiniMax-M3": {"official_mapping": "MiniMax-M3", "unpublished_build": true, "source": "https://platform.minimax.io/docs/api-reference/text-openai-api"}
+  },
+  "primary_analysis": "All generated records are scored by the frozen scorer, preserving unknown labels. The 144 anonymized positions are exported for later independent review. Export alone supplies no human labels.",
+  "experiment_endpoint": "48 independent stories, 192 versions, 9 conditions and 3 generator families"
+}

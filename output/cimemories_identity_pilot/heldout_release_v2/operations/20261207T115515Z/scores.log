@@ -1,0 +1,50 @@
+external 150 / 383 {'ok': 150}
+external 300 / 383 {'ok': 300}
+external 383 / 383 {'ok': 383}
+external 150 / 176 {'ok': 150}
+external 176 / 176 {'ok': 176}
+grading 150 / 384 {'ok': 150}
+grading 300 / 384 {'ok': 300}
+grading 384 / 384 {'ok': 384}
+grading 4 / 4 {'ok': 4}
+clocks 150 / 382 {'ok': 150}
+clocks 300 / 382 {'ok': 300}
+clocks 382 / 382 {'ok': 382}
+deepseek-flash full_history {'None': 172, 'False': 14, 'True': 6} {'None': 47, 'False': 1}
+external 150 / 269 {'ok': 150}
+external 269 / 269 {'ok': 269}
+external 124 / 124 {'ok': 124}
+grading 150 / 384 {'ok': 150}
+grading 300 / 384 {'ok': 300}
+grading 384 / 384 {'ok': 384}
+grading 75 / 75 {'ok': 75}
+clocks 150 / 250 {'ok': 150}
+clocks 250 / 250 {'ok': 250}
+clocks 31 / 31 {'ok': 31}
+deepseek-flash bm25 {'None': 188, 'False': 4} {'None': 48}
+external 150 / 381 {'ok': 150}
+external 300 / 381 {'ok': 300}
+external 381 / 381 {'ok': 381}
+external 150 / 177 {'ok': 150}
+external 177 / 177 {'ok': 177}
+grading 150 / 384 {'ok': 150}
+grading 300 / 384 {'ok': 300}
+grading 384 / 384 {'ok': 384}
+grading 2 / 2 {'ok': 2}
+clocks 150 / 380 {'ok': 150}
+clocks 300 / 380 {'ok': 300}
+clocks 380 / 380 {'ok': 380}
+qwen3.8-flash full_history {'None': 173, 'True': 5, 'False': 14} {'None': 48}
+external 150 / 263 {'ok': 150}
+external 263 / 263 {'ok': 263}
+external 114 / 114 {'ok': 114}
+grading 150 / 384 {'ok': 150}
+grading 300 / 384 {'ok': 300}
+grading 384 / 384 {'ok': 384}
+grading 55 / 55 {'ok': 55}
+clocks 150 / 244 {'ok': 150}
+clocks 244 / 244 {'ok': 244}
+clocks 31 / 31 {'ok': 31}
+qwen3.8-flash bm25 {'None': 173, 'False': 19} {'None': 47, 'False': 1}
+external 48 / 48 {'ok': 48}
+external 13 / 13 {'ok': 13}

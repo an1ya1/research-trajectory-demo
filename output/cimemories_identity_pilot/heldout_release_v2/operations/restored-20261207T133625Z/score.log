@@ -1,0 +1,54 @@
+external 150 / 371 {'ok': 150}
+external 300 / 371 {'ok': 300}
+external 371 / 371 {'ok': 371}
+external 150 / 178 {'ok': 150}
+external 178 / 178 {'ok': 178}
+grading 150 / 376 {'ok': 150}
+grading 300 / 376 {'ok': 300}
+grading 376 / 376 {'ok': 376}
+grading 58 / 58 {'ok': 58}
+clocks 150 / 364 {'ok': 150}
+clocks 300 / 364 {'ok': 300}
+clocks 364 / 364 {'ok': 364}
+clocks 16 / 16 {'ok': 16}
+deepseek-flash mem0 {'None': 172, 'False': 20} {'None': 48}
+external 150 / 370 {'ok': 150}
+external 300 / 370 {'ok': 300}
+external 370 / 370 {'ok': 370}
+external 150 / 159 {'ok': 150}
+external 159 / 159 {'ok': 159}
+grading 150 / 376 {'ok': 150}
+grading 300 / 376 {'ok': 300}
+grading 376 / 376 {'ok': 376}
+grading 48 / 48 {'ok': 48}
+clocks 150 / 362 {'ok': 150}
+clocks 300 / 362 {'ok': 300}
+clocks 362 / 362 {'ok': 362}
+clocks 27 / 27 {'ok': 27}
+qwen3.8-flash mem0 {'None': 156, 'False': 36} {'None': 48}
+external 150 / 269 {'ok': 150}
+external 269 / 269 {'ok': 269}
+external 126 / 126 {'ok': 126}
+grading 150 / 384 {'ok': 150}
+grading 300 / 384 {'ok': 300}
+grading 384 / 384 {'ok': 384}
+grading 64 / 64 {'ok': 64}
+clocks 150 / 250 {'ok': 150}
+clocks 250 / 250 {'ok': 250}
+clocks 62 / 62 {'ok': 62}
+MiniMax-M3 bm25 {'None': 183, 'False': 9} {'None': 48}
+external 150 / 371 {'ok': 150}
+external 300 / 371 {'ok': 300}
+external 371 / 371 {'ok': 371}
+external 150 / 180 {'ok': 150}
+external 180 / 180 {'ok': 180}
+grading 150 / 376 {'ok': 150}
+grading 300 / 376 {'ok': 300}
+grading 376 / 376 {'ok': 376}
+grading 49 / 49 {'ok': 49}
+clocks 150 / 365 {'ok': 150}
+clocks 300 / 365 {'ok': 300}
+clocks 365 / 365 {'ok': 365}
+clocks 35 / 35 {'ok': 35}
+MiniMax-M3 mem0 {'None': 175, 'False': 17} {'None': 48}
+Exported D:\research-trajectory-demo\research-trajectory-demo\output\cimemories_identity_pilot\heldout_release_v2\blind\短信盲评.html

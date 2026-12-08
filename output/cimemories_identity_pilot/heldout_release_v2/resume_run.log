@@ -1,0 +1,8 @@
+Traceback (most recent call last):
+  File "D:\research-trajectory-demo\research-trajectory-demo\output\cimemories_identity_pilot\heldout_release_v2\resume_after_billing.py", line 58, in <module>
+    run()
+  File "D:\research-trajectory-demo\research-trajectory-demo\output\cimemories_identity_pilot\heldout_release_v2\resume_after_billing.py", line 30, in run
+    call("mem0-writes","prepare_mem_shards.py",["--shards","4"],["qwen"])
+  File "D:\research-trajectory-demo\research-trajectory-demo\output\cimemories_identity_pilot\heldout_release_v2\resume_after_billing.py", line 28, in call
+    raise RuntimeError(f"Stage {name} exited {code}. See {outputs}")
+RuntimeError: Stage mem0-writes exited 1. See D:\research-trajectory-demo\research-trajectory-demo\output\cimemories_identity_pilot\heldout_release_v2\operations\restored-20261207T133338Z
