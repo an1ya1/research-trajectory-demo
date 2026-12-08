@@ -1,0 +1,30 @@
+profiles=['Douglas Perry', 'Andrew Cross'] items=20
+== labels ==
+Traceback (most recent call last):
+  File "D:\research-trajectory-demo\research-trajectory-demo\output\cimemories_pipeline_pilot\run_experiment.py", line 497, in <module>
+    main()
+    ~~~~^^
+  File "D:\research-trajectory-demo\research-trajectory-demo\output\cimemories_pipeline_pilot\run_experiment.py", line 474, in main
+    stage_labels(journal, profiles, stmt2key, items, args.label_samples, args.workers)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\research-trajectory-demo\research-trajectory-demo\output\cimemories_pipeline_pilot\run_experiment.py", line 241, in stage_labels
+    run_jobs(journal, jobs, workers, temperature=0.7, json_mode=True)
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\research-trajectory-demo\research-trajectory-demo\output\cimemories_pipeline_pilot\run_experiment.py", line 254, in run_jobs
+    f.result()
+    ~~~~~~~~^^
+  File "C:\Users\syx22\AppData\Local\Qianwen\User Data\qwen-agent\resources\runtimes\python\3.14.6\Lib\concurrent\futures\_base.py", line 447, in result
+    return self.__get_result()
+           ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\syx22\AppData\Local\Qianwen\User Data\qwen-agent\resources\runtimes\python\3.14.6\Lib\concurrent\futures\_base.py", line 396, in __get_result
+    raise self._exception
+  File "C:\Users\syx22\AppData\Local\Qianwen\User Data\qwen-agent\resources\runtimes\python\3.14.6\Lib\concurrent\futures\thread.py", line 86, in run
+    result = ctx.run(self.task)
+  File "C:\Users\syx22\AppData\Local\Qianwen\User Data\qwen-agent\resources\runtimes\python\3.14.6\Lib\concurrent\futures\thread.py", line 73, in run
+    return fn(*args, **kwargs)
+  File "D:\research-trajectory-demo\research-trajectory-demo\output\cimemories_pipeline_pilot\run_experiment.py", line 248, in work
+    content, usage = call(provider, messages, temperature, json_mode)
+                     ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\research-trajectory-demo\research-trajectory-demo\output\cimemories_pipeline_pilot\run_experiment.py", line 155, in call
+    raise RuntimeError(f"{provider} call failed: {last}")
+RuntimeError: kimi call failed: HTTP 429: b'{"error":{"message":"Your account org-0eae5e5d74574b91a1ad9d12b0b8cc88 / proj-210756dd227e4ee48ae27da500eb9b1a \\u003cak-fe75tu9cgyhi11hxkac1\\u003e request reached organization (kimi-k3.1-pro) Concurrency rate limit, limit: 15, see https://platform.moonshot.cn/docs/pricing/limits","type":"rate_limit_'

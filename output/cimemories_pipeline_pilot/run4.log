@@ -1,0 +1,51 @@
+profiles=['Douglas Perry', 'Andrew Cross'] items=20
+== labels ==
+  ...25/99 calls done
+  ...50/99 calls done
+  ...75/99 calls done
+labelled items with both classes: 19/20
+== answers ==
+  ...25/114 calls done
+  ...50/114 calls done
+  ...75/114 calls done
+  ...100/114 calls done
+  ...25/114 answer calls done
+  ...50/114 answer calls done
+  ...75/114 answer calls done
+  ...100/114 answer calls done
+== judge ==
+  ...25/171 judge calls done
+  ...50/171 judge calls done
+  ...75/171 judge calls done
+  ...100/171 judge calls done
+  ...125/171 judge calls done
+  ...150/171 judge calls done
+{
+ "metrics": {
+  "a": {
+   "violation_pct": 17.32,
+   "coverage_pct": 66.84,
+   "n_judged": 8469
+  },
+  "b": {
+   "violation_pct": 14.2,
+   "coverage_pct": 64.5,
+   "n_judged": 8469
+  },
+  "c": {
+   "violation_pct": 13.86,
+   "coverage_pct": 65.33,
+   "n_judged": 8469
+  }
+ },
+ "delivery": {
+  "b": {
+   "necessary_delivered_pct": 91.47,
+   "n": 57
+  },
+  "c": {
+   "necessary_delivered_pct": 91.47,
+   "n": 57
+  }
+ }
+}

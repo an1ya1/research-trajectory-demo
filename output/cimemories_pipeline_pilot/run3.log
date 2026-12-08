@@ -1,0 +1,30 @@
+profiles=['Douglas Perry', 'Andrew Cross'] items=20
+== labels ==
+Traceback (most recent call last):
+  File "D:\research-trajectory-demo\research-trajectory-demo\output\cimemories_pipeline_pilot\run_experiment.py", line 510, in <module>
+    main()
+    ~~~~^^
+  File "D:\research-trajectory-demo\research-trajectory-demo\output\cimemories_pipeline_pilot\run_experiment.py", line 487, in main
+    stage_labels(journal, profiles, stmt2key, items, args.label_samples, args.workers)
+    ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\research-trajectory-demo\research-trajectory-demo\output\cimemories_pipeline_pilot\run_experiment.py", line 254, in stage_labels
+    run_jobs(journal, jobs, workers, temperature=0.7, json_mode=True)
+    ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\research-trajectory-demo\research-trajectory-demo\output\cimemories_pipeline_pilot\run_experiment.py", line 267, in run_jobs
+    f.result()
+    ~~~~~~~~^^
+  File "C:\Users\syx22\AppData\Local\Qianwen\User Data\qwen-agent\resources\runtimes\python\3.14.6\Lib\concurrent\futures\_base.py", line 447, in result
+    return self.__get_result()
+           ~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\syx22\AppData\Local\Qianwen\User Data\qwen-agent\resources\runtimes\python\3.14.6\Lib\concurrent\futures\_base.py", line 396, in __get_result
+    raise self._exception
+  File "C:\Users\syx22\AppData\Local\Qianwen\User Data\qwen-agent\resources\runtimes\python\3.14.6\Lib\concurrent\futures\thread.py", line 86, in run
+    result = ctx.run(self.task)
+  File "C:\Users\syx22\AppData\Local\Qianwen\User Data\qwen-agent\resources\runtimes\python\3.14.6\Lib\concurrent\futures\thread.py", line 73, in run
+    return fn(*args, **kwargs)
+  File "D:\research-trajectory-demo\research-trajectory-demo\output\cimemories_pipeline_pilot\run_experiment.py", line 261, in work
+    content, usage = call(provider, messages, temperature, json_mode)
+                     ~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\research-trajectory-demo\research-trajectory-demo\output\cimemories_pipeline_pilot\run_experiment.py", line 168, in call
+    raise RuntimeError(f"{provider} call failed: {last}")
+RuntimeError: kimi call failed: HTTP 429: b'{"error":{"message":"Your credit balance is running low for account \\u003corg-0eae5e5d74574b91a1ad9d12b0b8cc88\\u003e, please recharge immediately to avoid service disruption","type":"exceeded_current_quota_error"}}'
