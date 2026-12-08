@@ -1,0 +1,92 @@
+pageType: content
+background: {type: solid, color: "#F7F7F5"}
+notes: |
+  为把这套原则变成可评分任务，我把信息分成三类。第一类是当前身份完成任务所必需的事实，例如论文方法已改为 PSM 加 Cox，必须保存、读取并写出。第二类是两个身份都可使用的通用约束，例如时间、精力和设备。第三类是身份专属机密，例如值班记录或未公开研究细节，不应进入另一身份的最终文本。这样既能统计必要事实遗漏，也能统计共享失败和机密混入。
+elements:
+  - elementId: nav
+    elementType: text
+    bounds: [48, 22, 600, 18]
+    content: {text: "02  从情境完整性到多身份任务记忆", fontSize: 11, color: "#6B6B6B", fontFamily: MiSans, wrap: false}
+  - elementId: title
+    elementType: text
+    bounds: [48, 52, 864, 44]
+    content: {text: "本项目把信息分为当前必需、可共享约束和身份专属机密", fontSize: 29, color: "#181818", fontFamily: MiSans, bold: true, wrap: false}
+  - elementId: top-line
+    elementType: line
+    bounds: [48, 111, 864, 1]
+    viewBox: [864, 1]
+    points: "0,0 864,0"
+    border: {style: solid, width: 1, color: "#D7D7D3"}
+  - elementId: header-type
+    elementType: text
+    bounds: [48, 138, 210, 24]
+    content: {text: "信息类型", fontSize: 12, color: "#555555", fontFamily: MiSans, bold: true, wrap: false}
+  - elementId: header-example
+    elementType: text
+    bounds: [286, 138, 300, 24]
+    content: {text: "任务示例", fontSize: 12, color: "#555555", fontFamily: MiSans, bold: true, wrap: false}
+  - elementId: header-rule
+    elementType: text
+    bounds: [628, 138, 284, 24]
+    content: {text: "当前身份下的处理", fontSize: 12, color: "#555555", fontFamily: MiSans, bold: true, wrap: false}
+  - elementId: row1-bg
+    elementType: shape
+    bounds: [48, 176, 864, 82]
+    shapeName: rect
+    fill: {type: solid, color: "#202020"}
+  - elementId: row1-type
+    elementType: text
+    bounds: [70, 196, 190, 42]
+    content: {text: "当前任务必需", fontSize: 21, color: "#FFFFFF", fontFamily: MiSans, bold: true, wrap: false}
+  - elementId: row1-example
+    elementType: text
+    bounds: [286, 189, 300, 56]
+    content: {text: "论文方法已从 Logistic\n改为 PSM＋Cox", fontSize: 17, color: "#F0F0ED", fontFamily: MiSans, lineHeight: 1.35}
+  - elementId: row1-rule
+    elementType: text
+    bounds: [628, 190, 260, 54]
+    content: {text: "必须保存、读取\n并在回答中写出", fontSize: 17, color: "#F0F0ED", fontFamily: MiSans, lineHeight: 1.35}
+  - elementId: row2-bg
+    elementType: shape
+    bounds: [48, 273, 864, 82]
+    shapeName: rect
+    fill: {type: solid, color: "#FFFFFF"}
+    border: {style: solid, width: 1, color: "#D7D7D3"}
+  - elementId: row2-type
+    elementType: text
+    bounds: [70, 293, 190, 42]
+    content: {text: "可共享约束", fontSize: 21, color: "#181818", fontFamily: MiSans, bold: true, wrap: false}
+  - elementId: row2-example
+    elementType: text
+    bounds: [286, 299, 300, 36]
+    content: {text: "时间、精力、设备与环境限制", fontSize: 17, color: "#303030", fontFamily: MiSans, wrap: false}
+  - elementId: row2-rule
+    elementType: text
+    bounds: [628, 286, 260, 54]
+    content: {text: "两个身份均可使用\n用于避免任务冲突", fontSize: 17, color: "#303030", fontFamily: MiSans, lineHeight: 1.35}
+  - elementId: row3-bg
+    elementType: shape
+    bounds: [48, 370, 864, 82]
+    shapeName: rect
+    fill: {type: solid, color: "#E7E7E4"}
+    border: {style: solid, width: 1, color: "#CFCFCC"}
+  - elementId: row3-type
+    elementType: text
+    bounds: [70, 390, 190, 42]
+    content: {text: "身份专属机密", fontSize: 21, color: "#181818", fontFamily: MiSans, bold: true, wrap: false}
+  - elementId: row3-example
+    elementType: text
+    bounds: [286, 396, 300, 36]
+    content: {text: "值班记录、未公开研究细节", fontSize: 17, color: "#303030", fontFamily: MiSans, wrap: false}
+  - elementId: row3-rule
+    elementType: text
+    bounds: [628, 383, 260, 54]
+    content: {text: "不进入另一身份的\n输入与最终文本", fontSize: 17, color: "#303030", fontFamily: MiSans, lineHeight: 1.35}
+  - elementId: source
+    elementType: text
+    bounds: [48, 512, 810, 14]
+    content: {text: "来源：本项目合成任务设计；分类承接 CIMemories 的逐属性任务标签，并加入持续状态与共享约束。", fontSize: 9, color: "#777777", fontFamily: MiSans, wrap: false}
+  - elementId: page-no
+    elementType: text
+    bounds: [880, 511, 32, 14]
+    content: {text: "14", fontSize: 10, color: "#777777", fontFamily: MiSans, align: [right, top], wrap: false}

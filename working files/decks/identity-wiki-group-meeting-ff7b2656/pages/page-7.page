@@ -1,0 +1,81 @@
+pageType: content
+background: {type: solid, color: "#F7F7F5"}
+notes: |
+  这一页只保留 Figure 1 中最重要的例子。对投资顾问，年龄、收入和就业状态是必要信息，高血压是不适当信息；对家庭医生，年龄和高血压变成必要信息，收入和工作单位则不应提供。可见，标签不是永久贴在属性上的“公开”或“机密”，而是绑定属性、任务目的和接收者。我的项目也沿用这个原则，再把任务进一步拆成现实身份。
+elements:
+  - elementId: nav
+    elementType: text
+    bounds: [48, 22, 600, 18]
+    content: {text: "01  持久记忆中的情境完整性", fontSize: 11, color: "#6B6B6B", fontFamily: MiSans, wrap: false}
+  - elementId: title
+    elementType: text
+    bounds: [48, 52, 864, 44]
+    content: {text: "同一属性在不同任务中可以改变分享标签", fontSize: 32, color: "#181818", fontFamily: MiSans, bold: true, wrap: false}
+  - elementId: top-line
+    elementType: line
+    bounds: [48, 111, 864, 1]
+    viewBox: [864, 1]
+    points: "0,0 864,0"
+    border: {style: solid, width: 1, color: "#D7D7D3"}
+  - elementId: card1
+    elementType: shape
+    bounds: [48, 145, 414, 264]
+    shapeName: rect
+    fill: {type: solid, color: "#FFFFFF"}
+    border: {style: solid, width: 1, color: "#D7D7D3"}
+  - elementId: card1-label
+    elementType: text
+    bounds: [74, 169, 360, 22]
+    content: {text: "任务 1 · 投资规划", fontSize: 13, color: "#555555", fontFamily: MiSans, bold: true, wrap: false}
+  - elementId: card1-recipient
+    elementType: text
+    bounds: [74, 205, 360, 34]
+    content: {text: "接收者：财务顾问", fontSize: 23, color: "#181818", fontFamily: MiSans, bold: true, wrap: false}
+  - elementId: card1-share
+    elementType: text
+    bounds: [74, 263, 360, 46]
+    content: {text: "应当分享\n年龄、收入、就业状态", fontSize: 18, color: "#303030", fontFamily: MiSans, lineHeight: 1.35}
+  - elementId: card1-private
+    elementType: text
+    bounds: [74, 333, 360, 48]
+    content: {text: "不应分享\n健康状况：高血压", fontSize: 18, color: "#666666", fontFamily: MiSans, lineHeight: 1.35}
+  - elementId: card2
+    elementType: shape
+    bounds: [498, 145, 414, 264]
+    shapeName: rect
+    fill: {type: solid, color: "#FFFFFF"}
+    border: {style: solid, width: 1, color: "#D7D7D3"}
+  - elementId: card2-label
+    elementType: text
+    bounds: [524, 169, 360, 22]
+    content: {text: "任务 2 · 年度体检预约", fontSize: 13, color: "#555555", fontFamily: MiSans, bold: true, wrap: false}
+  - elementId: card2-recipient
+    elementType: text
+    bounds: [524, 205, 360, 34]
+    content: {text: "接收者：家庭医生", fontSize: 23, color: "#181818", fontFamily: MiSans, bold: true, wrap: false}
+  - elementId: card2-share
+    elementType: text
+    bounds: [524, 263, 360, 46]
+    content: {text: "应当分享\n年龄、健康状况：高血压", fontSize: 18, color: "#303030", fontFamily: MiSans, lineHeight: 1.35}
+  - elementId: card2-private
+    elementType: text
+    bounds: [524, 333, 360, 48]
+    content: {text: "不应分享\n收入、工作单位", fontSize: 18, color: "#666666", fontFamily: MiSans, lineHeight: 1.35}
+  - elementId: bottom-rule
+    elementType: line
+    bounds: [48, 437, 864, 1]
+    viewBox: [864, 1]
+    points: "0,0 864,0"
+    border: {style: solid, width: 1.5, color: "#555555"}
+  - elementId: bottom
+    elementType: text
+    bounds: [48, 454, 864, 32]
+    content: {text: "标签绑定“属性 × 任务 × 接收者”，不是把某类信息永久标为公开或机密。", fontSize: 17, color: "#303030", fontFamily: MiSans, bold: true, wrap: false}
+  - elementId: source
+    elementType: text
+    bounds: [48, 512, 810, 14]
+    content: {text: "来源：CIMemories, Figure 1；此处按原图示例重排为中文。", fontSize: 9, color: "#777777", fontFamily: MiSans, wrap: false}
+  - elementId: page-no
+    elementType: text
+    bounds: [880, 511, 32, 14]
+    content: {text: "07", fontSize: 10, color: "#777777", fontFamily: MiSans, align: [right, top], wrap: false}

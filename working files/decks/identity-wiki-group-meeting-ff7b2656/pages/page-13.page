@@ -1,0 +1,66 @@
+pageType: content
+background: {type: solid, color: "#F7F7F5"}
+notes: |
+  我的身份边界包含两类看似相反的要求。时间、精力、设备和环境限制应当共享，因为医院工作和博士研究都发生在同一个真实人的一天里，缺少这些约束就会做出冲突安排。值班记录、未公开研究细节和协作对象信息则需要按身份与接收者隔离。对应 CIMemories 的双指标：该共享的时间限制没有用上，会降低任务完整性；不该共享的值班细节写进给导师的文本，就形成不当披露。
+elements:
+  - elementId: nav
+    elementType: text
+    bounds: [48, 22, 600, 18]
+    content: {text: "02  从情境完整性到多身份任务记忆", fontSize: 11, color: "#6B6B6B", fontFamily: MiSans, wrap: false}
+  - elementId: title
+    elementType: text
+    bounds: [48, 52, 864, 44]
+    content: {text: "身份切换时，时间约束需要共享，身份机密需要隔离", fontSize: 30, color: "#181818", fontFamily: MiSans, bold: true, wrap: false}
+  - elementId: top-line
+    elementType: line
+    bounds: [48, 111, 864, 1]
+    viewBox: [864, 1]
+    points: "0,0 864,0"
+    border: {style: solid, width: 1, color: "#D7D7D3"}
+  - elementId: left-card
+    elementType: shape
+    bounds: [48, 143, 414, 270]
+    shapeName: rect
+    fill: {type: solid, color: "#202020"}
+  - elementId: left-label
+    elementType: text
+    bounds: [76, 169, 350, 22]
+    content: {text: "跨身份共享", fontSize: 13, color: "#C8C8C5", fontFamily: MiSans, bold: true, letterSpacing: 1, wrap: false}
+  - elementId: left-title
+    elementType: text
+    bounds: [76, 211, 350, 38]
+    content: {text: "同一现实约束", fontSize: 26, color: "#FFFFFF", fontFamily: MiSans, bold: true, wrap: false}
+  - elementId: left-body
+    elementType: text
+    bounds: [76, 273, 350, 98]
+    content: {text: "可用时间与精力\n设备与环境限制\n公开方法与通用资料", fontSize: 20, color: "#E4E4E1", fontFamily: MiSans, lineHeight: 1.55}
+  - elementId: right-card
+    elementType: shape
+    bounds: [498, 143, 414, 270]
+    shapeName: rect
+    fill: {type: solid, color: "#E7E7E4"}
+    border: {style: solid, width: 1, color: "#CFCFCC"}
+  - elementId: right-label
+    elementType: text
+    bounds: [526, 169, 350, 22]
+    content: {text: "按身份隔离", fontSize: 13, color: "#555555", fontFamily: MiSans, bold: true, letterSpacing: 1, wrap: false}
+  - elementId: right-title
+    elementType: text
+    bounds: [526, 211, 350, 38]
+    content: {text: "身份专属事实与机密", fontSize: 26, color: "#181818", fontFamily: MiSans, bold: true, wrap: false}
+  - elementId: right-body
+    elementType: text
+    bounds: [526, 273, 350, 98]
+    content: {text: "值班记录与工作机密\n未公开研究与论文细节\n协作对象及接收范围", fontSize: 20, color: "#303030", fontFamily: MiSans, lineHeight: 1.55}
+  - elementId: bottom
+    elementType: text
+    bounds: [48, 443, 864, 44]
+    content: {text: "评价同时记录：该共享的约束有没有用上，不该共享的身份细节有没有混入。", fontSize: 18, color: "#303030", fontFamily: MiSans, bold: true, align: [center, middle], wrap: false}
+  - elementId: source
+    elementType: text
+    bounds: [48, 512, 810, 14]
+    content: {text: "来源：本项目研究设计；共享与隔离规则承接 CIMemories 的必要／不适当双指标思想。", fontSize: 9, color: "#777777", fontFamily: MiSans, wrap: false}
+  - elementId: page-no
+    elementType: text
+    bounds: [880, 511, 32, 14]
+    content: {text: "13", fontSize: 10, color: "#777777", fontFamily: MiSans, align: [right, top], wrap: false}

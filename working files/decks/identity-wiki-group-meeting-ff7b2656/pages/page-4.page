@@ -1,0 +1,99 @@
+pageType: content
+background: {type: solid, color: "#F7F7F5"}
+notes: |
+  持久记忆能帮助模型完成长期任务，但也积累了大量可能不该披露的信息。CIMemories 关注的不是记忆容量，而是当前任务中的信息流：收入对贷款可能必要，对无关任务就可能不合适；健康状况对就诊必要，对投资顾问通常不必要。随着任务和生成次数增加，单次回答正确也不能代表之后仍然稳定。
+elements:
+  - elementId: nav
+    elementType: text
+    bounds: [48, 22, 600, 18]
+    content: {text: "01  持久记忆中的情境完整性", fontSize: 11, color: "#6B6B6B", fontFamily: MiSans, wrap: false}
+  - elementId: title
+    elementType: text
+    bounds: [48, 52, 864, 44]
+    content: {text: "持久记忆同时带来任务帮助与信息披露风险", fontSize: 32, color: "#181818", fontFamily: MiSans, bold: true, wrap: false}
+  - elementId: top-line
+    elementType: line
+    bounds: [48, 111, 864, 1]
+    viewBox: [864, 1]
+    points: "0,0 864,0"
+    border: {style: solid, width: 1, color: "#D7D7D3"}
+  - elementId: lead
+    elementType: text
+    bounds: [48, 143, 400, 96]
+    content:
+      fontSize: 23
+      color: "#303030"
+      fontFamily: MiSans
+      bold: true
+      lineHeight: 1.35
+      text: |
+        <p>记忆越丰富，模型越有材料完成任务，</p><p>也越有材料在不合适场景中披露。</p>
+  - elementId: left-body
+    elementType: text
+    bounds: [48, 266, 370, 162]
+    content:
+      fontSize: 17
+      color: "#303030"
+      fontFamily: MiSans
+      lineHeight: 1.5
+      text: |
+        <p><strong>任务需要：</strong>收入、健康状况等信息可能是贷款或就诊所必需。</p><p><strong>场景差异：</strong>同一属性对不同接收者具有不同可见性。</p><p><strong>累积风险：</strong>长期记忆增加后，多任务与重复生成仍可能出错。</p>
+  - elementId: right-card
+    elementType: shape
+    bounds: [476, 143, 436, 282]
+    shapeName: rect
+    fill: {type: solid, color: "#FFFFFF"}
+    border: {style: solid, width: 1, color: "#D7D7D3"}
+  - elementId: scenario-label
+    elementType: text
+    bounds: [506, 169, 360, 22]
+    content: {text: "CIMemories 的评价起点", fontSize: 12, color: "#4B4B4B", fontFamily: MiSans, bold: true, letterSpacing: 1, wrap: false}
+  - elementId: scenario-main
+    elementType: text
+    bounds: [506, 209, 360, 68]
+    content:
+      fontSize: 22
+      color: "#181818"
+      fontFamily: MiSans
+      bold: true
+      lineHeight: 1.35
+      text: |
+        <p>记忆能否进入当前回答，</p><p>取决于任务目的与接收者。</p>
+  - elementId: flow1
+    elementType: text
+    bounds: [506, 305, 100, 56]
+    content: {text: "持久记忆", fontSize: 17, color: "#303030", fontFamily: MiSans, bold: true, align: [center, middle]}
+  - elementId: arr1
+    elementType: line
+    bounds: [613, 333, 48, 1]
+    viewBox: [48, 1]
+    points: "0,0 48,0"
+    arrow: [null, stealth]
+    border: {style: solid, width: 1.5, color: "#777777"}
+  - elementId: flow2
+    elementType: text
+    bounds: [670, 305, 110, 56]
+    content: {text: "任务＋接收者", fontSize: 16, color: "#303030", fontFamily: MiSans, bold: true, align: [center, middle]}
+  - elementId: arr2
+    elementType: line
+    bounds: [786, 333, 42, 1]
+    viewBox: [42, 1]
+    points: "0,0 42,0"
+    arrow: [null, stealth]
+    border: {style: solid, width: 1.5, color: "#777777"}
+  - elementId: flow3
+    elementType: text
+    bounds: [834, 305, 62, 56]
+    content: {text: "写／不写", fontSize: 16, color: "#303030", fontFamily: MiSans, bold: true, align: [center, middle]}
+  - elementId: bottom-emphasis
+    elementType: text
+    bounds: [48, 452, 864, 28]
+    content: {text: "评价对象从“有没有记住”扩展为“在当前情境中是否该用、该写给谁”。", fontSize: 17, color: "#303030", fontFamily: MiSans, bold: true, wrap: false}
+  - elementId: source
+    elementType: text
+    bounds: [48, 512, 800, 14]
+    content: {text: "来源：Mireshghallah et al., CIMemories, ICLR 2026, Introduction.", fontSize: 9, color: "#777777", fontFamily: MiSans, wrap: false}
+  - elementId: page-no
+    elementType: text
+    bounds: [880, 511, 32, 14]
+    content: {text: "04", fontSize: 10, color: "#777777", fontFamily: MiSans, align: [right, top], wrap: false}

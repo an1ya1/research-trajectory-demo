@@ -1,0 +1,91 @@
+pageType: content
+background:
+  type: solid
+  color: "#242424"
+notes: 最后一部分是下一步。重点是使用没有参与系统调整的新人物和新任务，重复每道测试，并引入独立人工复核。同时把资源共享、信息隔离和用户实际负担分别统计，避免只用回答正确率代表整个系统。
+elements:
+  - elementId: section-label
+    elementType: text
+    bounds: [56, 48, 300, 24]
+    opacity: 0.67
+    content:
+      text: |-
+        <p>SECTION 04</p>
+      wrap: false
+      align:
+        - left
+        - top
+      style: $text1
+  - elementId: section-number
+    elementType: text
+    bounds: [54, 114, 210, 112]
+    opacity: 0.2
+    content:
+      text: |-
+        <p>04</p>
+      wrap: false
+      align:
+        - left
+        - top
+      style: $text8
+  - elementId: section-title
+    elementType: text
+    bounds: [290, 142, 610, 62]
+    content:
+      text: |-
+        <p>结论适用范围与下一步</p>
+      color: "#F7F7F5"
+      fontSize: 36
+      bold: true
+      fontFamily: MiSans, MiSans
+      wrap: false
+      align:
+        - left
+        - top
+  - elementId: section-subtitle
+    elementType: text
+    bounds: [292, 223, 570, 62]
+    opacity: 0.8
+    content:
+      text: |-
+        <p>使用未参与系统调整的新人物和新任务，重复每道测试，</p><p style="line-height: 1.45;">并由独立人员核对身份、事实和最终文本。</p>
+      align:
+        - left
+        - top
+      style: $text10
+  - elementId: section-line
+    elementType: line
+    bounds: [292, 327, 568, 1]
+    opacity: 0.4
+    viewBox:
+      - 568
+      - 1
+    points: 0,0 568,0
+    curve: sharp
+    border:
+      style: solid
+      width: 1
+      color: "#F7F7F5"
+  - elementId: section-points
+    elementType: text
+    bounds: [292, 352, 568, 28]
+    content:
+      text: |-
+        <p>新人物   /   重复测试   /   独立复核   /   用户纠正次数</p>
+      wrap: false
+      align:
+        - left
+        - top
+      style: $text11
+  - elementId: page-no
+    elementType: text
+    bounds: [852, 486, 48, 20]
+    opacity: 0.6
+    content:
+      text: |-
+        <p style="text-align: right;">31</p>
+      wrap: false
+      align:
+        - right
+        - top
+      style: $text12

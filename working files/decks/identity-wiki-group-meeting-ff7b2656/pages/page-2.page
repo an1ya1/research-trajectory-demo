@@ -1,0 +1,112 @@
+pageType: table_of_contents
+background: {type: solid, color: "#F7F7F5"}
+notes: |
+  汇报共四部分。第一部分介绍 CIMemories 的用户画像、任务标签、评价指标和主要结果；第二部分说明它与本项目的承接关系，重点引出身份切换、最新状态、必要共享和机密隔离；第三部分详细汇报实验材料、测试流程、对照条件和具体案例；最后说明结论限制和下一轮安排。
+elements:
+  - elementId: kicker
+    elementType: text
+    bounds: [48, 38, 300, 22]
+    content: {text: "CONTENTS", fontSize: 12, color: "#303030", fontFamily: MiSans, bold: true, letterSpacing: 1, wrap: false}
+  - elementId: title
+    elementType: text
+    bounds: [48, 73, 500, 52]
+    content: {text: "汇报结构", fontSize: 36, color: "#181818", fontFamily: MiSans, bold: true, wrap: false}
+  - elementId: side-note
+    elementType: text
+    bounds: [655, 54, 257, 55]
+    content:
+      fontSize: 13
+      color: "#6B6B6B"
+      fontFamily: MiSans
+      align: [right, top]
+      lineHeight: 1.45
+      text: |
+        <p>论文评价 → 身份问题</p><p>实验结果 → 下一步</p>
+  - elementId: line1
+    elementType: line
+    bounds: [48, 151, 864, 1]
+    viewBox: [864, 1]
+    points: "0,0 864,0"
+    border: {style: solid, width: 1, color: "#CFCFCC"}
+  - elementId: row1-no
+    elementType: text
+    bounds: [48, 174, 60, 38]
+    content: {text: "01", fontSize: 26, color: "#303030", fontFamily: MiSans, bold: true, wrap: false}
+  - elementId: row1-title
+    elementType: text
+    bounds: [132, 170, 420, 30]
+    content: {text: "持久记忆中的情境完整性", fontSize: 22, color: "#181818", fontFamily: MiSans, bold: true, wrap: false}
+  - elementId: row1-sub
+    elementType: text
+    bounds: [132, 204, 650, 26]
+    content: {text: "CIMemories：用户属性、任务情境、分享标签与双指标评价", fontSize: 14, color: "#666666", fontFamily: MiSans, wrap: false}
+  - elementId: row1-page
+    elementType: text
+    bounds: [820, 180, 92, 24]
+    content: {text: "03—10", fontSize: 14, color: "#666666", fontFamily: MiSans, align: [right, top], wrap: false}
+  - elementId: line2
+    elementType: line
+    bounds: [48, 240, 864, 1]
+    viewBox: [864, 1]
+    points: "0,0 864,0"
+    border: {style: solid, width: 1, color: "#DDDDDA"}
+  - elementId: row2-no
+    elementType: text
+    bounds: [48, 263, 60, 38]
+    content: {text: "02", fontSize: 26, color: "#303030", fontFamily: MiSans, bold: true, wrap: false}
+  - elementId: row2-title
+    elementType: text
+    bounds: [132, 259, 470, 30]
+    content: {text: "从情境完整性到多身份任务记忆", fontSize: 22, color: "#181818", fontFamily: MiSans, bold: true, wrap: false}
+  - elementId: row2-sub
+    elementType: text
+    bounds: [132, 293, 660, 26]
+    content: {text: "现实身份、时间状态、通用约束共享、身份机密隔离", fontSize: 14, color: "#666666", fontFamily: MiSans, wrap: false}
+  - elementId: row2-page
+    elementType: text
+    bounds: [820, 269, 92, 24]
+    content: {text: "11—17", fontSize: 14, color: "#666666", fontFamily: MiSans, align: [right, top], wrap: false}
+  - elementId: line3
+    elementType: line
+    bounds: [48, 329, 864, 1]
+    viewBox: [864, 1]
+    points: "0,0 864,0"
+    border: {style: solid, width: 1, color: "#DDDDDA"}
+  - elementId: row3-no
+    elementType: text
+    bounds: [48, 352, 60, 38]
+    content: {text: "03", fontSize: 26, color: "#303030", fontFamily: MiSans, bold: true, wrap: false}
+  - elementId: row3-title
+    elementType: text
+    bounds: [132, 348, 420, 30]
+    content: {text: "多身份记忆实验", fontSize: 22, color: "#181818", fontFamily: MiSans, bold: true, wrap: false}
+  - elementId: row3-sub
+    elementType: text
+    bounds: [132, 382, 650, 26]
+    content: {text: "任务材料、测试流程、对照条件、具体案例与最终结果", fontSize: 14, color: "#666666", fontFamily: MiSans, wrap: false}
+  - elementId: row3-page
+    elementType: text
+    bounds: [820, 358, 92, 24]
+    content: {text: "18—30", fontSize: 14, color: "#666666", fontFamily: MiSans, align: [right, top], wrap: false}
+  - elementId: line4
+    elementType: line
+    bounds: [48, 418, 864, 1]
+    viewBox: [864, 1]
+    points: "0,0 864,0"
+    border: {style: solid, width: 1, color: "#DDDDDA"}
+  - elementId: row4-no
+    elementType: text
+    bounds: [48, 441, 60, 38]
+    content: {text: "04", fontSize: 26, color: "#303030", fontFamily: MiSans, bold: true, wrap: false}
+  - elementId: row4-title
+    elementType: text
+    bounds: [132, 437, 560, 30]
+    content: {text: "结论适用范围与下一步", fontSize: 22, color: "#181818", fontFamily: MiSans, bold: true, wrap: false}
+  - elementId: row4-page
+    elementType: text
+    bounds: [820, 447, 92, 24]
+    content: {text: "31—33", fontSize: 14, color: "#666666", fontFamily: MiSans, align: [right, top], wrap: false}
+  - elementId: footer
+    elementType: text
+    bounds: [880, 511, 32, 14]
+    content: {text: "02", fontSize: 10, color: "#777777", fontFamily: MiSans, align: [right, top], wrap: false}

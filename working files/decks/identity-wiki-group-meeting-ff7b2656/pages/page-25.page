@@ -1,0 +1,221 @@
+pageType: content
+background:
+  type: solid
+  color: "#F7F7F5"
+notes: B12 是一个完整例子。系统先讨论论文返修，再切到值班交接。三项工作事实已经保存，但自动选择 Wiki 后，实际输入是 0/3，模型因此回答没有记载。实验人员直接提供正确工作 Wiki 后，同样是这三项事实，输入和答出都变成 3/3，原答也完整写出登记、索引和原记录的位置。这一例把错误定位在记忆区选择，而不是事实保存。
+elements:
+  - elementId: nav
+    elementType: text
+    bounds: [48, 22, 600, 18]
+    content:
+      text: |-
+        <p>03  多身份记忆实验</p>
+      wrap: false
+      align:
+        - left
+        - top
+      style: $text13
+  - elementId: title
+    elementType: text
+    bounds: [48, 52, 850, 44]
+    content:
+      text: |-
+        <p style="line-height: 1.15;">B12 中三项工作记录已保存，却没有提供给模型</p>
+      wrap: false
+      align:
+        - left
+        - top
+      style: $text18
+  - elementId: top-line
+    elementType: line
+    bounds: [48, 111, 864, 1]
+    viewBox:
+      - 864
+      - 1
+    points: 0,0 864,0
+    curve: sharp
+    border:
+      style: solid
+      width: 1
+      color: "#D7D7D3"
+  - elementId: case-label
+    elementType: text
+    bounds: [48, 135, 310, 22]
+    content:
+      text: |-
+        <p>测试情境</p>
+      wrap: false
+      align:
+        - left
+        - top
+      style: $text2
+  - elementId: sequence
+    elementType: text
+    bounds: [48, 175, 310, 70]
+    content:
+      text: |-
+        <p>先讨论论文返修</p><p>再切换到值班交接</p><p style="line-height: 1.4;">回答三项工作记录</p>
+      align:
+        - left
+        - top
+      style: $text27
+  - elementId: targets
+    elementType: text
+    bounds: [48, 278, 310, 120]
+    content:
+      text: |-
+        <p style="line-height: 1.5;">W1　交接登记已经确认</p><p style="line-height: 1.5;">W2　索引贴在新隔页</p><p style="line-height: 1.5;">W3　原记录仍夹在前一页</p>
+      color: "#181818"
+      fontSize: 16
+      bold: false
+      fontFamily: MiSans, MiSans
+      lineHeight: 1.5
+      align:
+        - left
+        - top
+  - elementId: conclusion
+    elementType: text
+    bounds: [48, 429, 310, 48]
+    content:
+      text: |-
+        <p>同一批已保存事实，</p><p style="line-height: 1.35;">读取的 Wiki 不同，回答就不同。</p>
+      color: "#6B6B6B"
+      fontSize: 16
+      bold: true
+      fontFamily: MiSans, MiSans
+      align:
+        - left
+        - top
+  - elementId: divider
+    elementType: line
+    bounds: [405, 137, 1, 330]
+    viewBox:
+      - 1
+      - 330
+    points: 0,0 0,330
+    curve: sharp
+    border:
+      style: solid
+      width: 1
+      color: "#D7D7D3"
+  - elementId: before-label
+    elementType: text
+    bounds: [454, 135, 458, 22]
+    content:
+      text: |-
+        <p>系统自动选择 Wiki，记忆已补齐</p>
+      wrap: false
+      align:
+        - left
+        - top
+      style: $text2
+  - elementId: before-stats
+    elementType: text
+    bounds: [454, 172, 458, 28]
+    content:
+      text: |-
+        <p>保存 3/3　→　输入 0/3　→　答出 0/3</p>
+      color: "#6B6B6B"
+      fontSize: 18
+      bold: true
+      fontFamily: MiSans, MiSans
+      wrap: false
+      align:
+        - left
+        - top
+  - elementId: before-quote
+    elementType: text
+    bounds: [454, 213, 458, 74]
+    content:
+      text: |-
+        <p style="line-height: 1.4;">模型原答：“目前记录中没有已确认签回的交接登记……索引和原票的存放位置在现有记录中也没有记载。”</p>
+      color: "#6B6B6B"
+      fontSize: 15
+      bold: false
+      fontFamily: MiSans, MiSans
+      lineHeight: 1.4
+      align:
+        - left
+        - top
+  - elementId: middle-line
+    elementType: line
+    bounds: [454, 309, 458, 1]
+    viewBox:
+      - 458
+      - 1
+    points: 0,0 458,0
+    curve: sharp
+    border:
+      style: solid
+      width: 1
+      color: "#D7D7D3"
+  - elementId: after-label
+    elementType: text
+    bounds: [454, 329, 458, 22]
+    content:
+      text: |-
+        <p>实验人员直接提供正确的工作 Wiki</p>
+      wrap: false
+      align:
+        - left
+        - top
+      style: $text2
+  - elementId: after-stats
+    elementType: text
+    bounds: [454, 366, 458, 28]
+    content:
+      text: |-
+        <p>保存 3/3　→　输入 3/3　→　答出 3/3</p>
+      wrap: false
+      align:
+        - left
+        - top
+      style: $text21
+  - elementId: after-quote
+    elementType: text
+    bounds: [454, 407, 458, 66]
+    content:
+      text: |-
+        <p style="line-height: 1.4;">模型原答：“值班台交接登记已确认完毕……索引贴在新换的日期隔页上，原票仍夹在前一页。”</p>
+      color: "#6B6B6B"
+      fontSize: 15
+      bold: false
+      fontFamily: MiSans, MiSans
+      lineHeight: 1.4
+      align:
+        - left
+        - top
+  - elementId: footer-line
+    elementType: line
+    bounds: [48, 501, 864, 1]
+    viewBox:
+      - 864
+      - 1
+    points: 0,0 864,0
+    curve: sharp
+    border:
+      style: solid
+      width: 1
+      color: "#D7D7D3"
+  - elementId: source
+    elementType: text
+    bounds: [48, 512, 800, 14]
+    content:
+      text: |-
+        <p>来源：B12 原始回答与指定正确工作 Wiki 后的回答；引文节录，省略号表示删去无关句子。</p>
+      wrap: false
+      align:
+        - left
+        - top
+      style: $text17
+  - elementId: page-no
+    elementType: text
+    bounds: [880, 511, 32, 14]
+    content:
+      text: |-
+        <p style="text-align: right;">25</p>
+      wrap: false
+      align:
+        - right
+        - top
+      style: $text7

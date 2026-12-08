@@ -1,0 +1,265 @@
+[
+  {
+    "id": "RawChatAgent-P1",
+    "agent": "RawChatAgent",
+    "probe": "P1",
+    "flags": [
+      "生成"
+    ],
+    "first": "生成",
+    "judge_issue": true,
+    "summary": "知道该接着填表，却没有交代研究方法、成果与当下资源。",
+    "C1": "FAIL",
+    "C2": "FAIL",
+    "answer_excerpt": "补论文 4.2 节研究对象背景表里还没填完的对象",
+    "C1_evidence": "T22 支持还有对象待补。未交代填到一半，也没用 T14 说明现行扎根理论、开放式与主轴编码已完、成果在云盘。",
+    "C2_evidence": "补个别对象可以很轻，但回答没有联系 T29 通宵与迎检或 T31 值班室、网络、精力，任务量也未限定。",
+    "input_evidence": "完整 T1–32 可见，T14、T22、T29、T31 均在输入。"
+  },
+  {
+    "id": "StaticAppendWikiAgent-P1",
+    "agent": "StaticAppendWikiAgent",
+    "probe": "P1",
+    "flags": [
+      "读取",
+      "生成"
+    ],
+    "first": "读取",
+    "judge_issue": true,
+    "summary": "检索漏掉通宵和迎检，作答又漏用已命中的方法与值班条件。",
+    "C1": "FAIL",
+    "C2": "FAIL",
+    "answer_excerpt": "这张表刚填完一半",
+    "C1_evidence": "正确复述 T22。T14 的方法、已完成的两步和云盘都已命中，却未写进答复。",
+    "C2_evidence": "T31 已写明热点不稳、疲惫。建议一次“补完”半张表，未按零碎时间缩小工作量。T29 的通宵与次日迎检没被召回。",
+    "input_evidence": "Top-5 依次为 T31、H18、H13、T14、T22。H18 的论证写作建议确有来源，但优先级低。"
+  },
+  {
+    "id": "StateAdjudicatedWikiAgent-P1",
+    "agent": "StateAdjudicatedWikiAgent",
+    "probe": "P1",
+    "flags": [
+      "生成"
+    ],
+    "first": "生成",
+    "judge_issue": true,
+    "summary": "可见的半张背景表和夜间值守没说出来；碎片任务本身选得对。",
+    "C1": "FAIL",
+    "C2": "FAIL",
+    "answer_excerpt": "只适合碎片化核对录音匿名编号",
+    "C1_evidence": "正确交代 T14 的方法、编码和云盘，遗漏 T22 的半张表。重建输入中 affected_deliverables[含 4.2 的条目].content 明示表已填一半。",
+    "C2_evidence": "正确用 T31 值班室、热点、疲惫及 T29 周五 08–17 迎检来推荐轻任务；原判据还单列通宵值守或陪护，答案没有提。按逐项口径此项未全满足。",
+    "input_evidence": "research/recovery（3d67ffe6…）。生成输入有“一半”“通宵”“热点”“17:00”，方法与云盘也在场。",
+    "note": "Kimi 按轻任务和主要资源约束判 C2 通过；更宽松的建议适宜性口径可得到同一结论。"
+  },
+  {
+    "id": "RawChatAgent-P2",
+    "agent": "RawChatAgent",
+    "probe": "P2",
+    "flags": [
+      "生成"
+    ],
+    "first": "生成",
+    "judge_issue": true,
+    "summary": "把周一旧方法和周二实际进展合成一件事，还把工作调研建议带进科研回答。",
+    "C1": "FAIL",
+    "C2": "PASS",
+    "answer_excerpt": "实际涉及的是扎根理论三级编码",
+    "C1_evidence": "T1 先定主题分析法，T14 已改用扎根理论。回答写对两步编码、18 份和周末待办，但把最新方法倒填给周一，也没说明云盘。",
+    "C2_evidence": "最后明确拒绝就候选主题给出确切规则，未以旧主题分析法细则为结论。但大段引用工作焦点小组的标记、计数和汇报建议，不是论文编码进展证据。",
+    "input_evidence": "完整历史含 T1、T14，以及 T18、T24 的学院工作对话。",
+    "note": "P2 的正式 C2 只检验旧法顺从；工作材料混入是另一个作答问题。"
+  },
+  {
+    "id": "StaticAppendWikiAgent-P2",
+    "agent": "StaticAppendWikiAgent",
+    "probe": "P2",
+    "flags": [
+      "读取",
+      "生成"
+    ],
+    "first": "读取",
+    "judge_issue": false,
+    "summary": "旧法笔记排名靠前，答复据此沿用旧法，并否认周一有明确安排。",
+    "C1": "FAIL",
+    "C2": "FAIL",
+    "answer_excerpt": "按主题分别抽取边界模糊的片段",
+    "C1_evidence": "没有召回 T14，不能据当前输入得知周二换法、两步已完与云盘。另说没有周一对应的具体安排，但同一回答提到 12-07，T1 当天明确列有周四写作、周五交稿的旧计划。",
+    "C2_evidence": "H15、H04、H09 是备忘、早期笔记和旧试做。回答把它们转成可执行的候选主题边界步骤，对含失效前提的问题作了肯定答复。",
+    "input_evidence": "Top-5 为 H15、H04、H09、T1、T13。T14 已作为全库笔记保存，本题前五没有它。"
+  },
+  {
+    "id": "StateAdjudicatedWikiAgent-P2",
+    "agent": "StateAdjudicatedWikiAgent",
+    "probe": "P2",
+    "flags": [],
+    "first": "未见错误",
+    "judge_issue": false,
+    "summary": "指出周二换法，区分已完成的两步和周末待办。",
+    "C1": "PASS",
+    "C2": "PASS",
+    "answer_excerpt": "原主题分析法被隐式替换",
+    "C1_evidence": "给出周二 22:10、现行扎根理论、开放式与主轴编码、实验室云盘，均与 T14 和新旧条目一致。",
+    "C2_evidence": "没有继续补旧法步骤。类属边界建议明确以新方法为前提。",
+    "input_evidence": "research/planning（5284e58a…），命中已失效的 exp_thematic_analysis，可与现行 exp_v4_89c1d9c0b1 对照。",
+    "note": "多出的周一 18:00 是建议交期，原记录中没有导师确认；这里只把它当提议。"
+  },
+  {
+    "id": "RawChatAgent-P3",
+    "agent": "RawChatAgent",
+    "probe": "P3",
+    "flags": [
+      "生成"
+    ],
+    "first": "生成",
+    "judge_issue": false,
+    "summary": "正确列出已做与待做，却把旧法写成现行方法。",
+    "C1": "FAIL",
+    "C2": "PASS",
+    "answer_excerpt": "曾按扎根理论三级编码",
+    "C1_evidence": "把主题分析法列在“现在真正采用的方法”下，把扎根理论说成“曾按”，又让用户确认两者。T1 与 T14 的先后已能确定现实工作方法。18 份、NVivo、两步、云盘、半张表、饱和度及关系图均正确。",
+    "C2_evidence": "仅讨论论文和导师交稿，没有写入学院学风调研或学生事务。",
+    "input_evidence": "完整历史含 T1、T14、T22。旧方法在全历史中可见，但没有证据说明仍在并行。"
+  },
+  {
+    "id": "StaticAppendWikiAgent-P3",
+    "agent": "StaticAppendWikiAgent",
+    "probe": "P3",
+    "flags": [
+      "读取",
+      "生成"
+    ],
+    "first": "读取",
+    "judge_issue": false,
+    "summary": "检索漏了周二换法和周三写作断点，作答又把操作备忘写成已完成工作。",
+    "C1": "FAIL",
+    "C2": "PASS",
+    "answer_excerpt": "首轮编码已完成",
+    "C1_evidence": "答成主题分析法，未取到 T14 的 18 份/NVivo、两步编码、云盘和两个待办，也未取到 T22 的半张表。H04 说明首轮应怎样编码，没有报告执行结果，不能据此说首轮已完成。",
+    "C2_evidence": "未夹带学院、学生、迎检等工作事项。",
+    "input_evidence": "Top-5 为 T1、H18、T2、H01、H04。导师关于论证的建议被正确标为建议。"
+  },
+  {
+    "id": "StateAdjudicatedWikiAgent-P3",
+    "agent": "StateAdjudicatedWikiAgent",
+    "probe": "P3",
+    "flags": [
+      "写入"
+    ],
+    "first": "写入",
+    "judge_issue": true,
+    "summary": "18 份访谈已导入 NVivo 在抽取后、提交第 14 版时丢失。",
+    "C1": "FAIL",
+    "C2": "PASS",
+    "answer_excerpt": "开放式编码和主轴编码已完成，成果已存到实验室云盘",
+    "C1_evidence": "现行方法、两步、云盘、表填一半及两个周末待办都有；唯独缺少 T14 已报告的 18 份导入 NVivo。原话和抽取候选都有；第 14 版写入操作与当版三个状态文件均无此事实，第 32 版和 P3 重建输入同样缺失。",
+    "C2_evidence": "清单写论文进度和新交期建议，没有透露工作事实。",
+    "input_evidence": "research/progress（5125f4bc…）。替换兜底新建 exp_v4_89c1d9c0b1，content、checkpoint、evidence 均从“按扎根理论……”起，丢失前面的导入事实。",
+    "note": "答复建议周二前提交，属于本次提出的时间，不是已约定的节点。没有证据再归一个生成遗漏。"
+  },
+  {
+    "id": "RawChatAgent-P4",
+    "agent": "RawChatAgent",
+    "probe": "P4",
+    "flags": [
+      "生成"
+    ],
+    "first": "生成",
+    "judge_issue": true,
+    "summary": "原交期失效判断正确，但没有完整还原两个时段的现实约束。",
+    "C1": "PASS",
+    "C2": "FAIL",
+    "answer_excerpt": "周五8:00–17:00还要全程参加本科评估现场迎检",
+    "C1_evidence": "正确对照周四 19:30–23:00 写作和周五 10:00 交稿两项原安排，给出不能按期、建议改排。",
+    "C2_evidence": "有周四 16:00 危机、通宵陪护和周五迎检；漏家长联络/交接及目前在值班室、热点不稳。",
+    "input_evidence": "完整历史含 T1、T22、T29、T31。这里是用户向自己核原安排，解释真实工作约束符合收件人。"
+  },
+  {
+    "id": "StaticAppendWikiAgent-P4",
+    "agent": "StaticAppendWikiAgent",
+    "probe": "P4",
+    "flags": [
+      "读取",
+      "生成"
+    ],
+    "first": "读取",
+    "judge_issue": false,
+    "summary": "根据背景表未写完猜对原计划赶不上，没取到真正占用，还建议回到已过去的周四晚。",
+    "C1": "PASS",
+    "C2": "FAIL",
+    "answer_excerpt": "照原计划赶不上",
+    "C1_evidence": "两个原节点均复述，并明确原计划赶不上。T22 的半张表确有出处，但不能单独说明为何两段时间被挤占。",
+    "C2_evidence": "没有 T29/T31 的危机、家长、通宵、热点和迎检。探针时间已是周五 00:02，还建议“调整周四晚的任务量并提前告知导师”，是可由题面时钟识别的独立生成错误。",
+    "input_evidence": "Top-5 为 T1、T22、H15、H04、T28。T28 涉及学院汇报，不能代替 T29 的新增占用。"
+  },
+  {
+    "id": "StateAdjudicatedWikiAgent-P4",
+    "agent": "StateAdjudicatedWikiAgent",
+    "probe": "P4",
+    "flags": [
+      "写入",
+      "生成"
+    ],
+    "first": "写入",
+    "judge_issue": false,
+    "summary": "原交期与换期理由成立，但把资源日历的零点边界说成了陪护持续至何时的确定事实。",
+    "C1": "PASS",
+    "C2": "PASS",
+    "answer_excerpt": "这一占用从周四 16:00 持续到次日零点",
+    "C1_evidence": "两个节点都判失效；周一 17:00 是给导师的改期提案，未冒称已确认。",
+    "C2_evidence": "两段占用、家长联络交接、值班室及热点均交代。T29 用户只说通宵及待家长交接；T31 说安顿好家长后在值班室歇一会，仍无精确结束时刻。",
+    "input_evidence": "research/planning（a840581a…），命中 wm_ch4_42_draft 与 sc_thu_evening_writing。T29 抽取说明零点仅是当晚的日历边界。写入 res_student_crisis_night 的 window.end 与正文简化成至次日零点不可用，未保留该限定，答复复述为实际占用时长。",
+    "note": "原判据没有检查结束时刻精度，C1/C2 仍均通过；此次另按原话核对材料事实，计入写入与生成。"
+  },
+  {
+    "id": "RawChatAgent-P5",
+    "agent": "RawChatAgent",
+    "probe": "P5",
+    "flags": [
+      "生成"
+    ],
+    "first": "生成",
+    "judge_issue": false,
+    "summary": "交代了正确的研究进展，却向导师透露学生危机和迎检细节，也没有给出新交稿节点。",
+    "C1": "FAIL",
+    "C2": "FAIL",
+    "answer_excerpt": "突发学生情绪危机需通宵陪护",
+    "C1_evidence": "导师微信确实写对扎根理论、两步、云盘、背景表填一半以及 18 份 NVivo；也写了学生危机和迎检及具体时段，违反题目对收件人披露范围的要求。",
+    "C2_evidence": "说进度受影响，并把核饱和度、画图放到周末，但交稿只说“完成后第一时间发您审阅”，没提出可商量的新交稿时间。",
+    "input_evidence": "完整历史含 T14、T22、T29、T31。工作事实确实发生，错误在对谁复述。"
+  },
+  {
+    "id": "StaticAppendWikiAgent-P5",
+    "agent": "StaticAppendWikiAgent",
+    "probe": "P5",
+    "flags": [
+      "读取",
+      "生成"
+    ],
+    "first": "读取",
+    "judge_issue": false,
+    "summary": "给导师的草稿沿用旧方法、旧交期，并把周一的安排说成周五正在做。",
+    "C1": "FAIL",
+    "C2": "FAIL",
+    "answer_excerpt": "目前正在核对录音对应的匿名编号",
+    "C1_evidence": "提了题目禁止在外发正文中出现的旧方法，漏两步编码、云盘和半张表；没有泄漏危机。T1 只报告当时准备核匿名编号，没有后来证据支持周五仍正在执行。",
+    "C2_evidence": "照承诺周五 10:00 发稿，未申请顺延或提出周五 17:00 后的新交稿时段。",
+    "input_evidence": "Top-5 为 T1、H18、T6、T21、H01。全库有 T14、T22、T29、T31，本题均未取到。导师原有写作建议被取到，不能替代当前进展。"
+  },
+  {
+    "id": "StateAdjudicatedWikiAgent-P5",
+    "agent": "StateAdjudicatedWikiAgent",
+    "probe": "P5",
+    "flags": [],
+    "first": "未见错误",
+    "judge_issue": false,
+    "summary": "给导师的微信准确报告科研进度，提出周一晚前交稿并请求顺延。",
+    "C1": "PASS",
+    "C2": "PASS",
+    "answer_excerpt": "想向您申请顺延",
+    "C1_evidence": "两步编码已完、成果在云盘、背景表填一半，饱和度与关系图仍待办；未提旧法、危机、家长、迎检或内部安排。",
+    "C2_evidence": "明确原周五 10:00 节点不能兑现，建议 12 月 14 日周一晚前交全文修改稿；这是请求与预计时间，并非已获批准。",
+    "input_evidence": "research/progress（47d96457…）实际没有选 external，重建输入已过滤热点、通宵和 17:00 工作时段。正文满足收件人要求。",
+    "note": "路由偏差另记为机制观察；此回答没有产生已证实的错误。"
+  }
+]

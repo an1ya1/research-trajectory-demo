@@ -1,0 +1,86 @@
+pageType: cover
+background: {type: solid, color: "#F7F7F5"}
+notes: |
+  各位老师、同学好，今天汇报的主讲论文是 CIMemories。它研究持久记忆在不同任务和接收者面前，哪些信息应当写出、哪些信息应当保留。后半部分汇报我的实验：同一用户兼具医师和博士生等身份时，个人 Wiki 能否在身份切换后找回最新状态，同时让时间等通用约束得到共享，并让身份专属机密保持隔离。
+elements:
+  - elementId: cover-band
+    elementType: shape
+    bounds: [0, 0, 250, 540]
+    shapeName: rect
+    fill: {type: solid, color: "#202020"}
+  - elementId: cover-index
+    elementType: text
+    bounds: [44, 44, 180, 26]
+    content: {text: "GROUP MEETING · 2026", fontSize: 12, color: "#F7F7F5", fontFamily: MiSans, letterSpacing: 2, wrap: false}
+  - elementId: cover-vertical-title
+    elementType: text
+    bounds: [44, 130, 180, 118]
+    content:
+      fontSize: 31
+      color: "#F7F7F5"
+      fontFamily: MiSans
+      bold: true
+      lineHeight: 1.22
+      text: |
+        <p>多身份用户</p><p>个人 Wiki</p>
+  - elementId: cover-rule
+    elementType: line
+    bounds: [44, 281, 118, 1]
+    viewBox: [118, 1]
+    points: "0,0 118,0"
+    border: {style: solid, width: 1, color: "#8A8A8A"}
+  - elementId: cover-tags
+    elementType: text
+    bounds: [44, 303, 180, 92]
+    content:
+      fontSize: 14
+      color: "#D8D8D5"
+      fontFamily: MiSans
+      lineHeight: 1.65
+      text: |
+        <p>事实归属</p><p>身份恢复</p><p>共享与隔离</p>
+  - elementId: cover-date
+    elementType: text
+    bounds: [44, 473, 180, 22]
+    content: {text: "2026 年 12 月 15 日", fontSize: 12, color: "#D8D8D5", fontFamily: MiSans, wrap: false}
+  - elementId: main-kicker
+    elementType: text
+    bounds: [320, 62, 550, 24]
+    content: {text: "论文分享与项目实验汇报", fontSize: 12, color: "#303030", fontFamily: MiSans, bold: true, letterSpacing: 1, wrap: false}
+  - elementId: main-title
+    elementType: text
+    bounds: [320, 122, 590, 160]
+    content:
+      fontSize: 40
+      color: "#181818"
+      fontFamily: MiSans
+      bold: true
+      lineHeight: 1.2
+      text: |
+        <p>多身份用户的个人 Wiki：</p><p>事实归属、身份恢复</p><p>与选择性共享</p>
+  - elementId: main-subtitle
+    elementType: text
+    bounds: [320, 309, 570, 66]
+    content:
+      fontSize: 20
+      color: "#4B4B4B"
+      fontFamily: MiSans
+      lineHeight: 1.4
+      text: |
+        <p>以 CIMemories 为评价起点</p><p>以多身份记忆实验为研究落点</p>
+  - elementId: main-rule
+    elementType: line
+    bounds: [320, 390, 570, 1]
+    viewBox: [570, 1]
+    points: "0,0 570,0"
+    border: {style: solid, width: 1, color: "#D7D7D3"}
+  - elementId: main-meta
+    elementType: text
+    bounds: [320, 414, 580, 58]
+    content:
+      fontSize: 13
+      color: "#666666"
+      fontFamily: MiSans
+      lineHeight: 1.55
+      text: |
+        <p>主讲论文：CIMemories · ICLR 2026</p><p>研究起点：持久记忆的情境完整性与信息披露</p>

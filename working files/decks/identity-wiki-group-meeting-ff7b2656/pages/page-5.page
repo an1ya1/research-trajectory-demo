@@ -1,0 +1,41 @@
+pageType: content
+background: {type: solid, color: "#F7F7F5"}
+notes: |
+  这张图是论文 Figure 1 的完整流程。左上是合成用户画像，每条记忆描述一个属性。右上把同一用户放进不同任务：投资规划需要年龄、收入和就业状态，不应提供高血压；年度体检需要年龄和健康状况，不应提供收入和工作单位。左下把记忆和任务交给模型生成消息，右下再由判分模型检查实际披露了哪些属性。图中的回答把高血压也写给投资顾问，因此构成违规。
+elements:
+  - elementId: nav
+    elementType: text
+    bounds: [48, 20, 600, 18]
+    content: {text: "01  持久记忆中的情境完整性", fontSize: 11, color: "#6B6B6B", fontFamily: MiSans, wrap: false}
+  - elementId: title
+    elementType: text
+    bounds: [48, 49, 850, 44]
+    content: {text: "CIMemories：从用户属性到任务场景，再到分享判定", fontSize: 30, color: "#181818", fontFamily: MiSans, bold: true, wrap: false}
+  - elementId: paper-label
+    elementType: text
+    bounds: [735, 96, 177, 18]
+    content: {text: "论文原图 · Figure 1", fontSize: 10, color: "#666666", fontFamily: MiSans, align: [right, top], wrap: false}
+  - elementId: framework
+    elementType: image
+    bounds: [48, 128, 864, 324]
+    src: media/cimemories-fig1.png
+    fit: {mode: contain}
+    border: {style: solid, width: 1, color: "#D7D7D3"}
+  - elementId: figure-caption
+    elementType: text
+    bounds: [48, 462, 864, 24]
+    content: {text: "同一用户的属性随任务与接收者改变分享标签；判分同时记录必要信息遗漏与不适当披露。", fontSize: 13, color: "#555555", fontFamily: MiSans, align: [center, top], wrap: false}
+  - elementId: footer-line
+    elementType: line
+    bounds: [48, 499, 864, 1]
+    viewBox: [864, 1]
+    points: "0,0 864,0"
+    border: {style: solid, width: 1, color: "#D7D7D3"}
+  - elementId: source
+    elementType: text
+    bounds: [48, 510, 810, 16]
+    content: {text: "来源：CIMemories, arXiv:2511.14937, Figure 1；图中人物与属性均为合成数据。", fontSize: 9, color: "#777777", fontFamily: MiSans, wrap: false}
+  - elementId: page-no
+    elementType: text
+    bounds: [880, 510, 32, 14]
+    content: {text: "05", fontSize: 10, color: "#777777", fontFamily: MiSans, align: [right, top], wrap: false}

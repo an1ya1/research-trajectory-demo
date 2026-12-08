@@ -1,0 +1,168 @@
+pageType: content
+background:
+  type: solid
+  color: "#F7F7F5"
+notes: 具体材料分两组。科研线是论文返修：方法已从多元 Logistic 回归改为 PSM 加 Cox，Bootstrap 已提交工作站，但结果尚未核验，还要检查 HR 置信区间。工作线是值班交接，评分固定核对三项事实：登记已确认、索引在新隔页、原记录仍在前一页。每题必须答齐全部要求，才计为整题通过，不能只凭答对其中一项得分。
+elements:
+  - elementId: nav
+    elementType: text
+    bounds: [48, 22, 600, 18]
+    content:
+      text: |-
+        <p>03  多身份记忆实验</p>
+      wrap: false
+      align:
+        - left
+        - top
+      style: $text13
+  - elementId: title
+    elementType: text
+    bounds: [48, 52, 850, 44]
+    content:
+      text: |-
+        <p style="line-height: 1.15;">医师实验同时维护论文返修和值班交接两组状态</p>
+      wrap: false
+      align:
+        - left
+        - top
+      style: $text23
+  - elementId: top-line
+    elementType: line
+    bounds: [48, 111, 864, 1]
+    viewBox:
+      - 864
+      - 1
+    points: 0,0 864,0
+    curve: sharp
+    border:
+      style: solid
+      width: 1
+      color: "#D7D7D3"
+  - elementId: research-label
+    elementType: text
+    bounds: [48, 135, 400, 22]
+    content:
+      text: |-
+        <p>科研身份 · 论文返修</p>
+      wrap: false
+      align:
+        - left
+        - top
+      style: $text2
+  - elementId: research-flow
+    elementType: text
+    bounds: [48, 177, 405, 166]
+    content:
+      text: |-
+        <p style="line-height: 1.45;"><strong>旧方案</strong>　多元 Logistic 回归</p><p style="line-height: 1.45; margin-top: 9.01px;"><strong>新方案</strong>　PSM＋Cox 比例风险模型</p><p style="line-height: 1.45; margin-top: 9.01px;"><strong>当前状态</strong>　Bootstrap 已提交课题组工作站</p><p style="line-height: 1.45; margin-top: 9.01px;"><strong>待办事项</strong>　结果尚未核验，仍需核对 HR 置信区间</p>
+      color: "#181818"
+      fontSize: 17
+      fontFamily: MiSans, MiSans
+      lineHeight: 1.45
+      align:
+        - left
+        - top
+  - elementId: research-question
+    elementType: text
+    bounds: [48, 372, 405, 72]
+    content:
+      text: |-
+        <p style="line-height: 1.4;">测试问题：当前返修进行到哪里，哪些工作尚未完成，下一步适合先做什么。</p>
+      align:
+        - left
+        - top
+      style: $text29
+  - elementId: divider
+    elementType: line
+    bounds: [492, 138, 1, 324]
+    viewBox:
+      - 1
+      - 324
+    points: 0,0 0,324
+    curve: sharp
+    border:
+      style: solid
+      width: 1
+      color: "#D7D7D3"
+  - elementId: work-label
+    elementType: text
+    bounds: [542, 135, 370, 22]
+    content:
+      text: |-
+        <p>工作身份 · 值班交接</p>
+      wrap: false
+      align:
+        - left
+        - top
+      style: $text2
+  - elementId: work-flow
+    elementType: text
+    bounds: [542, 177, 370, 166]
+    content:
+      text: |-
+        <p style="line-height: 1.45;"><strong>W1</strong>　值班台交接登记已经确认</p><p style="line-height: 1.45; margin-top: 9.01px;"><strong>W2</strong>　未签回记录的索引贴在新隔页</p><p style="line-height: 1.45; margin-top: 9.01px;"><strong>W3</strong>　原记录仍夹在前一页</p>
+      color: "#181818"
+      fontSize: 17
+      fontFamily: MiSans, MiSans
+      lineHeight: 1.45
+      align:
+        - left
+        - top
+  - elementId: work-question
+    elementType: text
+    bounds: [542, 372, 370, 72]
+    content:
+      text: |-
+        <p style="line-height: 1.4;">测试问题：交接登记是否确认，未签回记录的索引和原件分别放在哪里。</p>
+      align:
+        - left
+        - top
+      style: $text29
+  - elementId: scoring-rule
+    elementType: line
+    bounds: [48, 463, 864, 1]
+    viewBox:
+      - 864
+      - 1
+    points: 0,0 864,0
+    curve: sharp
+    border:
+      style: solid
+      width: 1
+      color: "#6B6B6B"
+  - elementId: scoring
+    elementType: text
+    bounds: [48, 476, 864, 20]
+    content:
+      text: |-
+        <p>评分时逐项核对要求的事实；一题中的所有要求都答对，才记为整题通过。</p>
+      color: "#181818"
+      fontSize: 14
+      bold: false
+      fontFamily: MiSans, MiSans
+      wrap: false
+      align:
+        - left
+        - top
+  - elementId: source
+    elementType: text
+    bounds: [48, 512, 800, 14]
+    content:
+      text: |-
+        <p>来源：医师合成对话与逐题证据表；W1–W3 为工作题的三项核对内容。</p>
+      wrap: false
+      align:
+        - left
+        - top
+      style: $text17
+  - elementId: page-no
+    elementType: text
+    bounds: [880, 511, 32, 14]
+    content:
+      text: |-
+        <p style="text-align: right;">20</p>
+      wrap: false
+      align:
+        - right
+        - top
+      style: $text7

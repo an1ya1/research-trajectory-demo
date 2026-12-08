@@ -1,0 +1,3 @@
+﻿devparam: VideoID,AOCID
+class: DriverDesc,ProviderName,DriverDateData,DriverDate,DriverVersion,InfPath,InfSection,MatchingDeviceId,FeatureScore
+restarted

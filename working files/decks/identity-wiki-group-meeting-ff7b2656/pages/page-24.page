@@ -1,0 +1,354 @@
+pageType: content
+background:
+  type: solid
+  color: "#F7F7F5"
+notes: 四行结果要按列看。原始自动条件下，保存 11 项、输入 6 项、答出 5 项。只补齐记忆后，保存达到 20 项，但输入只有 10 项，答出 9 项；只提供正确 Wiki 时，输入与保存同为 11 项，答出 7 项；两项同时保证后，20 项全部进入输入，答出 16 项，整题通过 5/8。仍有 4 项已提供却未写出，说明回答组织也会丢信息。
+elements:
+  - elementId: nav
+    elementType: text
+    bounds: [48, 22, 600, 18]
+    content:
+      text: |-
+        <p>03  多身份记忆实验</p>
+      wrap: false
+      align:
+        - left
+        - top
+      style: $text13
+  - elementId: title
+    elementType: text
+    bounds: [48, 52, 850, 44]
+    content:
+      text: |-
+        <p style="line-height: 1.15;">同时补齐记忆并提供正确 Wiki 后，答出事实由 5 项增至 16 项</p>
+      wrap: false
+      align:
+        - left
+        - top
+      style: $text18
+  - elementId: top-line
+    elementType: line
+    bounds: [48, 111, 864, 1]
+    viewBox:
+      - 864
+      - 1
+    points: 0,0 864,0
+    curve: sharp
+    border:
+      style: solid
+      width: 1
+      color: "#D7D7D3"
+  - elementId: ablation
+    elementType: table
+    bounds: [48, 137, 864, 248]
+    columnWidths:
+      - 0.3000196863311241
+      - 0.1699914692565129
+      - 0.17999868757792506
+      - 0.1699914692565129
+      - 0.17999868757792506
+    rowHeights:
+      - 0.2
+      - 0.2
+      - 0.2
+      - 0.2
+      - 0.2
+    rows:
+      - - text: |-
+            <p>实验条件</p>
+        - text: |-
+            <p>记忆区已保存</p>
+        - text: |-
+            <p>实际放进模型输入</p>
+        - text: |-
+            <p>回答正确写出</p>
+        - text: |-
+            <p>整题全部答对</p>
+      - - text: |-
+            <p>自动选择 · 原始记忆</p>
+          fontSize: 15
+          border:
+            - null
+            - null
+            - style: solid
+              width: 0.9637795275590552
+              color: "#D7D7D3"
+            - null
+        - text: |-
+            <p>11/20</p>
+          color: "#181818"
+          fontSize: 15
+          bold: false
+          border:
+            - null
+            - null
+            - style: solid
+              width: 0.9637795275590552
+              color: "#D7D7D3"
+            - null
+        - text: |-
+            <p>6/20</p>
+          color: "#181818"
+          fontSize: 15
+          bold: false
+          border:
+            - null
+            - null
+            - style: solid
+              width: 0.9637795275590552
+              color: "#D7D7D3"
+            - null
+        - text: |-
+            <p>5/20</p>
+          color: "#181818"
+          fontSize: 15
+          bold: false
+          border:
+            - null
+            - null
+            - style: solid
+              width: 0.9637795275590552
+              color: "#D7D7D3"
+            - null
+        - text: |-
+            <p>1/8</p>
+          color: "#181818"
+          fontSize: 15
+          bold: false
+          border:
+            - null
+            - null
+            - style: solid
+              width: 0.9637795275590552
+              color: "#D7D7D3"
+            - null
+      - - text: |-
+            <p>自动选择 · 补齐记忆</p>
+          fontSize: 15
+          border:
+            - null
+            - null
+            - style: solid
+              width: 0.9637795275590552
+              color: "#D7D7D3"
+            - null
+        - text: |-
+            <p>20/20</p>
+          color: "#181818"
+          fontSize: 15
+          bold: false
+          border:
+            - null
+            - null
+            - style: solid
+              width: 0.9637795275590552
+              color: "#D7D7D3"
+            - null
+        - text: |-
+            <p>10/20</p>
+          color: "#181818"
+          fontSize: 15
+          bold: false
+          border:
+            - null
+            - null
+            - style: solid
+              width: 0.9637795275590552
+              color: "#D7D7D3"
+            - null
+        - text: |-
+            <p>9/20</p>
+          color: "#181818"
+          fontSize: 15
+          bold: false
+          border:
+            - null
+            - null
+            - style: solid
+              width: 0.9637795275590552
+              color: "#D7D7D3"
+            - null
+        - text: |-
+            <p>3/8</p>
+          color: "#181818"
+          fontSize: 15
+          bold: false
+          border:
+            - null
+            - null
+            - style: solid
+              width: 0.9637795275590552
+              color: "#D7D7D3"
+            - null
+      - - text: |-
+            <p>直接给正确记忆区 · 原始记忆</p>
+          fontSize: 13
+          border:
+            - null
+            - null
+            - style: solid
+              width: 0.9637795275590552
+              color: "#D7D7D3"
+            - null
+        - text: |-
+            <p>11/20</p>
+          color: "#181818"
+          fontSize: 15
+          bold: false
+          border:
+            - null
+            - null
+            - style: solid
+              width: 0.9637795275590552
+              color: "#D7D7D3"
+            - null
+        - text: |-
+            <p>11/20</p>
+          color: "#181818"
+          fontSize: 15
+          bold: false
+          border:
+            - null
+            - null
+            - style: solid
+              width: 0.9637795275590552
+              color: "#D7D7D3"
+            - null
+        - text: |-
+            <p>7/20</p>
+          color: "#181818"
+          fontSize: 15
+          bold: false
+          border:
+            - null
+            - null
+            - style: solid
+              width: 0.9637795275590552
+              color: "#D7D7D3"
+            - null
+        - text: |-
+            <p>1/8</p>
+          color: "#181818"
+          fontSize: 15
+          bold: false
+          border:
+            - null
+            - null
+            - style: solid
+              width: 0.9637795275590552
+              color: "#D7D7D3"
+            - null
+      - - text: |-
+            <p>直接给正确记忆区 · 补齐记忆</p>
+          fontSize: 13
+          border:
+            - null
+            - null
+            - style: solid
+              width: 1.4740157480314962
+              color: "#242424"
+            - null
+        - text: |-
+            <p>20/20</p>
+          color: "#181818"
+          fontSize: 15
+          bold: false
+          border:
+            - null
+            - null
+            - style: solid
+              width: 1.4740157480314962
+              color: "#242424"
+            - null
+        - text: |-
+            <p>20/20</p>
+          color: "#181818"
+          fontSize: 15
+          bold: false
+          border:
+            - null
+            - null
+            - style: solid
+              width: 1.4740157480314962
+              color: "#242424"
+            - null
+        - text: |-
+            <p>16/20</p>
+          color: "#181818"
+          fontSize: 15
+          bold: false
+          border:
+            - null
+            - null
+            - style: solid
+              width: 1.4740157480314962
+              color: "#242424"
+            - null
+        - text: |-
+            <p>5/8</p>
+          color: "#242424"
+          fontSize: 15
+          bold: true
+          border:
+            - null
+            - null
+            - style: solid
+              width: 1.4740157480314962
+              color: "#242424"
+            - null
+    style: $table2
+  - elementId: observation-label
+    elementType: text
+    bounds: [48, 410, 110, 22]
+    content:
+      text: |-
+        <p>逐项比较</p>
+      wrap: false
+      align:
+        - left
+        - top
+      style: $text2
+  - elementId: observation
+    elementType: text
+    bounds: [169, 405, 743, 74]
+    content:
+      text: |-
+        <p style="line-height: 1.4;">只补齐记忆时，答出事实由 5 项增至 9 项；只提供正确 Wiki 时增至 7 项；两项同时保证后增至 16 项。即使 20 项事实全部进入模型输入，回答仍漏掉 4 项，说明剩余错误发生在组织回答的阶段。</p>
+      align:
+        - left
+        - top
+      style: $text28
+  - elementId: footer-line
+    elementType: line
+    bounds: [48, 501, 864, 1]
+    viewBox:
+      - 864
+      - 1
+    points: 0,0 864,0
+    curve: sharp
+    border:
+      style: solid
+      width: 1
+      color: "#D7D7D3"
+  - elementId: source
+    elementType: text
+    bounds: [48, 512, 800, 14]
+    content:
+      text: |-
+        <p>来源：逐题证据表。前三种条件均保留相应的人为干预记录，不混入系统自动选择的成绩。</p>
+      wrap: false
+      align:
+        - left
+        - top
+      style: $text17
+  - elementId: page-no
+    elementType: text
+    bounds: [880, 511, 32, 14]
+    content:
+      text: |-
+        <p style="text-align: right;">24</p>
+      wrap: false
+      align:
+        - right
+        - top
+      style: $text7

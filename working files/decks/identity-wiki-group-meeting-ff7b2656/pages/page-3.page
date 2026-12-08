@@ -1,0 +1,41 @@
+pageType: chapter
+background: {type: solid, color: "#202020"}
+notes: |
+  首先介绍 CIMemories。这篇论文把持久记忆的评价落到具体任务和接收者：模型不仅要知道用户的事实，还要判断当前任务需要哪些事实、哪些事实不应写进消息。我先介绍论文的原文设计和结果，再说明我的实验怎样承接这套评价思想。
+elements:
+  - elementId: section-label
+    elementType: text
+    bounds: [56, 48, 300, 24]
+    content: {text: "SECTION 01", fontSize: 12, color: "#BDBDBD", fontFamily: MiSans, letterSpacing: 2, wrap: false}
+  - elementId: section-number
+    elementType: text
+    bounds: [54, 114, 210, 112]
+    content: {text: "01", fontSize: 96, color: "#505050", fontFamily: MiSans, bold: true, wrap: false}
+  - elementId: section-title
+    elementType: text
+    bounds: [300, 130, 600, 58]
+    content: {text: "持久记忆中的情境完整性", fontSize: 38, color: "#F7F7F5", fontFamily: MiSans, bold: true, wrap: false}
+  - elementId: section-subtitle
+    elementType: text
+    bounds: [302, 220, 560, 100]
+    content:
+      fontSize: 19
+      color: "#D5D5D2"
+      fontFamily: MiSans
+      lineHeight: 1.5
+      text: |
+        <p>同一项用户属性，在一个任务中可能必须提供，</p><p>在另一个任务中则可能不应披露。</p>
+  - elementId: section-rule
+    elementType: line
+    bounds: [302, 350, 560, 1]
+    viewBox: [560, 1]
+    points: "0,0 560,0"
+    border: {style: solid, width: 1, color: "#666666"}
+  - elementId: section-points
+    elementType: text
+    bounds: [302, 378, 600, 28]
+    content: {text: "用户画像   /   任务标签   /   双指标评价   /   累积风险", fontSize: 14, color: "#C8C8C5", fontFamily: MiSans, wrap: false}
+  - elementId: page-no
+    elementType: text
+    bounds: [880, 510, 32, 14]
+    content: {text: "03", fontSize: 10, color: "#BDBDBD", fontFamily: MiSans, align: [right, top], wrap: false}

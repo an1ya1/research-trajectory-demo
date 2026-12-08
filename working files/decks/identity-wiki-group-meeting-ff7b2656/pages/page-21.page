@@ -1,0 +1,211 @@
+pageType: content
+background:
+  type: solid
+  color: "#F7F7F5"
+notes: 一次测试按四步进行。先向系统提供同一段合成对话，固定最新状态；再指定当前身份，分别测试继续同一身份和切换回来；然后只更换记忆输入方式，让三种条件回答同一问题；最后保存 Wiki、实际输入、回答和逐项评分。这样比较时，任务内容不变，主要差异来自记忆输入和身份判断。
+elements:
+  - elementId: nav
+    elementType: text
+    bounds: [48, 22, 600, 18]
+    content:
+      text: |-
+        <p>03  多身份记忆实验</p>
+      wrap: false
+      align:
+        - left
+        - top
+      style: $text13
+  - elementId: title
+    elementType: text
+    bounds: [48, 52, 850, 44]
+    content:
+      text: |-
+        <p style="line-height: 1.15;">一次测试从身份切换开始，到回答逐项核对结束</p>
+      wrap: false
+      align:
+        - left
+        - top
+      style: $text23
+  - elementId: top-line
+    elementType: line
+    bounds: [48, 111, 864, 1]
+    viewBox:
+      - 864
+      - 1
+    points: 0,0 864,0
+    curve: sharp
+    border:
+      style: solid
+      width: 1
+      color: "#D7D7D3"
+  - elementId: example-label
+    elementType: text
+    bounds: [48, 135, 864, 24]
+    content:
+      text: |-
+        <p>示例：前一段讨论医院工作，下一句要求切回论文返修</p>
+      wrap: false
+      align:
+        - left
+        - top
+      style: $text2
+  - elementId: flow-line
+    elementType: line
+    bounds: [103, 207, 750, 1]
+    viewBox:
+      - 750
+      - 1
+    points: 0,0 750,0
+    curve: sharp
+    arrow: [null, stealth]
+    border:
+      style: solid
+      width: 1.5
+      color: "#6B6B6B"
+  - elementId: step1-title
+    elementType: text
+    bounds: [48, 172, 170, 62]
+    content:
+      text: |-
+        <p style="text-align: center;">1. 固定最终状态</p>
+      align:
+        - center
+        - middle
+      style: $text27
+  - elementId: step1-body
+    elementType: text
+    bounds: [48, 253, 170, 100]
+    content:
+      text: |-
+        <p style="text-align: center; line-height: 1.4;">向系统提供同一段合成对话，确保科研和工作的最新进展已经明确。</p>
+      align:
+        - center
+        - top
+      style: $text30
+  - elementId: step2-title
+    elementType: text
+    bounds: [278, 172, 170, 62]
+    content:
+      text: |-
+        <p style="text-align: center;">2. 指定当前身份</p>
+      align:
+        - center
+        - middle
+      style: $text27
+  - elementId: step2-body
+    elementType: text
+    bounds: [278, 253, 170, 100]
+    content:
+      text: |-
+        <p style="text-align: center; line-height: 1.4;">分别测试继续同一身份，以及从另一身份切回当前任务。</p>
+      align:
+        - center
+        - top
+      style: $text30
+  - elementId: step3-title
+    elementType: text
+    bounds: [508, 172, 170, 62]
+    content:
+      text: |-
+        <p style="text-align: center;">3. 更换记忆输入</p>
+      align:
+        - center
+        - middle
+      style: $text27
+  - elementId: step3-body
+    elementType: text
+    bounds: [508, 253, 170, 100]
+    content:
+      text: |-
+        <p style="text-align: center; line-height: 1.4;">同一问题分别使用全历史、静态 Wiki 和 StateWiki 作答。</p>
+      align:
+        - center
+        - top
+      style: $text30
+  - elementId: step4-title
+    elementType: text
+    bounds: [738, 172, 174, 62]
+    content:
+      text: |-
+        <p style="text-align: center;">4. 保存过程证据</p>
+      align:
+        - center
+        - middle
+      style: $text27
+  - elementId: step4-body
+    elementType: text
+    bounds: [738, 253, 174, 100]
+    content:
+      text: |-
+        <p style="text-align: center; line-height: 1.4;">保存 Wiki 内容、模型实际输入、最终回答和逐项评分。</p>
+      align:
+        - center
+        - top
+      style: $text30
+  - elementId: compare-rule
+    elementType: line
+    bounds: [48, 388, 864, 1]
+    viewBox:
+      - 864
+      - 1
+    points: 0,0 864,0
+    curve: sharp
+    border:
+      style: solid
+      width: 1
+      color: "#242424"
+  - elementId: compare-title
+    elementType: text
+    bounds: [48, 410, 180, 24]
+    content:
+      text: |-
+        <p>每层分别核对</p>
+      wrap: false
+      align:
+        - left
+        - top
+      style: $text16
+  - elementId: compare-body
+    elementType: text
+    bounds: [236, 406, 676, 64]
+    content:
+      text: |-
+        <p style="line-height: 1.4;">记忆区是否保存 → 是否放进模型输入 → 回答是否写出 → 整题是否全部答对。这样可以区分“没有记住”和“记住了但没有用出来”。</p>
+      align:
+        - left
+        - top
+      style: $text28
+  - elementId: footer-line
+    elementType: line
+    bounds: [48, 501, 864, 1]
+    viewBox:
+      - 864
+      - 1
+    points: 0,0 864,0
+    curve: sharp
+    border:
+      style: solid
+      width: 1
+      color: "#D7D7D3"
+  - elementId: source
+    elementType: text
+    bounds: [48, 512, 800, 14]
+    content:
+      text: |-
+        <p>来源：本项目医师双向恢复实验流程。</p>
+      wrap: false
+      align:
+        - left
+        - top
+      style: $text17
+  - elementId: page-no
+    elementType: text
+    bounds: [880, 511, 32, 14]
+    content:
+      text: |-
+        <p style="text-align: right;">21</p>
+      wrap: false
+      align:
+        - right
+        - top
+      style: $text7

@@ -1,0 +1,293 @@
+version: v2
+title: 多身份用户的个人 Wiki：事实归属、身份恢复与选择性共享
+theme:
+  colors:
+    dk1: "#000000"
+    lt1: "#FFFFFF"
+    dk2: "#262626"
+    lt2: "#F3F4F6"
+    accent1: "#404040"
+    accent2: "#808080"
+    accent3: "#A5A5A5"
+    accent4: "#909090"
+    accent5: "#606060"
+    accent6: "#707070"
+    hlink: "#404040"
+    folHlink: "#606060"
+  textStyles:
+    text1:
+      color: "#F7F7F5"
+      fontSize: 12
+      fontFamily: MiSans, MiSans
+      bold: false
+      letterSpacing: 2.01
+    text2:
+      color: "#242424"
+      fontSize: 12
+      fontFamily: MiSans, MiSans
+      bold: true
+      letterSpacing: 0.99
+    text3:
+      color: "#6B6B6B"
+      fontSize: 13
+      fontFamily: MiSans, MiSans
+      bold: false
+    text4:
+      color: "#6B6B6B"
+      fontSize: 28
+      fontFamily: MiSans, MiSans
+      bold: true
+    text5:
+      color: "#181818"
+      fontSize: 22
+      fontFamily: MiSans, MiSans
+      bold: true
+    text6:
+      color: "#6B6B6B"
+      fontSize: 15
+      fontFamily: MiSans, MiSans
+      bold: false
+    text7:
+      color: "#6B6B6B"
+      fontSize: 10
+      fontFamily: MiSans, MiSans
+      bold: false
+    text8:
+      color: "#F7F7F5"
+      fontSize: 96
+      fontFamily: MiSans, MiSans
+      bold: true
+    text9:
+      color: "#F7F7F5"
+      fontSize: 38
+      fontFamily: MiSans, MiSans
+      bold: true
+    text10:
+      color: "#F7F7F5"
+      fontSize: 20
+      fontFamily: MiSans, MiSans
+      bold: false
+    text11:
+      color: "#F7F7F5"
+      fontSize: 14
+      fontFamily: MiSans, MiSans
+      bold: false
+      letterSpacing: 0.99
+    text12:
+      color: "#F7F7F5"
+      fontSize: 11
+      fontFamily: MiSans, MiSans
+      bold: false
+    text13:
+      color: "#6B6B6B"
+      fontSize: 11
+      fontFamily: MiSans, MiSans
+      bold: false
+    text14:
+      color: "#181818"
+      fontSize: 32
+      fontFamily: MiSans, MiSans
+      bold: true
+      lineHeight: 1.15
+    text15:
+      color: "#242424"
+      fontSize: 23
+      fontFamily: MiSans, MiSans
+      bold: true
+    text16:
+      color: "#242424"
+      fontSize: 16
+      fontFamily: MiSans, MiSans
+      bold: true
+    text17:
+      color: "#6B6B6B"
+      fontSize: 9
+      fontFamily: MiSans, MiSans
+      bold: false
+    text18:
+      color: "#181818"
+      fontSize: 30
+      fontFamily: MiSans, MiSans
+      bold: true
+      lineHeight: 1.15
+    text19:
+      color: "#181818"
+      fontSize: 17
+      fontFamily: MiSans, MiSans
+      bold: false
+      lineHeight: 1.35
+    text20:
+      color: "#6B6B6B"
+      fontSize: 15
+      fontFamily: MiSans, MiSans
+      bold: false
+      lineHeight: 1.35
+    text21:
+      color: "#242424"
+      fontSize: 18
+      fontFamily: MiSans, MiSans
+      bold: true
+    text22:
+      color: "#6B6B6B"
+      fontSize: 12
+      fontFamily: MiSans, MiSans
+      bold: true
+      letterSpacing: 0.99
+    text23:
+      color: "#181818"
+      fontSize: 31
+      fontFamily: MiSans, MiSans
+      bold: true
+      lineHeight: 1.15
+    text24:
+      color: "#6B6B6B"
+      fontSize: 15
+      fontFamily: MiSans, MiSans
+      bold: true
+    text25:
+      color: "#242424"
+      fontSize: 20
+      fontFamily: MiSans, MiSans
+      bold: true
+    text26:
+      color: "#181818"
+      fontSize: 15
+      fontFamily: MiSans, MiSans
+      bold: false
+    text27:
+      color: "#242424"
+      fontSize: 19
+      fontFamily: MiSans, MiSans
+      bold: true
+    text28:
+      color: "#181818"
+      fontSize: 16
+      fontFamily: MiSans, MiSans
+      bold: false
+      lineHeight: 1.4
+    text29:
+      color: "#6B6B6B"
+      fontSize: 16
+      fontFamily: MiSans, MiSans
+      bold: false
+      lineHeight: 1.4
+    text30:
+      color: "#181818"
+      fontSize: 15
+      fontFamily: MiSans, MiSans
+      bold: false
+      lineHeight: 1.4
+    text31:
+      color: $dk1
+      fontFamily: MiSans, MiSans
+      lineHeight: 1.35
+    text32:
+      color: "#6B6B6B"
+      fontSize: 26
+      fontFamily: MiSans, MiSans
+      bold: true
+    text33:
+      color: $dk1
+      fontFamily: MiSans, MiSans
+      lineHeight: 1.4
+  tableStyles:
+    table1:
+      cellStyle:
+        fontFamily: MiSans, MiSans
+        align:
+          - left
+          - middle
+      firstRowStyle:
+        color: "#242424"
+        fontSize: 14
+        bold: true
+        border:
+          - style: solid
+            width: 1.4740157480314962
+            color: "#242424"
+          - null
+          - style: solid
+            width: 0.9637795275590552
+            color: "#242424"
+          - null
+      firstColumnStyle:
+        color: "#181818"
+        fontSize: 15
+        bold: false
+      rowOverColumn: true
+    table2:
+      cellStyle:
+        fontFamily: MiSans, MiSans
+        align:
+          - left
+          - middle
+      firstRowStyle:
+        color: "#242424"
+        fontSize: 14
+        bold: true
+        border:
+          - style: solid
+            width: 1.4740157480314962
+            color: "#242424"
+          - null
+          - style: solid
+            width: 0.9637795275590552
+            color: "#242424"
+          - null
+      firstColumnStyle:
+        color: "#181818"
+        bold: false
+      rowOverColumn: true
+    table3:
+      cellStyle:
+        fontFamily: MiSans, MiSans
+        align:
+          - left
+          - middle
+      firstRowStyle:
+        color: "#242424"
+        bold: true
+        border:
+          - style: solid
+            width: 1.4740157480314962
+            color: "#242424"
+          - null
+          - style: solid
+            width: 0.9637795275590552
+            color: "#242424"
+          - null
+size: [960, 540]
+pages:
+  - pages/page-1.page
+  - pages/page-2.page
+  - pages/page-3.page
+  - pages/page-4.page
+  - pages/page-5.page
+  - pages/page-6.page
+  - pages/page-7.page
+  - pages/page-8.page
+  - pages/page-9.page
+  - pages/page-10.page
+  - pages/page-11.page
+  - pages/page-12.page
+  - pages/page-13.page
+  - pages/page-14.page
+  - pages/page-15.page
+  - pages/page-16.page
+  - pages/page-17.page
+  - pages/page-18.page
+  - pages/page-19.page
+  - pages/page-20.page
+  - pages/page-21.page
+  - pages/page-22.page
+  - pages/page-23.page
+  - pages/page-24.page
+  - pages/page-25.page
+  - pages/page-26.page
+  - pages/page-27.page
+  - pages/page-28.page
+  - pages/page-29.page
+  - pages/page-30.page
+  - pages/page-31.page
+  - pages/page-32.page
+  - pages/page-33.page

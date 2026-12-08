@@ -1,0 +1,164 @@
+pageType: content
+background:
+  type: solid
+  color: "#F7F7F5"
+notes: 因此，当前结果最能支持的是错误定位：找错 Wiki 会阻断事实进入输入；补齐事实和提供正确 Wiki 分别改善不同环节；事实进入输入后，回答和最终检查仍会丢失信息。它还不能证明 StateWiki 普遍优于其他方式，也不能用单次回答代表稳定表现。现阶段应把这些结果作为下一轮实验的依据，而不是最终性能结论。
+elements:
+  - elementId: nav
+    elementType: text
+    bounds: [48, 22, 600, 18]
+    content:
+      text: |-
+        <p>03  多身份记忆实验</p>
+      wrap: false
+      align:
+        - left
+        - top
+      style: $text13
+  - elementId: title
+    elementType: text
+    bounds: [48, 52, 850, 44]
+    content:
+      text: |-
+        <p style="line-height: 1.15;">目前能确定错误发生在哪一步，还不能证明方法普遍更好</p>
+      wrap: false
+      align:
+        - left
+        - top
+      style: $text18
+  - elementId: top-line
+    elementType: line
+    bounds: [48, 111, 864, 1]
+    viewBox:
+      - 864
+      - 1
+    points: 0,0 864,0
+    curve: sharp
+    border:
+      style: solid
+      width: 1
+      color: "#D7D7D3"
+  - elementId: left-label
+    elementType: text
+    bounds: [48, 138, 380, 22]
+    content:
+      text: |-
+        <p>现有结果已经说明</p>
+      wrap: false
+      align:
+        - left
+        - top
+      style: $text2
+  - elementId: left-body
+    elementType: text
+    bounds: [48, 183, 374, 226]
+    content:
+      text: |-
+        <p style="line-height: 1.45;">身份切换后找错 Wiki，会让相关事实无法进入模型输入。</p><p style="line-height: 1.45; margin-top: 13.01px;">补齐事实和提供正确 Wiki，分别改善不同环节。</p><p style="line-height: 1.45; margin-top: 13.01px;">即使事实已进入输入，回答和最终检查仍可能丢失信息。</p>
+      color: "#181818"
+      fontSize: 18
+      bold: false
+      fontFamily: MiSans, MiSans
+      lineHeight: 1.45
+      align:
+        - left
+        - top
+  - elementId: left-note
+    elementType: text
+    bounds: [48, 434, 374, 42]
+    content:
+      text: |-
+        <p style="line-height: 1.35;">用途：解释现有错误，提出下一轮需要检验的假设。</p>
+      color: "#242424"
+      fontSize: 15
+      bold: true
+      fontFamily: MiSans, MiSans
+      lineHeight: 1.35
+      align:
+        - left
+        - top
+  - elementId: thick-divider
+    elementType: line
+    bounds: [474, 140, 1, 320]
+    viewBox:
+      - 1
+      - 320
+    points: 0,0 0,320
+    curve: sharp
+    border:
+      style: solid
+      width: 4
+      color: "#6B6B6B"
+  - elementId: right-label
+    elementType: text
+    bounds: [530, 138, 380, 22]
+    content:
+      text: |-
+        <p>现有结果还不能说明</p>
+      wrap: false
+      align:
+        - left
+        - top
+      style: $text22
+  - elementId: right-body
+    elementType: text
+    bounds: [530, 183, 382, 226]
+    content:
+      text: |-
+        <p style="line-height: 1.45;">StateWiki 在更多人物和任务上也优于其他输入方式。</p><p style="line-height: 1.45; margin-top: 13.01px;">单次回答可以代表模型稳定的表现。</p><p style="line-height: 1.45; margin-top: 13.01px;">自动判分与 Codex 判读可以替代独立人工复核。</p>
+      color: "#181818"
+      fontSize: 18
+      bold: false
+      fontFamily: MiSans, MiSans
+      lineHeight: 1.45
+      align:
+        - left
+        - top
+  - elementId: right-note
+    elementType: text
+    bounds: [530, 434, 382, 42]
+    content:
+      text: |-
+        <p style="line-height: 1.35;">限制：合成对话、单次生成，最终输出实验尚缺独立人工复核。</p>
+      color: "#6B6B6B"
+      fontSize: 15
+      bold: true
+      fontFamily: MiSans, MiSans
+      lineHeight: 1.35
+      align:
+        - left
+        - top
+  - elementId: footer-line
+    elementType: line
+    bounds: [48, 501, 864, 1]
+    viewBox:
+      - 864
+      - 1
+    points: 0,0 864,0
+    curve: sharp
+    border:
+      style: solid
+      width: 1
+      color: "#D7D7D3"
+  - elementId: source
+    elementType: text
+    bounds: [48, 512, 800, 14]
+    content:
+      text: |-
+        <p>来源：本项目上述实验的综合结论与限制。</p>
+      wrap: false
+      align:
+        - left
+        - top
+      style: $text17
+  - elementId: page-no
+    elementType: text
+    bounds: [880, 511, 32, 14]
+    content:
+      text: |-
+        <p style="text-align: right;">30</p>
+      wrap: false
+      align:
+        - right
+        - top
+      style: $text7

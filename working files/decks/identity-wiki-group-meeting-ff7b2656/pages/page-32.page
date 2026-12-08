@@ -1,0 +1,238 @@
+pageType: content
+background:
+  type: solid
+  color: "#F7F7F5"
+notes: 下一轮有四项安排。第一，固定新人物的测试对话，避免边调系统边用同一材料评分。第二，每题多次作答，报告平均值和波动，并由未参与开发的人复核。第三，分别统计资源复用、工作细节误带入和文本对象是否合适。第四，直接记录用户重复解释背景、纠正身份、补充项目状态的次数和完成时间，检验 Wiki 是否真正减轻负担。
+elements:
+  - elementId: nav
+    elementType: text
+    bounds: [48, 22, 600, 18]
+    content:
+      text: |-
+        <p>04  结论适用范围与下一步</p>
+      wrap: false
+      align:
+        - left
+        - top
+      style: $text13
+  - elementId: title
+    elementType: text
+    bounds: [48, 52, 850, 44]
+    content:
+      text: |-
+        <p style="line-height: 1.15;">下一轮将增加新人物、重复测试，并记录用户纠正次数</p>
+      wrap: false
+      align:
+        - left
+        - top
+      style: $text18
+  - elementId: top-line
+    elementType: line
+    bounds: [48, 111, 864, 1]
+    viewBox:
+      - 864
+      - 1
+    points: 0,0 864,0
+    curve: sharp
+    border:
+      style: solid
+      width: 1
+      color: "#D7D7D3"
+  - elementId: s1-no
+    elementType: text
+    bounds: [48, 146, 68, 38]
+    content:
+      text: |-
+        <p>01</p>
+      wrap: false
+      align:
+        - left
+        - top
+      style: $text32
+  - elementId: s1-title
+    elementType: text
+    bounds: [126, 143, 270, 28]
+    content:
+      text: |-
+        <p>使用未参与调整的新人物</p>
+      wrap: false
+      align:
+        - left
+        - top
+      style: $text25
+  - elementId: s1-body
+    elementType: text
+    bounds: [425, 139, 487, 64]
+    content:
+      text: |-
+        <p style="line-height: 1.4;">增加不同职业和身份组合；测试对话在系统调整前固定，不再用同一批材料反复调参和评分。</p>
+      align:
+        - left
+        - top
+      style: $text28
+  - elementId: line1
+    elementType: line
+    bounds: [48, 218, 864, 1]
+    viewBox:
+      - 864
+      - 1
+    points: 0,0 864,0
+    curve: sharp
+    border:
+      style: solid
+      width: 1
+      color: "#D7D7D3"
+  - elementId: s2-no
+    elementType: text
+    bounds: [48, 240, 68, 38]
+    content:
+      text: |-
+        <p>02</p>
+      wrap: false
+      align:
+        - left
+        - top
+      style: $text32
+  - elementId: s2-title
+    elementType: text
+    bounds: [126, 237, 270, 28]
+    content:
+      text: |-
+        <p>每道题重复测试并独立复核</p>
+      wrap: false
+      align:
+        - left
+        - top
+      style: $text25
+  - elementId: s2-body
+    elementType: text
+    bounds: [425, 233, 487, 64]
+    content:
+      text: |-
+        <p style="line-height: 1.4;">同一条件多次作答，报告平均结果和波动；由未参与系统开发的人核对身份、事实与最终文本。</p>
+      align:
+        - left
+        - top
+      style: $text28
+  - elementId: line2
+    elementType: line
+    bounds: [48, 312, 864, 1]
+    viewBox:
+      - 864
+      - 1
+    points: 0,0 864,0
+    curve: sharp
+    border:
+      style: solid
+      width: 1
+      color: "#D7D7D3"
+  - elementId: s3-no
+    elementType: text
+    bounds: [48, 334, 68, 38]
+    content:
+      text: |-
+        <p>03</p>
+      wrap: false
+      align:
+        - left
+        - top
+      style: $text32
+  - elementId: s3-title
+    elementType: text
+    bounds: [126, 331, 270, 28]
+    content:
+      text: |-
+        <p>分别记录资源共享和信息隔离</p>
+      wrap: false
+      align:
+        - left
+        - top
+      style: $text25
+  - elementId: s3-body
+    elementType: text
+    bounds: [425, 327, 487, 64]
+    content:
+      text: |-
+        <p style="line-height: 1.4;">统计通用资料成功复用的次数、工作细节误带入科研文本的次数，以及文本是否适合当前接收对象。</p>
+      align:
+        - left
+        - top
+      style: $text28
+  - elementId: line3
+    elementType: line
+    bounds: [48, 406, 864, 1]
+    viewBox:
+      - 864
+      - 1
+    points: 0,0 864,0
+    curve: sharp
+    border:
+      style: solid
+      width: 1
+      color: "#D7D7D3"
+  - elementId: s4-no
+    elementType: text
+    bounds: [48, 428, 68, 38]
+    content:
+      text: |-
+        <p>04</p>
+      wrap: false
+      align:
+        - left
+        - top
+      style: $text32
+  - elementId: s4-title
+    elementType: text
+    bounds: [126, 425, 270, 28]
+    content:
+      text: |-
+        <p>直接记录用户是否更省事</p>
+      wrap: false
+      align:
+        - left
+        - top
+      style: $text25
+  - elementId: s4-body
+    elementType: text
+    bounds: [425, 421, 487, 64]
+    content:
+      text: |-
+        <p style="line-height: 1.4;">统计用户重复解释背景、纠正身份、补充项目状态的次数，以及完成任务所需时间。</p>
+      align:
+        - left
+        - top
+      style: $text28
+  - elementId: footer-line
+    elementType: line
+    bounds: [48, 501, 864, 1]
+    viewBox:
+      - 864
+      - 1
+    points: 0,0 864,0
+    curve: sharp
+    border:
+      style: solid
+      width: 1
+      color: "#D7D7D3"
+  - elementId: source
+    elementType: text
+    bounds: [48, 512, 800, 14]
+    content:
+      text: |-
+        <p>下一轮目标：验证错误解释是否稳定，并测量个人 Wiki 是否真正减少用户的解释和纠正工作。</p>
+      wrap: false
+      align:
+        - left
+        - top
+      style: $text17
+  - elementId: page-no
+    elementType: text
+    bounds: [880, 511, 32, 14]
+    content:
+      text: |-
+        <p style="text-align: right;">32</p>
+      wrap: false
+      align:
+        - right
+        - top
+      style: $text7

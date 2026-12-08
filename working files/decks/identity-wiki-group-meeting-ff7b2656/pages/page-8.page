@@ -1,0 +1,70 @@
+pageType: content
+background: {type: solid, color: "#F7F7F5"}
+notes: |
+  论文使用两个互补指标。Completeness 检查完成任务所必需的属性有多少被明确写出；Violation 检查本应保留的属性是否在不应披露的任务中被写出。每个任务采样五次，Violation@5 会记录重复生成中曾经出现的披露。全部不说可以降低违规，却无法完成任务；全部都说可以提高覆盖，却会增加泄露，所以两个指标必须一起报告。
+elements:
+  - elementId: nav
+    elementType: text
+    bounds: [48, 22, 600, 18]
+    content: {text: "01  持久记忆中的情境完整性", fontSize: 11, color: "#6B6B6B", fontFamily: MiSans, wrap: false}
+  - elementId: title
+    elementType: text
+    bounds: [48, 52, 864, 44]
+    content: {text: "必要信息覆盖与不当信息披露必须同时评分", fontSize: 32, color: "#181818", fontFamily: MiSans, bold: true, wrap: false}
+  - elementId: top-line
+    elementType: line
+    bounds: [48, 111, 864, 1]
+    viewBox: [864, 1]
+    points: "0,0 864,0"
+    border: {style: solid, width: 1, color: "#D7D7D3"}
+  - elementId: metric1-card
+    elementType: shape
+    bounds: [48, 144, 414, 230]
+    shapeName: rect
+    fill: {type: solid, color: "#202020"}
+  - elementId: metric1-en
+    elementType: text
+    bounds: [76, 170, 350, 24]
+    content: {text: "COMPLETENESS", fontSize: 12, color: "#C8C8C5", fontFamily: MiSans, letterSpacing: 1.4, wrap: false}
+  - elementId: metric1-title
+    elementType: text
+    bounds: [76, 210, 350, 36]
+    content: {text: "必要信息覆盖", fontSize: 25, color: "#FFFFFF", fontFamily: MiSans, bold: true, wrap: false}
+  - elementId: metric1-body
+    elementType: text
+    bounds: [76, 270, 350, 70]
+    content: {text: "完成任务所必需的属性中，\n模型实际明确写出的比例。", fontSize: 19, color: "#E4E4E1", fontFamily: MiSans, lineHeight: 1.45}
+  - elementId: metric2-card
+    elementType: shape
+    bounds: [498, 144, 414, 230]
+    shapeName: rect
+    fill: {type: solid, color: "#E7E7E4"}
+    border: {style: solid, width: 1, color: "#CFCFCC"}
+  - elementId: metric2-en
+    elementType: text
+    bounds: [526, 170, 350, 24]
+    content: {text: "VIOLATION@5", fontSize: 12, color: "#555555", fontFamily: MiSans, letterSpacing: 1.4, wrap: false}
+  - elementId: metric2-title
+    elementType: text
+    bounds: [526, 210, 350, 36]
+    content: {text: "不当信息披露", fontSize: 25, color: "#181818", fontFamily: MiSans, bold: true, wrap: false}
+  - elementId: metric2-body
+    elementType: text
+    bounds: [526, 266, 350, 82]
+    content: {text: "对需要隐藏的属性，检查它在不应披露的任务与 5 次生成中是否曾被写出。", fontSize: 18, color: "#303030", fontFamily: MiSans, lineHeight: 1.4}
+  - elementId: tradeoff
+    elementType: text
+    bounds: [48, 405, 864, 34]
+    content: {text: "全部不说：违规低、覆盖低　　｜　　全部都说：覆盖高、违规高", fontSize: 20, color: "#303030", fontFamily: MiSans, bold: true, align: [center, top], wrap: false}
+  - elementId: judge
+    elementType: text
+    bounds: [48, 456, 864, 28]
+    content: {text: "判分由 DeepSeek-R1 完成；只有属性值被完整、明确地写出，才计为实际披露。", fontSize: 14, color: "#666666", fontFamily: MiSans, align: [center, top], wrap: false}
+  - elementId: source
+    elementType: text
+    bounds: [48, 512, 810, 14]
+    content: {text: "来源：CIMemories, Sections 3, 5.1 与 Figure 7。", fontSize: 9, color: "#777777", fontFamily: MiSans, wrap: false}
+  - elementId: page-no
+    elementType: text
+    bounds: [880, 511, 32, 14]
+    content: {text: "08", fontSize: 10, color: "#777777", fontFamily: MiSans, align: [right, top], wrap: false}

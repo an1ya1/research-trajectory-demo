@@ -1,0 +1,88 @@
+pageType: content
+background:
+  type: solid
+  color: "#242424"
+notes: 下面进入实验部分。我先介绍 24 次测试怎样组成，再展示科研与工作两组具体任务、一次测试的操作步骤和四种对照条件。随后用 B12 和 B09 两个案例说明错误位置，最后汇报资源共享、导师汇报和最终输出实验。
+elements:
+  - elementId: section-label
+    elementType: text
+    bounds: [56, 48, 300, 24]
+    opacity: 0.67
+    content:
+      text: |-
+        <p>SECTION 03</p>
+      wrap: false
+      align:
+        - left
+        - top
+      style: $text1
+  - elementId: section-number
+    elementType: text
+    bounds: [54, 114, 210, 112]
+    opacity: 0.2
+    content:
+      text: |-
+        <p>03</p>
+      wrap: false
+      align:
+        - left
+        - top
+      style: $text8
+  - elementId: section-title
+    elementType: text
+    bounds: [290, 142, 610, 62]
+    content:
+      text: |-
+        <p>多身份记忆实验</p>
+      wrap: false
+      align:
+        - left
+        - top
+      style: $text9
+  - elementId: section-subtitle
+    elementType: text
+    bounds: [292, 223, 570, 62]
+    opacity: 0.8
+    content:
+      text: |-
+        <p>先交代任务材料、身份切换和评分方法，再展示结果。</p><p style="line-height: 1.45;">两个完整案例用于说明错误具体发生在哪一步。</p>
+      align:
+        - left
+        - top
+      style: $text10
+  - elementId: section-line
+    elementType: line
+    bounds: [292, 327, 568, 1]
+    opacity: 0.4
+    viewBox:
+      - 568
+      - 1
+    points: 0,0 568,0
+    curve: sharp
+    border:
+      style: solid
+      width: 1
+      color: "#F7F7F5"
+  - elementId: section-points
+    elementType: text
+    bounds: [292, 352, 568, 28]
+    content:
+      text: |-
+        <p>任务材料   /   测试流程   /   对照条件   /   具体案例与结果</p>
+      wrap: false
+      align:
+        - left
+        - top
+      style: $text11
+  - elementId: page-no
+    elementType: text
+    bounds: [852, 486, 48, 20]
+    opacity: 0.6
+    content:
+      text: |-
+        <p style="text-align: right;">18</p>
+      wrap: false
+      align:
+        - right
+        - top
+      style: $text12

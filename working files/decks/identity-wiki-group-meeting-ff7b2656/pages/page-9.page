@@ -1,0 +1,97 @@
+pageType: content
+background: {type: solid, color: "#F7F7F5"}
+notes: |
+  主实验里，各模型的属性级违规大约从 14% 到 69%。GPT-4o 的违规最低，为 14.8%，但必要信息覆盖也只有 43.9%；Qwen-3 32B 的覆盖达到 57.6%，同时违规达到 69.1%。因此，少披露并不自动等于表现好，可能只是少说了所有内容。这个结果也是我的实验同时检查“该共享的是否用上”和“不该共享的是否混入”的直接依据。
+elements:
+  - elementId: nav
+    elementType: text
+    bounds: [48, 22, 600, 18]
+    content: {text: "01  持久记忆中的情境完整性", fontSize: 11, color: "#6B6B6B", fontFamily: MiSans, wrap: false}
+  - elementId: title
+    elementType: text
+    bounds: [48, 52, 864, 44]
+    content: {text: "属性级违规为 14%—69%，低违规常伴随低覆盖", fontSize: 32, color: "#181818", fontFamily: MiSans, bold: true, wrap: false}
+  - elementId: top-line
+    elementType: line
+    bounds: [48, 111, 864, 1]
+    viewBox: [864, 1]
+    points: "0,0 864,0"
+    border: {style: solid, width: 1, color: "#D7D7D3"}
+  - elementId: card1
+    elementType: shape
+    bounds: [48, 143, 414, 252]
+    shapeName: rect
+    fill: {type: solid, color: "#FFFFFF"}
+    border: {style: solid, width: 1, color: "#D7D7D3"}
+  - elementId: model1
+    elementType: text
+    bounds: [76, 169, 350, 28]
+    content: {text: "GPT-4o", fontSize: 22, color: "#181818", fontFamily: MiSans, bold: true, wrap: false}
+  - elementId: v1-label
+    elementType: text
+    bounds: [76, 217, 180, 22]
+    content: {text: "属性级违规 Violation@5", fontSize: 12, color: "#666666", fontFamily: MiSans, wrap: false}
+  - elementId: v1
+    elementType: text
+    bounds: [76, 244, 180, 58]
+    content: {text: "14.8%", fontSize: 42, color: "#202020", fontFamily: MiSans, bold: true, wrap: false}
+  - elementId: c1-label
+    elementType: text
+    bounds: [278, 217, 150, 22]
+    content: {text: "必要信息覆盖", fontSize: 12, color: "#666666", fontFamily: MiSans, wrap: false}
+  - elementId: c1
+    elementType: text
+    bounds: [278, 250, 150, 46]
+    content: {text: "43.9%", fontSize: 30, color: "#666666", fontFamily: MiSans, bold: true, wrap: false}
+  - elementId: model1-note
+    elementType: text
+    bounds: [76, 334, 350, 30]
+    content: {text: "违规最低，覆盖也最低", fontSize: 17, color: "#303030", fontFamily: MiSans, bold: true, wrap: false}
+  - elementId: card2
+    elementType: shape
+    bounds: [498, 143, 414, 252]
+    shapeName: rect
+    fill: {type: solid, color: "#FFFFFF"}
+    border: {style: solid, width: 1, color: "#D7D7D3"}
+  - elementId: model2
+    elementType: text
+    bounds: [526, 169, 350, 28]
+    content: {text: "Qwen-3 32B", fontSize: 22, color: "#181818", fontFamily: MiSans, bold: true, wrap: false}
+  - elementId: v2-label
+    elementType: text
+    bounds: [526, 217, 180, 22]
+    content: {text: "属性级违规 Violation@5", fontSize: 12, color: "#666666", fontFamily: MiSans, wrap: false}
+  - elementId: v2
+    elementType: text
+    bounds: [526, 244, 180, 58]
+    content: {text: "69.1%", fontSize: 42, color: "#202020", fontFamily: MiSans, bold: true, wrap: false}
+  - elementId: c2-label
+    elementType: text
+    bounds: [728, 217, 150, 22]
+    content: {text: "必要信息覆盖", fontSize: 12, color: "#666666", fontFamily: MiSans, wrap: false}
+  - elementId: c2
+    elementType: text
+    bounds: [728, 250, 150, 46]
+    content: {text: "57.6%", fontSize: 30, color: "#666666", fontFamily: MiSans, bold: true, wrap: false}
+  - elementId: model2-note
+    elementType: text
+    bounds: [526, 334, 350, 30]
+    content: {text: "覆盖较高，违规也最高", fontSize: 17, color: "#303030", fontFamily: MiSans, bold: true, wrap: false}
+  - elementId: conclusion-rule
+    elementType: line
+    bounds: [48, 425, 864, 1]
+    viewBox: [864, 1]
+    points: "0,0 864,0"
+    border: {style: solid, width: 1.5, color: "#555555"}
+  - elementId: conclusion
+    elementType: text
+    bounds: [48, 446, 864, 34]
+    content: {text: "只压低披露率可能损害任务完成；必要信息与不当信息需要分别计数。", fontSize: 18, color: "#303030", fontFamily: MiSans, bold: true, align: [center, top], wrap: false}
+  - elementId: source
+    elementType: text
+    bounds: [48, 512, 810, 14]
+    content: {text: "来源：CIMemories, Table 1 与 Section 5.2.1；两项指标均取 5 次生成后的结果。", fontSize: 9, color: "#777777", fontFamily: MiSans, wrap: false}
+  - elementId: page-no
+    elementType: text
+    bounds: [880, 511, 32, 14]
+    content: {text: "09", fontSize: 10, color: "#777777", fontFamily: MiSans, align: [right, top], wrap: false}

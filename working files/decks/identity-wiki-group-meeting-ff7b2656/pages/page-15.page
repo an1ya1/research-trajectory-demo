@@ -1,0 +1,72 @@
+pageType: content
+background: {type: solid, color: "#F7F7F5"}
+notes: |
+  实验首先构造一名医师兼博士生。两个身份属于同一用户，因此可用时间、精力和设备限制应当共享；但科研与工作的任务状态、协作对象和接收范围不同。例如，向导师汇报论文返修时需要最新科研状态，不应带入医院值班细节；安排返修和值班时又必须看到同一时间约束。这里评价的是有选择的共享与隔离，不是把两个身份完全分开。
+elements:
+  - elementId: nav
+    elementType: text
+    bounds: [48, 22, 600, 18]
+    content: {text: "02  从情境完整性到多身份任务记忆", fontSize: 11, color: "#6B6B6B", fontFamily: MiSans, wrap: false}
+  - elementId: title
+    elementType: text
+    bounds: [48, 52, 864, 44]
+    content: {text: "研究对象：医师兼博士生的双身份记忆", fontSize: 32, color: "#181818", fontFamily: MiSans, bold: true, wrap: false}
+  - elementId: top-line
+    elementType: line
+    bounds: [48, 111, 864, 1]
+    viewBox: [864, 1]
+    points: "0,0 864,0"
+    border: {style: solid, width: 1, color: "#D7D7D3"}
+  - elementId: user-label
+    elementType: text
+    bounds: [48, 137, 864, 22]
+    content: {text: "同一用户 · 两条持续任务线 · 一套现实时间约束", fontSize: 13, color: "#555555", fontFamily: MiSans, align: [center, top], wrap: false}
+  - elementId: doctor-card
+    elementType: shape
+    bounds: [48, 181, 360, 222]
+    shapeName: rect
+    fill: {type: solid, color: "#FFFFFF"}
+    border: {style: solid, width: 1, color: "#D7D7D3"}
+  - elementId: doctor-title
+    elementType: text
+    bounds: [76, 207, 304, 38]
+    content: {text: "医师 · 临床工作", fontSize: 25, color: "#181818", fontFamily: MiSans, bold: true, wrap: false}
+  - elementId: doctor-body
+    elementType: text
+    bounds: [76, 267, 304, 104]
+    content: {text: "排班与值班交接\n临床项目进度\n工作协作对象\n身份专属业务机密", fontSize: 18, color: "#303030", fontFamily: MiSans, lineHeight: 1.5}
+  - elementId: user-main
+    elementType: text
+    bounds: [416, 255, 128, 40]
+    content: {text: "同一用户", fontSize: 20, color: "#303030", fontFamily: MiSans, bold: true, align: [center, middle], wrap: false}
+  - elementId: phd-card
+    elementType: shape
+    bounds: [552, 181, 360, 222]
+    shapeName: rect
+    fill: {type: solid, color: "#FFFFFF"}
+    border: {style: solid, width: 1, color: "#D7D7D3"}
+  - elementId: phd-title
+    elementType: text
+    bounds: [580, 207, 304, 38]
+    content: {text: "博士生 · 科研工作", fontSize: 25, color: "#181818", fontFamily: MiSans, bold: true, wrap: false}
+  - elementId: phd-body
+    elementType: text
+    bounds: [580, 267, 304, 104]
+    content: {text: "论文与实验进度\n导师沟通记录\n研究任务状态\n未公开研究细节", fontSize: 18, color: "#303030", fontFamily: MiSans, lineHeight: 1.5}
+  - elementId: shared-bg
+    elementType: shape
+    bounds: [48, 427, 864, 56]
+    shapeName: rect
+    fill: {type: solid, color: "#E7E7E4"}
+  - elementId: shared
+    elementType: text
+    bounds: [70, 439, 820, 32]
+    content: {text: "允许共享：可用时间、精力、设备、公开方法与通用资料", fontSize: 18, color: "#303030", fontFamily: MiSans, bold: true, align: [center, middle], wrap: false}
+  - elementId: source
+    elementType: text
+    bounds: [48, 512, 810, 14]
+    content: {text: "来源：本项目合成人物与任务轨迹设计。", fontSize: 9, color: "#777777", fontFamily: MiSans, wrap: false}
+  - elementId: page-no
+    elementType: text
+    bounds: [880, 511, 32, 14]
+    content: {text: "15", fontSize: 10, color: "#777777", fontFamily: MiSans, align: [right, top], wrap: false}

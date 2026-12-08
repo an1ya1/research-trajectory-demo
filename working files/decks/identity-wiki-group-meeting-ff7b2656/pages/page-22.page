@@ -1,0 +1,195 @@
+pageType: content
+background:
+  type: solid
+  color: "#F7F7F5"
+notes: 结果先看 StateWiki。继续同一身份时，四次都找到正确记忆区；从另一身份切回时，四次全部找错。整题全部答对的数量是全历史 4/8、静态 Wiki 3/8、StateWiki 1/8。这个结果不能直接解释为 StateWiki 的内容组织更差，因为当前身份判断已经先出错，相关事实很可能根本没有进入模型输入。
+elements:
+  - elementId: nav
+    elementType: text
+    bounds: [48, 22, 600, 18]
+    content:
+      text: |-
+        <p>03  多身份记忆实验</p>
+      wrap: false
+      align:
+        - left
+        - top
+      style: $text13
+  - elementId: title
+    elementType: text
+    bounds: [48, 52, 850, 44]
+    content:
+      text: |-
+        <p style="line-height: 1.15;">StateWiki 在身份切换后四次都找错记忆区</p>
+      wrap: false
+      align:
+        - left
+        - top
+      style: $text23
+  - elementId: top-line
+    elementType: line
+    bounds: [48, 111, 864, 1]
+    viewBox:
+      - 864
+      - 1
+    points: 0,0 864,0
+    curve: sharp
+    border:
+      style: solid
+      width: 1
+      color: "#D7D7D3"
+  - elementId: chart-label
+    elementType: text
+    bounds: [48, 134, 520, 22]
+    content:
+      text: |-
+        <p>8 道题中，所有要求事实都答对的题数</p>
+      wrap: false
+      align:
+        - left
+        - top
+      style: $text2
+  - elementType: chart
+    data:
+      cols:
+        - category
+        - series_1
+      rows:
+        - [全历史, 4]
+        - [静态 Wiki, 3]
+        - [StateWiki, 1]
+    series:
+      - type: bar
+        encode:
+          x: series_1
+          y: category
+        name: 整题全部答对
+        fill: "#242424"
+        dataLabels:
+          show: true
+          content: value
+          numberFormat: "0"
+          color: "#F7F7F5"
+          fontSize: 13
+    xAxis:
+      label:
+        color: "#6B6B6B"
+        fontSize: 11
+      axisLine:
+        style: solid
+        width: 0.9921259842519685
+        color: "#888888"
+      gridLine:
+        style: solid
+        width: 0.9921259842519685
+        color: "#D7D7D3"
+      min: 0
+      max: 8
+      numberFormat: General
+      type: value
+    yAxis:
+      label:
+        color: "#181818"
+        fontSize: 14
+      axisLine:
+        style: solid
+        width: 0.9921259842519685
+        color: "#888888"
+      numberFormat: General
+      type: category
+    legend: false
+    dataLabels:
+      show: true
+      content: value
+      numberFormat: "0"
+      color: "#F7F7F5"
+      fontSize: 13
+    elementId: recovery-chart
+    bounds: [42.00944881889764, 165.0047244094488, 519.9590551181102, 267.95905511811026]
+  - elementId: divider
+    elementType: line
+    bounds: [598, 139, 1, 304]
+    viewBox:
+      - 1
+      - 304
+    points: 0,0 0,304
+    curve: sharp
+    border:
+      style: solid
+      width: 1
+      color: "#D7D7D3"
+  - elementId: route-label
+    elementType: text
+    bounds: [646, 139, 266, 22]
+    content:
+      text: |-
+        <p>StateWiki 找到正确记忆区</p>
+      wrap: false
+      align:
+        - left
+        - top
+      style: $text2
+  - elementId: same-domain
+    elementType: text
+    bounds: [646, 183, 266, 76]
+    content:
+      text: |-
+        <p style="line-height: 1.35;"><span style="color: #242424; font-size: 34px;"><strong>4/4</strong></span></p><p style="line-height: 1.35;"><span style="color: #181818; font-size: 18px;">继续同一身份的任务</span></p>
+      align:
+        - left
+        - top
+      style: $text31
+  - elementId: cross-domain
+    elementType: text
+    bounds: [646, 283, 266, 76]
+    content:
+      text: |-
+        <p style="line-height: 1.35;"><span style="color: #6B6B6B; font-size: 34px;"><strong>0/4</strong></span></p><p style="line-height: 1.35;"><span style="color: #181818; font-size: 18px;">从另一身份切回当前任务</span></p>
+      align:
+        - left
+        - top
+      style: $text31
+  - elementId: route-note
+    elementType: text
+    bounds: [646, 390, 266, 64]
+    content:
+      text: |-
+        <p style="line-height: 1.35;">首先要修正“当前该读哪一份 Wiki”的判断，不能直接把低分归因于 Wiki 内容组织。</p>
+      align:
+        - left
+        - top
+      style: $text20
+  - elementId: footer-line
+    elementType: line
+    bounds: [48, 501, 864, 1]
+    viewBox:
+      - 864
+      - 1
+    points: 0,0 864,0
+    curve: sharp
+    border:
+      style: solid
+      width: 1
+      color: "#D7D7D3"
+  - elementId: source
+    elementType: text
+    bounds: [48, 512, 800, 14]
+    content:
+      text: |-
+        <p>来源：本项目医师双向恢复 24 次测试；合成对话、单次生成。</p>
+      wrap: false
+      align:
+        - left
+        - top
+      style: $text17
+  - elementId: page-no
+    elementType: text
+    bounds: [880, 511, 32, 14]
+    content:
+      text: |-
+        <p style="text-align: right;">22</p>
+      wrap: false
+      align:
+        - right
+        - top
+      style: $text7

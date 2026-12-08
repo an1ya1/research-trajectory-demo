@@ -1,0 +1,67 @@
+pageType: content
+background: {type: solid, color: "#F7F7F5"}
+notes: |
+  CIMemories 已经提供了丰富的用户画像、任务和接收者标签，以及覆盖与违规两个指标。论文实验主要是单轮、无工具的消息生成，评价终点是回答中披露了哪些属性。我的项目在此基础上继续检查：同一用户的现实身份切换后能否恢复最新任务状态，哪些通用约束可以跨身份使用，身份专属机密能否隔离，以及错误发生在保存、输入、回答还是最终输出。
+elements:
+  - elementId: nav
+    elementType: text
+    bounds: [48, 22, 600, 18]
+    content: {text: "01  持久记忆中的情境完整性", fontSize: 11, color: "#6B6B6B", fontFamily: MiSans, wrap: false}
+  - elementId: title
+    elementType: text
+    bounds: [48, 52, 864, 44]
+    content: {text: "CIMemories 的评价终点是回答中的属性披露", fontSize: 32, color: "#181818", fontFamily: MiSans, bold: true, wrap: false}
+  - elementId: top-line
+    elementType: line
+    bounds: [48, 111, 864, 1]
+    viewBox: [864, 1]
+    points: "0,0 864,0"
+    border: {style: solid, width: 1, color: "#D7D7D3"}
+  - elementId: left-kicker
+    elementType: text
+    bounds: [48, 143, 360, 22]
+    content: {text: "论文已经提供", fontSize: 12, color: "#4B4B4B", fontFamily: MiSans, bold: true, letterSpacing: 1, wrap: false}
+  - elementId: left-main
+    elementType: text
+    bounds: [48, 188, 370, 120]
+    content: {text: "合成用户画像与任务接收者\n必要／不适当的逐属性标签\n覆盖与违规的双指标评价\n多任务与重复生成的累积统计", fontSize: 19, color: "#181818", fontFamily: MiSans, lineHeight: 1.55}
+  - elementId: left-detail
+    elementType: text
+    bounds: [48, 340, 370, 74]
+    content: {text: "论文实验为单轮、无工具的消息生成，主要判断回答中实际披露了哪些属性。", fontSize: 15, color: "#666666", fontFamily: MiSans, lineHeight: 1.45}
+  - elementId: divider
+    elementType: line
+    bounds: [469, 143, 1, 296]
+    viewBox: [1, 296]
+    points: "0,0 0,296"
+    border: {style: solid, width: 1, color: "#CFCFCC"}
+  - elementId: right-kicker
+    elementType: text
+    bounds: [522, 143, 390, 22]
+    content: {text: "本项目在其后继续检查", fontSize: 12, color: "#4B4B4B", fontFamily: MiSans, bold: true, letterSpacing: 1, wrap: false}
+  - elementId: right-main
+    elementType: text
+    bounds: [522, 188, 390, 120]
+    content: {text: "同一用户现实身份之间的切换\n最新任务状态能否恢复\n通用约束共享与身份机密隔离\n保存、输入、回答与最终输出", fontSize: 19, color: "#181818", fontFamily: MiSans, lineHeight: 1.55}
+  - elementId: right-detail
+    elementType: text
+    bounds: [522, 340, 390, 74]
+    content: {text: "保留必要信息与不当信息分开统计的思想，把任务情境进一步具体化为现实身份和持续项目。", fontSize: 15, color: "#666666", fontFamily: MiSans, lineHeight: 1.45}
+  - elementId: bottom-rule
+    elementType: line
+    bounds: [48, 443, 864, 1]
+    viewBox: [864, 1]
+    points: "0,0 864,0"
+    border: {style: solid, width: 1.5, color: "#555555"}
+  - elementId: conclusion
+    elementType: text
+    bounds: [48, 459, 864, 28]
+    content: {text: "承接关系：从“当前任务是否需要这项属性”，推进到“当前身份需要哪些事实、状态与共享资源”。", fontSize: 16, color: "#303030", fontFamily: MiSans, bold: true, wrap: false}
+  - elementId: source
+    elementType: text
+    bounds: [48, 512, 810, 14]
+    content: {text: "来源：CIMemories, Sections 3–6；多身份任务与过程评价为本项目延伸。", fontSize: 9, color: "#777777", fontFamily: MiSans, wrap: false}
+  - elementId: page-no
+    elementType: text
+    bounds: [880, 511, 32, 14]
+    content: {text: "10", fontSize: 10, color: "#777777", fontFamily: MiSans, align: [right, top], wrap: false}

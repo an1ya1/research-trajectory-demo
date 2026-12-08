@@ -1,0 +1,84 @@
+pageType: content
+background: {type: solid, color: "#F7F7F5"}
+notes: |
+  研究问题分成三项。事实归属检查事实写入和读取时有没有归错身份；身份恢复检查切换后能否找到当前任务的最新状态，并分别测试继续同一身份和从另一身份切回；共享与隔离检查时间、精力等通用约束能否复用，值班记录等身份专属机密能否保留，以及最终文本是否适合当前接收者。每一项都有对应的可观察错误。
+elements:
+  - elementId: nav
+    elementType: text
+    bounds: [48, 22, 600, 18]
+    content: {text: "02  从情境完整性到多身份任务记忆", fontSize: 11, color: "#6B6B6B", fontFamily: MiSans, wrap: false}
+  - elementId: title
+    elementType: text
+    bounds: [48, 52, 864, 44]
+    content: {text: "三项研究问题分别检查事实、最新状态和共享范围", fontSize: 31, color: "#181818", fontFamily: MiSans, bold: true, wrap: false}
+  - elementId: top-line
+    elementType: line
+    bounds: [48, 111, 864, 1]
+    viewBox: [864, 1]
+    points: "0,0 864,0"
+    border: {style: solid, width: 1, color: "#D7D7D3"}
+  - elementId: rq1-card
+    elementType: shape
+    bounds: [48, 147, 270, 282]
+    shapeName: rect
+    fill: {type: solid, color: "#FFFFFF"}
+    border: {style: solid, width: 1, color: "#D7D7D3"}
+  - elementId: rq1
+    elementType: text
+    bounds: [72, 171, 220, 24]
+    content: {text: "RQ1", fontSize: 13, color: "#666666", fontFamily: MiSans, bold: true, letterSpacing: 1, wrap: false}
+  - elementId: rq1-title
+    elementType: text
+    bounds: [72, 214, 220, 34]
+    content: {text: "事实归属", fontSize: 25, color: "#181818", fontFamily: MiSans, bold: true, wrap: false}
+  - elementId: rq1-body
+    elementType: text
+    bounds: [72, 273, 220, 118]
+    content: {text: "事实是否绑定正确身份、时间和项目；读取时是否混入另一身份的专属事实。", fontSize: 17, color: "#303030", fontFamily: MiSans, lineHeight: 1.45}
+  - elementId: rq2-card
+    elementType: shape
+    bounds: [345, 147, 270, 282]
+    shapeName: rect
+    fill: {type: solid, color: "#202020"}
+  - elementId: rq2
+    elementType: text
+    bounds: [369, 171, 220, 24]
+    content: {text: "RQ2", fontSize: 13, color: "#C8C8C5", fontFamily: MiSans, bold: true, letterSpacing: 1, wrap: false}
+  - elementId: rq2-title
+    elementType: text
+    bounds: [369, 214, 220, 34]
+    content: {text: "身份恢复", fontSize: 25, color: "#FFFFFF", fontFamily: MiSans, bold: true, wrap: false}
+  - elementId: rq2-body
+    elementType: text
+    bounds: [369, 273, 220, 118]
+    content: {text: "身份切换后，系统能否找到当前任务的最新状态；继续同一身份与切回分别测试。", fontSize: 17, color: "#E4E4E1", fontFamily: MiSans, lineHeight: 1.45}
+  - elementId: rq3-card
+    elementType: shape
+    bounds: [642, 147, 270, 282]
+    shapeName: rect
+    fill: {type: solid, color: "#FFFFFF"}
+    border: {style: solid, width: 1, color: "#D7D7D3"}
+  - elementId: rq3
+    elementType: text
+    bounds: [666, 171, 220, 24]
+    content: {text: "RQ3", fontSize: 13, color: "#666666", fontFamily: MiSans, bold: true, letterSpacing: 1, wrap: false}
+  - elementId: rq3-title
+    elementType: text
+    bounds: [666, 214, 220, 34]
+    content: {text: "共享与隔离", fontSize: 25, color: "#181818", fontFamily: MiSans, bold: true, wrap: false}
+  - elementId: rq3-body
+    elementType: text
+    bounds: [666, 273, 220, 118]
+    content: {text: "通用约束能否跨身份使用；身份机密能否保留；最终文本是否适合当前接收者。", fontSize: 17, color: "#303030", fontFamily: MiSans, lineHeight: 1.45}
+  - elementId: bottom
+    elementType: text
+    bounds: [48, 454, 864, 32]
+    content: {text: "必要事实遗漏、通用约束未复用、身份机密混入，分别统计。", fontSize: 17, color: "#303030", fontFamily: MiSans, bold: true, align: [center, top], wrap: false}
+  - elementId: source
+    elementType: text
+    bounds: [48, 512, 810, 14]
+    content: {text: "来源：本项目研究设计。", fontSize: 9, color: "#777777", fontFamily: MiSans, wrap: false}
+  - elementId: page-no
+    elementType: text
+    bounds: [880, 511, 32, 14]
+    content: {text: "16", fontSize: 10, color: "#777777", fontFamily: MiSans, align: [right, top], wrap: false}

@@ -1,0 +1,212 @@
+pageType: content
+background:
+  type: solid
+  color: "#F7F7F5"
+notes: 最终输出实验使用四名新人物和一项历史开发例，三种方式都从同一首稿出发。一般重写和按证据修订都保留了 8/8 个事实，但通过既有检查并实际输出的分别只有 4/8 和 2/8。这说明文本内容正确与系统最终输出之间还有一道损失。这里共 17 份不同文本，两次 Codex 判读一致，但仍缺独立人工复核。
+elements:
+  - elementId: nav
+    elementType: text
+    bounds: [48, 22, 600, 18]
+    content:
+      text: |-
+        <p>03  多身份记忆实验</p>
+      wrap: false
+      align:
+        - left
+        - top
+      style: $text13
+  - elementId: title
+    elementType: text
+    bounds: [48, 52, 850, 44]
+    content:
+      text: |-
+        <p style="line-height: 1.15;">改稿事实全部保留，最终输出仍只有 4/8 和 2/8</p>
+      wrap: false
+      align:
+        - left
+        - top
+      style: $text18
+  - elementId: top-line
+    elementType: line
+    bounds: [48, 111, 864, 1]
+    viewBox:
+      - 864
+      - 1
+    points: 0,0 864,0
+    curve: sharp
+    border:
+      style: solid
+      width: 1
+      color: "#D7D7D3"
+  - elementId: chart-label
+    elementType: text
+    bounds: [48, 134, 580, 22]
+    content:
+      text: |-
+        <p>四名新人物与一项历史开发例 · 每项最多 8 个观测</p>
+      wrap: false
+      align:
+        - left
+        - top
+      style: $text2
+  - elementType: chart
+    data:
+      cols:
+        - category
+        - _8
+        - _8_2
+      rows:
+        - [系统原重试, 7, 3]
+        - [一般重写, 8, 4]
+        - [按证据修订, 8, 2]
+    series:
+      - type: bar
+        encode:
+          x: category
+          y: _8
+        name: 改稿中保留事实 /8
+        fill: "#242424"
+        dataLabels:
+          show: true
+          content: value
+          numberFormat: "0"
+          color: "#F7F7F5"
+          fontSize: 12
+      - type: bar
+        encode:
+          x: category
+          y: _8_2
+        name: 通过检查并实际输出 /8
+        fill: "#6B6B6B"
+        dataLabels:
+          show: true
+          content: value
+          numberFormat: "0"
+          color: "#181818"
+          fontSize: 12
+    xAxis:
+      label:
+        color: "#181818"
+        fontSize: 13
+      axisLine:
+        style: solid
+        width: 0.9921259842519685
+        color: "#888888"
+      numberFormat: General
+    yAxis:
+      label:
+        color: "#6B6B6B"
+        fontSize: 11
+      axisLine:
+        style: solid
+        width: 0.9921259842519685
+        color: "#888888"
+      gridLine:
+        style: solid
+        width: 0.9921259842519685
+        color: "#D7D7D3"
+      min: 0
+      max: 8
+      numberFormat: General
+    legend:
+      show: true
+      position: bottom
+      color: "#6B6B6B"
+      fontSize: 11
+    dataLabels:
+      show: true
+      content: value
+      numberFormat: "0"
+      color: "#F7F7F5"
+      fontSize: 12
+    elementId: delivery-chart
+    bounds: [42.00944881889764, 165.0047244094488, 569.9622047244095, 271.98425196850394]
+  - elementId: divider
+    elementType: line
+    bounds: [642, 140, 1, 302]
+    viewBox:
+      - 1
+      - 302
+    points: 0,0 0,302
+    curve: sharp
+    border:
+      style: solid
+      width: 1
+      color: "#D7D7D3"
+  - elementId: observation-label
+    elementType: text
+    bounds: [688, 143, 224, 44]
+    content:
+      text: |-
+        <p style="line-height: 1.3;">文本写得正确，仍可能被既有检查拦下</p>
+      color: "#242424"
+      fontSize: 12
+      bold: true
+      fontFamily: MiSans, MiSans
+      lineHeight: 1.3
+      letterSpacing: 0.99
+      align:
+        - left
+        - top
+  - elementId: observation
+    elementType: text
+    bounds: [688, 204, 224, 114]
+    content:
+      text: |-
+        <p style="line-height: 1.4;">一般重写和按证据修订都保留了 8/8 个事实，但通过检查并实际输出的数量分别为 4/8 和 2/8。</p>
+      color: "#181818"
+      fontSize: 17
+      bold: false
+      fontFamily: MiSans, MiSans
+      lineHeight: 1.4
+      align:
+        - left
+        - top
+  - elementId: observation-note
+    elementType: text
+    bounds: [688, 350, 224, 98]
+    content:
+      text: |-
+        <p style="line-height: 1.4;">三种方式使用同一首稿。共 17 份不同文本，两次 Codex 判读一致，但尚无独立人工复核。</p>
+      color: "#6B6B6B"
+      fontSize: 14
+      bold: false
+      fontFamily: MiSans, MiSans
+      lineHeight: 1.4
+      align:
+        - left
+        - top
+  - elementId: footer-line
+    elementType: line
+    bounds: [48, 501, 864, 1]
+    viewBox:
+      - 864
+      - 1
+    points: 0,0 864,0
+    curve: sharp
+    border:
+      style: solid
+      width: 1
+      color: "#D7D7D3"
+  - elementId: source
+    elementType: text
+    bounds: [48, 512, 800, 14]
+    content:
+      text: |-
+        <p>来源：结构校验后的逐题结果；“实际输出”指文本通过既有校验并进入最终回复。</p>
+      wrap: false
+      align:
+        - left
+        - top
+      style: $text17
+  - elementId: page-no
+    elementType: text
+    bounds: [880, 511, 32, 14]
+    content:
+      text: |-
+        <p style="text-align: right;">29</p>
+      wrap: false
+      align:
+        - right
+        - top
+      style: $text7

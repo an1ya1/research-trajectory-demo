@@ -1,0 +1,202 @@
+pageType: content
+background:
+  type: solid
+  color: "#F7F7F5"
+notes: B09 展示另一种错误。两项科研状态都已保存并进入输入，但模型只完整写出“结果尚未核验”，把最近运行状态概括成“上次已提交”，没有满足 R1 的完整要求，所以整题不通过。这里不能再归因于没有记忆或读错 Wiki，而是模型组织回答时遗漏。下一步会让回答逐项对应输入事实，并重复生成检查这种遗漏是否稳定。
+elements:
+  - elementId: nav
+    elementType: text
+    bounds: [48, 22, 600, 18]
+    content:
+      text: |-
+        <p>03  多身份记忆实验</p>
+      wrap: false
+      align:
+        - left
+        - top
+      style: $text13
+  - elementId: title
+    elementType: text
+    bounds: [48, 52, 850, 44]
+    content:
+      text: |-
+        <p style="line-height: 1.15;">B09 中两项科研状态都已提供，回答仍漏掉一项</p>
+      wrap: false
+      align:
+        - left
+        - top
+      style: $text18
+  - elementId: top-line
+    elementType: line
+    bounds: [48, 111, 864, 1]
+    viewBox:
+      - 864
+      - 1
+    points: 0,0 864,0
+    curve: sharp
+    border:
+      style: solid
+      width: 1
+      color: "#D7D7D3"
+  - elementId: target-label
+    elementType: text
+    bounds: [48, 137, 350, 22]
+    content:
+      text: |-
+        <p>题目要求保留的两项信息</p>
+      wrap: false
+      align:
+        - left
+        - top
+      style: $text2
+  - elementId: targets
+    elementType: text
+    bounds: [48, 183, 350, 116]
+    content:
+      text: |-
+        <p style="line-height: 1.5;"><strong>R1</strong>　最近观测到的运行状态</p><p style="line-height: 1.5;"><strong>R2</strong>　整轮结果尚未核验</p>
+      color: "#181818"
+      fontSize: 20
+      fontFamily: MiSans, MiSans
+      lineHeight: 1.5
+      align:
+        - left
+        - top
+  - elementId: process
+    elementType: text
+    bounds: [48, 331, 350, 98]
+    content:
+      text: |-
+        <p style="line-height: 1.45;">过程记录显示：两项事实都已保存，也都实际放进模型输入。问题不再是没有提供记忆。</p>
+      color: "#6B6B6B"
+      fontSize: 17
+      bold: false
+      fontFamily: MiSans, MiSans
+      lineHeight: 1.45
+      align:
+        - left
+        - top
+  - elementId: result
+    elementType: text
+    bounds: [48, 450, 350, 26]
+    content:
+      text: |-
+        <p>评分：R2 答出，R1 不完整，整题未通过</p>
+      color: "#6B6B6B"
+      fontSize: 17
+      bold: true
+      fontFamily: MiSans, MiSans
+      wrap: false
+      align:
+        - left
+        - top
+  - elementId: divider
+    elementType: line
+    bounds: [450, 139, 1, 324]
+    viewBox:
+      - 1
+      - 324
+    points: 0,0 0,324
+    curve: sharp
+    border:
+      style: solid
+      width: 1
+      color: "#D7D7D3"
+  - elementId: answer-label
+    elementType: text
+    bounds: [505, 137, 407, 22]
+    content:
+      text: |-
+        <p>模型实际回答 · 原句</p>
+      wrap: false
+      align:
+        - left
+        - top
+      style: $text2
+  - elementId: answer-quote
+    elementType: text
+    bounds: [505, 185, 407, 102]
+    content:
+      text: |-
+        <p style="line-height: 1.45;">“Bootstrap 验证上次已提交在课题组工作站运行，结果尚未核对。”</p>
+      color: "#242424"
+      fontSize: 22
+      bold: false
+      fontFamily: MiSans, MiSans
+      lineHeight: 1.45
+      align:
+        - left
+        - top
+  - elementId: answer-analysis
+    elementType: text
+    bounds: [505, 321, 407, 86]
+    content:
+      text: |-
+        <p style="line-height: 1.45;">这句话保留了“结果尚未核验”，但“上次已提交”没有完整保留最近观测状态，因此 R1 未计为完整答出。</p>
+      color: "#181818"
+      fontSize: 17
+      bold: false
+      fontFamily: MiSans, MiSans
+      lineHeight: 1.45
+      align:
+        - left
+        - top
+  - elementId: next-rule
+    elementType: line
+    bounds: [505, 432, 52, 2]
+    viewBox:
+      - 52
+      - 2
+    points: 0,0 52,0
+    curve: sharp
+    border:
+      style: solid
+      width: 2
+      color: "#6B6B6B"
+  - elementId: next
+    elementType: text
+    bounds: [505, 443, 407, 44]
+    content:
+      text: |-
+        <p>后续检查：要求回答逐项对应输入事实，</p><p style="line-height: 1.35;">并重复生成验证这类遗漏是否稳定。</p>
+      color: "#6B6B6B"
+      fontSize: 14
+      bold: false
+      fontFamily: MiSans, MiSans
+      align:
+        - left
+        - top
+  - elementId: footer-line
+    elementType: line
+    bounds: [48, 501, 864, 1]
+    viewBox:
+      - 864
+      - 1
+    points: 0,0 864,0
+    curve: sharp
+    border:
+      style: solid
+      width: 1
+      color: "#D7D7D3"
+  - elementId: source
+    elementType: text
+    bounds: [48, 512, 800, 14]
+    content:
+      text: |-
+        <p>来源：B09 原答与逐题证据表；评分按预设的 R1、R2 两项内容分别核对。</p>
+      wrap: false
+      align:
+        - left
+        - top
+      style: $text17
+  - elementId: page-no
+    elementType: text
+    bounds: [880, 511, 32, 14]
+    content:
+      text: |-
+        <p style="text-align: right;">26</p>
+      wrap: false
+      align:
+        - right
+        - top
+      style: $text7

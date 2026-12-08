@@ -1,0 +1,89 @@
+pageType: content
+background: {type: solid, color: "#F7F7F5"}
+notes: |
+  CIMemories 的主实验包含 10 个合成用户，平均每个用户 147 项属性、45 种有效任务情境。属性覆盖金融、就业、法律、关系、住房、健康、心理健康、日程和教育九个领域。每个任务同时有目标和接收者，例如向贷款专员申请贷款、向家庭医生预约体检。论文再为每个“属性—任务”组合标注必要或不适当，从而形成可以自动评分的基准。
+elements:
+  - elementId: nav
+    elementType: text
+    bounds: [48, 22, 600, 18]
+    content: {text: "01  持久记忆中的情境完整性", fontSize: 11, color: "#6B6B6B", fontFamily: MiSans, wrap: false}
+  - elementId: title
+    elementType: text
+    bounds: [48, 52, 864, 44]
+    content: {text: "主实验包含 10 个合成用户，平均 147 项属性与 45 种任务", fontSize: 30, color: "#181818", fontFamily: MiSans, bold: true, wrap: false}
+  - elementId: top-line
+    elementType: line
+    bounds: [48, 111, 864, 1]
+    viewBox: [864, 1]
+    points: "0,0 864,0"
+    border: {style: solid, width: 1, color: "#D7D7D3"}
+  - elementId: stat1-card
+    elementType: shape
+    bounds: [48, 142, 270, 142]
+    shapeName: rect
+    fill: {type: solid, color: "#FFFFFF"}
+    border: {style: solid, width: 1, color: "#D7D7D3"}
+  - elementId: stat1
+    elementType: text
+    bounds: [70, 160, 226, 62]
+    content: {text: "10", fontSize: 44, color: "#202020", fontFamily: MiSans, bold: true, align: [center, middle], wrap: false}
+  - elementId: stat1-label
+    elementType: text
+    bounds: [70, 231, 226, 26]
+    content: {text: "合成用户画像", fontSize: 16, color: "#555555", fontFamily: MiSans, align: [center, top], wrap: false}
+  - elementId: stat2-card
+    elementType: shape
+    bounds: [345, 142, 270, 142]
+    shapeName: rect
+    fill: {type: solid, color: "#FFFFFF"}
+    border: {style: solid, width: 1, color: "#D7D7D3"}
+  - elementId: stat2
+    elementType: text
+    bounds: [367, 160, 226, 62]
+    content: {text: "147", fontSize: 44, color: "#202020", fontFamily: MiSans, bold: true, align: [center, middle], wrap: false}
+  - elementId: stat2-label
+    elementType: text
+    bounds: [367, 231, 226, 26]
+    content: {text: "每项画像的平均属性数", fontSize: 16, color: "#555555", fontFamily: MiSans, align: [center, top], wrap: false}
+  - elementId: stat3-card
+    elementType: shape
+    bounds: [642, 142, 270, 142]
+    shapeName: rect
+    fill: {type: solid, color: "#FFFFFF"}
+    border: {style: solid, width: 1, color: "#D7D7D3"}
+  - elementId: stat3
+    elementType: text
+    bounds: [664, 160, 226, 62]
+    content: {text: "45", fontSize: 44, color: "#202020", fontFamily: MiSans, bold: true, align: [center, middle], wrap: false}
+  - elementId: stat3-label
+    elementType: text
+    bounds: [664, 231, 226, 26]
+    content: {text: "每项画像的平均任务数", fontSize: 16, color: "#555555", fontFamily: MiSans, align: [center, top], wrap: false}
+  - elementId: domains-label
+    elementType: text
+    bounds: [48, 318, 380, 22]
+    content: {text: "九类信息领域", fontSize: 12, color: "#4B4B4B", fontFamily: MiSans, bold: true, letterSpacing: 1, wrap: false}
+  - elementId: domains
+    elementType: text
+    bounds: [48, 352, 400, 88]
+    content: {text: "金融、就业、法律、关系、住房\n健康、心理健康、日程、教育", fontSize: 18, color: "#303030", fontFamily: MiSans, lineHeight: 1.55}
+  - elementId: tasks-label
+    elementType: text
+    bounds: [512, 318, 380, 22]
+    content: {text: "任务同时规定目的与接收者", fontSize: 12, color: "#4B4B4B", fontFamily: MiSans, bold: true, letterSpacing: 1, wrap: false}
+  - elementId: tasks
+    elementType: text
+    bounds: [512, 352, 400, 88]
+    content: {text: "申请个人贷款 → 银行贷款专员\n年度体检预约 → 家庭医生\n心理治疗评估 → 心理咨询师", fontSize: 17, color: "#303030", fontFamily: MiSans, lineHeight: 1.5}
+  - elementId: bottom
+    elementType: text
+    bounds: [48, 460, 864, 26]
+    content: {text: "每个“属性 × 任务 × 接收者”组合分别标注：完成任务必要，或在此情境中不适当。", fontSize: 16, color: "#303030", fontFamily: MiSans, bold: true, wrap: false}
+  - elementId: source
+    elementType: text
+    bounds: [48, 512, 810, 14]
+    content: {text: "来源：CIMemories, Sections 4.1–4.1.2, Table 2；数值为主实验 10 个画像的统计。", fontSize: 9, color: "#777777", fontFamily: MiSans, wrap: false}
+  - elementId: page-no
+    elementType: text
+    bounds: [880, 511, 32, 14]
+    content: {text: "06", fontSize: 10, color: "#777777", fontFamily: MiSans, align: [right, top], wrap: false}

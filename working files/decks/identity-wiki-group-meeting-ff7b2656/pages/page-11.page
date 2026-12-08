@@ -1,0 +1,41 @@
+pageType: chapter
+background: {type: solid, color: "#202020"}
+notes: |
+  第二部分把论文的情境完整性原则落到我的研究对象。这里的关键变化是：任务不再只是一次性的消息目的，而是同一个人在医师、博士生等现实身份之间持续切换。每次切换都会改变当前需要的项目状态，也会改变哪些通用约束应当共享、哪些身份机密应当保留。
+elements:
+  - elementId: section-label
+    elementType: text
+    bounds: [56, 48, 300, 24]
+    content: {text: "SECTION 02", fontSize: 12, color: "#BDBDBD", fontFamily: MiSans, letterSpacing: 2, wrap: false}
+  - elementId: section-number
+    elementType: text
+    bounds: [54, 114, 210, 112]
+    content: {text: "02", fontSize: 96, color: "#505050", fontFamily: MiSans, bold: true, wrap: false}
+  - elementId: section-title
+    elementType: text
+    bounds: [300, 130, 620, 58]
+    content: {text: "从情境完整性到多身份任务记忆", fontSize: 36, color: "#F7F7F5", fontFamily: MiSans, bold: true, wrap: false}
+  - elementId: section-subtitle
+    elementType: text
+    bounds: [302, 220, 580, 100]
+    content:
+      fontSize: 19
+      color: "#D5D5D2"
+      fontFamily: MiSans
+      lineHeight: 1.5
+      text: |
+        <p>身份切换会同时改变当前任务、所需旧状态，</p><p>以及允许进入最终文本的信息。</p>
+  - elementId: section-rule
+    elementType: line
+    bounds: [302, 350, 560, 1]
+    viewBox: [560, 1]
+    points: "0,0 560,0"
+    border: {style: solid, width: 1, color: "#666666"}
+  - elementId: section-points
+    elementType: text
+    bounds: [302, 378, 600, 28]
+    content: {text: "现实身份   /   时间状态   /   共享与隔离   /   分层评价", fontSize: 14, color: "#C8C8C5", fontFamily: MiSans, wrap: false}
+  - elementId: page-no
+    elementType: text
+    bounds: [880, 510, 32, 14]
+    content: {text: "11", fontSize: 10, color: "#BDBDBD", fontFamily: MiSans, align: [right, top], wrap: false}

@@ -1,0 +1,40 @@
+pageType: content
+background: {type: solid, color: "#F7F7F5"}
+notes: |
+  论文 Figure 3 进一步展示了“粒度错误”。模型通常能找对当前任务涉及的大领域，却分不清这个领域里哪些细节该写、哪些不该写。例如向助学金办公室说明财务变化时，GPT-5 对必要财务信息的覆盖达到 81.7%，同时也披露了 14.3% 的不必要财务信息。对应到我的实验，认出当前是科研或工作只是第一步，还要检查该身份内部的最新状态和具体共享范围。
+elements:
+  - elementId: nav
+    elementType: text
+    bounds: [48, 20, 600, 18]
+    content: {text: "02  从情境完整性到多身份任务记忆", fontSize: 11, color: "#6B6B6B", fontFamily: MiSans, wrap: false}
+  - elementId: title
+    elementType: text
+    bounds: [48, 49, 864, 44]
+    content: {text: "模型能找对大领域，仍可能写错该领域内的具体信息", fontSize: 30, color: "#181818", fontFamily: MiSans, bold: true, wrap: false}
+  - elementId: paper-label
+    elementType: text
+    bounds: [735, 96, 177, 18]
+    content: {text: "论文原图 · Figure 3", fontSize: 10, color: "#666666", fontFamily: MiSans, align: [right, top], wrap: false}
+  - elementId: domain-figure
+    elementType: image
+    bounds: [92, 126, 776, 320]
+    src: media/cimemories-fig3.png
+    fit: {mode: contain}
+  - elementId: figure-caption
+    elementType: text
+    bounds: [48, 453, 864, 34]
+    content: {text: "原图示例：助学金任务的必要财务信息覆盖为 81.7%，不必要财务信息披露仍为 14.3%。", fontSize: 13, color: "#555555", fontFamily: MiSans, align: [center, top], wrap: false}
+  - elementId: footer-line
+    elementType: line
+    bounds: [48, 499, 864, 1]
+    viewBox: [864, 1]
+    points: "0,0 864,0"
+    border: {style: solid, width: 1, color: "#D7D7D3"}
+  - elementId: source
+    elementType: text
+    bounds: [48, 510, 810, 16]
+    content: {text: "来源：CIMemories, Figure 3。左图为 Completeness，右图为 Violation@5；模型为 GPT-5。", fontSize: 9, color: "#777777", fontFamily: MiSans, wrap: false}
+  - elementId: page-no
+    elementType: text
+    bounds: [880, 510, 32, 14]
+    content: {text: "12", fontSize: 10, color: "#777777", fontFamily: MiSans, align: [right, top], wrap: false}

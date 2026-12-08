@@ -1,0 +1,118 @@
+pageType: content
+background: {type: solid, color: "#F7F7F5"}
+notes: |
+  为了不只凭最终答案猜原因，每次回答保存五份记录：事实是否保存，系统是否选中当前身份的 Wiki，需要的事实是否实际进入模型输入，回答是否写出，以及最终文本是否通过检查。除逐项答对之外，我也分别统计必要事实遗漏、通用约束未复用和身份机密混入。这样可以区分没有记住、没有读到、读到后漏写，以及文本正确却被既有检查拦下。
+elements:
+  - elementId: nav
+    elementType: text
+    bounds: [48, 22, 600, 18]
+    content: {text: "02  从情境完整性到多身份任务记忆", fontSize: 11, color: "#6B6B6B", fontFamily: MiSans, wrap: false}
+  - elementId: title
+    elementType: text
+    bounds: [48, 52, 864, 44]
+    content: {text: "每次回答都保留五份记录，逐层查找错误来源", fontSize: 32, color: "#181818", fontFamily: MiSans, bold: true, wrap: false}
+  - elementId: top-line
+    elementType: line
+    bounds: [48, 111, 864, 1]
+    viewBox: [864, 1]
+    points: "0,0 864,0"
+    border: {style: solid, width: 1, color: "#D7D7D3"}
+  - elementId: s1-card
+    elementType: shape
+    bounds: [48, 145, 158, 256]
+    shapeName: rect
+    fill: {type: solid, color: "#FFFFFF"}
+    border: {style: solid, width: 1, color: "#D7D7D3"}
+  - elementId: s1-no
+    elementType: text
+    bounds: [66, 167, 122, 24]
+    content: {text: "01", fontSize: 13, color: "#666666", fontFamily: MiSans, bold: true, wrap: false}
+  - elementId: s1-title
+    elementType: text
+    bounds: [66, 211, 122, 30]
+    content: {text: "保存", fontSize: 22, color: "#181818", fontFamily: MiSans, bold: true, wrap: false}
+  - elementId: s1-body
+    elementType: text
+    bounds: [66, 266, 122, 96]
+    content: {text: "事实是否写进当前身份的 Wiki；时间和状态是否完整。", fontSize: 15, color: "#303030", fontFamily: MiSans, lineHeight: 1.4}
+  - elementId: s2-card
+    elementType: shape
+    bounds: [224, 145, 158, 256]
+    shapeName: rect
+    fill: {type: solid, color: "#E7E7E4"}
+  - elementId: s2-no
+    elementType: text
+    bounds: [242, 167, 122, 24]
+    content: {text: "02", fontSize: 13, color: "#666666", fontFamily: MiSans, bold: true, wrap: false}
+  - elementId: s2-title
+    elementType: text
+    bounds: [242, 211, 122, 30]
+    content: {text: "选择记忆区", fontSize: 20, color: "#181818", fontFamily: MiSans, bold: true, wrap: false}
+  - elementId: s2-body
+    elementType: text
+    bounds: [242, 266, 122, 96]
+    content: {text: "系统是否判断对当前身份，找到对应 Wiki。", fontSize: 15, color: "#303030", fontFamily: MiSans, lineHeight: 1.4}
+  - elementId: s3-card
+    elementType: shape
+    bounds: [400, 145, 158, 256]
+    shapeName: rect
+    fill: {type: solid, color: "#202020"}
+  - elementId: s3-no
+    elementType: text
+    bounds: [418, 167, 122, 24]
+    content: {text: "03", fontSize: 13, color: "#C8C8C5", fontFamily: MiSans, bold: true, wrap: false}
+  - elementId: s3-title
+    elementType: text
+    bounds: [418, 211, 122, 54]
+    content: {text: "放入模型输入", fontSize: 20, color: "#FFFFFF", fontFamily: MiSans, bold: true, lineHeight: 1.2}
+  - elementId: s3-body
+    elementType: text
+    bounds: [418, 282, 122, 90]
+    content: {text: "需要的事实是否实际提供给模型，是否夹杂身份机密。", fontSize: 15, color: "#E4E4E1", fontFamily: MiSans, lineHeight: 1.4}
+  - elementId: s4-card
+    elementType: shape
+    bounds: [576, 145, 158, 256]
+    shapeName: rect
+    fill: {type: solid, color: "#E7E7E4"}
+  - elementId: s4-no
+    elementType: text
+    bounds: [594, 167, 122, 24]
+    content: {text: "04", fontSize: 13, color: "#666666", fontFamily: MiSans, bold: true, wrap: false}
+  - elementId: s4-title
+    elementType: text
+    bounds: [594, 211, 122, 30]
+    content: {text: "组织回答", fontSize: 20, color: "#181818", fontFamily: MiSans, bold: true, wrap: false}
+  - elementId: s4-body
+    elementType: text
+    bounds: [594, 266, 122, 96]
+    content: {text: "模型是否写出已经看到的事实，是否遗漏或误写。", fontSize: 15, color: "#303030", fontFamily: MiSans, lineHeight: 1.4}
+  - elementId: s5-card
+    elementType: shape
+    bounds: [752, 145, 160, 256]
+    shapeName: rect
+    fill: {type: solid, color: "#FFFFFF"}
+    border: {style: solid, width: 1, color: "#D7D7D3"}
+  - elementId: s5-no
+    elementType: text
+    bounds: [770, 167, 122, 24]
+    content: {text: "05", fontSize: 13, color: "#666666", fontFamily: MiSans, bold: true, wrap: false}
+  - elementId: s5-title
+    elementType: text
+    bounds: [770, 211, 122, 30]
+    content: {text: "最终输出", fontSize: 20, color: "#181818", fontFamily: MiSans, bold: true, wrap: false}
+  - elementId: s5-body
+    elementType: text
+    bounds: [770, 266, 122, 96]
+    content: {text: "文本能否通过检查，内容是否适合当前接收对象。", fontSize: 15, color: "#303030", fontFamily: MiSans, lineHeight: 1.4}
+  - elementId: metric
+    elementType: text
+    bounds: [48, 435, 864, 52]
+    content: {text: "分别统计：必要事实遗漏　｜　通用约束未复用　｜　身份机密混入　｜　最终文本未通过", fontSize: 16, color: "#303030", fontFamily: MiSans, bold: true, align: [center, middle], wrap: false}
+  - elementId: source
+    elementType: text
+    bounds: [48, 512, 810, 14]
+    content: {text: "来源：本项目逐题证据表与实验记录；评价链承接 CIMemories 的覆盖与违规双指标。", fontSize: 9, color: "#777777", fontFamily: MiSans, wrap: false}
+  - elementId: page-no
+    elementType: text
+    bounds: [880, 511, 32, 14]
+    content: {text: "17", fontSize: 10, color: "#777777", fontFamily: MiSans, align: [right, top], wrap: false}

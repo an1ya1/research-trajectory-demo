@@ -1,0 +1,253 @@
+pageType: content
+background:
+  type: solid
+  color: "#F7F7F5"
+notes: 为区分两类错误，设置四种条件。第一行完全不干预，是系统原表现；第二行只补齐缺失事实，检查写入遗漏；第三行由实验人员直接提供正确 Wiki，检查身份判断错误；第四行同时保证事实完整和 Wiki 正确，观察排除前两项后还会漏什么。直接给正确 Wiki 是人为干预，只用于定位原因，不能算系统自动选择的成绩。
+elements:
+  - elementId: nav
+    elementType: text
+    bounds: [48, 22, 600, 18]
+    content:
+      text: |-
+        <p>03  多身份记忆实验</p>
+      wrap: false
+      align:
+        - left
+        - top
+      style: $text13
+  - elementId: title
+    elementType: text
+    bounds: [48, 52, 850, 44]
+    content:
+      text: |-
+        <p style="line-height: 1.15;">四种条件分别排除记忆缺失和记忆区选择错误</p>
+      wrap: false
+      align:
+        - left
+        - top
+      style: $text23
+  - elementId: top-line
+    elementType: line
+    bounds: [48, 111, 864, 1]
+    viewBox:
+      - 864
+      - 1
+    points: 0,0 864,0
+    curve: sharp
+    border:
+      style: solid
+      width: 1
+      color: "#D7D7D3"
+  - elementId: conditions
+    elementType: table
+    bounds: [48, 138, 864, 278]
+    columnWidths:
+      - 0.25
+      - 0.35
+      - 0.4
+    rowHeights:
+      - 0.16002039775624682
+      - 0.2099949005609383
+      - 0.2099949005609383
+      - 0.2099949005609383
+      - 0.2099949005609383
+    rows:
+      - - text: |-
+            <p>实验条件</p>
+        - text: |-
+            <p>人为固定或补充的内容</p>
+        - text: |-
+            <p>这一条件用来检查什么</p>
+      - - text: |-
+            <p>自动选择 · 原始记忆</p>
+          border:
+            - null
+            - null
+            - style: solid
+              width: 0.9637795275590552
+              color: "#D7D7D3"
+            - null
+        - text: |-
+            <p>不做干预，保留系统原有结果</p>
+          color: "#181818"
+          fontSize: 15
+          bold: false
+          border:
+            - null
+            - null
+            - style: solid
+              width: 0.9637795275590552
+              color: "#D7D7D3"
+            - null
+        - text: |-
+            <p>完整系统在当前任务上的实际表现</p>
+          color: "#181818"
+          fontSize: 15
+          bold: false
+          border:
+            - null
+            - null
+            - style: solid
+              width: 0.9637795275590552
+              color: "#D7D7D3"
+            - null
+      - - text: |-
+            <p>自动选择 · 补齐记忆</p>
+          border:
+            - null
+            - null
+            - style: solid
+              width: 0.9637795275590552
+              color: "#D7D7D3"
+            - null
+        - text: |-
+            <p>只补齐目标记忆区缺少的事实</p>
+          color: "#181818"
+          fontSize: 15
+          bold: false
+          border:
+            - null
+            - null
+            - style: solid
+              width: 0.9637795275590552
+              color: "#D7D7D3"
+            - null
+        - text: |-
+            <p>低分是否来自写入时遗漏信息</p>
+          color: "#181818"
+          fontSize: 15
+          bold: false
+          border:
+            - null
+            - null
+            - style: solid
+              width: 0.9637795275590552
+              color: "#D7D7D3"
+            - null
+      - - text: |-
+            <p>直接给正确记忆区 · 原始记忆</p>
+          border:
+            - null
+            - null
+            - style: solid
+              width: 0.9637795275590552
+              color: "#D7D7D3"
+            - null
+        - text: |-
+            <p>绕过系统判断，由实验人员提供正确 Wiki</p>
+          color: "#181818"
+          fontSize: 15
+          bold: false
+          border:
+            - null
+            - null
+            - style: solid
+              width: 0.9637795275590552
+              color: "#D7D7D3"
+            - null
+        - text: |-
+            <p>低分是否来自当前身份判断错误</p>
+          color: "#181818"
+          fontSize: 15
+          bold: false
+          border:
+            - null
+            - null
+            - style: solid
+              width: 0.9637795275590552
+              color: "#D7D7D3"
+            - null
+      - - text: |-
+            <p>直接给正确记忆区 · 补齐记忆</p>
+          border:
+            - null
+            - null
+            - style: solid
+              width: 1.4740157480314962
+              color: "#242424"
+            - null
+        - text: |-
+            <p>同时保证事实完整、记忆区正确</p>
+          color: "#181818"
+          fontSize: 15
+          bold: false
+          border:
+            - null
+            - null
+            - style: solid
+              width: 1.4740157480314962
+              color: "#242424"
+            - null
+        - text: |-
+            <p>排除前两项后，模型还会漏掉哪些内容</p>
+          color: "#181818"
+          fontSize: 15
+          bold: false
+          border:
+            - null
+            - null
+            - style: solid
+              width: 1.4740157480314962
+              color: "#242424"
+            - null
+    style: $table1
+  - elementId: note-rule
+    elementType: line
+    bounds: [48, 442, 864, 1]
+    viewBox:
+      - 864
+      - 1
+    points: 0,0 864,0
+    curve: sharp
+    border:
+      style: solid
+      width: 1.5
+      color: "#6B6B6B"
+  - elementId: note
+    elementType: text
+    bounds: [48, 456, 864, 36]
+    content:
+      text: |-
+        <p style="line-height: 1.35;">“直接给正确记忆区”只是实验人员帮助系统排除错误，不能当作系统自动判断取得的成绩。</p>
+      color: "#181818"
+      fontSize: 15
+      bold: false
+      fontFamily: MiSans, MiSans
+      lineHeight: 1.35
+      align:
+        - left
+        - top
+  - elementId: footer-line
+    elementType: line
+    bounds: [48, 501, 864, 1]
+    viewBox:
+      - 864
+      - 1
+    points: 0,0 864,0
+    curve: sharp
+    border:
+      style: solid
+      width: 1
+      color: "#D7D7D3"
+  - elementId: source
+    elementType: text
+    bounds: [48, 512, 800, 14]
+    content:
+      text: |-
+        <p>来源：本项目四条件对照实验设计。</p>
+      wrap: false
+      align:
+        - left
+        - top
+      style: $text17
+  - elementId: page-no
+    elementType: text
+    bounds: [880, 511, 32, 14]
+    content:
+      text: |-
+        <p style="text-align: right;">23</p>
+      wrap: false
+      align:
+        - right
+        - top
+      style: $text7

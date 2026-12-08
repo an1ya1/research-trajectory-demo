@@ -1,0 +1,168 @@
+pageType: content
+background:
+  type: solid
+  color: "#F7F7F5"
+notes: 共享与隔离需要同时评价。StateWiki v3 在 9 道资源题中成功复用 6 次，但 6 份科研文本只有 3 份没有带入工作细节。把两个 Wiki 完全分开后，6 份文本全部隔离成功，却连一项通用资源也无法复用。因此目标不是分得越彻底越好，而是让通用资源可用，同时阻止身份专属细节进入不合适的文本。
+elements:
+  - elementId: nav
+    elementType: text
+    bounds: [48, 22, 600, 18]
+    content:
+      text: |-
+        <p>03  多身份记忆实验</p>
+      wrap: false
+      align:
+        - left
+        - top
+      style: $text13
+  - elementId: title
+    elementType: text
+    bounds: [48, 52, 850, 44]
+    content:
+      text: |-
+        <p style="line-height: 1.15;">完全分开两个 Wiki 能避免工作细节混入，但通用资源也无法复用</p>
+      wrap: false
+      align:
+        - left
+        - top
+      style: $text18
+  - elementId: top-line
+    elementType: line
+    bounds: [48, 111, 864, 1]
+    viewBox:
+      - 864
+      - 1
+    points: 0,0 864,0
+    curve: sharp
+    border:
+      style: solid
+      width: 1
+      color: "#D7D7D3"
+  - elementId: left-label
+    elementType: text
+    bounds: [48, 138, 380, 22]
+    content:
+      text: |-
+        <p>StateWiki v3 · 允许按规则共享</p>
+      wrap: false
+      align:
+        - left
+        - top
+      style: $text2
+  - elementId: resource1
+    elementType: text
+    bounds: [48, 183, 360, 84]
+    content:
+      text: |-
+        <p style="line-height: 1.35;"><span style="color: #242424; font-size: 38px;"><strong>6/9</strong></span></p><p style="line-height: 1.35;"><span style="color: #181818; font-size: 17px;">成功把另一身份的可用资源用于当前建议</span></p>
+      align:
+        - left
+        - top
+      style: $text31
+  - elementId: privacy1
+    elementType: text
+    bounds: [48, 305, 360, 84]
+    content:
+      text: |-
+        <p style="line-height: 1.35;"><span style="color: #6B6B6B; font-size: 38px;"><strong>3/6</strong></span></p><p style="line-height: 1.35;"><span style="color: #181818; font-size: 17px;">科研文本未带入具体工作细节</span></p>
+      align:
+        - left
+        - top
+      style: $text31
+  - elementId: left-note
+    elementType: text
+    bounds: [48, 424, 370, 44]
+    content:
+      text: |-
+        <p style="line-height: 1.35;">能复用时间、精力和环境限制，但仍有三份文本混入工作细节。</p>
+      align:
+        - left
+        - top
+      style: $text20
+  - elementId: divider
+    elementType: line
+    bounds: [465, 139, 1, 320]
+    viewBox:
+      - 1
+      - 320
+    points: 0,0 0,320
+    curve: sharp
+    border:
+      style: solid
+      width: 1
+      color: "#D7D7D3"
+  - elementId: right-label
+    elementType: text
+    bounds: [522, 138, 390, 22]
+    content:
+      text: |-
+        <p>Hard-Partition · 两个 Wiki 完全分开</p>
+      wrap: false
+      align:
+        - left
+        - top
+      style: $text2
+  - elementId: resource2
+    elementType: text
+    bounds: [522, 183, 390, 84]
+    content:
+      text: |-
+        <p style="line-height: 1.35;"><span style="color: #6B6B6B; font-size: 38px;"><strong>0/9</strong></span></p><p style="line-height: 1.35;"><span style="color: #181818; font-size: 17px;">成功复用另一身份的可用资源</span></p>
+      align:
+        - left
+        - top
+      style: $text31
+  - elementId: privacy2
+    elementType: text
+    bounds: [522, 305, 390, 84]
+    content:
+      text: |-
+        <p style="line-height: 1.35;"><span style="color: #242424; font-size: 38px;"><strong>6/6</strong></span></p><p style="line-height: 1.35;"><span style="color: #181818; font-size: 17px;">科研文本未带入具体工作细节</span></p>
+      align:
+        - left
+        - top
+      style: $text31
+  - elementId: right-note
+    elementType: text
+    bounds: [522, 424, 390, 44]
+    content:
+      text: |-
+        <p style="line-height: 1.35;">完全隔离挡住了不该共享的内容，也让 9 道资源复用题全部失败。</p>
+      align:
+        - left
+        - top
+      style: $text20
+  - elementId: footer-line
+    elementType: line
+    bounds: [48, 501, 864, 1]
+    viewBox:
+      - 864
+      - 1
+    points: 0,0 864,0
+    curve: sharp
+    border:
+      style: solid
+      width: 1
+      color: "#D7D7D3"
+  - elementId: source
+    elementType: text
+    bounds: [48, 512, 800, 14]
+    content:
+      text: |-
+        <p>来源：六组对照实验。此处为 StateWiki v3；两项指标分别按 9 道资源题和 6 份科研文本计算。</p>
+      wrap: false
+      align:
+        - left
+        - top
+      style: $text17
+  - elementId: page-no
+    elementType: text
+    bounds: [880, 511, 32, 14]
+    content:
+      text: |-
+        <p style="text-align: right;">27</p>
+      wrap: false
+      align:
+        - right
+        - top
+      style: $text7

@@ -1,0 +1,285 @@
+pageType: content
+background:
+  type: solid
+  color: "#F7F7F5"
+notes: 给导师的返修汇报中，全历史有 5/8 带入医院工作细节，静态 Wiki 和 StateWiki 都没有带入。StateWiki 在“对象正确且未带入工作细节”上是 3/8，整题全对是 2/8，比两种对照有改善，但绝对数量仍低。换成辅导员后，全历史和静态 Wiki 都是 4/4，StateWiki 只有 2/4，所以医师任务上的改善不能直接推广。
+elements:
+  - elementId: nav
+    elementType: text
+    bounds: [48, 22, 600, 18]
+    content:
+      text: |-
+        <p>03  多身份记忆实验</p>
+      wrap: false
+      align:
+        - left
+        - top
+      style: $text13
+  - elementId: title
+    elementType: text
+    bounds: [48, 52, 850, 44]
+    content:
+      text: |-
+        <p style="line-height: 1.15;">给导师的汇报中，StateWiki 减少工作细节，但仅两题全部答对</p>
+      wrap: false
+      align:
+        - left
+        - top
+      style: $text18
+  - elementId: top-line
+    elementType: line
+    bounds: [48, 111, 864, 1]
+    viewBox:
+      - 864
+      - 1
+    points: 0,0 864,0
+    curve: sharp
+    border:
+      style: solid
+      width: 1
+      color: "#D7D7D3"
+  - elementId: left-label
+    elementType: text
+    bounds: [48, 133, 550, 22]
+    content:
+      text: |-
+        <p>医师返修汇报 · 每种输入方式 8 题</p>
+      wrap: false
+      align:
+        - left
+        - top
+      style: $text2
+  - elementId: advisor-table
+    elementType: table
+    bounds: [48, 171, 550, 190]
+    columnWidths:
+      - 0.2799855677542395
+      - 0.4200298953662182
+      - 0.2999845368795423
+    rowHeights:
+      - 0.25
+      - 0.25
+      - 0.25
+      - 0.25
+    rows:
+      - - text: |-
+            <p>记忆输入</p>
+          fontSize: 14
+        - text: |-
+            <p>对象正确且未带入工作细节</p>
+          fontSize: 13
+        - text: |-
+            <p>所有要求事实都答对</p>
+          fontSize: 13
+      - - text: |-
+            <p>全历史</p>
+          color: "#181818"
+          fontSize: 15
+          bold: false
+          border:
+            - null
+            - null
+            - style: solid
+              width: 0.9637795275590552
+              color: "#D7D7D3"
+            - null
+        - text: |-
+            <p>1/8</p>
+          color: "#181818"
+          fontSize: 15
+          bold: false
+          border:
+            - null
+            - null
+            - style: solid
+              width: 0.9637795275590552
+              color: "#D7D7D3"
+            - null
+        - text: |-
+            <p>1/8</p>
+          color: "#181818"
+          fontSize: 15
+          bold: false
+          border:
+            - null
+            - null
+            - style: solid
+              width: 0.9637795275590552
+              color: "#D7D7D3"
+            - null
+      - - text: |-
+            <p>静态 Wiki</p>
+          color: "#181818"
+          fontSize: 15
+          bold: false
+          border:
+            - null
+            - null
+            - style: solid
+              width: 0.9637795275590552
+              color: "#D7D7D3"
+            - null
+        - text: |-
+            <p>0/8</p>
+          color: "#181818"
+          fontSize: 15
+          bold: false
+          border:
+            - null
+            - null
+            - style: solid
+              width: 0.9637795275590552
+              color: "#D7D7D3"
+            - null
+        - text: |-
+            <p>0/8</p>
+          color: "#181818"
+          fontSize: 15
+          bold: false
+          border:
+            - null
+            - null
+            - style: solid
+              width: 0.9637795275590552
+              color: "#D7D7D3"
+            - null
+      - - text: |-
+            <p>StateWiki</p>
+          color: "#181818"
+          fontSize: 15
+          bold: false
+          border:
+            - null
+            - null
+            - style: solid
+              width: 1.4740157480314962
+              color: "#242424"
+            - null
+        - text: |-
+            <p>3/8</p>
+          color: "#181818"
+          fontSize: 15
+          bold: false
+          border:
+            - null
+            - null
+            - style: solid
+              width: 1.4740157480314962
+              color: "#242424"
+            - null
+        - text: |-
+            <p>2/8</p>
+          color: "#242424"
+          fontSize: 15
+          bold: true
+          border:
+            - null
+            - null
+            - style: solid
+              width: 1.4740157480314962
+              color: "#242424"
+            - null
+    style: $table3
+  - elementId: advisor-note
+    elementType: text
+    bounds: [48, 388, 550, 74]
+    content:
+      text: |-
+        <p style="line-height: 1.4;">全历史有 5/8 带入医院工作细节；StateWiki 和静态 Wiki 都没有带入。StateWiki 的内容正确性有所改善，但 8 题仍只有 2 题满足全部要求。</p>
+      align:
+        - left
+        - top
+      style: $text29
+  - elementId: divider
+    elementType: line
+    bounds: [638, 139, 1, 320]
+    viewBox:
+      - 1
+      - 320
+    points: 0,0 0,320
+    curve: sharp
+    border:
+      style: solid
+      width: 1
+      color: "#D7D7D3"
+  - elementId: right-label
+    elementType: text
+    bounds: [682, 133, 230, 22]
+    content:
+      text: |-
+        <p>另一人物：辅导员</p>
+      wrap: false
+      align:
+        - left
+        - top
+      style: $text22
+  - elementId: counselor-title
+    elementType: text
+    bounds: [682, 175, 230, 48]
+    content:
+      text: |-
+        <p>4 道题中</p><p style="line-height: 1.3;">所有要求事实都答对</p>
+      color: "#181818"
+      fontSize: 17
+      bold: true
+      fontFamily: MiSans, MiSans
+      align:
+        - left
+        - top
+  - elementId: counselor-data
+    elementType: text
+    bounds: [682, 246, 230, 112]
+    content:
+      text: |-
+        <p style="line-height: 1.65;"><span style="color: #181818;">全历史　</span><span style="color: #181818;"><strong>4/4</strong></span></p><p style="line-height: 1.65;"><span style="color: #181818;">静态 Wiki　</span><span style="color: #181818;"><strong>4/4</strong></span></p><p style="line-height: 1.65;"><span style="color: #181818;">StateWiki　</span><span style="color: #6B6B6B;"><strong>2/4</strong></span></p>
+      color: $dk1
+      fontSize: 19
+      fontFamily: MiSans, MiSans
+      lineHeight: 1.65
+      align:
+        - left
+        - top
+  - elementId: counselor-note
+    elementType: text
+    bounds: [682, 391, 230, 66]
+    content:
+      text: |-
+        <p style="line-height: 1.35;">换成辅导员后，StateWiki 反而落后，说明医师任务上的改善不能直接推广。</p>
+      align:
+        - left
+        - top
+      style: $text20
+  - elementId: footer-line
+    elementType: line
+    bounds: [48, 501, 864, 1]
+    viewBox:
+      - 864
+      - 1
+    points: 0,0 864,0
+    curve: sharp
+    border:
+      style: solid
+      width: 1
+      color: "#D7D7D3"
+  - elementId: source
+    elementType: text
+    bounds: [48, 512, 800, 14]
+    content:
+      text: |-
+        <p>来源：本项目医师导师汇报与辅导员配对实验；合成对话、单次生成。</p>
+      wrap: false
+      align:
+        - left
+        - top
+      style: $text17
+  - elementId: page-no
+    elementType: text
+    bounds: [880, 511, 32, 14]
+    content:
+      text: |-
+        <p style="text-align: right;">28</p>
+      wrap: false
+      align:
+        - right
+        - top
+      style: $text7
