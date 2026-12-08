@@ -59,7 +59,9 @@ def _profiles(state):
 def extraction_context(turn, state):
     profiles = _profiles(state)
     work_evidence = _anchors(turn["user"], profiles["work"])
-    if work_evidence:
+    if turn.get("_clause_domain") in ("work","research"):
+        route=turn["_clause_domain"]
+    elif work_evidence:
         route = "work"
     elif _anchors(turn["user"], profiles["research"]):
         route = "research"

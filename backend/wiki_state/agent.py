@@ -4,6 +4,7 @@ import os
 from uuid import uuid4
 
 from . import prompts
+from .write_recovery import recover_candidates, recover_decision
 from .state_engine import SLOT_NAMES
 
 if "." in __package__:
@@ -136,6 +137,57 @@ class WikiStateAgent:
         self.engine = engine
         self.model = model
 
+    @property
+    def root(self):
+        return self.engine.root
+
+    def ingest_trace(self,turn_id):
+        from . import ingest_turns
+        return ingest_turns.trace(self.engine,turn_id)
+
+    def ingest(self,turn):
+        from . import ingest_turns
+        ingest_turns.ingest(self,turn)
+        return self.engine.snapshot(self.ingest_trace(turn["turn_id"])["end_revision"])
+
+    def _ingest_one(self,turn):
+        domain=turn.get("_clause_domain")
+        agent=self
+        if domain:
+            from . import appointment_reference
+            snapshot=self.engine.snapshot()
+            ref=appointment_reference.proof(snapshot,self.engine.history(),turn["user"],domain,turn["timestamp"])
+            if not ref and domain=="research":
+                ref=appointment_reference.referenced_change(snapshot,self.engine.history(),turn["user"],domain,turn["timestamp"])
+            context=appointment_reference.resource_context(snapshot,self.engine.history(),turn["user"],domain,turn["timestamp"]) if turn.get("_excluded_context") else []
+            resolved_ops=None
+            def scoped_model(prompt,payload):
+                nonlocal resolved_ops
+                if payload["stage"]=="adjudicate" and resolved_ops:
+                    ops=list(resolved_ops)
+                    if payload["extraction"]["domain_switch"]["occurred"]:
+                        ops.append({"op":"UPDATE_SHARED","single_updates":{"current_active_domain":domain}})
+                    return {"ops":ops,"reasoning":"本轮原话和唯一历史预约指向相同资源，以已有时间窗记录状态。"}
+                contextual={"clause_source_history":context} if context and payload["stage"]=="extract" else {}
+                result=self.model(prompt+"\n只按当前原文切片处理。抽取和操作归入该来源领域，"
+                                  "可同步来源于此领域的共享资源。旧消息只能消解指代，不作新增事实。", {**payload,"project_route":domain,**contextual})
+                if payload["stage"]=="extract" and isinstance(result,dict):
+                    resolved_ops=appointment_reference.reconcile(result,ref,payload["current_active_domain"])
+                if payload["stage"]=="extract" and (result.get("detected_domain")!=domain or not result.get("state_candidates")):
+                    raise llm_service.LLMError("独立子句缺少对应来源领域的直接事实。")
+                if payload["stage"]=="extract" and any(c.get("target_domain") not in (domain,"shared_resource") or
+                        c.get("source_domain") not in (None,domain) for c in result.get("state_candidates",[])):
+                    raise llm_service.LLMError("子句的候选来源与已核实的项目不一致。")
+                if payload["stage"]=="adjudicate":
+                    ops=result.get("ops",[])
+                    if any(op.get("domain",domain)!=domain for op in ops) or not any(
+                            op.get("op")!="UPDATE_SHARED" or op.get("multi_add") or
+                            set(op.get("single_updates",{}))-{"current_active_domain"} for op in ops):
+                        raise llm_service.LLMError("子句需在正确来源域提交可核查的实质操作。")
+                return result
+            agent=WikiStateAgent(self.engine,scoped_model)
+        return agent.write(turn["timestamp"],turn["user"],turn["assistant"],str(turn["turn_id"]))
+
     def write(self, timestamp, user_msg, assistant_msg="", turn_id=None):
         if not isinstance(user_msg, str) or not user_msg.strip() or not isinstance(assistant_msg, str):
             raise ValueError("请提供非空用户消息和文本形式的助手回复。")
@@ -151,11 +203,13 @@ class WikiStateAgent:
         current = (single.get("current_active_domain") or {}).get("value")
         extraction = _ask(self.model, prompts.EXTRACT, "extract", timestamp=timestamp,
                           user_msg=user_msg, assistant_msg=assistant_msg, current_active_domain=current)
+        recover_candidates(extraction, user_msg, timestamp, state)
         _validate_extraction(extraction, user_msg, current)
         switch = extraction["domain_switch"]
         if extraction["state_candidates"] or switch["occurred"]:
             decision = _ask(self.model, prompts.ADJUDICATE, "adjudicate", timestamp=timestamp,
                             extraction=extraction, state=state)
+            recover_decision(decision, extraction, state, user_msg, timestamp)
         else:
             decision = {"ops": [], "reasoning": "本轮没有状态变化。"}
         _validate_decision(decision, switch, current)

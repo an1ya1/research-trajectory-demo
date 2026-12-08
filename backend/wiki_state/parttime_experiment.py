@@ -157,12 +157,12 @@ def run_experiment(scenario, client, judge_client, output, *, resume=False, fall
         if state_agent_version is not None:
             if resume and "state_agent_version" in saved and saved["state_agent_version"] != state_agent_version:
                 raise ValueError("--resume 不能更换状态组版本")
-            if state_agent_version not in (2, 3, 4):
+            if state_agent_version not in (2, 3, 4, 5):
                 raise ValueError(f"未知跨周状态组版本：{state_agent_version}")
             config["state_agent_version"] = state_agent_version
         elif cross_week and (not resume or "state_agent_version" in saved):
             version = saved["state_agent_version"] if resume else 3
-            if version not in (2, 3, 4):
+            if version not in (2, 3, 4, 5):
                 raise ValueError(f"未知跨周状态组版本：{version}")
             config["state_agent_version"] = version
         if frozen_controls is not None:

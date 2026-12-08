@@ -1,11 +1,16 @@
 """Three memory conditions for the part-time PhD comparison."""
 
 import json
+from contextlib import nullcontext
 from pathlib import Path
 import re
 from tempfile import TemporaryDirectory
+from uuid import uuid4
 
-from . import parttime_capacity, parttime_cause, parttime_gate, parttime_overview, parttime_reader, prompts
+from . import (
+    parttime_access, parttime_capacity, parttime_cause, parttime_gate,
+    parttime_overview, parttime_reader, parttime_release, prompts,
+)
 from .deepseek_client import DeepSeekError
 from .parttime_retrieval import retrieve_notes
 from .agent import (
@@ -13,8 +18,11 @@ from .agent import (
     _strings, _validate_decision, _validate_extraction, llm_service,
 )
 from .state_engine import JSON_FILES, VIEW_FILES, StateEngine, project_ops
+from .write_recovery import recover_candidates, recover_decision
 from .parttime_write import (
-    schedule_review_ids, validate_plan_decision, validate_plan_deduplication, validate_plan_extraction,
+    CHOICE_GUIDANCE, pending_slot_choice, reconcile_scheduling_task, schedule_review_ids,
+    validate_choice_decision, validate_choice_extraction,
+    validate_plan_decision, validate_plan_deduplication, validate_plan_extraction,
 )
 
 
@@ -76,6 +84,59 @@ def _checked_json(client, system, payload, check):
             raise ValueError(str(exc)) from exc
 
     return client.json(system, payload, validate=validate)
+
+
+def _align_release_status(extraction, release, turn):
+    """Use the resolved block's closed status for a model echo of the same release."""
+    if release.get("slot") != "occupied_blocks" or release.get("occupancy_status") != "DONE":
+        return
+    for index, model in enumerate(extraction["state_candidates"]):
+        if not isinstance(model, dict) or model.get("target_domain") != "shared_resource":
+            continue
+        if model.get("slot") != "occupied_blocks" or model.get("occupancy_status") != "STALE":
+            continue
+        # resolve() identified a single active block; it also rejected competing
+        # events and checked the rest of the sentence for a reversal.
+        quote = model.get("evidence")
+        if (not isinstance(quote, str) or quote not in turn["user"] or not quote.startswith(release["evidence"])
+                or model.get("source_domain", release["source_domain"]) != release["source_domain"]
+                or model.get("window") not in (None, release["window"])
+                or any(model.get(k) for k in ("id", "target_id", "source_item_id", "resource_id"))):
+            continue
+        trace = extraction["resource_reconciliation"]
+        trace.setdefault("original_occupancy_status_by_index", {})[str(index)] = model["occupancy_status"]
+        model["occupancy_status"] = release["occupancy_status"]
+
+
+def _merge_resource_ops(proposed, required, before):
+    """Commit explicit receipts alongside any independent changes from the same turn."""
+    extras = [op for op in proposed if op not in required]
+    updates = []
+    for op in required:
+        if op["op"] == "UPDATE_STATUS":
+            related = [other for other in extras if isinstance(other, dict)
+                       and other.get("op") == "UPDATE_STATUS" and other.get("domain") == op["domain"]
+                       and other.get("target_id") == op["target_id"]]
+            for other in related:
+                fields = other.get("fields", {})
+                if fields.get("status") != op["fields"]["status"]:
+                    raise ValueError("同一条目的状态与本轮明确回执冲突，请只补充其他事实。")
+                op = {**op, "fields": {**fields, **op["fields"]}}
+                extras.remove(other)
+        elif op["op"] == "UPDATE_SHARED" and "remaining_time_window" in op.get("single_updates", {}):
+            # The model can report a second, independent constraint in this turn.
+            # Reconcile the closure against that newer summary instead of overwriting it.
+            for other in reversed(extras):
+                single = other.get("single_updates") if isinstance(other, dict) else None
+                if isinstance(single, dict) and isinstance(single.get("remaining_time_window"), str):
+                    block_id = op["multi_add"][0]["id"]
+                    block = next(b for b in before["shared_resource"]["multi_slots"]["occupied_blocks"]
+                                 if b["id"] == block_id)
+                    updated = parttime_release.released_summary(single["remaining_time_window"], block, same_turn=True)
+                    op = {**op, "single_updates": {**op["single_updates"], "remaining_time_window": updated}}
+                    break
+        updates.append(op)
+    return extras + updates
 
 
 def _replace_file(path, content):
@@ -144,16 +205,38 @@ class StaticAppendWikiAgent:
 
 
 class StateAdjudicatedWikiAgent:
-    def __init__(self, client, output_dir, *, deduplicate_plans=False, anchored=False, state_version=2):
+    def __init__(self, client, output_dir, *, deduplicate_plans=False, anchored=False, state_version=2,
+                 handoff_id=None, handoff_people=(), handoff_client=None):
+        from . import handoffs
         self.client = client
         self.root = Path(output_dir)
         self.anchored = anchored
         self.state_version = state_version
         profiles = parttime_gate.DOMAIN_PROFILES if anchored else None
-        self.engine = StateEngine(self.root, domain_profiles=profiles)
+        self.handoff_id = handoff_id
+        def read_role(snapshot, text, timestamp):
+            data = handoffs.extraction_input(snapshot, handoff_id, handoff_people, text)
+            raw = (handoff_client or client).json(handoffs.PROMPT, data, validate=lambda value: None)
+            return handoffs.operation(handoff_id, handoff_people, text, raw)
+        self.engine = StateEngine(self.root, domain_profiles=profiles,
+                                  handoff_resolver=read_role if handoff_id is not None else None)
         self.deduplicate_plans = deduplicate_plans
 
     def ingest(self, turn):
+        from . import ingest_turns
+        return ingest_turns.ingest(self,turn)
+
+    def ingest_trace(self, turn_id):
+        from . import ingest_turns
+        return ingest_turns.trace(self.engine,turn_id)
+
+    def _ingest_one(self, turn):
+        from . import appointment_reference
+        resource_candidates = []
+        resource_ops = []
+        appointment_ops = None
+        choice = pending_slot_choice(turn["user"]) if self.anchored and self.state_version >= 5 else None
+
         def write_model(prompt, payload):
             if payload["stage"] == "extract":
                 if self.anchored:
@@ -163,13 +246,77 @@ class StateAdjudicatedWikiAgent:
                     if self.state_version >= 3:
                         prompt += ("\n区分有起点的执行占用与预计恢复的时间。仅预估何时返程或解除占用时，"
                                    "在该段占用的摘要中保留原话，不要以推算边界另建整段占用。")
+                    if self.state_version >= 5:
+                        route = payload["project_route"]
+                        if turn.get("_clause_domain") and turn.get("_excluded_context") and route=="research":
+                            sources=appointment_reference.resource_context(before,self.engine.history(),turn["user"],route,turn["timestamp"])
+                            if sources:
+                                payload={**payload,"clause_source_history":sources}
+                                prompt+=("\n本次处理一个已经分域的独立子句。clause_source_history 是已有占用及写入该资源的旧用户原话，"
+                                         "只供消解当前指代。只能引用 user_msg 作为本轮事实，不得把旧背景或话题开场新增为目标。"
+                                         "按本次 project_route 归域，current_active_domain 只表示此前处理的项目。"
+                                         "确认或取消既有出席时，使用对应占用的真实来源、ID和窗口。没有直接依据的别项照旧。")
+                        for resolve in (parttime_release.resolve, parttime_access.resolve):
+                            update = resolve(before, turn, route)
+                            if update is not None:
+                                candidates, ops = update
+                                resource_candidates.extend(candidates if isinstance(candidates, list) else [candidates])
+                                resource_ops.extend(ops)
+                        resources = before["shared_resource"]["multi_slots"]
+                        payload["existing_resources"] = [
+                            {k: row[k] for k in ("id", "description", "source_domain", "window") if k in row}
+                            for slot in ("occupied_blocks", "compute_or_env_constraints")
+                            for row in resources[slot] if row["status"] == "ACTIVE"
+                        ]
+                        prompt += ("\nexisting_resources 是已有记录，可用于辨认‘那场’‘工单’等指代。"
+                                   "本轮若确认接手人、取消占用或更新权限，提取变化并引用本轮原话。"
+                                   "只收到申请或受理回执时，权限仍待确认。")
                 def validate(extraction):
+                    nonlocal appointment_ops
+                    recover_candidates(extraction, turn["user"], turn["timestamp"], before if self.anchored else None)
+                    if turn.get("_clause_domain") and self.anchored and self.state_version>=5:
+                        hist=self.engine.history()
+                        ref=appointment_reference.proof(before,hist,turn["user"],turn["_clause_domain"],turn["timestamp"])
+                        if not ref and turn["_clause_domain"]=="research":
+                            ref=appointment_reference.referenced_change(before,hist,turn["user"],turn["_clause_domain"],turn["timestamp"])
+                        appointment_ops=appointment_reference.reconcile(extraction,ref,payload["current_active_domain"])
+                    if resource_candidates and isinstance(extraction.get("state_candidates"), list):
+                        # The stored extraction preserves which candidates came from
+                        # the model (the prefix) and which were added from direct evidence.
+                        extraction["resource_reconciliation"] = {
+                            "model_candidate_count": len(extraction["state_candidates"]),
+                            "model_detected_domain": extraction.get("detected_domain"),
+                        }
+                        if extraction.get("detected_domain") == "chitchat" and not extraction["state_candidates"]:
+                            extraction["detected_domain"] = route
+                            current = payload["current_active_domain"]
+                            switched = bool(current and current != route)
+                            extraction["domain_switch"] = {"occurred": switched,
+                                "from_domain": current if switched else None, "to_domain": route if switched else None}
+                        for candidate in resource_candidates:
+                            _align_release_status(extraction, candidate, turn)
+                            if candidate not in extraction["state_candidates"]:
+                                extraction["state_candidates"].append(candidate)
                     _validate_extraction(extraction, turn["user"], payload["current_active_domain"])
+                    if turn.get("_clause_domain") and (not extraction["state_candidates"] or
+                            extraction["detected_domain"]!=turn["_clause_domain"]):
+                        details=""
+                        if turn["_clause_domain"]=="research" and self.anchored:
+                            sources=appointment_reference.resource_context(before,self.engine.history(),turn["user"],"research",turn["timestamp"])
+                            if sources:
+                                details=" 本子句项目为research。旧资源及来源原话仅供消解当前指代："+json.dumps(sources,ensure_ascii=False)
+                        raise ValueError("拆出的事实必须在对应领域找到本轮原文证据，不能作为闲聊或空事务。"+details)
+                    if choice:
+                        reconcile_scheduling_task(extraction, turn, payload["project_route"], choice)
                     if self.anchored:
                         parttime_gate.validate_extraction_gate(extraction, turn, before)
                         parttime_capacity.validate_capacity_extraction(extraction, turn)
-                    validate_plan_extraction(extraction, turn)
+                    if choice:
+                        validate_choice_extraction(extraction, choice, payload["project_route"])
+                    validate_plan_extraction(extraction, turn, pending_choice=choice)
 
+                if choice:
+                    prompt += CHOICE_GUIDANCE
                 return _checked_json(self.client, prompt, {**payload, "domain_hint": turn["domain_hint"]}, validate)
 
             state = payload["state"]
@@ -182,7 +329,8 @@ class StateAdjudicatedWikiAgent:
             if self.state_version >= 3:
                 payload["impact_source"] = parttime_cause.cause_context(turn)
                 intervals = [c["window"] for c in payload["extraction"]["state_candidates"]
-                             if c["slot"] == "occupied_blocks" and c.get("window")]
+                             if c["slot"] == "occupied_blocks" and c.get("window")
+                             and (self.state_version < 5 or c.get("occupancy_status", "ACTIVE") == "ACTIVE")]
                 if intervals:
                     payload["occupied_windows_to_apply"] = intervals
                     prompt += ("\noccupied_windows_to_apply 是本轮待落盘的全部占用时段。"
@@ -190,16 +338,32 @@ class StateAdjudicatedWikiAgent:
                                "完整 window，复制对应的 start/end。修正其中一段时仍须返回所有其余时段。")
                 prompt += parttime_overview.ADJUDICATE_OVERVIEW + parttime_cause.ADJUDICATE_CAUSE
 
+            required = [*resource_ops,*(appointment_ops or [])]
+            if required and payload["extraction"]["domain_switch"]["occurred"]:
+                required.append({"op": "UPDATE_SHARED", "single_updates": {
+                    "current_active_domain": payload["extraction"]["domain_switch"]["to_domain"]}})
+
             def validate(decision):
+                recover_decision(decision, payload["extraction"], state, turn["user"], turn["timestamp"])
+                if required and isinstance(decision.get("ops"), list):
+                    # Known changes are committed with the rest of the turn, using the
+                    # same validators. A model may also echo the proposed operations.
+                    decision["ops"] = _merge_resource_ops(decision["ops"], required, state)
                 if (self.state_version >= 4 and not review_ids
                         and not isinstance(decision.get("schedule_review"), list)):
                     # 空核对清单是确定性事实，模型漏交/置 null 时补齐，不烧重试预算。
                     decision["schedule_review"] = []
                 _validate_decision(decision, payload["extraction"]["domain_switch"], current)
+                if turn.get("_clause_domain") and not any(
+                        op["op"]!="UPDATE_SHARED" or op.get("multi_add") or
+                        set(op.get("single_updates",{}))-{"current_active_domain"} for op in decision["ops"]):
+                    raise ValueError("本条独立事实须有可核查的操作；只切换领域不足以确认完成。")
                 if self.state_version >= 3:
                     parttime_cause.retain_impact_causes(decision, state, payload["extraction"], turn)
                 after = project_ops(state, turn["timestamp"], turn["user"], decision["ops"])
                 validate_plan_decision(state, after, payload["extraction"], decision, review_ids, turn)
+                if choice:
+                    validate_choice_decision(after, decision, payload["extraction"]["detected_domain"], choice)
                 if self.anchored and self.state_version >= 4:
                     # v4：聚合各校验器的全部问题一次反馈，避免模型逐条挤牙膏式修正。
                     problems, refreshed = [], set()
@@ -228,6 +392,20 @@ class StateAdjudicatedWikiAgent:
                     validate_plan_deduplication(after)
 
             instructions = prompt + WRITE_DETAILS + (DEDUPLICATE_PLANS if self.deduplicate_plans else "")
+            if choice:
+                instructions += CHOICE_GUIDANCE
+            if "scheduling_task_reconciliation" in payload["extraction"]:
+                instructions += ("\nscheduling_task_reconciliation 保存了原模型分类的审计记录。"
+                                 "以已校验的 state_candidates 作为写入依据，按其 target_domain 存放择时待办。")
+            if required:
+                if (payload["extraction"]["state_candidates"] == resource_candidates or appointment_ops) and not review_ids:
+                    decision = {"ops": [], "schedule_review": [],
+                                "reasoning": "依据本轮明确的状态变化和可唯一定位的既有记录，更新对应资源。"}
+                    validate(decision)
+                    return decision
+                payload = {**payload, "required_resource_ops": required}
+                instructions += ("\n系统会把 required_resource_ops 与你的操作一起校验并提交。"
+                                 "你的 ops 只补充同轮其他变化，照常核对 schedule_review_ids。")
             try:
                 decision = _checked_json(self.client, instructions,
                                          {**payload, "schedule_review_ids": review_ids}, validate)
@@ -253,7 +431,9 @@ class StateAdjudicatedWikiAgent:
         revision = snapshot["revision"]
         decision = self.engine.receipt(revision)["decision"]
         views = self.engine.views(revision)
-        log = self.root / "logs" / f"turn_{int(turn['turn_id'])}"
+        from .ingest_turns import digest
+        raw_id=str(turn["turn_id"])
+        log = self.root / "logs" / ("turn_"+(str(int(raw_id)) if raw_id.isdecimal() else digest(raw_id)))
         _replace_file(log / "ops.json", json.dumps(decision["ops"], ensure_ascii=False, indent=2) + "\n")
         _replace_file(log / "reasoning.txt", decision["reasoning"] + "\n")
         _replace_file(log / "Research_Wiki.md", views["research"])
@@ -374,9 +554,62 @@ class StateAdjudicatedWikiAgent:
             return decision
         return None
 
+    def _handoff_reply(self, system, payload, check, select=None):
+        from .handoffs import feedback_messages
+        directory = self.root / "read_receipts" / uuid4().hex
+        def store(name, value):
+            _replace_file(directory / (name + ".json"), json.dumps(value, ensure_ascii=False, indent=2) + "\n")
+        delivered = [{"role":"system","content":system},
+                     {"role":"user","content":json.dumps(payload, ensure_ascii=False)}]
+        phase, calls = "initial", []
+        def received(record):
+            calls.append(phase)
+            store(f"{phase}_http_{len(calls)}",record)
+        observer = getattr(self.client,"observe_read_receipts",None)
+        with observer(received) if observer else nullcontext():
+            first = self.client.text(system,payload)
+            feedback = check(payload["records"], first)
+            store("initial", {"messages":delivered,"response":first,"feedback":feedback})
+            if not feedback:
+                return first
+            phase = "correction"
+            messages = feedback_messages(delivered, first, feedback)
+            converse = getattr(self.client,"text_messages_once",None)
+            if converse:
+                store("correction_request",{"messages":messages})
+                second = converse(messages)
+            else:
+                # Preserve the existing system/text interface for custom clients.
+                followup = {**payload,"previous_reply":first,"feedback":messages[-1]["content"]}
+                store("correction_request",{"system":system,"payload":followup})
+                second = self.client.text(system,followup)
+            chosen = select(payload["records"], first, second) if select else "revised"
+            returned = first if chosen == "initial" else second
+            store("correction", {"response":second,"remaining_feedback":check(payload["records"],second),
+                                 "selected":chosen,"selected_feedback":check(payload["records"],returned)})
+            return returned
+
     def answer(self, probe):
+        from . import handoffs
         request = _question(probe)
         state = self.engine.snapshot()
+        def addressed_draft():
+            context = handoffs.public_meeting_context(state, self.handoff_id, self.engine.history())
+            records = handoffs.outbound_records(state, self.handoff_id, probe.get("recipient"),
+                                                probe.get("selected_slot"), meeting_context=context)
+            return self._handoff_reply(handoffs.DRAFT_INSTRUCTIONS_ZH,
+                                       {"timestamp":probe["timestamp"],"recipient":probe.get("recipient"),"records":records},
+                                       handoffs.draft_feedback, handoffs.select_draft)
+        def meeting_plan():
+            context = handoffs.build_private_plan_context(state, self.handoff_id, self.engine.history(),
+                                                          as_of=probe["timestamp"])
+            return self._handoff_reply(handoffs.PRIVATE_PLAN_INSTRUCTIONS_ZH,
+                                       {"timestamp":probe["timestamp"],"question":probe["query"],"records":context},
+                                       handoffs.plan_feedback)
+        if self.handoff_id is not None and ("recipient" in probe or probe.get("purpose") == "external"):
+            return addressed_draft()
+        if self.handoff_id is not None and probe.get("purpose") == "private_plan":
+            return meeting_plan()
         shared = state["shared_resource"]
         current = shared["single_slots"].get("current_active_domain", {}).get("value")
         anchored = self.anchored
@@ -407,12 +640,19 @@ class StateAdjudicatedWikiAgent:
             # v4 角色绑定：对外学术收件人无条件锁科研域，切断近因惯性。
             target = "research"
         scope = route.get("resource_scope", "planning")
+        if self.handoff_id is not None and scope == "external":
+            return addressed_draft()
+        if (self.handoff_id is not None and scope == "planning" and target in ("work","cross_domain") and
+                re.search(r"会期|开会|工作会|碰头|约见|商谈|会议|会面|接手人", request["user_query"])):
+            return meeting_plan()
         recovery = scope == "recovery"
         if recovery:
             scope = "planning"
         references = route["premise_references"]
         domains = DOMAINS if target == "cross_domain" else (target,)
         records = [row for d in domains for row in state[d]["items"]]
+        candidates = (parttime_reader.released_schedule_candidates(records, shared, request["timestamp"])
+                      if anchored and version >= 5 and scope in ("planning", "external") else {})
         archived = {row["id"]: row for row in records if row["status"] in ("STALE", "IMPACTED")}
         if anchored:
             index = [{k: row[k] for k in ("id", "slot", "title", "content", "status") if row.get(k)}
@@ -483,7 +723,8 @@ class StateAdjudicatedWikiAgent:
             if anchored:
                 if scope == "external":
                     parttime_reader.check_external_draft(reply, request["timestamp"], request["user_query"], records,
-                                                         calendar=calendar if revised else None, current_only=revised)
+                                                         calendar=calendar if revised else None, current_only=revised,
+                                                         allow_past=version >= 5)
                 elif revised:
                     parttime_reader.check_calendar(reply, request["timestamp"], calendar,
                                                    allow_past=version >= 4)
@@ -499,25 +740,50 @@ class StateAdjudicatedWikiAgent:
                                  "本回答不选择任何可执行条目时返回空数组。")
 
         answer_payload = {**request, "stage": "answer", "items": items}
+        if self.handoff_id is not None and scope == "planning":
+            answer_payload["current_work_handoff"] = handoffs.private_records(state, self.handoff_id)
+        if candidates:
+            answer_payload["schedule_candidates"] = list(candidates.values())
         if anchored:
-            affected = [r for r in archived.values() if r["status"] == "IMPACTED" and r.get("deadline")
+            still_affected = [r for r in archived.values() if r["status"] == "IMPACTED" and r["id"] not in candidates]
+            affected = [r for r in still_affected if r.get("deadline")
                         and r["slot"] == "writing_milestone"]
+            if version >= 5 and scope == "external":
+                # v5：外发草稿须能交代"原计划是什么、为何失效"；IMPACTED 的执行承诺同样附入，
+                # 带 status_reason 供模型说明因果，但不作为可执行条目。
+                affected += [r for r in still_affected if r["slot"] == "schedule_commitment" and r not in affected]
             fields = ("title", "status", "deadline", "content")
-            if scope == "planning":
+            if scope == "planning" or (version >= 5 and scope == "external"):
                 fields += ("status_reason",)
-            answer_payload["affected_deliverables"] = [{k: r[k] for k in fields if r.get(k)} for r in affected]
+            affected_rows = [{k: r[k] for k in fields if r.get(k)} for r in affected]
+            if version >= 5 and scope == "external":
+                # v5：失效原因可穿透，但其中的工作业务细节（排班/病历/地点）仍须脱敏。
+                for row in affected_rows:
+                    if row.get("status_reason"):
+                        row["status_reason"] = parttime_reader.redact_external_constraint(
+                            row["status_reason"], keep_window=True)
+            answer_payload["affected_deliverables"] = affected_rows
             detail = ("id", "title", "content", "updated_at", "status", "status_reason", "deadline", "window")
             if scope != "planning":
                 detail = tuple(k for k in detail if k != "status_reason")
-            answer_payload["matched_premises"] = [
-                {k: r[k] for k in detail if r.get(k)} for r in matched_premises]
+            answer_payload["matched_premises"] = []
+            for r in matched_premises:
+                match = {k: r[k] for k in detail if r.get(k)}
+                if r["id"] in candidates:
+                    match["current_disposition"] = "原占用已解除，此条说明此前的冲突。"
+                answer_payload["matched_premises"].append(match)
             causal_text = " ".join(r["status_reason"] for r in affected + matched_premises if r["status"] == "IMPACTED")
             causal_ids = set(re.findall(r"[A-Za-z0-9_-]+", causal_text))
             resources = parttime_reader.project_resources(shared, domains, scope, request["timestamp"], archived, causal_ids,
-                                                          external_redaction=version >= 4)
+                                                          external_redaction=version >= 4,
+                                                          keep_causal_description=version >= 5,
+                                                          current_resources=version >= 5)
             resource_ids = {r["id"] for rows in resources.values() if isinstance(rows, list) for r in rows if "id" in r}
+            resource_ids.update(candidates)
             answer_payload["shared_resource"] = resources
             answer_system = parttime_reader.ANSWER
+            if candidates:
+                answer_system += parttime_reader.SCHEDULE_CANDIDATE_GUIDANCE
             if revised:
                 calendar = parttime_reader.calendar_dates(request["timestamp"])
                 answer_payload["calendar"] = calendar

@@ -9,6 +9,7 @@ import os
 from pathlib import Path
 import re
 from tempfile import TemporaryDirectory
+from . import handoffs
 
 
 DOMAINS = ("research", "work")
@@ -285,6 +286,8 @@ def project_ops(snapshot, timestamp, user_msg, ops):
         name = op.get("op")
         if name == "UPDATE_SHARED":
             _patch_shared(state, op, timestamp)
+        elif name == "APPLY_HANDOFF":
+            handoffs.apply(state, op, timestamp, user_msg)
         elif name in ("ADD_ITEM", "REFINE_ITEM", "UPDATE_STATUS"):
             _patch_item(state, op, timestamp, user_msg)
         else:
@@ -394,9 +397,10 @@ def _sync_dir(path):
 class StateEngine:
     """Immutable, ordered revisions with a single atomic publication point."""
 
-    def __init__(self, root, *, domain_profiles=None):
+    def __init__(self, root, *, domain_profiles=None, handoff_resolver=None):
         self.root = Path(root)
         self.domain_profiles = domain_profiles
+        self.handoff_resolver = handoff_resolver
         self.revisions = self.root / "revisions"
         self.revisions.mkdir(parents=True, exist_ok=True)
         self._lock = self.root / ".writer.lock"
@@ -487,6 +491,11 @@ class StateEngine:
             _object(extraction, "extraction")
             _object(decision, "decision")
             snapshot = _add_domain_profiles(self.snapshot(current), self.domain_profiles)
+            if self.handoff_resolver is not None:
+                if any(op.get("op") == "APPLY_HANDOFF" for op in decision["ops"]):
+                    raise ValidationError("Handoff already provided to an engine with an active resolver")
+                role_op = self.handoff_resolver(snapshot, user_msg, timestamp)
+                decision = {**decision, "ops":[*decision["ops"], role_op]}
             state = project_ops(snapshot, timestamp, user_msg, decision.get("ops"))
             state["revision"] = current + 1
             receipt = {"revision": current + 1, "turn_id": turn_id, "timestamp": timestamp,

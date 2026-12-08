@@ -82,7 +82,8 @@ def write_turn():
     field(data, "timestamp")
     when = timestamp(data)
     store = engine()
-    snapshot = live_agent(store).write(when, user_msg, assistant_msg, turn_id=turn_id)
+    snapshot = live_agent(store).ingest({"turn_id":turn_id,"timestamp":when,"user":user_msg,
+                                         "assistant":assistant_msg,"domain_hint":None})
     return state_response(store, snapshot)
 
 

@@ -26,6 +26,87 @@ def validate_plan_deduplication(state):
 
 _CLOCK = r"(?:[01]?\d|2[0-3])[:：][0-5]\d"
 _RANGE = re.compile(_CLOCK + r"\s*(?:到|至|[-~～–—])\s*" + _CLOCK)
+_CHOICE = re.compile(
+    _RANGE.pattern + r"\s*(?:[、，,]|或者?|与)\s*" + _RANGE.pattern
+    + r"\s*(?:里|中|之间)(?:面)?(?:选择|挑选|选|挑)"
+    + r"(?:最早|最晚|较早|较晚|优先|可用|合适|方便|的|其中)*一(?:个时段|档|段|个)"
+)
+_BOOKING = re.compile(r"预留|占位|锁定|保留|已选|选了|已定|定了|已约|已订|敲定|确认了|已经确认|就定|都要|都占|有安排|值班|占用")
+
+
+def pending_slot_choice(text):
+    """A narrow signal for a request to choose between two listed time ranges."""
+    match = _CHOICE.search(text)
+    if match and len(_RANGE.findall(text)) == 2 and not _BOOKING.search(text):
+        return match.group()
+    return None
+
+
+CHOICE_GUIDANCE = (
+    "\n用户给出多个备选时段并委托择一。两档和选择条件保存在当前领域的待办事项中。"
+    "尚未确认或预留的备选时段不能写成 occupied_blocks 或已承诺的 schedule_commitment；"
+    "不能用第一档或覆盖多档的区间充当已安排的时段。"
+)
+
+
+def reconcile_scheduling_task(extraction, turn, route, choice):
+    """Represent an explicitly self-assigned choice in the routed project's task slot."""
+    candidates = extraction["state_candidates"]
+    if (route != "research" or turn["domain_hint"] != route or extraction["detected_domain"] != route
+            or len(candidates) != 1):
+        return
+    candidate = candidates[0]
+    free_task_fields = {"target_domain", "slot", "summary", "evidence", "checkpoint_hint", "potential_invalidation"}
+    if (candidate["target_domain"] != "work" or candidate["slot"] != "meeting"
+            or candidate["potential_invalidation"] or set(candidate) - free_task_fields):
+        return
+    # A project can have meeting-related tasks even if its schema has no
+    # meeting slot. A quoted choice made by somebody else is insufficient.
+    duty = next((s for s in re.split(r"[。！？；\n]", turn["user"]) if s.startswith("我负责")
+                 and choice in s and s in candidate["evidence"]), None)
+    if not duty or re.search(r"不负责|负责不了|并非|并不|假如|如果|可能|原本|不再|取消", duty):
+        return
+    extraction["scheduling_task_reconciliation"] = {
+        "original_candidate": candidate.copy(), "self_assigned_evidence": duty, "project_route": route,
+    }
+    candidates[0] = {**candidate, "target_domain": route, "slot": "task", "summary": duty}
+
+
+def validate_choice_extraction(extraction, choice, domain):
+    candidates = extraction["state_candidates"]
+    ranges = _RANGE.findall(choice)
+    if any(c["slot"] in ("occupied_blocks", "schedule_commitment")
+           and any(window in c["evidence"] for window in ranges) for c in candidates):
+        raise ValueError(CHOICE_GUIDANCE.strip())
+    if not any(c["target_domain"] == domain and choice in c["evidence"] for c in candidates):
+        raise ValueError("请在当前项目的待办候选中逐字引用两档及择一条件，保留待选择事项。")
+
+
+def validate_choice_decision(after, decision, domain, choice):
+    # The writer may use an existing task or add a new one. Preserve the
+    # candidate times in content that the current-domain reader can actually see.
+    changed = {op.get("target_id") or op.get("item", {}).get("id") for op in decision["ops"]
+               if op.get("domain") == domain and op.get("op") in ("ADD_ITEM", "REFINE_ITEM")}
+    def times(text):
+        return [tuple(re.findall(_CLOCK, span.replace("：", ":"))) for span in _RANGE.findall(text)]
+
+    options = set(times(choice))
+    if not any(row["id"] in changed and row["status"] in ("ACTIVE", "PAUSED")
+               and row["slot"] != "schedule_commitment"
+               and options.issubset(times(row["content"]))
+               for row in after[domain]["items"]):
+        raise ValueError("请在已抽取的项目域中保留待选择事项，内容注明两个备选时段。")
+    for op in decision["ops"]:
+        if op["op"] == "ADD_ITEM" and op["item"]["slot"] == "schedule_commitment":
+            if options.intersection(times(op["item"]["evidence"])):
+                raise ValueError(CHOICE_GUIDANCE.strip())
+    updated_ids = {entry["id"] for op in decision["ops"] for entry in op.get("multi_add", [])
+                   if entry["slot"] == "occupied_blocks"}
+    for block in after["shared_resource"]["multi_slots"]["occupied_blocks"]:
+        if block["id"] in updated_ids and block["status"] == "ACTIVE":
+            source = next(r for r in after[block["source_domain"]]["items"] if r["id"] == block["source_item_id"])
+            if options.intersection(times(block["description"] + " " + source["evidence"])):
+                raise ValueError(CHOICE_GUIDANCE.strip())
 _PLAN = re.compile(r"打算|预计|计划|准备|安排在|定于|我会|我要|我想|将于")
 _WRITING = re.compile(r"撰写|补写|写完|写好|写出|写作|写成|定稿|起草")
 _ARTIFACT = re.compile(r"论文章节|论文|稿件|正文|章节|表格|图表|段落|附录|草稿")
@@ -49,14 +130,14 @@ def _occupancy_status(candidate, turn):
     return status
 
 
-def validate_plan_extraction(extraction, turn):
+def validate_plan_extraction(extraction, turn, *, pending_choice=None):
     """Reject common omissions before the adjudicator has to rely on the extraction."""
     text = turn["user"]
     candidates = extraction["state_candidates"]
     research = {c["slot"] for c in candidates if c["target_domain"] == "research"}
     needed = set()
     if turn["domain_hint"] == "research" and _PLAN.search(text):
-        if _RANGE.search(text):
+        if _RANGE.search(text) and not pending_choice:
             needed.add("schedule_commitment")
         if _WRITING.search(text) and _ARTIFACT.search(text):
             needed.add("writing_milestone")

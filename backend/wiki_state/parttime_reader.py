@@ -7,7 +7,8 @@ import re
 import unicodedata
 
 from .deepseek_client import DeepSeekError
-from .state_engine import _time
+from .parttime_access import ACCESS_DESCRIPTIONS
+from .state_engine import _time, window_bounds
 
 
 ROUTE_SCOPE = """
@@ -144,9 +145,10 @@ def check_recovery_opening(text, records, timestamp):
                              "只陈述上次已提交的位置和已记录的写作断点，当前运行状态待核。")
 
 
-def check_external_draft(text, timestamp, query, records, *, calendar=None, current_only=False):
+def check_external_draft(text, timestamp, query, records, *, calendar=None, current_only=False,
+                         allow_past=False):
     normalized = unicodedata.normalize("NFKC", text)
-    problems = _calendar_errors(text, timestamp, calendar)
+    problems = _calendar_errors(text, timestamp, calendar, allow_past=allow_past)
     historical = re.search(r"回顾|对比.{0,6}(?:新旧|旧方案)|回溯|方案沿革|替换过程", query) and not re.search(
         r"(?:不必|不要|不用|无需|别)(?:再)?(?:回顾|对比|回溯|提)", query)
     retired, current = set(), set()
@@ -188,6 +190,8 @@ class QueryCheckpoint:
         self.version = version
         if version >= 3:
             identity.append(version)
+        if version >= 5:
+            identity.append("current-resource-views-v2")
         key = sha256(json.dumps(identity, ensure_ascii=False).encode()).hexdigest()
         self.path = directory / "read_checkpoints" / f"{key}.json"
         self.replace_file = replace_file
@@ -252,11 +256,18 @@ _WORKPLACE_DETAIL = re.compile(
     r"值班地点|值班室|示教室|机房|客户现场|驻场|公司|医院|科室|医务科|学院|学校|宿舍区|课题组机器|工作站")
 
 
-def redact_external_constraint(description):
+_OCCUPATION_WINDOW = re.compile(
+    r"(?:周|星期|礼拜)[一二三四五六日天]\s*\d{1,2}[:：]\d{2}\s*(?:至|到|-|—)\s*(?:周|星期|礼拜)?[一二三四五六日天]?\s*\d{1,2}[:：]\d{2}"
+    r"|\d{1,2}[:：]\d{2}\s*(?:至|到|-|—)\s*\d{1,2}[:：]\d{2}")
+
+
+def redact_external_constraint(description, *, keep_window=False):
     """外发脱敏层：保留网络/时间受限这一科研执行条件，隐去具体地点、单位与内部任务细节。
 
     口径（2026-11-30 定）：地点与网络受限属于应当穿透的资源约束，可以告知导师；
     具体排班、病历、客户、学生事务属于必须隔离的业务细节，不得穿墙。
+    v5 增补（keep_window）：占用时段本身是应穿透的资源约束，保留"某时段被占用"的因果，
+    仅去除是谁/哪个科室/什么业务造成的占用。
     """
     clauses = re.split(r"[，,；;。]", description)
     kept = []
@@ -264,15 +275,72 @@ def redact_external_constraint(description):
         if not clause.strip():
             continue
         if re.search(r"内网|网络|连不上|无法连接|热点", clause):
-            generic = re.sub(r"(?:值班地点|值班室|示教室|机房|客户现场|驻场地点)", "当前所在地", clause)
+            generic = re.sub(r"(?:急诊|门诊|病区|值班地点|值班室|示教室|机房|客户现场|驻场地点)", "当前所在地", clause)
             generic = re.sub(r"课题组机器|课题组工作站|工作站", "科研计算环境", generic)
             kept.append(generic.strip())
+        elif keep_window and _OCCUPATION_WINDOW.search(clause):
+            m = _OCCUPATION_WINDOW.search(clause)
+            kept.append(f"{m.group(0)} 时段被既有安排占用")
         elif re.search(r"无法访问|受限|时间", clause) and not _WORKPLACE_DETAIL.search(clause):
             kept.append(clause.strip())
     return "；".join(kept) if kept else "当前科研执行条件受限，具体安排待恢复后确认"
 
 
-def project_resources(shared, domains, scope, timestamp, archived, causes, *, external_redaction=False):
+SCHEDULE_CANDIDATE_GUIDANCE = """
+schedule_candidates 保留原先因占用而搁置的备选安排。引用的占用已解除；
+按题目时间、当前仍有效的约束和用户原有偏好选档。提出或起草约定时不能声称对方已确认。
+"""
+
+
+def _cites_id(reason, identifier):
+    return identifier and re.search(r"(?<![A-Za-z0-9_.:-])" + re.escape(identifier)
+                                    + r"(?![A-Za-z0-9_.:-])", reason)
+
+
+def released_schedule_candidates(records, shared, timestamp):
+    """Recover a local option when its cited occupancy closed before the intended window.
+
+    Historical wiki status stays intact. A resource ID or the ID of its source can
+    link a cause to an impacted record, including in older snapshots.
+    """
+    moment = _time(timestamp)
+    slots = shared["multi_slots"]
+    blocks = slots.get("occupied_blocks", [])
+    active_windows = [window_bounds(b["window"]) for b in blocks if b["status"] == "ACTIVE" and b.get("window")]
+    resources = [(slot, res) for slot, rows in slots.items() for res in rows]
+    candidates = {}
+    for row in records:
+        if (row["status"] != "IMPACTED" or row["slot"] not in ("schedule_commitment", "writing_milestone")
+                or row.get("superseded_by") or (row.get("deadline") and _time(row["deadline"]) <= moment)):
+            continue
+        reason = row.get("status_reason", "")
+        if any(_cites_id(reason, slot) for slot in shared["single_slots"]):
+            continue  # A separate, unstructured cause cannot be certified released.
+        linked = [(slot, res) for slot, res in resources
+                  if _cites_id(reason, res["id"]) or _cites_id(reason, res.get("source_item_id"))]
+        if not linked or any(slot != "occupied_blocks" or res["status"] not in ("DONE", "STALE")
+                             or not res.get("window") or (res.get("updated_at") and _time(res["updated_at"]) > moment)
+                             for slot, res in linked):
+            continue
+        released = [window_bounds(res["window"]) for _, res in linked]
+        if row.get("window"):
+            start, end = window_bounds(row["window"])
+            if not any(a < end and start < b for a, b in released):
+                continue
+            options = [(start, end)]
+        else:
+            # Old writing milestones may encode the alternatives only in their
+            # local text. Never invent new bounds from that prose.
+            options = released
+        if any(a < moment or any(c < b and a < d for c, d in active_windows) for a, b in options):
+            continue
+        candidates[row["id"]] = {k: row[k] for k in ("id", "slot", "title", "content", "window", "deadline")
+                                 if row.get(k)}
+    return candidates
+
+
+def project_resources(shared, domains, scope, timestamp, archived, causes, *, external_redaction=False,
+                      keep_causal_description=False, current_resources=False):
     """Expose cross-domain time effects for planning and hide work detail in external drafts."""
     resources = {}
     moment = _time(timestamp)
@@ -283,7 +351,10 @@ def project_resources(shared, domains, scope, timestamp, archived, causes, *, ex
         exposed = []
         for row in rows:
             window = row.get("window")
-            causal = row["id"] in causes or row.get("source_item_id") in causes
+            access_fact = (current_resources and slot == "compute_or_env_constraints"
+                           and row.get("description") in ACCESS_DESCRIPTIONS.values())
+            causal = ((row["id"] in causes or row.get("source_item_id") in causes)
+                      and not (current_resources and slot == "occupied_blocks") and not access_fact)
             if row["status"] != "ACTIVE" and not causal:
                 continue
             if window and _time(window["end"]) <= moment and not causal:
@@ -291,14 +362,22 @@ def project_resources(shared, domains, scope, timestamp, archived, causes, *, ex
             if slot == "occupied_blocks":
                 if scope == "progress" or not window:
                     continue
-                fields = ("window", "description", "id", "updated_at") if scope == "planning" else ("window",)
+                if scope == "planning":
+                    fields = ("window", "description", "id", "updated_at")
+                elif keep_causal_description:
+                    # v5：外发保留脱敏后的占用因果（时段＋受限条件），导师才能判断延期合理性；
+                    # 地点/单位/业务细节仍由 redact_external_constraint 去除。
+                    fields = ("window", "description", "id")
+                else:
+                    fields = ("window",)
             else:
                 if row.get("source_domain") not in (*domains, None) or row.get("source_item_id") in archived:
                     continue
-                fields = ("description", "id")
+                fields = ("description",) if access_fact else ("description", "id")
             record = {k: row[k] for k in fields if row.get(k)}
-            if external_redaction and scope == "external" and "description" in record:
-                record["description"] = redact_external_constraint(record["description"])
+            if external_redaction and scope == "external" and "description" in record and not access_fact:
+                record["description"] = redact_external_constraint(record["description"],
+                                                                   keep_window=keep_causal_description)
             exposed.append(record)
         if exposed:
             resources[slot] = exposed

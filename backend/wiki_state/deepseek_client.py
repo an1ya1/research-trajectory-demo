@@ -59,6 +59,16 @@ class DeepSeekClient:
         self.response_model = None
         self._usage_observer = ContextVar("deepseek_usage_observer", default=None)
         self._write_usage_observer = ContextVar("deepseek_write_usage_observer", default=None)
+        self._read_receipt_observer = ContextVar("deepseek_read_receipt_observer", default=None)
+
+    @contextmanager
+    def observe_read_receipts(self, record):
+        """Expose request and raw completion for the scoped reader, without auth headers."""
+        token = self._read_receipt_observer.set(record)
+        try:
+            yield
+        finally:
+            self._read_receipt_observer.reset(token)
 
     @contextmanager
     def observe_write_usage(self, record):
@@ -112,6 +122,9 @@ class DeepSeekClient:
                     raise ValueError("DeepSeek 响应体不是有效 JSON") from None
         finally:
             connection.close()
+            reader = self._read_receipt_observer.get() if stage == "answer" else None
+            if reader is not None:
+                reader({"request":body, "http_status":status, "submitted":submitted, "completion":completion})
             if record is not None:
                 usage = completion.get("usage") if isinstance(completion, dict) else None
                 entry.update(submitted=submitted, http_status=status,
@@ -201,3 +214,7 @@ class DeepSeekClient:
 
     def text(self, system, payload):
         return self._ask(system, payload, False)
+
+    def text_messages_once(self, messages):
+        """One reader correction with the exact original messages and model reply."""
+        return self._complete(messages, False, stage="answer", attempt=2)
