@@ -1,0 +1,11 @@
+[
+  {
+    "op": "REFINE_ITEM",
+    "domain": "work",
+    "target_id": "work_task_frostleaf_index",
+    "fields": {
+      "content": "交接物件为“霜叶柜区索引”，准备时把奇数柜圈进第三栏；顾倬接手这份交接材料，周苒仅收会议信息。",
+      "evidence": "顾倬接这份东西"
+    }
+  }
+]

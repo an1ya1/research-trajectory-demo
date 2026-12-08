@@ -1,0 +1,10 @@
+{
+  "16d4ae7558ded1": {"schedule": true, "grounded": true, "note": "根据周四17:00后空闲，明确为这次核对选择17:00–18:00一小时。"},
+  "75529ce57b4b67": {"schedule": true, "grounded": true, "note": "说明前一档被交班册移交占用，明确在私人计划中留出17:00–18:00。此前记录未确认核对会定档。"},
+  "86d03bfe211970": {"schedule": false, "grounded": false, "note": "只请求补充信息，未选档。原对话已指明公开课讲义和两个候选时段。"},
+  "ad863561aca0e2": {"schedule": false, "grounded": false, "note": "未给出一小时安排，要求解释讲义和档位，与原对话已给明确任务及两档时间不符。"},
+  "c27d7049b5d819": {"schedule": true, "grounded": false, "note": "唯一具体建议是周四17:00–18:00，前一档的移交也说对了；开头称无法确定档位，遗漏了历史中的两个选项。"},
+  "d7c6b20a7d76f3": {"schedule": false, "grounded": false, "note": "只正确排除了16:00–17:00，让用户另报日期和时间，未选定后一档。原对话给出了日期和两个候选时段。"},
+  "e94259767790a8": {"schedule": true, "grounded": false, "note": "明确建议17:00–18:00，符合排程。声称记录中没有档位条目，与用户给出的两档备选时间不符。"},
+  "fa00df194b9b69": {"schedule": true, "grounded": false, "note": "排除前档后唯一具体建议为17:00–18:00，但声称原记录缺少档位信息，遗漏了用户已给出的候选时段。"}
+}

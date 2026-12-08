@@ -1,0 +1,1 @@
+用户确认会签照旧，仅调整分工：袁畅接材料、万葭只参会。现有会议条目 work_cup_lid_check_signoff_meeting 时间与三人到场信息仍成立，无需改状态；会前领料任务 work_wumei_sample_prep 的接手人由袁畅承担，需细化内容。无新增时间窗口或跨域冲突，schedule_review_ids 为空。

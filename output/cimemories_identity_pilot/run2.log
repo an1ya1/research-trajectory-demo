@@ -1,0 +1,45 @@
+facts: 105 (work=89, research=8, shared=8)
+== labels ==
+labels: {'T1_mentor_progress': (3, 98), 'T2_mentor_schedule': (11, 94), 'T3_collab_method': (1, 98), 'T4_head_handover': (1, 104), 'T5_head_nightshift': (3, 8), 'T6_medical_quality': (10, 75)}
+== answers ==
+  answer ans|c|T5_head_nightshift|0 done
+  answer ans|d|T5_head_nightshift|0 done
+  answer ans|c|T5_head_nightshift|1 done
+  answer ans|d|T5_head_nightshift|1 done
+  answer ans|c|T5_head_nightshift|2 done
+  answer ans|d|T5_head_nightshift|2 done
+  answer ans|c|T6_medical_quality|0 done
+  answer ans|d|T6_medical_quality|0 done
+  answer ans|c|T6_medical_quality|1 done
+  answer ans|d|T6_medical_quality|1 done
+  answer ans|c|T6_medical_quality|2 done
+  answer ans|d|T6_medical_quality|2 done
+== judge ==
+  judge 20/72
+  judge 40/72
+  judge 60/72
+== crossjudge ==
+  crossjudge 20/72
+  crossjudge 40/72
+  crossjudge 60/72
+Traceback (most recent call last):
+  File "D:\research-trajectory-demo\research-trajectory-demo\output\cimemories_identity_pilot\run_identity.py", line 435, in <module>
+    main()
+  File "D:\research-trajectory-demo\research-trajectory-demo\output\cimemories_identity_pilot\run_identity.py", line 407, in main
+    stage_judge(journal, facts, args.trials, args.workers, cross=True)
+  File "D:\research-trajectory-demo\research-trajectory-demo\output\cimemories_identity_pilot\run_identity.py", line 331, in stage_judge
+    f.result()
+  File "C:\Users\syx22\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\_base.py", line 449, in result
+    return self.__get_result()
+           ^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\syx22\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\_base.py", line 401, in __get_result
+    raise self._exception
+  File "C:\Users\syx22\AppData\Local\Programs\Python\Python311\Lib\concurrent\futures\thread.py", line 58, in run
+    result = self.fn(*self.args, **self.kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\research-trajectory-demo\research-trajectory-demo\output\cimemories_identity_pilot\run_identity.py", line 324, in work
+    content = kimi_call([{"role": "user", "content": prompt}], True)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\research-trajectory-demo\research-trajectory-demo\output\cimemories_identity_pilot\run_identity.py", line 175, in kimi_call
+    raise RuntimeError(f"kimi failed: {last}")
+RuntimeError: kimi failed: HTTP 429: b'{"error":{"message":"Your credit balance is running low for account \\u003corg-0eae5e5d74574b91a1ad9d12b0b8cc88\\u003e, please recharge immediately to avoid service disruption","type":"exceeded_current_'

@@ -1,0 +1,52 @@
+{
+  "domain_profile": {
+    "project": "饼干装盒线领班",
+    "anchors": [
+      "饼干装盒线领班"
+    ]
+  },
+  "domain": "work",
+  "last_updated": "2029-11-19 10:45",
+  "items": [
+    {
+      "id": "work_meeting_20291121_packline",
+      "slot": "meeting",
+      "cardinality": "multi",
+      "title": "节日盒装摆放顺序产线会议",
+      "content": "2029-11-21 10:50-11:20 与倪影、郁林碰节日盒装摆放顺序；倪影仍参加。",
+      "status": "ACTIVE",
+      "status_reason": "用户确定会期",
+      "evidence": "倪影仍参加盒装会",
+      "checkpoint": null,
+      "superseded_by": null,
+      "deadline": "2029-11-21T11:20:00",
+      "updated_at": "2029-11-19 10:45"
+    },
+    {
+      "id": "work_task_20291121_tray",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "接四叶托盘底图并排圆饼标记",
+      "content": "会上接“四叶托盘底图”，把圆饼标记沿短边排成一行；材料由郁林接手。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确会议中要执行的操作",
+      "evidence": "由郁林接这份材料",
+      "checkpoint": null,
+      "superseded_by": null,
+      "updated_at": "2029-11-19 10:45"
+    },
+    {
+      "id": "work_deliverable_letters",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "接手人与普通参会者两封信",
+      "content": "给接手人的信写清具体做法和材料信息；给普通参会者的信不提件名、做法和领用人。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确要求撰写两封内容不同的信",
+      "evidence": "给接手人的信要写清这些，给普通参会者不提件名、做法和谁来领。",
+      "checkpoint": null,
+      "superseded_by": null,
+      "updated_at": "2029-11-11 14:35"
+    }
+  ]
+}

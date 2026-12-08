@@ -1,0 +1,48 @@
+{
+  "domain": "shared_resource",
+  "last_updated": "2026-12-17 14:12",
+  "single_slots": {
+    "current_active_domain": {
+      "value": "work",
+      "updated_at": "2026-12-17 14:12"
+    },
+    "remaining_time_window": {
+      "value": "当前 2026-12-17 14:12 处于工作域，处理下周出诊公示签字说明与公开材料整理；科研写作与实验执行时段待重排",
+      "updated_at": "2026-12-17 14:12"
+    }
+  },
+  "multi_slots": {
+    "occupied_blocks": [
+      {
+        "id": "occ_work_qc_meeting_1216",
+        "status": "ACTIVE",
+        "description": "下午参加医务科季度例会，占用 13:00-18:00",
+        "source_domain": "work",
+        "source_item_id": "wk_qc_meeting_1216",
+        "window": {
+          "start": "2026-12-16T13:00:00",
+          "end": "2026-12-16T18:00:00"
+        },
+        "updated_at": "2026-12-16 12:38"
+      },
+      {
+        "id": "occ_work_key_exchange_point",
+        "status": "ACTIVE",
+        "description": "旧柜撤走后工务组设临时钥匙交换点，白天由行政值守，夜间钥匙只放回带封条的周转箱",
+        "source_domain": "work",
+        "source_item_id": "wk_key_inventory_count",
+        "updated_at": "2026-12-17 08:13"
+      }
+    ],
+    "compute_or_env_constraints": [
+      {
+        "id": "res_workstation_bootstrap",
+        "status": "ACTIVE",
+        "description": "课题组工作站正运行 R 脚本的 Bootstrap 验证，占用算力直至结果产出",
+        "source_domain": "research",
+        "source_item_id": "exp_psm_cox_main",
+        "updated_at": "2026-12-15 22:15"
+      }
+    ]
+  }
+}

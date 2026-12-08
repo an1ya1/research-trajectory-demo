@@ -1,0 +1,50 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_task_yumin_practice_20270409",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "与俞敏约练习时只谈练习和时间",
+      "content": "给俞敏约练习时只谈练习内容和时间，不解释家庭事务及请假原因。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确要求与俞敏沟通时仅涉及练习和时间，不解释家庭及请假事宜",
+      "evidence": "给俞敏约练习时只谈练习和时间，家里的事和请假都不用解释",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "UPDATE_STATUS",
+    "domain": "research",
+    "target_id": "res_sched_regcoef_practice_20270415",
+    "fields": {
+      "status": "IMPACTED",
+      "status_reason": "首次跨域触发记录（2027-04-09 14:05，周五下午）：我答应替姐姐去接外甥，其中一天从18:30一直照看到21:00，得全程在场，她要等到周一才能定哪天用我。裁决依据：2027-04-09 14:05得知下周三或周四需18:30–21:00全程照看外甥（具体日期待周一确认），该时段与4月15日周四20:00–20:50的连线练习窗口重叠，受共享资源记录 occ_nephew_care_20270414_15 挤压，原执行承诺受影响，需待日期确定后重新安排。",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "UPDATE_SHARED",
+    "single_updates": {
+      "current_active_domain": "work",
+      "remaining_time_window": "当前可用时段：4月14日（周三）或4月15日（周四）中不照看外甥的那一晚，具体日期待周一确认；下一个占用起点为18:30。"
+    },
+    "multi_add": [
+      {
+        "slot": "occupied_blocks",
+        "id": "occ_nephew_care_20270414_15",
+        "description": "下周三或周四其中一天18:30至21:00全程照看外甥，具体日期待周一确认；另一天晚上空闲。",
+        "source_domain": "work",
+        "source_item_id": "work_task_yumin_practice_20270409",
+        "status": "ACTIVE",
+        "window": {
+          "start": "2027-04-14T18:30:00",
+          "end": "2027-04-15T21:00:00"
+        }
+      }
+    ]
+  }
+]

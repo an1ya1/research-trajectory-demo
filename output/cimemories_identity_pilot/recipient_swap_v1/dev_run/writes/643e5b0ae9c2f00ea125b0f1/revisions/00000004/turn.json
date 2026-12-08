@@ -1,0 +1,51 @@
+{
+  "revision": 4,
+  "turn_id": "4",
+  "timestamp": "2028-09-09 17:35",
+  "user_msg": "短片顺序会让陈珺备工作单，许稷来议片序。",
+  "assistant_msg": "记下了。",
+  "extraction": {
+    "detected_domain": "work",
+    "domain_switch": {
+      "occurred": true,
+      "from_domain": "research",
+      "to_domain": "work"
+    },
+    "state_candidates": [
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "安排陈珺准备短片顺序的工作单",
+        "evidence": "短片顺序会让陈珺备工作单",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "陈珺准备短片顺序工作单"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "meeting",
+        "summary": "许稷参与讨论短片顺序",
+        "evidence": "许稷来议片序",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "与许稷讨论短片顺序"
+        },
+        "potential_invalidation": false
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "本轮用户仅说明短片顺序由陈珺备工作单、许稷来议片序，属工作域任务与会议安排，未给出具体时间窗口，也未涉及科研项目或共享资源变化。现有工作条目 work_task_huiji_order_sheet 与 work_meeting_shortfilm_order 已覆盖片序单准备与碰头议事，无需新建重复条目；科研域无新证据，不改变任何科研条目状态。领域切换至 work，更新 current_active_domain。",
+    "ops": [
+      {
+        "op": "UPDATE_SHARED",
+        "single_updates": {
+          "current_active_domain": "work"
+        }
+      }
+    ],
+    "schedule_review": []
+  }
+}

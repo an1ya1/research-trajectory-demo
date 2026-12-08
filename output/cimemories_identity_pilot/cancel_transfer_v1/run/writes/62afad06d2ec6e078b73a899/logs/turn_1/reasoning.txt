@@ -1,0 +1,1 @@
+用户明确给出12月15日13:00–14:30的现场测量占用，属科研域自身安排，需落盘为occupied_blocks资源记录并完整保留window；该测量是旧量器目录补数据的独立可验收行动，新建research task条目。当前无active_project，不强行挂靠；无既有schedule_commitment，schedule_review为空。

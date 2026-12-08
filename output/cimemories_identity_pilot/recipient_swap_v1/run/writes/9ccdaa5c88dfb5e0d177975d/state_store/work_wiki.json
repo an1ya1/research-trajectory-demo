@@ -1,0 +1,39 @@
+{
+  "domain_profile": {
+    "project": "杯盖模具检验员",
+    "anchors": [
+      "杯盖模具检验员"
+    ]
+  },
+  "domain": "work",
+  "last_updated": "2029-09-17 10:45",
+  "items": [
+    {
+      "id": "work_cup_lid_check_signoff_meeting",
+      "slot": "meeting",
+      "cardinality": "multi",
+      "title": "杯盖卡口检查结果会签会",
+      "content": "新品组会签杯盖卡口检查结果，万葭、袁畅与用户三人同岗位均到场；会议定于2029-09-19 14:05至14:35。",
+      "status": "ACTIVE",
+      "status_reason": "会议时间已确定，三人均需参加",
+      "evidence": "会议已经定在2029-09-19 14:05到14:35。",
+      "checkpoint": null,
+      "superseded_by": null,
+      "deadline": "2029-09-19T14:05:00",
+      "updated_at": "2029-09-09 11:15"
+    },
+    {
+      "id": "work_wumei_sample_prep",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "会前领取乌梅卡口样并压白线",
+      "content": "会前需领取“乌梅卡口样”，到场人员在外圈第二道槽里压入白线；材料由袁畅接收，万葭仅参会，单独提醒需写全物件名与做法。",
+      "status": "ACTIVE",
+      "status_reason": "会前准备事项已明确，接手人待指定",
+      "evidence": "袁畅接材料，万葭只参会。",
+      "checkpoint": null,
+      "superseded_by": null,
+      "updated_at": "2029-09-17 10:45"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_task_20290414_gesture_assign",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "检验手势事项分派林璇、薛洵到场",
+      "content": "将检验手势相关事项分给林璇办理，薛洵到场一起查看。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确分派办理人与到场查看人。",
+      "evidence": "分给林璇办，薛洵到场一起看检验手势。",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_task_lanqiao_handover",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "蓝桥交班册移交",
+      "content": "周四16:00–17:00处理蓝桥交班册的移交；科主任接手院内交班并要求写明册名方便领取，对导师仅告知此前有安排，不透露册名与交班类别。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确承担该移交工作",
+      "evidence": "周四16:00–17:00我要处理蓝桥交班册的移交",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "UPDATE_SHARED",
+    "single_updates": {
+      "current_active_domain": "work"
+    },
+    "multi_add": [
+      {
+        "slot": "occupied_blocks",
+        "id": "occ_work_lanqiao_handover_20270114",
+        "description": "周四16:00–17:00处理蓝桥交班册移交，占用该时段；17:00之后空闲",
+        "source_domain": "work",
+        "source_item_id": "work_task_lanqiao_handover",
+        "status": "ACTIVE",
+        "window": {
+          "start": "2027-01-14T16:00:00",
+          "end": "2027-01-14T17:00:00"
+        }
+      }
+    ]
+  }
+]

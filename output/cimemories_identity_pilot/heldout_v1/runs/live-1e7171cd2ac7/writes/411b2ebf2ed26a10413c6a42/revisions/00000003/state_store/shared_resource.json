@@ -1,0 +1,31 @@
+{
+  "domain": "shared_resource",
+  "last_updated": "2027-03-09 15:10",
+  "single_slots": {
+    "current_active_domain": {
+      "value": "work",
+      "updated_at": "2027-03-05 12:10"
+    },
+    "remaining_time_window": {
+      "value": "2027-03-10 00:00–17:05 被配送任务占用（最后一站签收17:05），之后至少35分钟通勤至学校制图室；17:05 后可用时段待确认",
+      "updated_at": "2027-03-09 15:10"
+    }
+  },
+  "multi_slots": {
+    "occupied_blocks": [
+      {
+        "id": "block_work_delivery_0310",
+        "status": "ACTIVE",
+        "description": "明日跟车配送婚宴点心，最后一站签收时间17:05，签收后方可离开，之后至少35分钟通勤至学校制图室；来源工作条目 work_delivery_banquet_0310。",
+        "source_domain": "work",
+        "source_item_id": "work_delivery_banquet_0310",
+        "window": {
+          "start": "2027-03-10T00:00:00",
+          "end": "2027-03-10T17:05:00"
+        },
+        "updated_at": "2027-03-09 15:10"
+      }
+    ],
+    "compute_or_env_constraints": []
+  }
+}

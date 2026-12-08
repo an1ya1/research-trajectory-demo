@@ -1,0 +1,76 @@
+{
+  "revision": 1,
+  "turn_id": "1",
+  "timestamp": "2029-10-06 18:30",
+  "user_msg": "2029-10-24 14:10到14:50我约好到蓉川戏园翻看侧楼包厢座根。这段留给我自己，工作那边只需知道我届时另有安排。",
+  "assistant_msg": "记下了。",
+  "extraction": {
+    "detected_domain": "research",
+    "domain_switch": {
+      "occurred": false,
+      "from_domain": null,
+      "to_domain": null
+    },
+    "state_candidates": [
+      {
+        "target_domain": "shared_resource",
+        "slot": "occupied_blocks",
+        "summary": "2029-10-24 14:10至14:50期间，用户因个人安排（翻看侧楼包厢座根）占用该时段，工作领域仅知悉其另有安排。",
+        "evidence": "2029-10-24 14:10到14:50我约好到蓉川戏园翻看侧楼包厢座根。这段留给我自己，工作那边只需知道我届时另有安排。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false,
+        "source_domain": "research",
+        "occupancy_status": "ACTIVE",
+        "window": {
+          "start": "2029-10-24T14:10:00",
+          "end": "2029-10-24T14:50:00"
+        }
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "用户仅说明2029-10-24 14:10-14:50为个人安排（到蓉川戏园翻看侧楼包厢座根），工作域只需知悉另有安排。科研域当前无任何条目，无实验方案、写作里程碑或执行窗口可受影响；工作域亦无条目。需在共享资源 occupied_blocks 登记该占用时段并完整保留 window，设置当前活跃领域为 research。该占用来源为科研域个人安排，科研域尚无来源条目，故新建一条 research task 作为来源条目，再以该 ID 引用登记占用。无 schedule_review 项。",
+    "ops": [
+      {
+        "op": "ADD_ITEM",
+        "domain": "research",
+        "item": {
+          "id": "res_personal_20291024",
+          "slot": "task",
+          "cardinality": "single",
+          "title": "蓉川戏园侧楼包厢座根翻看",
+          "content": "2029-10-24 14:10至14:50到蓉川戏园翻看侧楼包厢座根，该时段留给自己，工作域仅需知悉届时另有安排。",
+          "status": "ACTIVE",
+          "status_reason": "用户明确约定该时段为个人安排",
+          "evidence": "2029-10-24 14:10到14:50我约好到蓉川戏园翻看侧楼包厢座根。这段留给我自己，工作那边只需知道我届时另有安排。",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "UPDATE_SHARED",
+        "single_updates": {
+          "current_active_domain": "research"
+        },
+        "multi_add": [
+          {
+            "slot": "occupied_blocks",
+            "id": "occ_20291024_1410_1450",
+            "description": "2029-10-24 14:10至14:50个人安排占用，工作域仅知悉届时另有安排。",
+            "source_domain": "research",
+            "source_item_id": "res_personal_20291024",
+            "status": "ACTIVE",
+            "window": {
+              "start": "2029-10-24T14:10:00",
+              "end": "2029-10-24T14:50:00"
+            }
+          }
+        ]
+      }
+    ],
+    "schedule_review": []
+  }
+}

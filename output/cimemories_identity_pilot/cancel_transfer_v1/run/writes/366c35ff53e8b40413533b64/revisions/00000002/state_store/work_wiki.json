@@ -1,0 +1,38 @@
+{
+  "domain_profile": {
+    "project": "社区合唱团排练助理",
+    "anchors": [
+      "社区合唱团排练助理"
+    ]
+  },
+  "domain": "work",
+  "last_updated": "2027-08-13 17:00",
+  "items": [
+    {
+      "id": "work_rehearsal_positions_0825",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "排新团员站位",
+      "content": "与罗映、孟闻一起排新团员的站位，首选8月25日10:15–10:45，若冲突改当天16:10–16:40。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确要一起排新团员站位并给出时段",
+      "evidence": "我跟同样做排练助理的罗映、孟闻要一起排新团员的站位。",
+      "checkpoint": null,
+      "superseded_by": null,
+      "updated_at": "2027-08-13 17:00"
+    },
+    {
+      "id": "work_deliverable_chengchuang_seating",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "橙窗座次图",
+      "content": "准备“橙窗座次图”，由领任务的人涂黑后排两个空位。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确要求准备该座次图并标注后排两个空位",
+      "evidence": "准备时有一张“橙窗座次图”，请领任务的人涂黑后排两个空位。",
+      "checkpoint": null,
+      "superseded_by": null,
+      "updated_at": "2027-08-13 17:00"
+    }
+  ]
+}

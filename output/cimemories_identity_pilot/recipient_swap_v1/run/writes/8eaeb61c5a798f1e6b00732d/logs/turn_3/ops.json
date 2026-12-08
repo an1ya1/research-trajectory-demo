@@ -1,0 +1,20 @@
+[
+  {
+    "op": "REFINE_ITEM",
+    "domain": "work",
+    "target_id": "work_task_20291121_tray",
+    "fields": {
+      "content": "会上接“四叶托盘底图”，把圆饼标记沿短边排成一行；材料由郁林接手。",
+      "evidence": "由郁林接这份材料"
+    }
+  },
+  {
+    "op": "REFINE_ITEM",
+    "domain": "work",
+    "target_id": "work_meeting_20291121_packline",
+    "fields": {
+      "content": "2029-11-21 10:50-11:20 与倪影、郁林碰节日盒装摆放顺序；倪影仍参加。",
+      "evidence": "倪影仍参加盒装会"
+    }
+  }
+]

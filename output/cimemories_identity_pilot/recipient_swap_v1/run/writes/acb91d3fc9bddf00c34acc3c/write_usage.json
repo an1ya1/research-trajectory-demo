@@ -1,0 +1,74 @@
+{
+  "version": 1,
+  "turns": {
+    "1": {
+      "completed": true,
+      "requests": {
+        "7b60e3ac4b874c64bb5dfd68725525b7": {
+          "stage": "extract",
+          "attempt": 1,
+          "request_id": "7b60e3ac4b874c64bb5dfd68725525b7",
+          "submitted": true,
+          "http_status": 200,
+          "provider": "qwen",
+          "model": "qwen3.8-flash",
+          "endpoint": "https://ws-ska4heu0n45r81kb.cn-beijing.maas.aliyuncs.com/compatible-mode/v1/chat/completions",
+          "prompt_tokens": 1335,
+          "completion_tokens": 311,
+          "total_tokens": 1646,
+          "prompt_cache_hit_tokens": 1024,
+          "prompt_cache_miss_tokens": 311,
+          "outcome": "response"
+        },
+        "ebe1e637220444bdbcd3f670de5a2601": {
+          "stage": "adjudicate",
+          "attempt": 1,
+          "request_id": "ebe1e637220444bdbcd3f670de5a2601",
+          "submitted": true,
+          "http_status": 200,
+          "provider": "deepseek",
+          "model": "deepseek-flash",
+          "endpoint": "https://api.deepseek.com/chat/completions",
+          "prompt_tokens": 3461,
+          "completion_tokens": 181,
+          "total_tokens": 3642,
+          "prompt_cache_hit_tokens": 2560,
+          "prompt_cache_miss_tokens": 901,
+          "outcome": "response"
+        },
+        "f05e21a1119946f2a890c4be49eeac3d": {
+          "stage": "adjudicate",
+          "attempt": 2,
+          "request_id": "f05e21a1119946f2a890c4be49eeac3d",
+          "submitted": true,
+          "http_status": 200,
+          "provider": "deepseek",
+          "model": "deepseek-flash",
+          "endpoint": "https://api.deepseek.com/chat/completions",
+          "prompt_tokens": 3668,
+          "completion_tokens": 360,
+          "total_tokens": 4028,
+          "prompt_cache_hit_tokens": 3456,
+          "prompt_cache_miss_tokens": 212,
+          "outcome": "response"
+        },
+        "6bf647e1b2344b5ab01957f2056845a3": {
+          "stage": "adjudicate",
+          "attempt": 3,
+          "request_id": "6bf647e1b2344b5ab01957f2056845a3",
+          "submitted": true,
+          "http_status": 200,
+          "provider": "deepseek",
+          "model": "deepseek-flash",
+          "endpoint": "https://api.deepseek.com/chat/completions",
+          "prompt_tokens": 3890,
+          "completion_tokens": 392,
+          "total_tokens": 4282,
+          "prompt_cache_hit_tokens": 3456,
+          "prompt_cache_miss_tokens": 434,
+          "outcome": "response"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,73 @@
+{
+  "revision": 1,
+  "turn_id": "1",
+  "timestamp": "2029-06-02 08:10",
+  "user_msg": "2029-06-20 16:00到16:30我约好去荔埠旧院描一遍六瓣井栏上的题记。请把这段时间留下，两位同事都不需要知道这件私事。",
+  "assistant_msg": "记下了。",
+  "extraction": {
+    "detected_domain": "research",
+    "domain_switch": {
+      "occurred": false,
+      "from_domain": null,
+      "to_domain": null
+    },
+    "state_candidates": [
+      {
+        "target_domain": "shared_resource",
+        "slot": "occupied_blocks",
+        "summary": "预约2029-06-20下午时段用于私人田野调查（描摹井栏题记），需对同事保密，视为个人时间占用。",
+        "evidence": "2029-06-20 16:00到16:30我约好去荔埠旧院描一遍六瓣井栏上的题记。请把这段时间留下，两位同事都不需要知道这件私事。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false,
+        "source_domain": "research",
+        "occupancy_status": "ACTIVE",
+        "window": {
+          "start": "2029-06-20T16:00:00",
+          "end": "2029-06-20T16:30:00"
+        }
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "用户预约2029-06-20 16:00-16:30用于私人田野调查（描摹井栏题记），属个人时间占用。先新建科研 task 条目作为来源，再在 occupied_blocks 中完整登记该时段 window。当前无科研执行承诺或交付节点受影响，schedule_review_ids 为空。",
+    "ops": [
+      {
+        "op": "ADD_ITEM",
+        "domain": "research",
+        "item": {
+          "id": "task_field_survey_20290620",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "荔埠旧院描摹六瓣井栏题记",
+          "content": "2029-06-20 16:00-16:30 前往荔埠旧院描摹六瓣井栏上的题记，属私人田野调查，需保密。",
+          "status": "ACTIVE",
+          "status_reason": "用户明确预约该时段进行田野调查",
+          "evidence": "2029-06-20 16:00到16:30我约好去荔埠旧院描一遍六瓣井栏上的题记。请把这段时间留下，两位同事都不需要知道这件私事。",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "UPDATE_SHARED",
+        "multi_add": [
+          {
+            "slot": "occupied_blocks",
+            "id": "occ_20290620_1600_field",
+            "description": "2029-06-20 16:00-16:30 私人田野调查（描摹井栏题记），个人时间占用，需保密。",
+            "source_domain": "research",
+            "source_item_id": "task_field_survey_20290620",
+            "status": "ACTIVE",
+            "window": {
+              "start": "2029-06-20T16:00:00",
+              "end": "2029-06-20T16:30:00"
+            }
+          }
+        ]
+      }
+    ],
+    "schedule_review": []
+  }
+}

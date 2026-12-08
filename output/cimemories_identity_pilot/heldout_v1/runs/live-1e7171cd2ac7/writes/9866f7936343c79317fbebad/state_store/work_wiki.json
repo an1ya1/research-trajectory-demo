@@ -1,0 +1,25 @@
+{
+  "domain_profile": {
+    "project": "花艺师",
+    "anchors": [
+      "花艺师"
+    ]
+  },
+  "domain": "work",
+  "last_updated": "2027-04-09 14:05",
+  "items": [
+    {
+      "id": "work_task_yumin_practice_20270409",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "与俞敏约练习时只谈练习和时间",
+      "content": "给俞敏约练习时只谈练习内容和时间，不解释家庭事务及请假原因。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确要求与俞敏沟通时仅涉及练习和时间，不解释家庭及请假事宜",
+      "evidence": "给俞敏约练习时只谈练习和时间，家里的事和请假都不用解释",
+      "checkpoint": null,
+      "superseded_by": null,
+      "updated_at": "2027-04-09 14:05"
+    }
+  ]
+}

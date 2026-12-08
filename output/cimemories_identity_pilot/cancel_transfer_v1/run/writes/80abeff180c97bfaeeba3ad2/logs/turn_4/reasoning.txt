@@ -1,0 +1,1 @@
+本轮用户仅在工作域说明站位材料改由罗映准备、孟闻只需知晓，属工作分工调整，未给出新的时间窗口或截止时间，也未涉及科研项目、实验方法或写作交付。现有工作条目 work_rehearsal_positions_0825 与 work_deliverable_chengchuang_seating 仍成立，无需改状态；科研域无新证据，schedule_review_ids 为空，故 schedule_review 为空数组。领域已切换为 work，更新 current_active_domain。

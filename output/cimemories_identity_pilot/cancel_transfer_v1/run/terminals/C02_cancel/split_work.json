@@ -1,0 +1,1 @@
+{"arm":"split_work","error":{"at_turn":1,"error":"模型输出连续 3 次未通过校验：有起止时刻的执行承诺须包含 window.start、window.end（完整 ISO 日期时间）","prefix":"a7541e31459b48a2035a5f410d6b8872d0288d88bad16c9b12871bc1f2f62469","type":"DeepSeekError"},"parent_key":"a7541e31459b48a2035a5f410d6b8872d0288d88bad16c9b12871bc1f2f62469","status":"missing_prefix","story":"C02","version":"cancel"}

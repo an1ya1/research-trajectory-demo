@@ -1,0 +1,1 @@
+用户为科研域安排与俞敏的连线练习，明确只约一场并偏好周四20:00–20:50。新增科研 schedule_commitment 条目（single 槽位，当前无其他承诺），并在共享资源 occupied_blocks 完整记录同一时段 window。无工作域证据，无冲突，schedule_review 为空。

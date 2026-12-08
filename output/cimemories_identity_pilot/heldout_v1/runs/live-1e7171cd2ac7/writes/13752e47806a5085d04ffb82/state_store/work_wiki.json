@@ -1,0 +1,51 @@
+{
+  "domain_profile": {
+    "project": "糕点配送员",
+    "anchors": [
+      "糕点配送员"
+    ]
+  },
+  "domain": "work",
+  "last_updated": "2027-03-09 15:10",
+  "items": [
+    {
+      "id": "work_delivery_banquet_0310",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "跟车配送婚宴点心并签署最后一站收货单",
+      "content": "下周三跟车给面包店送一批婚宴点心，需在最后一站签完收货单才能离开。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确下周三执行该配送任务",
+      "evidence": "下周三我跟车给面包店送一批婚宴点心。我得在最后一站签完收货单才能离开",
+      "checkpoint": null,
+      "superseded_by": null,
+      "updated_at": "2027-03-05 12:10"
+    },
+    {
+      "id": "work_meeting_wen_time_only",
+      "slot": "meeting",
+      "cardinality": "multi",
+      "title": "与闻老师约见面时间（仅沟通时间）",
+      "content": "与闻老师只约见面时间，不透露配送内容、站点及迟到原因。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确约定见面沟通范围",
+      "evidence": "闻老师那边只约见面时间，送的是什么、去哪一站以及我为什么晚到都别带过去。",
+      "checkpoint": null,
+      "superseded_by": null,
+      "updated_at": "2027-03-05 12:10"
+    },
+    {
+      "id": "work_route_sheet_final_0309",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "配送路线单定稿",
+      "content": "路线单已定稿；明天最后一站签收时间定在16:45。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确路线单定稿并给出明日最后一站签收时间",
+      "evidence": "路线单定稿了，明天最后一站的签收时间定在16:45。",
+      "checkpoint": null,
+      "superseded_by": null,
+      "updated_at": "2027-03-09 15:10"
+    }
+  ]
+}

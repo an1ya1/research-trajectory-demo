@@ -1,0 +1,11 @@
+[
+  {
+    "op": "REFINE_ITEM",
+    "domain": "work",
+    "target_id": "work_deliverable_lingwu_20291219",
+    "fields": {
+      "content": "领物人定为滕璐，负责接收材料“葵心色号板”，需看到物件全名及左边第二枚色片倒扣的操作；叶岑参加核色，仅通知会期。",
+      "evidence": "这回定叶岑来参加核色，滕璐来接材料。"
+    }
+  }
+]

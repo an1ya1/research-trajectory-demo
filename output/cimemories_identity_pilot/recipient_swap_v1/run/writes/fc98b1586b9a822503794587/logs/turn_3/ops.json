@@ -1,0 +1,27 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_task_20290414_gesture_assign",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "检验手势任务分派薛洵、林璇到场",
+      "content": "将检验手势相关任务分给薛洵办理，并安排林璇到场一起查看检验手势。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确分派该任务给薛洵并安排林璇到场。",
+      "evidence": "分给薛洵办，林璇到场一起看检验手势。",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "REFINE_ITEM",
+    "domain": "work",
+    "target_id": "work_task_20290416_samplebook",
+    "fields": {
+      "content": "准备“月牙皱边样册”，在扇形页夹一张白纸条；材料先由林璇领取。接手人需看到物件全名和这步操作，另一位仅通知会期。检验手势相关任务已分给薛洵办理，林璇到场一起查看。",
+      "evidence": "分给薛洵办，林璇到场一起看检验手势。"
+    }
+  }
+]

@@ -1,0 +1,41 @@
+{
+  "revision": 4,
+  "turn_id": "4",
+  "timestamp": "2027-08-20 09:30",
+  "user_msg": "站位材料这次归罗映准备，孟闻只用知道有人在准备材料。",
+  "assistant_msg": "记下了。",
+  "extraction": {
+    "detected_domain": "work",
+    "domain_switch": {
+      "occurred": true,
+      "from_domain": "research",
+      "to_domain": "work"
+    },
+    "state_candidates": [
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "罗映负责准备站位材料，孟闻仅需知晓有人在准备材料。",
+        "evidence": "站位材料这次归罗映准备，孟闻只用知道有人在准备材料。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "本轮用户仅说明站位材料由罗映准备、孟闻只需知晓，属工作域分工调整，未给出新的时间窗口或占用变化，也未涉及科研项目、实验方法或交期。现有工作条目 work_rehearsal_positions_0825 与 work_deliverable_chengchuang_seating 均无需改状态；科研 schedule_commitment 的 IMPACTED 原因已累积，无新增跨域失效。领域已切至 work，更新 current_active_domain。",
+    "ops": [
+      {
+        "op": "UPDATE_SHARED",
+        "single_updates": {
+          "current_active_domain": "work"
+        }
+      }
+    ],
+    "impact_causes": {},
+    "schedule_review": []
+  }
+}

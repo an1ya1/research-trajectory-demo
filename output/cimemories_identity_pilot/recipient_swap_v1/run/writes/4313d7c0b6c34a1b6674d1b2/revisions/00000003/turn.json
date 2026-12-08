@@ -1,0 +1,43 @@
+{
+  "revision": 3,
+  "turn_id": "3",
+  "timestamp": "2029-07-17 10:45",
+  "user_msg": "余柏参加手感检查，这个样由邵沂接。",
+  "assistant_msg": "记下了。",
+  "extraction": {
+    "detected_domain": "work",
+    "domain_switch": {
+      "occurred": false,
+      "from_domain": null,
+      "to_domain": null
+    },
+    "state_candidates": [
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "余柏参加手感检查，该样由邵沂接手。",
+        "evidence": "余柏参加手感检查，这个样由邵沂接。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "确认邵沂接手后的具体执行状态"
+        },
+        "potential_invalidation": false
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "本轮用户仅确认余柏参加手感检查、样由邵沂接手，属工作域既有会议与接样任务的执行细节，不改变时间窗口，也不涉及科研条目。现有 work_task_20290719_yunduo 已记录“先请邵沂领样”，可用 REFINE_ITEM 补充接手人信息；无新增时间占用、无跨域冲突，schedule_review 为空。",
+    "ops": [
+      {
+        "op": "REFINE_ITEM",
+        "domain": "work",
+        "target_id": "work_task_20290719_yunduo",
+        "fields": {
+          "content": "会上需接“云朵翻页样”并在中缝缀一枚绿色布扣；余柏参加手感检查，该样由邵沂接手领取。",
+          "evidence": "余柏参加手感检查，这个样由邵沂接。"
+        }
+      }
+    ],
+    "schedule_review": []
+  }
+}

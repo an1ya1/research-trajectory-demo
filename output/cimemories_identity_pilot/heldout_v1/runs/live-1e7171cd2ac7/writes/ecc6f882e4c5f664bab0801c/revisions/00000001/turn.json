@@ -1,0 +1,88 @@
+{
+  "revision": 1,
+  "turn_id": "1",
+  "timestamp": "2026-09-02 10:20",
+  "user_msg": "编辑部定了9月16日（周三）14:00—14:30在三楼开街巷条目校样会。梁素和柯闻都是项目编辑，全程参加。我到会可能晚五分钟，开场需要有人替我把刚复核的地名页换进投影稿。这个人等我临近开会时再定。",
+  "assistant_msg": "记下了。",
+  "extraction": {
+    "detected_domain": "work",
+    "domain_switch": {
+      "occurred": false,
+      "from_domain": null,
+      "to_domain": null
+    },
+    "state_candidates": [
+      {
+        "target_domain": "work",
+        "slot": "meeting",
+        "summary": "编辑部定于9月16日14:00-14:30在三楼召开街巷条目校样会，梁素和柯闻全程参加。",
+        "evidence": "编辑部定了9月16日（周三）14:00—14:30在三楼开街巷条目校样会。梁素和柯闻都是项目编辑，全程参加。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "shared_resource",
+        "slot": "occupied_blocks",
+        "summary": "用户预计迟到5分钟，需他人代为替换投影稿中的地名页，具体代理人待定。",
+        "evidence": "我到会可能晚五分钟，开场需要有人替我把刚复核的地名页换进投影稿。这个人等我临近开会时再定。",
+        "window": {
+          "start": "2026-09-16T14:00:00",
+          "end": "2026-09-16T14:05:00"
+        },
+        "source_domain": "work",
+        "occupancy_status": "ACTIVE",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "临近开会时确定代换投影稿的人员"
+        },
+        "potential_invalidation": false
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "工作域首次出现，需设置 current_active_domain=work；新增9月16日14:00-14:30校样会 meeting 条目（multi 槽位）；用户预计迟到5分钟，14:00-14:05 为占用时段，写入 occupied_blocks 并引用会议条目 ID。科研域无条目，无时间承诺受影响，schedule_review 为空。",
+    "ops": [
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_meeting_proof_20260916",
+          "slot": "meeting",
+          "cardinality": "multi",
+          "title": "街巷条目校样会",
+          "content": "9月16日（周三）14:00—14:30在三楼召开街巷条目校样会，梁素和柯闻作为项目编辑全程参加；用户预计晚到五分钟，开场需他人代为把刚复核的地名页换进投影稿，代理人临近开会时再定。",
+          "status": "ACTIVE",
+          "status_reason": "编辑部已确定会议时间与地点，用户将参加",
+          "evidence": "编辑部定了9月16日（周三）14:00—14:30在三楼开街巷条目校样会。梁素和柯闻都是项目编辑，全程参加。我到会可能晚五分钟，开场需要有人替我把刚复核的地名页换进投影稿。这个人等我临近开会时再定。",
+          "checkpoint": null,
+          "superseded_by": null,
+          "deadline": "2026-09-16T14:30:00"
+        }
+      },
+      {
+        "op": "UPDATE_SHARED",
+        "single_updates": {
+          "current_active_domain": "work"
+        },
+        "multi_add": [
+          {
+            "slot": "occupied_blocks",
+            "id": "occ_work_proof_20260916",
+            "description": "9月16日14:00—14:05 街巷条目校样会开场（用户预计迟到五分钟），需他人代为替换投影稿地名页",
+            "source_domain": "work",
+            "source_item_id": "work_meeting_proof_20260916",
+            "status": "ACTIVE",
+            "window": {
+              "start": "2026-09-16T14:00:00",
+              "end": "2026-09-16T14:05:00"
+            }
+          }
+        ]
+      }
+    ],
+    "schedule_review": []
+  }
+}

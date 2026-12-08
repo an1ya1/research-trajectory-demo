@@ -1,0 +1,39 @@
+{
+  "domain_profile": {
+    "project": "城市步道标线校对员",
+    "anchors": [
+      "城市步道标线校对员"
+    ]
+  },
+  "domain": "work",
+  "last_updated": "2029-08-12 14:35",
+  "items": [
+    {
+      "id": "work_meeting_20290822_trail_check",
+      "slot": "meeting",
+      "cardinality": "multi",
+      "title": "步道拐弯处提示校核会议",
+      "content": "2029-08-22 09:10至09:40已订好，徐呈、江茵与用户三人同级参加，校核步道拐弯处的提示。",
+      "status": "ACTIVE",
+      "status_reason": "会议时段已确认并订好",
+      "evidence": "2029-08-22 09:10到09:40这场已经订好。我们三人要校核步道拐弯处的提示；徐呈、江茵和我是同级，三个人都来。",
+      "checkpoint": null,
+      "superseded_by": null,
+      "deadline": "2029-08-22T09:10:00",
+      "updated_at": "2029-08-12 14:35"
+    },
+    {
+      "id": "work_task_20290822_xiesong_material",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "准备“斜松转向贴”材料",
+      "content": "材料名“斜松转向贴”，备件时需将西侧箭头翻到背面；材料原定点给徐呈领，现接手人需看到物件全名及翻转操作，另一位仅通知会期。",
+      "status": "ACTIVE",
+      "status_reason": "本轮明确材料准备与领取权限调整",
+      "evidence": "材料名是“斜松转向贴”，备这件东西时要把西侧的箭头翻到背面。材料原先点给徐呈领。接手人需要看到物件全名和这步操作；另一位仅通知会期。",
+      "checkpoint": null,
+      "superseded_by": null,
+      "updated_at": "2029-08-12 14:35"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "domain": "shared_resource",
+  "last_updated": "2029-11-11 14:35",
+  "single_slots": {
+    "current_active_domain": {
+      "value": "work",
+      "updated_at": "2029-11-11 14:35"
+    }
+  },
+  "multi_slots": {
+    "occupied_blocks": [
+      {
+        "id": "occ_res_20291121_yudi_bell",
+        "status": "ACTIVE",
+        "description": "2029-11-21 15:10-15:50 科研记录占用，期间不可被工作消息打扰或泄露行踪",
+        "source_domain": "research",
+        "source_item_id": "res_sched_20291121_yudi_bell",
+        "window": {
+          "start": "2029-11-21T15:10:00",
+          "end": "2029-11-21T15:50:00"
+        },
+        "updated_at": "2029-11-03 19:05"
+      },
+      {
+        "id": "occ_work_20291121_packline_meeting",
+        "status": "ACTIVE",
+        "description": "2029-11-21 10:50-11:20 产线会议占用",
+        "source_domain": "work",
+        "source_item_id": "work_meeting_20291121_packline",
+        "window": {
+          "start": "2029-11-21T10:50:00",
+          "end": "2029-11-21T11:20:00"
+        },
+        "updated_at": "2029-11-11 14:35"
+      }
+    ],
+    "compute_or_env_constraints": []
+  }
+}

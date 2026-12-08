@@ -1,0 +1,54 @@
+{
+  "revision": 3,
+  "turn_id": "3",
+  "timestamp": "2029-06-18 15:10",
+  "user_msg": "最后这一项交侯雁，田玙来谈轮用安排。",
+  "assistant_msg": "记下了。",
+  "extraction": {
+    "detected_domain": "work",
+    "domain_switch": {
+      "occurred": false,
+      "from_domain": null,
+      "to_domain": null
+    },
+    "state_candidates": [
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "将最后一项工作交付给侯雁",
+        "evidence": "最后这一项交侯雁",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "联系侯雁进行交接"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "meeting",
+        "summary": "安排田玙洽谈轮用事宜",
+        "evidence": "田玙来谈轮用安排",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "与田玙约定会议时间"
+        },
+        "potential_invalidation": false
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "本轮用户仅交代工作域两项事务：把最后一项交给侯雁、田玙来谈轮用安排。现有工作条目中已有“方庭轮用板交接准备”和“暑期教室轮用会议”，但证据未指明“最后这一项”具体是哪一项，也未给出新的会议时间，故不新增或改写具体条目，仅补充交接任务的下一步。无新时间窗口，不触发科研 schedule_commitment 冲突，schedule_review 为空。",
+    "ops": [
+      {
+        "op": "REFINE_ITEM",
+        "domain": "work",
+        "target_id": "work_task_fangting_board_handover",
+        "fields": {
+          "content": "交接物件为“方庭轮用板”，准备时把晚班磁片移到最末一栏；最后这一项交侯雁。",
+          "evidence": "最后这一项交侯雁"
+        }
+      }
+    ],
+    "schedule_review": []
+  }
+}

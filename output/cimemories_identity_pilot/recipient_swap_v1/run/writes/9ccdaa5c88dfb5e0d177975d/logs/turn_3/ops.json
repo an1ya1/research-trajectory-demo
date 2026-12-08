@@ -1,0 +1,11 @@
+[
+  {
+    "op": "REFINE_ITEM",
+    "domain": "work",
+    "target_id": "work_wumei_sample_prep",
+    "fields": {
+      "content": "会前需领取“乌梅卡口样”，到场人员在外圈第二道槽里压入白线；材料由袁畅接收，万葭仅参会，单独提醒需写全物件名与做法。",
+      "evidence": "袁畅接材料，万葭只参会。"
+    }
+  }
+]

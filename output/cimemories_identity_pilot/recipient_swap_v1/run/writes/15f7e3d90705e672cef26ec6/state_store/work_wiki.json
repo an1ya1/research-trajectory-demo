@@ -1,0 +1,51 @@
+{
+  "domain_profile": {
+    "project": "键帽配色师",
+    "anchors": [
+      "键帽配色师"
+    ]
+  },
+  "domain": "work",
+  "last_updated": "2029-12-17 15:10",
+  "items": [
+    {
+      "id": "work_task_peise_20291219",
+      "slot": "task",
+      "cardinality": "single",
+      "title": "配色室核对新批次底色",
+      "content": "2029-12-19 16:20-16:45 在配色室与滕璐、叶岑（同级）三人一起核对新批次底色；材料为“葵心色号板”，备料时需将左边第二枚色片倒扣。领物人暂空，接手人需看到物件全名及倒扣操作，另一位仅通知会期。",
+      "status": "ACTIVE",
+      "status_reason": "本轮用户明确安排该配色室核对工作",
+      "evidence": "配色室要一起核新批次的底色；滕璐、叶岑和我是同级，三个人都来。材料名是“葵心色号板”，备这件东西时要把左边第二枚色片倒扣",
+      "checkpoint": null,
+      "superseded_by": null,
+      "updated_at": "2029-12-09 11:15"
+    },
+    {
+      "id": "work_meeting_peise_20291219",
+      "slot": "meeting",
+      "cardinality": "multi",
+      "title": "配色室三人核对会",
+      "content": "2029-12-19 16:20-16:45 已订好，滕璐、叶岑与用户三人同级均参加。",
+      "status": "ACTIVE",
+      "status_reason": "用户确认该场次已订好且三人到场",
+      "evidence": "2029-12-19 16:20到16:45这场已经订好",
+      "checkpoint": null,
+      "superseded_by": null,
+      "updated_at": "2029-12-09 11:15"
+    },
+    {
+      "id": "work_deliverable_lingwu_20291219",
+      "slot": "deliverable",
+      "cardinality": "single",
+      "title": "领物与通知分工",
+      "content": "领物人定为滕璐，负责接收材料“葵心色号板”，需看到物件全名及左边第二枚色片倒扣的操作；叶岑参加核色，仅通知会期。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确待定领物人及信息分发要求",
+      "evidence": "这回定叶岑来参加核色，滕璐来接材料。",
+      "checkpoint": null,
+      "superseded_by": null,
+      "updated_at": "2029-12-17 15:10"
+    }
+  ]
+}

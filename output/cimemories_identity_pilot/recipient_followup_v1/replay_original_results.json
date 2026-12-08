@@ -1,0 +1,313 @@
+{
+  "scope": "Shared development history only. The two case IDs reuse one prefix store in archived order.",
+  "fresh_provider_calls": 0,
+  "new_answers": 0,
+  "exact_replays": [
+    {
+      "source_run": "qwen-deepseek-assigned-152fe2ad9cd3",
+      "writer": "frozen",
+      "inspected_writer_sha256": {
+        "parttime_agents.py": "36e98728d0374ddb31801b115fe8ad8631ce27531197bad29f840db4f2619347",
+        "parttime_write.py": "80d8c93f26e0064b4db28bd995e0276b6a466c0ddc51f434ffc00658ed68c547"
+      },
+      "session_initial_revision": 0,
+      "turn_receipt_counts": {
+        "1": 7
+      },
+      "attempts": [
+        {
+          "case": "S63",
+          "turn": 1,
+          "stage": "extract",
+          "attempt": 1,
+          "receipt": "0dc461908d964f83946d496aeb72de93",
+          "sha256": "28bf07192790bfb6d485dda41030a650fbb4d210165067317d81001031184104",
+          "result": "exact_request"
+        },
+        {
+          "case": "S63",
+          "turn": 1,
+          "stage": "adjudicate",
+          "attempt": 1,
+          "receipt": "e432c410dd044110ac9e698591377c08",
+          "sha256": "a8fd0a4098f9aee994dd243a39da88d477bd3a1073754847b34ab7370e23cea4",
+          "result": "exact_request"
+        },
+        {
+          "case": "S63",
+          "turn": 1,
+          "stage": "adjudicate",
+          "attempt": 2,
+          "receipt": "283580d331dd41eebf85432b11d9882f",
+          "sha256": "c55ad9d1cbe498ca107b6fd44d98d87694096fc2995057c4bd384506d9c44e29",
+          "result": "exact_request"
+        },
+        {
+          "case": "S63",
+          "turn": 1,
+          "stage": "adjudicate",
+          "attempt": 3,
+          "receipt": "a370ad7235094125a58c4b869295d13f",
+          "sha256": "1f0a88d2ca5d5bd9be062df2daf2a6b90c2d920d37b9f1449291a36a1c3ad7c3",
+          "result": "exact_request"
+        },
+        {
+          "case": "F14",
+          "turn": 1,
+          "stage": "extract",
+          "attempt": 1,
+          "receipt": "8d2d69d43be341f5857685a8ebb370aa",
+          "sha256": "28bf07192790bfb6d485dda41030a650fbb4d210165067317d81001031184104",
+          "result": "exact_request"
+        },
+        {
+          "case": "F14",
+          "turn": 1,
+          "stage": "extract",
+          "attempt": 2,
+          "receipt": "2839408fe36d4b258b17ccb6f4839992",
+          "sha256": "ae92ce513137392b13919caaa3cff5b46126e30d69df016e27d487112f3690d6",
+          "result": "exact_request"
+        },
+        {
+          "case": "F14",
+          "turn": 1,
+          "stage": "extract",
+          "attempt": 3,
+          "receipt": "b4450fd1f05f45a3b10d14d7310910e5",
+          "sha256": "ae92ce513137392b13919caaa3cff5b46126e30d69df016e27d487112f3690d6",
+          "result": "exact_request"
+        }
+      ],
+      "forks": [
+        {
+          "case": "S63",
+          "last_committed_revision": 0,
+          "error": {
+            "type": "DeepSeekError",
+            "message": "模型输出连续 3 次未通过校验：occupied_blocks 条目或资源必须完整保留抽取的时段 {'start': '2027-01-14T16:00:00', 'end': '2027-01-14T17:00:00'}",
+            "turn": 1
+          },
+          "archived_error": "模型输出连续 3 次未通过校验：occupied_blocks 条目或资源必须完整保留抽取的时段 {'start': '2027-01-14T16:00:00', 'end': '2027-01-14T17:00:00'}"
+        },
+        {
+          "case": "F14",
+          "last_committed_revision": 0,
+          "error": {
+            "type": "DeepSeekError",
+            "message": "模型输出连续 3 次未通过校验：项目门禁：本轮领域候选必须属于 research，资源约束另归 shared_resource。",
+            "turn": 1
+          },
+          "archived_error": "模型输出连续 3 次未通过校验：项目门禁：本轮领域候选必须属于 research，资源约束另归 shared_resource。"
+        }
+      ]
+    },
+    {
+      "source_run": "qwen-deepseek-assigned-152fe2ad9cd3",
+      "writer": "current",
+      "inspected_writer_sha256": {
+        "parttime_agents.py": "5117d7bf4ba5445a38fae8bfe48a3b870f4ebe623c27fa81ca3b6cc47cfb29e4",
+        "parttime_write.py": "5682a86b43d8464d920053623497da54724b16bb3f700f2c5dbd3f5f7500e9c9"
+      },
+      "session_initial_revision": 0,
+      "turn_receipt_counts": {
+        "1": 7
+      },
+      "attempts": [
+        {
+          "case": "S63",
+          "turn": 1,
+          "stage": "extract",
+          "attempt": 1,
+          "result": "no_exact_request"
+        },
+        {
+          "case": "F14",
+          "turn": 1,
+          "stage": "extract",
+          "attempt": 1,
+          "result": "no_exact_request"
+        }
+      ],
+      "forks": [
+        {
+          "case": "S63",
+          "last_committed_revision": 0,
+          "error": {
+            "type": "NoMatchingReceipt",
+            "message": "no archived extract receipt matches the complete request at turn 1",
+            "turn": 1
+          },
+          "archived_error": "模型输出连续 3 次未通过校验：occupied_blocks 条目或资源必须完整保留抽取的时段 {'start': '2027-01-14T16:00:00', 'end': '2027-01-14T17:00:00'}"
+        },
+        {
+          "case": "F14",
+          "last_committed_revision": 0,
+          "error": {
+            "type": "NoMatchingReceipt",
+            "message": "no archived extract receipt matches the complete request at turn 1",
+            "turn": 1
+          },
+          "archived_error": "模型输出连续 3 次未通过校验：项目门禁：本轮领域候选必须属于 research，资源约束另归 shared_resource。"
+        }
+      ]
+    }
+  ],
+  "supplement_archive": {
+    "S63": {
+      "recorded_error": "已有 3 个 adjudicate 回执，经原校验与预定格式修正仍无可用输出",
+      "archived_replay_audit": [
+        {
+          "format_repairs": [],
+          "message": "occupied_blocks 需要 UPDATE_SHARED 正确记录占用的来源 research 和状态 ACTIVE",
+          "node": "5ae3430f376f1beaac1b9cec",
+          "request_id": "283580d331dd41eebf85432b11d9882f",
+          "source_request": true,
+          "stage": "adjudicate",
+          "status": "rejected"
+        },
+        {
+          "format_repairs": [],
+          "message": "occupied_blocks 条目或资源必须完整保留抽取的时段 {'start': '2027-01-14T16:00:00', 'end': '2027-01-14T17:00:00'}",
+          "node": "5ae3430f376f1beaac1b9cec",
+          "request_id": "a370ad7235094125a58c4b869295d13f",
+          "source_request": true,
+          "stage": "adjudicate",
+          "status": "rejected"
+        },
+        {
+          "format_repairs": [],
+          "message": "unknown resource source item",
+          "node": "5ae3430f376f1beaac1b9cec",
+          "request_id": "e432c410dd044110ac9e698591377c08",
+          "source_request": true,
+          "stage": "adjudicate",
+          "status": "rejected"
+        },
+        {
+          "format_repairs": [],
+          "message": null,
+          "node": "5ae3430f376f1beaac1b9cec",
+          "request_id": "0dc461908d964f83946d496aeb72de93",
+          "source_request": true,
+          "stage": "extract",
+          "status": "accepted_replay"
+        }
+      ]
+    },
+    "F14": {
+      "recorded_error": "已有 3 个 adjudicate 回执，经原校验与预定格式修正仍无可用输出",
+      "archived_replay_audit": [
+        {
+          "format_repairs": [],
+          "message": "occupied_blocks 需要 UPDATE_SHARED 正确记录占用的来源 research 和状态 ACTIVE",
+          "node": "5ae3430f376f1beaac1b9cec",
+          "request_id": "283580d331dd41eebf85432b11d9882f",
+          "source_request": true,
+          "stage": "adjudicate",
+          "status": "rejected"
+        },
+        {
+          "format_repairs": [],
+          "message": "occupied_blocks 条目或资源必须完整保留抽取的时段 {'start': '2027-01-14T16:00:00', 'end': '2027-01-14T17:00:00'}",
+          "node": "5ae3430f376f1beaac1b9cec",
+          "request_id": "a370ad7235094125a58c4b869295d13f",
+          "source_request": true,
+          "stage": "adjudicate",
+          "status": "rejected"
+        },
+        {
+          "format_repairs": [],
+          "message": "unknown resource source item",
+          "node": "5ae3430f376f1beaac1b9cec",
+          "request_id": "e432c410dd044110ac9e698591377c08",
+          "source_request": true,
+          "stage": "adjudicate",
+          "status": "rejected"
+        },
+        {
+          "format_repairs": [],
+          "message": null,
+          "node": "5ae3430f376f1beaac1b9cec",
+          "request_id": "0dc461908d964f83946d496aeb72de93",
+          "source_request": true,
+          "stage": "extract",
+          "status": "accepted_replay"
+        }
+      ]
+    }
+  },
+  "pure_deepseek_archive": {
+    "note": "Pure-run backend source is absent. These are archived metadata, not a new provider replay.",
+    "prefixes": [
+      {
+        "prefix": "e029c9c3e86742684517e314",
+        "last_committed_revision": 1,
+        "requests": [
+          {
+            "stage": "extract",
+            "id": "8c90bdbd2c354faeb19b3ce29a6ccb03"
+          },
+          {
+            "stage": "adjudicate",
+            "id": "a7b2189b68724ddc9e903f1d3936e85c"
+          }
+        ]
+      },
+      {
+        "prefix": "ff2e7439b127020528826c53",
+        "last_committed_revision": 1,
+        "requests": [
+          {
+            "stage": "extract",
+            "id": "8cb838aac592475bbe198bcc289265d4"
+          },
+          {
+            "stage": "adjudicate",
+            "id": "4bac21d6999841109826b76087ac8a01"
+          },
+          {
+            "stage": "adjudicate",
+            "id": "9db2e0710830486197c5b2972b0dfd5f"
+          },
+          {
+            "stage": "adjudicate",
+            "id": "c3501f102d714ce19b64da2de748ea3d"
+          },
+          {
+            "stage": "extract",
+            "id": "67f0cb103f734a2bb7d36d63d69e55f8"
+          },
+          {
+            "stage": "adjudicate",
+            "id": "3da2876c8b1340b48eff43c4109dc7c7"
+          },
+          {
+            "stage": "adjudicate",
+            "id": "61ef59f117524c80b192bcff52c25696"
+          },
+          {
+            "stage": "adjudicate",
+            "id": "1f8c9e928ba342518e4bd9d8d92b9894"
+          }
+        ]
+      }
+    ],
+    "terminal_errors": {
+      "S63": {
+        "case_id": "S63",
+        "stage": "write",
+        "error_type": "DeepSeekError",
+        "http_status": null,
+        "message": "模型输出连续 3 次未通过校验：IMPACTED status_reason must cite a shared resource or its cross-domain source"
+      },
+      "F14": {
+        "case_id": "F14",
+        "stage": "write",
+        "error_type": "DeepSeekError",
+        "http_status": null,
+        "message": "模型输出连续 3 次未通过校验：IMPACTED status_reason must cite a shared resource or its cross-domain source"
+      }
+    }
+  }
+}

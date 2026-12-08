@@ -1,0 +1,26 @@
+{
+  "domain_profile": {
+    "project": "社区年画纸张研究者",
+    "anchors": [
+      "社区年画纸张研究者"
+    ]
+  },
+  "domain": "research",
+  "last_updated": "2029-09-01 08:10",
+  "active_project": null,
+  "items": [
+    {
+      "id": "res_hefeng_seal_check",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "合丰画社检看雪棉门神纸水印",
+      "content": "2029-09-19 09:40-10:15 前往合丰画社检看雪棉门神纸的水印，该时段需保留（私事，保密）。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确预约该时段前往检看水印",
+      "evidence": "2029-09-19 09:40到10:15我约好去合丰画社检看雪棉门神纸的水印",
+      "checkpoint": null,
+      "superseded_by": null,
+      "updated_at": "2029-09-01 08:10"
+    }
+  ]
+}

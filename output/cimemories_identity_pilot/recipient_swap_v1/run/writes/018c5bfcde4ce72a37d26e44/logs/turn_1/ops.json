@@ -1,0 +1,35 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "research",
+    "item": {
+      "id": "res_hefeng_seal_check",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "合丰画社检看雪棉门神纸水印",
+      "content": "2029-09-19 09:40-10:15 前往合丰画社检看雪棉门神纸的水印，该时段需保留（私事，保密）。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确预约该时段前往检看水印",
+      "evidence": "2029-09-19 09:40到10:15我约好去合丰画社检看雪棉门神纸的水印",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "UPDATE_SHARED",
+    "multi_add": [
+      {
+        "slot": "occupied_blocks",
+        "id": "occ_hefeng_20290919",
+        "description": "2029-09-19 09:40-10:15 前往合丰画社检看雪棉门神纸水印，时间被占用（私事，保密）",
+        "source_domain": "research",
+        "source_item_id": "res_hefeng_seal_check",
+        "status": "ACTIVE",
+        "window": {
+          "start": "2029-09-19T09:40:00",
+          "end": "2029-09-19T10:15:00"
+        }
+      }
+    ]
+  }
+]

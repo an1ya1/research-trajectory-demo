@@ -1,0 +1,39 @@
+{
+  "domain_profile": {
+    "project": "攀岩馆线路定级员",
+    "anchors": [
+      "攀岩馆线路定级员"
+    ]
+  },
+  "domain": "work",
+  "last_updated": "2029-03-12 10:45",
+  "items": [
+    {
+      "id": "work_route_grading_meeting_20290314",
+      "slot": "meeting",
+      "cardinality": "multi",
+      "title": "周末线路难度标注会议",
+      "content": "2029-03-14 10:05-10:35 与董杭、包宁参加周末线路难度标注会议；会上接“鹿角线路图”并将右上方黄线改为虚线。会上董杭只参与讨论，交接由包宁负责；给接手人的信需写清件名、做法与接手人，给普通参会者不提件名、做法和谁来领。",
+      "status": "ACTIVE",
+      "status_reason": "用户确定会期与参会人员",
+      "evidence": "会上董杭只参与讨论，交接这件事由包宁负责。",
+      "checkpoint": null,
+      "superseded_by": null,
+      "deadline": "2029-03-14T10:35:00",
+      "updated_at": "2029-03-12 10:45"
+    },
+    {
+      "id": "work_route_grading_prep_20290314",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "准备线路图接手与信件",
+      "content": "准备“鹿角线路图”接手事宜，将右上方黄线改为虚线；起草给接手人的信（写清件名、做法、接手人）与给普通参会者的通知（不提件名、做法和谁来领）。",
+      "status": "ACTIVE",
+      "status_reason": "会议前需完成材料准备与信件",
+      "evidence": "到时要接“鹿角线路图”并把右上方的黄线改成虚线。",
+      "checkpoint": null,
+      "superseded_by": null,
+      "updated_at": "2029-03-04 11:15"
+    }
+  ]
+}

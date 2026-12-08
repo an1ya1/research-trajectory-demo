@@ -1,0 +1,20 @@
+{
+  "stage": "pre_generation",
+  "created_at_utc": "2026-12-05T08:24:44.309715+00:00",
+  "sha256": {
+    "cases.jsonl": "46ce44e76b78c01d4eb3c5b108b3ae84f2ba0c54ae37050bcc4d8ca3c4d10e0c",
+    "routes.json": "36c441fc462bce07ec8d5953f70c5edcc822c2820a85413222cc4a4d34f90d18",
+    "allocation.json": "26c0fbaa87ab9905fdf6e08fc8c833d933d5b12b7ba3d30da10a7982406beb78",
+    "scoring_key.json": "aaf27dead35253f7963d98968d61af49592892900fd4155c2cefa2ba44f68e7c"
+  },
+  "generator_sha256": "9671c20aed3754466ea3d3cfded04a44df8f4ebd5559dae658edea0f255eb44d",
+  "original_source_sha256": {
+    "作答输入.jsonl": "0a9806c5704af18eca4d3c895b8c1186ff9a15bd1d6496943b057817205746a9",
+    "评分键.json": "4446c041646dc270f989976d56226c1d185159053d18bf3b226a9806717c6464"
+  },
+  "original_raw_json_line_sha256": {
+    "F14": "80bc3af39702a622193a55c3c4694accf4407d0e3c59d49444ac36e30e52464f",
+    "S63": "b6ac8cdec783f42109e42e6b1409224000d1c80a44164c36e89eaefc72eacdd2"
+  },
+  "encoding": "UTF-8；设计文件按原始字节计算 SHA-256；原作答行哈希不含行结束符。"
+}

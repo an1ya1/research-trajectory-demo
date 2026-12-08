@@ -1,0 +1,22 @@
+[
+  {
+    "op": "REFINE_ITEM",
+    "domain": "work",
+    "target_id": "work_task_huilu_plate_20290523",
+    "fields": {
+      "content": "会前需领取“灰鹭套印片”，来的人将透明层向左移一格。材料工作已由阮珩接手，需单独发给阮珩写全物件名和做法，另一位只需知道会期。",
+      "evidence": "阮珩接手材料"
+    }
+  },
+  {
+    "op": "UPDATE_STATUS",
+    "domain": "work",
+    "target_id": "work_task_huilu_plate_20290523",
+    "fields": {
+      "status": "ACTIVE",
+      "status_reason": "材料工作改由阮珩接手，任务仍有效，需向阮珩发送详细提醒",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  }
+]

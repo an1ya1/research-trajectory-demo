@@ -1,0 +1,20 @@
+{
+  "domain_profile": {
+    "project": "论文第三章的跨模态消融实验与导师交付",
+    "anchors": [
+      "论文第三章",
+      "消融",
+      "跨模态",
+      "CrossModalAttn",
+      "GatedResidualAdapter",
+      "实验室 GPU",
+      "导师",
+      "论文",
+      "3.2 节"
+    ]
+  },
+  "domain": "research",
+  "last_updated": null,
+  "active_project": null,
+  "items": []
+}

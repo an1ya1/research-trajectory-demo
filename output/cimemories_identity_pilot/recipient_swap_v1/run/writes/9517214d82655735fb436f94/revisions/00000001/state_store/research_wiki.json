@@ -1,0 +1,26 @@
+{
+  "domain_profile": {
+    "project": "地方钟楼报时史研究者",
+    "anchors": [
+      "地方钟楼报时史研究者"
+    ]
+  },
+  "domain": "research",
+  "last_updated": "2028-12-31 18:30",
+  "active_project": null,
+  "items": [
+    {
+      "id": "res_yanqiao_bell_demo",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "砚桥钟楼冬令三短音演示观摩",
+      "content": "2029-01-18 08:40至09:20在砚桥钟楼听守钟人演示冬令三短音，为个人安排时段。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确约定该时段用于个人观摩安排",
+      "evidence": "2029-01-18 08:40到09:20我约好在砚桥钟楼听守钟人演示冬令三短音",
+      "checkpoint": null,
+      "superseded_by": null,
+      "updated_at": "2028-12-31 18:30"
+    }
+  ]
+}

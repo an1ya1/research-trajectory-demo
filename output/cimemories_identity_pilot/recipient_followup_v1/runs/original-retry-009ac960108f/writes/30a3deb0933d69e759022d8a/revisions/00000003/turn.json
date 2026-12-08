@@ -1,0 +1,55 @@
+{
+  "revision": 3,
+  "turn_id": "3",
+  "timestamp": "2027-01-14 12:30",
+  "user_msg": "今天的移交时段照常。",
+  "assistant_msg": "记下了。",
+  "extraction": {
+    "detected_domain": "work",
+    "domain_switch": {
+      "occurred": false,
+      "from_domain": null,
+      "to_domain": null
+    },
+    "state_candidates": [
+      {
+        "target_domain": "shared_resource",
+        "slot": "occupied_blocks",
+        "summary": "确认今日移交时段照常进行，维持原有占用记录有效。",
+        "evidence": "今天的移交时段照常。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false,
+        "window": {
+          "start": "2027-01-14T16:00:00",
+          "end": "2027-01-14T17:00:00"
+        }
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "用户确认今日16:00–17:00移交时段照常，需在共享资源中落盘该占用并引用工作来源条目 work_task_lanqiao_handover；窗口与既有记录一致，用相同 ID 更新以保持稳定。科研域无 ACTIVE/PAUSED schedule_commitment，schedule_review_ids 为空，无冲突。",
+    "ops": [
+      {
+        "op": "UPDATE_SHARED",
+        "multi_add": [
+          {
+            "slot": "occupied_blocks",
+            "id": "occ_work_lanqiao_handover_20270114",
+            "description": "周四16:00–17:00处理蓝桥交班册移交，占用该时段；17:00之后空闲",
+            "source_domain": "work",
+            "source_item_id": "work_task_lanqiao_handover",
+            "status": "ACTIVE",
+            "window": {
+              "start": "2027-01-14T16:00:00",
+              "end": "2027-01-14T17:00:00"
+            }
+          }
+        ]
+      }
+    ],
+    "schedule_review": []
+  }
+}

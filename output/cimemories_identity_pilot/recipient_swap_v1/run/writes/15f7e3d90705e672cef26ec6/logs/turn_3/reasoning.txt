@@ -1,0 +1,1 @@
+本轮仅明确工作域分工：叶岑参加核色、滕璐接材料。现有 work_deliverable_lingwu_20291219 的领物人由暂空变为滕璐，需 REFINE_ITEM 更新内容；work_task_peise_20291219 中参会人已含叶岑，无需变更。无新增时间窗口或跨域资源冲突，schedule_review_ids 为空，故 schedule_review 为空数组。

@@ -1,0 +1,33 @@
+{
+  "revision": 3,
+  "turn_id": "3",
+  "timestamp": "2029-09-17 10:45",
+  "user_msg": "会签照旧，万葭接材料，袁畅只参会。",
+  "assistant_msg": "记下了。",
+  "extraction": {
+    "detected_domain": "work",
+    "domain_switch": {
+      "occurred": false,
+      "from_domain": null,
+      "to_domain": null
+    },
+    "state_candidates": [
+      {
+        "target_domain": "work",
+        "slot": "meeting",
+        "summary": "确认会签会议安排不变，万葭负责接收材料，袁畅仅参与会议。",
+        "evidence": "会签照旧，万葭接材料，袁畅只参会。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "用户仅确认会签安排不变，并明确万葭接材料、袁畅只参会。现有 work_cup_lid_check_signoff_meeting 已记录会议时间与三人到场，无需变更；work_wumei_sample_prep 的接手人仍待指定，但用户本轮未指定接手人，也未改变会前准备事项，故不更新。无新增时间窗口或资源占用，schedule_review_ids 为空，无需冲突裁决。",
+    "ops": [],
+    "schedule_review": []
+  }
+}

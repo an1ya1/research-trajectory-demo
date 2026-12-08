@@ -1,0 +1,34 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_task_assign_tianyu",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "最后一项工作交田玙",
+      "content": "将最后一项工作交给田玙，待确认其接收。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确指派最后一项工作给田玙",
+      "evidence": "最后这一项交田玙",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_meeting_houyan_rotation",
+      "slot": "meeting",
+      "cardinality": "multi",
+      "title": "与侯雁谈轮用安排",
+      "content": "侯雁来谈轮用安排，需与其沟通轮用事宜。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确侯雁来谈轮用安排",
+      "evidence": "侯雁来谈轮用安排",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  }
+]

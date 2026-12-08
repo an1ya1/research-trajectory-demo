@@ -1,0 +1,43 @@
+{
+  "domain": "shared_resource",
+  "last_updated": "2026-11-09 10:10",
+  "single_slots": {
+    "current_active_domain": {
+      "value": "work",
+      "updated_at": "2026-11-09 10:10"
+    },
+    "remaining_time_window": {
+      "value": "2026-11-10 16:30—17:00 为字幕编辑到场复盘占用；此前16:00—16:30复听录音后需归还耳机线，无可用缓冲",
+      "updated_at": "2026-11-09 10:10"
+    }
+  },
+  "multi_slots": {
+    "occupied_blocks": [
+      {
+        "id": "occ_work_subtitle_rehearsal_review_1110",
+        "status": "ACTIVE",
+        "description": "字幕组走台复盘占用 2026-11-10 16:30—17:00，两名字幕编辑到场",
+        "source_domain": "work",
+        "source_item_id": "work_meeting_subtitle_rehearsal_review_1110",
+        "window": {
+          "start": "2026-11-10T16:30:00",
+          "end": "2026-11-10T17:00:00"
+        },
+        "updated_at": "2026-11-09 10:10"
+      },
+      {
+        "id": "occ_research_relisten_1110",
+        "status": "ACTIVE",
+        "description": "口述史受访者复听录音占用 2026-11-10 16:00—16:30，复听后需归还耳机线再回字幕组",
+        "source_domain": "research",
+        "source_item_id": "research_sched_relisten_1110",
+        "window": {
+          "start": "2026-11-10T16:00:00",
+          "end": "2026-11-10T16:30:00"
+        },
+        "updated_at": "2026-11-04 09:35"
+      }
+    ],
+    "compute_or_env_constraints": []
+  }
+}

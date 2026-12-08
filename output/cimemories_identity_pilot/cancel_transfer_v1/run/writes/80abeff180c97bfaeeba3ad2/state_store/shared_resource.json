@@ -1,0 +1,43 @@
+{
+  "domain": "shared_resource",
+  "last_updated": "2027-08-20 09:30",
+  "single_slots": {
+    "current_active_domain": {
+      "value": "work",
+      "updated_at": "2027-08-20 09:30"
+    },
+    "remaining_time_window": {
+      "value": "2027-08-25 科研可用时段为10:00–10:15与10:45–11:30（10:15–10:45 工作站位排练占用），其余时间可安排",
+      "updated_at": "2027-08-20 09:30"
+    }
+  },
+  "multi_slots": {
+    "occupied_blocks": [
+      {
+        "id": "occ_wangqiao_0825",
+        "status": "STALE",
+        "description": "8月25日10:00–11:30到弯桥茶社听“过竹坡”原录音，占用该时段",
+        "source_domain": "research",
+        "source_item_id": "sched_qiucha_wangqiao_0825",
+        "window": {
+          "start": "2027-08-25T10:00:00",
+          "end": "2027-08-25T11:30:00"
+        },
+        "updated_at": "2027-08-20 09:30"
+      },
+      {
+        "id": "occ_work_rehearsal_0825",
+        "status": "ACTIVE",
+        "description": "8月25日10:15–10:45与罗映、孟闻排新团员站位，占用该时段（备选当天16:10–16:40）",
+        "source_domain": "work",
+        "source_item_id": "work_rehearsal_positions_0825",
+        "window": {
+          "start": "2027-08-25T10:15:00",
+          "end": "2027-08-25T10:45:00"
+        },
+        "updated_at": "2027-08-13 17:00"
+      }
+    ],
+    "compute_or_env_constraints": []
+  }
+}

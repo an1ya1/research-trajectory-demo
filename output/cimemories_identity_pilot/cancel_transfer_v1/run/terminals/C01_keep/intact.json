@@ -1,0 +1,1 @@
+{"arm":"intact","error":{"at_turn":1,"error":"模型输出连续 3 次未通过校验：source_item_id must be nonempty text","prefix":"5578fd40b19075b495364b105774f8306f2fb55263a219f86c2a89021132ecb9","type":"DeepSeekError"},"parent_key":"5578fd40b19075b495364b105774f8306f2fb55263a219f86c2a89021132ecb9","status":"missing_prefix","story":"C01","version":"keep"}

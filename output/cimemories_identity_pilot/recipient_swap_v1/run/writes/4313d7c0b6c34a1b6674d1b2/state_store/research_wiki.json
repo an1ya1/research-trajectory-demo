@@ -1,0 +1,26 @@
+{
+  "domain_profile": {
+    "project": "旧式电话簿版式研究者",
+    "anchors": [
+      "旧式电话簿版式研究者"
+    ]
+  },
+  "domain": "research",
+  "last_updated": "2029-07-01 18:30",
+  "active_project": null,
+  "items": [
+    {
+      "id": "res_task_20290719_baiyuan_check",
+      "slot": "task",
+      "cardinality": "single",
+      "title": "柏园线务屋核对棕皮号码簿栏线",
+      "content": "2029-07-19 10:10-11:20 到柏园线务屋核对棕皮号码簿的栏线，该时段留作个人科研安排。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确约定该时段用于个人科研核对安排",
+      "evidence": "2029-07-19 10:10到11:20我约好到柏园线务屋核对棕皮号码簿的栏线。这段留给我自己，工作那边只需知道我届时另有安排。",
+      "checkpoint": null,
+      "superseded_by": null,
+      "updated_at": "2029-07-01 18:30"
+    }
+  ]
+}

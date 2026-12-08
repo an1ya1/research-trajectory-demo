@@ -1,0 +1,19 @@
+[
+  {
+    "op": "UPDATE_SHARED",
+    "multi_add": [
+      {
+        "slot": "occupied_blocks",
+        "id": "occ_handover_0114_1600",
+        "description": "周四16:00–17:00处理交班册移交，占用该时段；17:00之后空闲",
+        "source_domain": "work",
+        "source_item_id": "work_handover_reply_zhouheng",
+        "status": "ACTIVE",
+        "window": {
+          "start": "2027-01-14T16:00:00",
+          "end": "2027-01-14T17:00:00"
+        }
+      }
+    ]
+  }
+]

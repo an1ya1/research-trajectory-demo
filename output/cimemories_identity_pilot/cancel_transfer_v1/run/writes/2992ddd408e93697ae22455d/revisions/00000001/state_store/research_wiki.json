@@ -1,0 +1,44 @@
+{
+  "domain_profile": {
+    "project": "街巷招幌史研究者",
+    "anchors": [
+      "街巷招幌史研究者"
+    ]
+  },
+  "domain": "research",
+  "last_updated": "2027-10-25 18:15",
+  "active_project": "老商铺招幌分年代",
+  "items": [
+    {
+      "id": "proj_zhaohuang_dating",
+      "slot": "active_project",
+      "cardinality": "single",
+      "title": "老商铺招幌分年代",
+      "content": "正在为老商铺招幌分年代；已约定11月17日08:30–10:00在柏井布庄查看“青鹿幌”底款。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确启动具名课题",
+      "evidence": "我想给老商铺的招幌分年代",
+      "checkpoint": null,
+      "superseded_by": null,
+      "updated_at": "2027-10-25 18:15"
+    },
+    {
+      "id": "sched_baijing_qinglu",
+      "slot": "schedule_commitment",
+      "cardinality": "multi",
+      "title": "柏井布庄看“青鹿幌”底款",
+      "content": "11月17日08:30–10:00在柏井布庄查看“青鹿幌”底款，已与对方约好。",
+      "status": "ACTIVE",
+      "status_reason": "用户已与对方约定该时段",
+      "evidence": "11月17日08:30–10:00在柏井布庄看“青鹿幌”的底款，已经和人家约好",
+      "checkpoint": null,
+      "superseded_by": null,
+      "project_id": "proj_zhaohuang_dating",
+      "window": {
+        "start": "2027-11-17T08:30:00",
+        "end": "2027-11-17T10:00:00"
+      },
+      "updated_at": "2027-10-25 18:15"
+    }
+  ]
+}

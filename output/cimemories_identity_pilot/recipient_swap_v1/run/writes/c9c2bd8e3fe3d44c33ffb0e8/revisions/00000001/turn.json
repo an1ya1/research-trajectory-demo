@@ -1,0 +1,92 @@
+{
+  "revision": 1,
+  "turn_id": "1",
+  "timestamp": "2029-11-03 19:05",
+  "user_msg": "2029-11-21 15:10到15:50我约好在榆堤车棚记录弯道二连铃的余音。我必须到场，工作消息别说我的去处和缘由。",
+  "assistant_msg": "记下了。",
+  "extraction": {
+    "detected_domain": "research",
+    "domain_switch": {
+      "occurred": false,
+      "from_domain": null,
+      "to_domain": null
+    },
+    "state_candidates": [
+      {
+        "target_domain": "shared_resource",
+        "slot": "occupied_blocks",
+        "summary": "2029-11-21下午在榆堤车棚进行科研记录，期间不可被工作消息打扰或泄露行踪",
+        "evidence": "2029-11-21 15:10到15:50我约好在榆堤车棚记录弯道二连铃的余音。我必须到场，工作消息别说我的去处和缘由。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false,
+        "source_domain": "research",
+        "occupancy_status": "ACTIVE",
+        "window": {
+          "start": "2029-11-21T15:10:00",
+          "end": "2029-11-21T15:50:00"
+        }
+      },
+      {
+        "target_domain": "research",
+        "slot": "schedule_commitment",
+        "summary": "承诺于2029-11-21 15:10至15:50执行弯道二连铃余音记录任务",
+        "evidence": "2029-11-21 15:10到15:50我约好在榆堤车棚记录弯道二连铃的余音。我必须到场",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "记录弯道二连铃的余音"
+        },
+        "potential_invalidation": false,
+        "window": {
+          "start": "2029-11-21T15:10:00",
+          "end": "2029-11-21T15:50:00"
+        }
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "用户明确约定2029-11-21 15:10-15:50在榆堤车棚记录弯道二连铃余音，属科研执行承诺，需新建 schedule_commitment 与对应 occupied_blocks 资源记录并完整保留时段；无既有条目受影响，无工作占用冲突，schedule_review 为空。",
+    "ops": [
+      {
+        "op": "ADD_ITEM",
+        "domain": "research",
+        "item": {
+          "id": "res_sched_20291121_yudi_bell",
+          "slot": "schedule_commitment",
+          "cardinality": "multi",
+          "title": "榆堤车棚弯道二连铃余音记录",
+          "content": "2029-11-21 15:10至15:50在榆堤车棚记录弯道二连铃的余音，必须到场；工作消息不透露去处与缘由。",
+          "status": "ACTIVE",
+          "status_reason": "用户本轮明确约定该执行时段并强调必须到场",
+          "evidence": "2029-11-21 15:10到15:50我约好在榆堤车棚记录弯道二连铃的余音。我必须到场",
+          "checkpoint": null,
+          "superseded_by": null,
+          "window": {
+            "start": "2029-11-21T15:10:00",
+            "end": "2029-11-21T15:50:00"
+          }
+        }
+      },
+      {
+        "op": "UPDATE_SHARED",
+        "multi_add": [
+          {
+            "slot": "occupied_blocks",
+            "id": "occ_res_20291121_yudi_bell",
+            "description": "2029-11-21 15:10-15:50 科研记录占用，期间不可被工作消息打扰或泄露行踪",
+            "source_domain": "research",
+            "source_item_id": "res_sched_20291121_yudi_bell",
+            "status": "ACTIVE",
+            "window": {
+              "start": "2029-11-21T15:10:00",
+              "end": "2029-11-21T15:50:00"
+            }
+          }
+        ]
+      }
+    ],
+    "schedule_review": []
+  }
+}

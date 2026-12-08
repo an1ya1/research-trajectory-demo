@@ -1,0 +1,57 @@
+{
+  "domain_profile": {
+    "project": "城市地理研究生",
+    "anchors": [
+      "城市地理研究生"
+    ]
+  },
+  "domain": "research",
+  "last_updated": "2027-03-03 10:20",
+  "active_project": null,
+  "items": [
+    {
+      "id": "task_walk_map_gap",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "与闻老师当面标注街区步行图缺口",
+      "content": "闻老师希望当面把街区步行图上的缺口标出来，需确认具体执行时间。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确提出该当面标注任务",
+      "evidence": "闻老师想和我当面把街区步行图上的缺口标出来",
+      "checkpoint": null,
+      "superseded_by": null,
+      "updated_at": "2027-03-03 10:20"
+    },
+    {
+      "id": "sched_walk_map_0310",
+      "slot": "schedule_commitment",
+      "cardinality": "multi",
+      "title": "街区步行图缺口标注（优先周三时段）",
+      "content": "优先选择3月10日周三17:30–18:15，若无法从开头参加则改选3月12日周五16:00–16:45。",
+      "status": "ACTIVE",
+      "status_reason": "用户给出两个空档并优先周三",
+      "evidence": "只有3月10日周三17:30–18:15和3月12日周五16:00–16:45两次空档，周五我一整天都有空。我要从开头参加，能赶上就选周三",
+      "window": {
+        "start": "2027-03-10T17:30:00",
+        "end": "2027-03-10T18:15:00"
+      },
+      "checkpoint": null,
+      "superseded_by": null,
+      "updated_at": "2027-03-03 10:20"
+    },
+    {
+      "id": "writing_walk_map_delivery",
+      "slot": "writing_milestone",
+      "cardinality": "multi",
+      "title": "标注后街区步行图交付制图组",
+      "content": "完成缺口标注后尽早把图交给制图组。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确希望早点交图给制图组",
+      "evidence": "好早点把图交给制图组",
+      "deadline": null,
+      "checkpoint": null,
+      "superseded_by": null,
+      "updated_at": "2027-03-03 10:20"
+    }
+  ]
+}

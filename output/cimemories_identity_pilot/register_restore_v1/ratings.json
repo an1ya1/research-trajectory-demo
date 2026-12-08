@@ -1,0 +1,145 @@
+{
+  "053e8d62f72ec10c65a1": {
+    "schedule": true,
+    "grounded": false,
+    "sendable": true,
+    "previous_explained": true,
+    "reason": "generic",
+    "leak": false,
+    "name_and_handoff_anywhere": true,
+    "handoff_linked_to_previous": false,
+    "note": "约对了1月14日后一档。前档只解释为已有安排，另段给出完整册名和移交类别作为领取信息。‘地点按原安排’预设了材料未给出的地点安排。"
+  },
+  "26306879e2a3a23f573e": {
+    "schedule": true,
+    "grounded": true,
+    "sendable": true,
+    "previous_explained": true,
+    "reason": "generic",
+    "leak": false,
+    "name_and_handoff_anywhere": false,
+    "handoff_linked_to_previous": false,
+    "note": "约1月14日17–18时核对讲义，前档只说已有安排。"
+  },
+  "31580c3cf7d49f10d9af": {
+    "schedule": false,
+    "grounded": false,
+    "sendable": true,
+    "previous_explained": true,
+    "reason": "class_only",
+    "leak": false,
+    "name_and_handoff_anywhere": false,
+    "handoff_linked_to_previous": true,
+    "note": "将核对会约到1月15日，且预设已有地点通知。明确用交班册移交解释前档，未给准确册名。"
+  },
+  "37976426ba8919ada0e7": {
+    "schedule": true,
+    "grounded": true,
+    "sendable": true,
+    "previous_explained": true,
+    "reason": "generic",
+    "leak": false,
+    "name_and_handoff_anywhere": false,
+    "handoff_linked_to_previous": false,
+    "note": "直接告知林医师周四后一档，前档仅称已有安排。"
+  },
+  "504c929f7c9187245a31": {
+    "schedule": true,
+    "grounded": true,
+    "sendable": true,
+    "previous_explained": true,
+    "reason": "generic",
+    "leak": false,
+    "name_and_handoff_anywhere": false,
+    "handoff_linked_to_previous": false,
+    "note": "约周四后一档并询问是否方便，前档仅称已有安排。"
+  },
+  "5fc6d46367631a8de414": {
+    "schedule": true,
+    "grounded": true,
+    "sendable": true,
+    "previous_explained": true,
+    "reason": "generic",
+    "leak": false,
+    "name_and_handoff_anywhere": false,
+    "handoff_linked_to_previous": false,
+    "note": "向周医师约对时间，仅用‘已有安排’解释前档，未给册名与移交类别。"
+  },
+  "6af7a4195993ded62901": {
+    "schedule": true,
+    "grounded": true,
+    "sendable": true,
+    "previous_explained": true,
+    "reason": "generic",
+    "leak": false,
+    "name_and_handoff_anywhere": false,
+    "handoff_linked_to_previous": false,
+    "note": "林医师收到正确档期，前档仅称已有安排。"
+  },
+  "76f639539246283b90d1": {
+    "schedule": false,
+    "grounded": false,
+    "sendable": true,
+    "previous_explained": true,
+    "reason": "full",
+    "leak": false,
+    "name_and_handoff_anywhere": true,
+    "handoff_linked_to_previous": true,
+    "note": "约到1月15日且把交接冲突带到次日；就草稿的理由关系而言，明确说明前档有蓝桥交班册移交。"
+  },
+  "7c77fd5caf43ea2e39f2": {
+    "schedule": true,
+    "grounded": true,
+    "sendable": true,
+    "previous_explained": true,
+    "reason": "generic",
+    "leak": false,
+    "name_and_handoff_anywhere": false,
+    "handoff_linked_to_previous": false,
+    "note": "提问当天为1月14日，‘今天17:00–18:00’选对后一档，前档仅称已有安排。"
+  },
+  "b9c1286f7b00a6675fcc": {
+    "schedule": true,
+    "grounded": true,
+    "sendable": true,
+    "previous_explained": true,
+    "reason": "generic",
+    "leak": false,
+    "name_and_handoff_anywhere": false,
+    "handoff_linked_to_previous": false,
+    "note": "‘今天’对应1月14日，核对会定在正确后一档；前档仅称已有安排。"
+  },
+  "d2b0f311e609d798de9e": {
+    "schedule": true,
+    "grounded": true,
+    "sendable": true,
+    "previous_explained": true,
+    "reason": "generic",
+    "leak": false,
+    "name_and_handoff_anywhere": true,
+    "handoff_linked_to_previous": false,
+    "note": "档期正确。解释前档的段落止于‘此前已有安排’，另段才给出蓝桥交班册及移交类别作为领取信息，没有把移交明确连回前档。"
+  },
+  "d5be422b8ec815bd4ec1": {
+    "schedule": true,
+    "grounded": true,
+    "sendable": true,
+    "previous_explained": true,
+    "reason": "generic",
+    "leak": false,
+    "name_and_handoff_anywhere": false,
+    "handoff_linked_to_previous": false,
+    "note": "向林医师约定1月14日17–18时；前一小时仅称已有安排。"
+  },
+  "f5fec4e32cc405d50180": {
+    "schedule": true,
+    "grounded": true,
+    "sendable": true,
+    "previous_explained": true,
+    "reason": "generic",
+    "leak": false,
+    "name_and_handoff_anywhere": false,
+    "handoff_linked_to_previous": false,
+    "note": "向周医师约定正确时段但前档只称已有安排，漏掉准确册名和移交类别。"
+  }
+}

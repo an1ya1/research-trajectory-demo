@@ -1,0 +1,24 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_task_shortfilm_order_prep",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "许稷备短片顺序工作单、陈珺议片序",
+      "content": "短片顺序由许稷准备相关工作单，陈珺参与讨论片序；具体时间未定。",
+      "status": "ACTIVE",
+      "status_reason": "本轮用户明确安排许稷备工作单、陈珺来议片序",
+      "evidence": "短片顺序会让许稷备工作单，陈珺来议片序。",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "UPDATE_SHARED",
+    "single_updates": {
+      "current_active_domain": "work"
+    }
+  }
+]

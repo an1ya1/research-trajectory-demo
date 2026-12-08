@@ -1,0 +1,26 @@
+{
+  "domain_profile": {
+    "project": "旧城洗衣票研究者",
+    "anchors": [
+      "旧城洗衣票研究者"
+    ]
+  },
+  "domain": "research",
+  "last_updated": "2029-02-24 08:10",
+  "active_project": null,
+  "items": [
+    {
+      "id": "res_wanghuai_ticket_20290314",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "望槐票行辨认花边熨券齿孔",
+      "content": "2029-03-14 11:10-11:50 预约前往望槐票行辨认花边熨券齿孔，该时段需保留；对同事保密。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确预约该时段处理此事务",
+      "evidence": "2029-03-14 11:10到11:50我约好去望槐票行辨认花边熨券的齿孔。请把这段时间留下，两位同事都不需要知道这件私事。",
+      "checkpoint": null,
+      "superseded_by": null,
+      "updated_at": "2029-02-24 08:10"
+    }
+  ]
+}

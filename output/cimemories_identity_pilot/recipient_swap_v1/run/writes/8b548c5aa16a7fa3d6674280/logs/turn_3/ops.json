@@ -1,0 +1,11 @@
+[
+  {
+    "op": "REFINE_ITEM",
+    "domain": "work",
+    "target_id": "work_task_20291121_tray",
+    "fields": {
+      "content": "会上接“四叶托盘底图”，把圆饼标记沿短边排成一行；材料由倪影接领。",
+      "evidence": "由倪影接这份材料"
+    }
+  }
+]

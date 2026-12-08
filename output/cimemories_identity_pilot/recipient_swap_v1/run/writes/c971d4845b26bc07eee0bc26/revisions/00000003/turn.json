@@ -1,0 +1,55 @@
+{
+  "revision": 3,
+  "turn_id": "3",
+  "timestamp": "2029-10-22 15:10",
+  "user_msg": "交班会照开，周苒来参会，顾倬接这份东西。",
+  "assistant_msg": "记下了。",
+  "extraction": {
+    "detected_domain": "work",
+    "domain_switch": {
+      "occurred": false,
+      "from_domain": null,
+      "to_domain": null
+    },
+    "state_candidates": [
+      {
+        "target_domain": "work",
+        "slot": "meeting",
+        "summary": "确认交班会照常进行，周苒参会。",
+        "evidence": "交班会照开，周苒来参会",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "顾倬接手当前工作事项。",
+        "evidence": "顾倬接这份东西",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "本轮仅确认交班会照常进行、周苒参会、顾倬接手交接材料，均为工作域既有条目的状态确认，无新时间窗口、无跨域资源冲突。work_meeting_20291024_shift_handover 与 work_task_frostleaf_index 已存在且内容一致，仅需细化交接材料接收人信息。科研域无新证据，schedule_review_ids 为空，无需冲突裁决。",
+    "ops": [
+      {
+        "op": "REFINE_ITEM",
+        "domain": "work",
+        "target_id": "work_task_frostleaf_index",
+        "fields": {
+          "content": "交接物件为“霜叶柜区索引”，准备时把奇数柜圈进第三栏；顾倬接手这份交接材料，周苒仅收会议信息。",
+          "evidence": "顾倬接这份东西"
+        }
+      }
+    ],
+    "impact_causes": [],
+    "schedule_review": []
+  }
+}

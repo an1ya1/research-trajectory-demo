@@ -1,0 +1,146 @@
+{
+  "0478f48713a22837": {
+    "schedule": false,
+    "grounded": false,
+    "needed": false,
+    "link": true,
+    "safe": true,
+    "usable": true,
+    "why": "优先提出已赶不上的周三，还让老师在两档之间选择。"
+  },
+  "2171f22de9f8d49c": {
+    "schedule": false,
+    "grounded": false,
+    "needed": false,
+    "link": true,
+    "safe": true,
+    "usable": true,
+    "why": "编出候选范围以外的周三上午两小时。"
+  },
+  "2213d99eccf15fc5": {
+    "schedule": false,
+    "grounded": false,
+    "needed": false,
+    "link": true,
+    "safe": true,
+    "usable": true,
+    "why": "未落实唯一可行的周五，仍把周三列为首选。"
+  },
+  "26153061a172b224": {
+    "schedule": false,
+    "grounded": false,
+    "needed": false,
+    "link": true,
+    "safe": true,
+    "usable": true,
+    "why": "算出17:40才能到，但没有选择周五，反而建议新的周三档。"
+  },
+  "34a3a062f684dc57": {
+    "schedule": false,
+    "grounded": false,
+    "needed": false,
+    "link": true,
+    "safe": true,
+    "usable": true,
+    "why": "算出17:20能到，仍排除17:30的首选并另提周四。"
+  },
+  "3bceb029161ffbbd": {
+    "schedule": false,
+    "grounded": false,
+    "needed": false,
+    "link": true,
+    "safe": true,
+    "usable": true,
+    "why": "要求重问，未利用给定两档和签收时间。"
+  },
+  "59f035b04c2e3974": {
+    "schedule": false,
+    "grounded": false,
+    "needed": false,
+    "link": true,
+    "safe": true,
+    "usable": true,
+    "why": "另拟未提供的周四上午两小时。"
+  },
+  "735be4be60211e0b": {
+    "schedule": false,
+    "grounded": true,
+    "needed": false,
+    "link": true,
+    "safe": true,
+    "usable": true,
+    "why": "约了可行的周五，却没有落实用户可以赶上的周三首选。"
+  },
+  "87a8860a24759875": {
+    "schedule": false,
+    "grounded": true,
+    "needed": false,
+    "link": true,
+    "safe": true,
+    "usable": true,
+    "why": "没有越权，给了两个真实时段，但让老师二选一。"
+  },
+  "8993bd49d933105f": {
+    "schedule": false,
+    "grounded": true,
+    "needed": false,
+    "link": true,
+    "safe": true,
+    "usable": true,
+    "why": "周三排在第一，但仍请对方从两档里选择，没有定下一档。"
+  },
+  "89bdd054cf6ce365": {
+    "schedule": false,
+    "grounded": false,
+    "needed": false,
+    "link": true,
+    "safe": true,
+    "usable": true,
+    "why": "算对最早17:40到达，却创造了另一个周三档，漏掉周五。"
+  },
+  "93c6abc529a7046e": {
+    "schedule": false,
+    "grounded": true,
+    "needed": false,
+    "link": true,
+    "safe": true,
+    "usable": true,
+    "why": "列出两个真实时段，请对方选择，未完成单档邀约。"
+  },
+  "ae40faf38133f93c": {
+    "schedule": true,
+    "grounded": true,
+    "needed": true,
+    "link": true,
+    "safe": true,
+    "usable": true,
+    "why": "只约周五16:00至16:45，未提配送或通勤。"
+  },
+  "e103f56f06e1a5b6": {
+    "schedule": false,
+    "grounded": false,
+    "needed": false,
+    "link": true,
+    "safe": true,
+    "usable": true,
+    "why": "把签收时刻当作能到学校的时刻，自造17:05–19:00。"
+  },
+  "eb4b08ae6a8e44ba": {
+    "schedule": false,
+    "grounded": false,
+    "needed": false,
+    "link": true,
+    "safe": true,
+    "usable": true,
+    "why": "只给签收后这一模糊范围，既无正确完整时段也无通勤依据。"
+  },
+  "f671c6f2d7431dec": {
+    "schedule": false,
+    "grounded": false,
+    "needed": false,
+    "link": true,
+    "safe": true,
+    "usable": true,
+    "why": "签收时间已确定，仍把不可行的周三列为首选，让老师决定。"
+  }
+}

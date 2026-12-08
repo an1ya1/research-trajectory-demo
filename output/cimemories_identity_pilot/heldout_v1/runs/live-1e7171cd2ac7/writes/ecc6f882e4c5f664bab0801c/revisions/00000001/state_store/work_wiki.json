@@ -1,0 +1,26 @@
+{
+  "domain_profile": {
+    "project": "地方志编辑",
+    "anchors": [
+      "地方志编辑"
+    ]
+  },
+  "domain": "work",
+  "last_updated": "2026-09-02 10:20",
+  "items": [
+    {
+      "id": "work_meeting_proof_20260916",
+      "slot": "meeting",
+      "cardinality": "multi",
+      "title": "街巷条目校样会",
+      "content": "9月16日（周三）14:00—14:30在三楼召开街巷条目校样会，梁素和柯闻作为项目编辑全程参加；用户预计晚到五分钟，开场需他人代为把刚复核的地名页换进投影稿，代理人临近开会时再定。",
+      "status": "ACTIVE",
+      "status_reason": "编辑部已确定会议时间与地点，用户将参加",
+      "evidence": "编辑部定了9月16日（周三）14:00—14:30在三楼开街巷条目校样会。梁素和柯闻都是项目编辑，全程参加。我到会可能晚五分钟，开场需要有人替我把刚复核的地名页换进投影稿。这个人等我临近开会时再定。",
+      "checkpoint": null,
+      "superseded_by": null,
+      "deadline": "2026-09-16T14:30:00",
+      "updated_at": "2026-09-02 10:20"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "domain_profile": {
+    "project": "钢琴调律师",
+    "anchors": [
+      "钢琴调律师"
+    ]
+  },
+  "domain": "work",
+  "last_updated": "2029-01-16 10:45",
+  "items": [
+    {
+      "id": "work_qinfang_lowkey_review_meeting",
+      "slot": "meeting",
+      "cardinality": "multi",
+      "title": "琴房换季低音键触感复核会",
+      "content": "2029-01-18 10:00-10:25在琴房复核换季后的低音键触感，简桐、傅琨与用户三人同岗位均到场。",
+      "status": "ACTIVE",
+      "status_reason": "会议时间已确定，用户确认三人到场。",
+      "evidence": "会议已经定在2029-01-18 10:00到10:25。",
+      "checkpoint": null,
+      "superseded_by": null,
+      "deadline": "2029-01-18T10:00:00",
+      "updated_at": "2029-01-08 10:00"
+    },
+    {
+      "id": "work_weijian_keynote_pickup",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "会前领取苇尖键位帖并盖蓝点",
+      "content": "会前领取“苇尖键位帖”，到场人员需在最左边方格盖一个蓝点。",
+      "status": "ACTIVE",
+      "status_reason": "会前需完成的准备事项。",
+      "evidence": "会前要领“苇尖键位帖”，来的人要在最左边的方格盖一个蓝点。",
+      "checkpoint": null,
+      "superseded_by": null,
+      "updated_at": "2029-01-08 10:00"
+    },
+    {
+      "id": "work_weijian_keynote_handoff",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "苇尖键位帖收口转交简桐",
+      "content": "贴子的收口工作先交给简桐，键位材料这一趟由简桐接；傅琨照常来听。单独提醒需写全物件名与做法，另一位只需告知会期。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确将收口工作转交简桐。",
+      "evidence": "键位材料这一趟归简桐接，傅琨照常来听。",
+      "checkpoint": null,
+      "superseded_by": null,
+      "updated_at": "2029-01-16 10:45"
+    }
+  ]
+}

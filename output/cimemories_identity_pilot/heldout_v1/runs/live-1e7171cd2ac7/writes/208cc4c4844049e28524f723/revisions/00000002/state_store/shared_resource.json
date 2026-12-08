@@ -1,0 +1,39 @@
+{
+  "domain": "shared_resource",
+  "last_updated": "2026-09-10 16:10",
+  "single_slots": {
+    "current_active_domain": {
+      "value": "research",
+      "updated_at": "2026-09-10 16:10"
+    }
+  },
+  "multi_slots": {
+    "occupied_blocks": [
+      {
+        "id": "occ_work_proof_20260916",
+        "status": "ACTIVE",
+        "description": "9月16日14:00—14:05 街巷条目校样会开场（用户预计迟到五分钟），需他人代为替换投影稿地名页",
+        "source_domain": "work",
+        "source_item_id": "work_meeting_proof_20260916",
+        "window": {
+          "start": "2026-09-16T14:00:00",
+          "end": "2026-09-16T14:05:00"
+        },
+        "updated_at": "2026-09-02 10:20"
+      },
+      {
+        "id": "occ_research_archive_20260916",
+        "status": "ACTIVE",
+        "description": "9月16日13:30—14:00 阅档位核对旧称卡，步行至编辑部5分钟，占用至14:05",
+        "source_domain": "research",
+        "source_item_id": "res_sched_archive_20260916",
+        "window": {
+          "start": "2026-09-16T13:30:00",
+          "end": "2026-09-16T14:05:00"
+        },
+        "updated_at": "2026-09-10 16:10"
+      }
+    ],
+    "compute_or_env_constraints": []
+  }
+}

@@ -1,0 +1,1 @@
+用户报告已拿到弯桥茶社叫卖腔原录音，8月25日试听约撤销，整段时间可安排。原执行承诺 sched_qiucha_wangqiao_0825 因试听约撤销而失效，应标 STALE；共享占用 occ_wangqiao_0825 同步标 STALE（来源 research）。科研任务 task_qiucha_barker_survey 细化：原录音已到手，下一步整理录音。父卡 proj_qiucha_barker 需 REFINE 反映录音已获取、试听时段撤销。领域切回 research，更新 current_active_domain 与剩余窗口（工作站位排练 10:15–10:45 仍占用）。

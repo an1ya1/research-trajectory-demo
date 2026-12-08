@@ -1,0 +1,1 @@
+本轮用户仅交代工作域短片顺序安排：许稷备工作单、陈珺来议片序，未给出具体时间窗口，也未改变既有会议时段或科研执行承诺。领域由 research 切到 work，需更新 current_active_domain；新增一条工作 task 记录该安排。既有 work_meeting_shortfilm_order 与 work_task_huiji_order_sheet 内容不冲突，保留。科研侧无新证据，不暂停、不淘汰任何条目；schedule_review_ids 为空，故 schedule_review 为空数组。

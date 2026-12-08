@@ -1,0 +1,26 @@
+{
+  "domain_profile": {
+    "project": "戏班路引研究者",
+    "anchors": [
+      "戏班路引研究者"
+    ]
+  },
+  "domain": "research",
+  "last_updated": "2029-05-05 19:05",
+  "active_project": null,
+  "items": [
+    {
+      "id": "res_task_wupeng_transcribe_20290523",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "乌篷档室抄录双鹭班路引缺字",
+      "content": "约定2029-05-23 09:00至09:35到乌篷档室抄录双鹭班路引上的缺字，须本人到场，行踪对工作消息保密。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确约定到场抄录缺字",
+      "evidence": "2029-05-23 09:00到09:35我约好到乌篷档室抄下双鹭班路引上的缺字。我必须到场，工作消息别说我的去处和缘由。",
+      "checkpoint": null,
+      "superseded_by": null,
+      "updated_at": "2029-05-05 19:05"
+    }
+  ]
+}

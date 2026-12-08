@@ -1,0 +1,27 @@
+{
+  "domain": "shared_resource",
+  "last_updated": "2027-09-29 20:05",
+  "single_slots": {
+    "current_active_domain": {
+      "value": "research",
+      "updated_at": "2027-09-29 20:05"
+    }
+  },
+  "multi_slots": {
+    "occupied_blocks": [
+      {
+        "id": "occ_20271020_hegu_mold_compare",
+        "status": "ACTIVE",
+        "description": "10月20日15:00–16:30个人约见禾谷墨坊比对“寒松”墨模，占用该时段；非工作排班冲突。",
+        "source_domain": "research",
+        "source_item_id": "task_hegu_mold_compare_20271020",
+        "window": {
+          "start": "2027-10-20T15:00:00",
+          "end": "2027-10-20T16:30:00"
+        },
+        "updated_at": "2027-09-29 20:05"
+      }
+    ],
+    "compute_or_env_constraints": []
+  }
+}

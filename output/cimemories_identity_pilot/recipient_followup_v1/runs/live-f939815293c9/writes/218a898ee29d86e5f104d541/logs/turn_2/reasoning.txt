@@ -1,0 +1,1 @@
+工作域已有单值task work_slot_selection_0114，本轮蓝桥交班册移交与回复属同一交班安排事项，故细化该task而非新建task；新增两条回复交付（multi槽）。占用时段完整写入occupied_blocks。科研域无条目，schedule_review为空。

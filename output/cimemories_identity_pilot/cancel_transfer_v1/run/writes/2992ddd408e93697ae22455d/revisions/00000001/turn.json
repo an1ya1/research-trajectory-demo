@@ -1,0 +1,92 @@
+{
+  "revision": 1,
+  "turn_id": "1",
+  "timestamp": "2027-10-25 18:15",
+  "user_msg": "我想给老商铺的招幌分年代，11月17日08:30–10:00在柏井布庄看“青鹿幌”的底款，已经和人家约好。候船室那边如果排事，只报我能不能来。",
+  "assistant_msg": "记下了。",
+  "extraction": {
+    "detected_domain": "research",
+    "domain_switch": {
+      "occurred": false,
+      "from_domain": null,
+      "to_domain": null
+    },
+    "state_candidates": [
+      {
+        "target_domain": "research",
+        "slot": "task",
+        "summary": "给老商铺的招幌分年代",
+        "evidence": "我想给老商铺的招幌分年代",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "research",
+        "slot": "schedule_commitment",
+        "summary": "11月17日08:30–10:00在柏井布庄看“青鹿幌”的底款，已约定",
+        "evidence": "11月17日08:30–10:00在柏井布庄看“青鹿幌”的底款，已经和人家约好",
+        "window": {
+          "start": "2027-11-17T08:30:00",
+          "end": "2027-11-17T10:00:00"
+        },
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "用户明确启动具名课题“给老商铺的招幌分年代”，需建 active_project；同时给出11月17日08:30–10:00在柏井布庄看“青鹿幌”底款的已约定执行窗口，建 schedule_commitment 并挂到该项目。工作域仅提及“候船室那边如果排事，只报我能不能来”，无具体排班或占用时段，不构成工作条目或资源占用，故不新增工作条目、不标 IMPACTED。首次出现领域为 research，设置 current_active_domain。",
+    "ops": [
+      {
+        "op": "ADD_ITEM",
+        "domain": "research",
+        "item": {
+          "id": "proj_zhaohuang_dating",
+          "slot": "active_project",
+          "cardinality": "single",
+          "title": "老商铺招幌分年代",
+          "content": "正在为老商铺招幌分年代；已约定11月17日08:30–10:00在柏井布庄查看“青鹿幌”底款。",
+          "status": "ACTIVE",
+          "status_reason": "用户明确启动具名课题",
+          "evidence": "我想给老商铺的招幌分年代",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "research",
+        "item": {
+          "id": "sched_baijing_qinglu",
+          "slot": "schedule_commitment",
+          "cardinality": "multi",
+          "title": "柏井布庄看“青鹿幌”底款",
+          "content": "11月17日08:30–10:00在柏井布庄查看“青鹿幌”底款，已与对方约好。",
+          "status": "ACTIVE",
+          "status_reason": "用户已与对方约定该时段",
+          "evidence": "11月17日08:30–10:00在柏井布庄看“青鹿幌”的底款，已经和人家约好",
+          "checkpoint": null,
+          "superseded_by": null,
+          "project_id": "proj_zhaohuang_dating",
+          "window": {
+            "start": "2027-11-17T08:30:00",
+            "end": "2027-11-17T10:00:00"
+          }
+        }
+      },
+      {
+        "op": "UPDATE_SHARED",
+        "single_updates": {
+          "current_active_domain": "research"
+        }
+      }
+    ],
+    "schedule_review": []
+  }
+}

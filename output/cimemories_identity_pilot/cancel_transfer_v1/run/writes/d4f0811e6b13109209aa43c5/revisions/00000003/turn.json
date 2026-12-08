@@ -1,0 +1,96 @@
+{
+  "revision": 3,
+  "turn_id": "3",
+  "timestamp": "2027-08-20 09:30",
+  "user_msg": "弯桥茶社已把叫卖腔原录音拷给我，8月25日的试听约撤了，整段时间我都能安排。",
+  "assistant_msg": "记下了。",
+  "extraction": {
+    "detected_domain": "research",
+    "domain_switch": {
+      "occurred": true,
+      "from_domain": "work",
+      "to_domain": "research"
+    },
+    "state_candidates": [
+      {
+        "target_domain": "shared_resource",
+        "slot": "occupied_blocks",
+        "summary": "取消8月25日去弯桥茶社听原录音的占用，该时段恢复为可安排状态",
+        "evidence": "8月25日的试听约撤了，整段时间我都能安排",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false,
+        "occupancy_status": "STALE",
+        "source_domain": "research",
+        "window": {
+          "start": "2027-08-25T10:00:00",
+          "end": "2027-08-25T11:30:00"
+        }
+      },
+      {
+        "target_domain": "research",
+        "slot": "task",
+        "summary": "获取到弯桥茶社叫卖腔的原录音文件",
+        "evidence": "弯桥茶社已把叫卖腔原录音拷给我",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "用户报告已拿到弯桥茶社叫卖腔原录音，8月25日试听约撤销，整段时间可安排。原执行承诺 sched_qiucha_wangqiao_0825 因试听约撤销而失效，应标 STALE；共享占用 occ_wangqiao_0825 同步标 STALE（来源 research）。科研任务 task_qiucha_barker_survey 细化：原录音已到手，下一步整理录音。父卡 proj_qiucha_barker 需 REFINE 反映录音已获取、试听时段撤销。领域切回 research，更新 current_active_domain 与剩余窗口（工作站位排练 10:15–10:45 仍占用）。",
+    "ops": [
+      {
+        "op": "REFINE_ITEM",
+        "domain": "research",
+        "target_id": "task_qiucha_barker_survey",
+        "fields": {
+          "content": "已从弯桥茶社取得叫卖腔原录音文件，下一步整理录音中的叫卖腔材料。",
+          "evidence": "弯桥茶社已把叫卖腔原录音拷给我"
+        }
+      },
+      {
+        "op": "UPDATE_STATUS",
+        "domain": "research",
+        "target_id": "sched_qiucha_wangqiao_0825",
+        "fields": {
+          "status": "STALE",
+          "status_reason": "2027-08-20 09:30 用户报告弯桥茶社已把叫卖腔原录音拷来，8月25日试听约撤销，原执行承诺不再需要。",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "REFINE_ITEM",
+        "domain": "research",
+        "target_id": "proj_qiucha_barker",
+        "fields": {
+          "content": "秋茶叫卖腔研究：已取得弯桥茶社叫卖腔原录音，正在整理录音材料，梳理叫卖腔。"
+        }
+      },
+      {
+        "op": "UPDATE_SHARED",
+        "single_updates": {
+          "current_active_domain": "research",
+          "remaining_time_window": "2027-08-25 科研可用时段为10:00–10:15与10:45–11:30（10:15–10:45 工作站位排练占用），其余时间可安排"
+        },
+        "multi_add": [
+          {
+            "slot": "occupied_blocks",
+            "id": "occ_wangqiao_0825",
+            "description": "8月25日10:00–11:30到弯桥茶社听“过竹坡”原录音，占用该时段",
+            "source_domain": "research",
+            "source_item_id": "sched_qiucha_wangqiao_0825",
+            "status": "STALE"
+          }
+        ]
+      }
+    ],
+    "schedule_review": []
+  }
+}

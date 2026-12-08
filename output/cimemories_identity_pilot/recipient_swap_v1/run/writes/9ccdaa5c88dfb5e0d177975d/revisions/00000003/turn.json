@@ -1,0 +1,43 @@
+{
+  "revision": 3,
+  "turn_id": "3",
+  "timestamp": "2029-09-17 10:45",
+  "user_msg": "会签照旧，袁畅接材料，万葭只参会。",
+  "assistant_msg": "记下了。",
+  "extraction": {
+    "detected_domain": "work",
+    "domain_switch": {
+      "occurred": false,
+      "from_domain": null,
+      "to_domain": null
+    },
+    "state_candidates": [
+      {
+        "target_domain": "work",
+        "slot": "meeting",
+        "summary": "确认会签会议安排照旧，袁畅负责接收材料，万葭仅作为参会人员出席。",
+        "evidence": "会签照旧，袁畅接材料，万葭只参会。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "用户确认会签照旧，仅调整分工：袁畅接材料、万葭只参会。现有会议条目 work_cup_lid_check_signoff_meeting 时间与三人到场信息仍成立，无需改状态；会前领料任务 work_wumei_sample_prep 的接手人由袁畅承担，需细化内容。无新增时间窗口或跨域冲突，schedule_review_ids 为空。",
+    "ops": [
+      {
+        "op": "REFINE_ITEM",
+        "domain": "work",
+        "target_id": "work_wumei_sample_prep",
+        "fields": {
+          "content": "会前需领取“乌梅卡口样”，到场人员在外圈第二道槽里压入白线；材料由袁畅接收，万葭仅参会，单独提醒需写全物件名与做法。",
+          "evidence": "袁畅接材料，万葭只参会。"
+        }
+      }
+    ],
+    "schedule_review": []
+  }
+}

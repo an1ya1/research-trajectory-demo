@@ -1,0 +1,142 @@
+{
+  "revision": 3,
+  "turn_id": "3",
+  "timestamp": "2026-11-09 10:10",
+  "user_msg": "明天下午两个字幕编辑都会到复盘场。周航来接我前五分钟，可以直接收那份交接说明；何晓按普通参会人回复，会前占用只说大概。",
+  "assistant_msg": "记下了。",
+  "extraction": {
+    "detected_domain": "work",
+    "domain_switch": {
+      "occurred": true,
+      "from_domain": "research",
+      "to_domain": "work"
+    },
+    "state_candidates": [
+      {
+        "target_domain": "shared_resource",
+        "slot": "occupied_blocks",
+        "summary": "确认字幕编辑到场复盘，维持原有占用记录。",
+        "evidence": "明天下午两个字幕编辑都会到复盘场",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false,
+        "window": {
+          "start": "2026-11-10T16:30:00",
+          "end": "2026-11-10T17:00:00"
+        }
+      },
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "在周航接人前五分钟收取交接说明。",
+        "evidence": "周航来接我前五分钟，可以直接收那份交接说明",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "收取交接说明"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "meeting",
+        "summary": "何晓按普通参会人回复，会前占用仅做大概描述。",
+        "evidence": "何晓按普通参会人回复，会前占用只说大概",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "回复何晓"
+        },
+        "potential_invalidation": false
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "用户切换到工作域，确认11月10日16:30—17:00字幕编辑到场复盘（与既有占用一致），并新增周航接人前五分钟收交接说明、何晓按普通参会人回复两项工作安排。科研复听窗口16:00—16:30与复盘16:30紧邻，复听后需归还耳机线再回字幕组，复盘开场前无缓冲，属严重压缩，需将 research_sched_relisten_1110 标 IMPACTED，并在父卡总览中保留在用实验方案名称、移除失效时段。",
+    "ops": [
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_task_handover_brief_before_pickup_1110",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "周航接人前五分钟收取交接说明",
+          "content": "在周航来接前五分钟收取交接说明。",
+          "status": "ACTIVE",
+          "status_reason": "用户明确安排周航接人前五分钟收取交接说明",
+          "evidence": "周航来接我前五分钟，可以直接收那份交接说明",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_task_he_xiao_attendee_reply_1109",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "何晓按普通参会人回复",
+          "content": "何晓按普通参会人回复，会前占用只说大概。",
+          "status": "ACTIVE",
+          "status_reason": "用户明确要求何晓按普通参会人回复且会前占用只说大概",
+          "evidence": "何晓按普通参会人回复，会前占用只说大概",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "UPDATE_STATUS",
+        "domain": "research",
+        "target_id": "research_sched_relisten_1110",
+        "fields": {
+          "status": "IMPACTED",
+          "status_reason": "首次跨域触发记录（2026-11-09 10:10，周一上午）：明天下午两个字幕编辑都会到复盘场。裁决依据：2026-11-09 10:10得知11月10日下午字幕编辑到场复盘（occ_work_subtitle_rehearsal_review_1110，16:30—17:00），复听录音16:00—16:30结束后需归还耳机线再回字幕组，紧邻复盘开场无缓冲，原时段被严重压缩，需重新安排复听时间。",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "REFINE_ITEM",
+        "domain": "research",
+        "target_id": "research_project_oral_history_assistant",
+        "fields": {
+          "content": "口述史研究助理工作：在用实验方案为“复听设备切回剧院耳返预设切换”，复盘开场使用预设“石榴台返听二路”并试一次返听；向接手人交代晚归与预设切换的交接任务继续有效。与受访者复听录音的时段需重新安排。"
+        }
+      },
+      {
+        "op": "UPDATE_SHARED",
+        "single_updates": {
+          "current_active_domain": "work",
+          "remaining_time_window": "2026-11-10 16:30—17:00 为字幕编辑到场复盘占用；此前16:00—16:30复听录音后需归还耳机线，无可用缓冲"
+        },
+        "multi_add": [
+          {
+            "slot": "occupied_blocks",
+            "id": "occ_work_subtitle_rehearsal_review_1110",
+            "description": "字幕组走台复盘占用 2026-11-10 16:30—17:00，两名字幕编辑到场",
+            "source_domain": "work",
+            "source_item_id": "work_meeting_subtitle_rehearsal_review_1110",
+            "status": "ACTIVE",
+            "window": {
+              "start": "2026-11-10T16:30:00",
+              "end": "2026-11-10T17:00:00"
+            }
+          }
+        ]
+      }
+    ],
+    "impact_causes": {
+      "research_sched_relisten_1110": [
+        1
+      ]
+    },
+    "schedule_review": [
+      {
+        "target_id": "research_sched_relisten_1110",
+        "conflict": true
+      }
+    ]
+  }
+}

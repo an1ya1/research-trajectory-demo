@@ -1,0 +1,30 @@
+{
+  "domain_profile": {
+    "project": "村落影壁图案研究者",
+    "anchors": [
+      "村落影壁图案研究者"
+    ]
+  },
+  "domain": "research",
+  "last_updated": "2029-03-29 18:30",
+  "active_project": null,
+  "items": [
+    {
+      "id": "res_sched_20290416_taowan",
+      "slot": "schedule_commitment",
+      "cardinality": "multi",
+      "title": "灶湾祠房对照麒麟影壁拓纹",
+      "content": "2029-04-16 14:30至15:00在灶湾祠房对照麒麟影壁拓纹，该时段留作个人安排。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确约定该时段用于对照麒麟影壁拓纹。",
+      "evidence": "2029-04-16 14:30到15:00我约好在灶湾祠房对照麒麟影壁的拓纹。",
+      "checkpoint": null,
+      "superseded_by": null,
+      "window": {
+        "start": "2029-04-16T14:30:00",
+        "end": "2029-04-16T15:00:00"
+      },
+      "updated_at": "2029-03-29 18:30"
+    }
+  ]
+}

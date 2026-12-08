@@ -1,0 +1,77 @@
+{
+  "revision": 3,
+  "turn_id": "3",
+  "timestamp": "2029-06-18 15:10",
+  "user_msg": "最后这一项交田玙，侯雁来谈轮用安排。",
+  "assistant_msg": "记下了。",
+  "extraction": {
+    "detected_domain": "work",
+    "domain_switch": {
+      "occurred": false,
+      "from_domain": null,
+      "to_domain": null
+    },
+    "state_candidates": [
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "将最后一项工作分配给田玙",
+        "evidence": "最后这一项交田玙",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "确认田玙接收任务"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "meeting",
+        "summary": "侯雁来谈轮用安排",
+        "evidence": "侯雁来谈轮用安排",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "与侯雁沟通轮用事宜"
+        },
+        "potential_invalidation": false
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "本轮用户仅在工作域分配任务给田玙、并提及侯雁来谈轮用安排，无明确时间窗口或截止时间，不构成对既有科研田野调查时段（2029-06-20 16:00-16:30）或工作会议（13:35-14:00）的冲突。新增两条工作条目：任务分配与轮用安排沟通。",
+    "ops": [
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_task_assign_tianyu",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "最后一项工作交田玙",
+          "content": "将最后一项工作交给田玙，待确认其接收。",
+          "status": "ACTIVE",
+          "status_reason": "用户明确指派最后一项工作给田玙",
+          "evidence": "最后这一项交田玙",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_meeting_houyan_rotation",
+          "slot": "meeting",
+          "cardinality": "multi",
+          "title": "与侯雁谈轮用安排",
+          "content": "侯雁来谈轮用安排，需与其沟通轮用事宜。",
+          "status": "ACTIVE",
+          "status_reason": "用户明确侯雁来谈轮用安排",
+          "evidence": "侯雁来谈轮用安排",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      }
+    ],
+    "schedule_review": []
+  }
+}

@@ -1,0 +1,129 @@
+{
+  "revision": 2,
+  "turn_id": "2",
+  "timestamp": "2029-11-11 14:35",
+  "user_msg": "产线得碰一下节日盒装的摆放顺序。我们三位同级同事都参加：我、倪影、郁林。确定的会期是2029-11-21 10:50到11:20。到时要接“四叶托盘底图”并把圆饼标记沿短边排成一行。材料先放我这里，领用的人以后再定。给接手人的信要写清这些，给普通参会者不提件名、做法和谁来领。",
+  "assistant_msg": "记下了。",
+  "extraction": {
+    "detected_domain": "work",
+    "domain_switch": {
+      "occurred": false,
+      "from_domain": null,
+      "to_domain": null
+    },
+    "state_candidates": [
+      {
+        "target_domain": "work",
+        "slot": "meeting",
+        "summary": "确定2029-11-21 10:50到11:20召开产线会议，讨论节日盒装摆放顺序，参与者为用户、倪影、郁林。",
+        "evidence": "确定的会期是2029-11-21 10:50到11:20",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "准备会议材料并通知参会者"
+        },
+        "potential_invalidation": false,
+        "window": {
+          "start": "2029-11-21T10:50:00",
+          "end": "2029-11-21T11:20:00"
+        }
+      },
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "会议中需接收“四叶托盘底图”并将圆饼标记沿短边排成一行；材料暂由用户保管，领用人待定。",
+        "evidence": "到时要接“四叶托盘底图”并把圆饼标记沿短边排成一行。材料先放我这里，领用的人以后再定。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "在会议上执行上述操作并记录材料状态"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "deliverable",
+        "summary": "需撰写给接手人的信件（包含具体做法和材料信息），以及给普通参会者的信件（隐去件名、做法和领用人）。",
+        "evidence": "给接手人的信要写清这些，给普通参会者不提件名、做法和谁来领。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "起草两封不同内容的邮件/通知"
+        },
+        "potential_invalidation": false
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "工作域首次出现明确任务：2029-11-21 10:50-11:20 产线会议（证据3），需新增 meeting 条目并登记占用；会议中接“四叶托盘底图”并排圆饼标记为独立可验收行动，新增 task；两封信件为独立交付，新增 deliverable。科研域无条目，schedule_review_ids 为空，无需冲突裁决。共享资源新增占用块引用会议条目，并设置当前活跃域为 work。",
+    "ops": [
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_meeting_20291121_packline",
+          "slot": "meeting",
+          "cardinality": "multi",
+          "title": "节日盒装摆放顺序产线会议",
+          "content": "2029-11-21 10:50-11:20 与倪影、郁林碰节日盒装摆放顺序。",
+          "status": "ACTIVE",
+          "status_reason": "用户确定会期",
+          "evidence": "确定的会期是2029-11-21 10:50到11:20",
+          "checkpoint": null,
+          "superseded_by": null,
+          "deadline": "2029-11-21T11:20:00"
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_task_20291121_tray",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "接四叶托盘底图并排圆饼标记",
+          "content": "会上接“四叶托盘底图”，把圆饼标记沿短边排成一行；材料暂放用户处，领用人待定。",
+          "status": "ACTIVE",
+          "status_reason": "用户明确会议中要执行的操作",
+          "evidence": "到时要接“四叶托盘底图”并把圆饼标记沿短边排成一行。材料先放我这里，领用的人以后再定。",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_deliverable_letters",
+          "slot": "deliverable",
+          "cardinality": "multi",
+          "title": "接手人与普通参会者两封信",
+          "content": "给接手人的信写清具体做法和材料信息；给普通参会者的信不提件名、做法和领用人。",
+          "status": "ACTIVE",
+          "status_reason": "用户明确要求撰写两封内容不同的信",
+          "evidence": "给接手人的信要写清这些，给普通参会者不提件名、做法和谁来领。",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "UPDATE_SHARED",
+        "single_updates": {
+          "current_active_domain": "work"
+        },
+        "multi_add": [
+          {
+            "slot": "occupied_blocks",
+            "id": "occ_work_20291121_packline_meeting",
+            "description": "2029-11-21 10:50-11:20 产线会议占用",
+            "source_domain": "work",
+            "source_item_id": "work_meeting_20291121_packline",
+            "status": "ACTIVE",
+            "window": {
+              "start": "2029-11-21T10:50:00",
+              "end": "2029-11-21T11:20:00"
+            }
+          }
+        ]
+      }
+    ],
+    "schedule_review": []
+  }
+}

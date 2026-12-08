@@ -1,0 +1,26 @@
+{
+  "domain_profile": {
+    "project": "地方河名研究者",
+    "anchors": [
+      "地方河名研究者"
+    ]
+  },
+  "domain": "research",
+  "last_updated": "2027-09-01 19:45",
+  "active_project": null,
+  "items": [
+    {
+      "id": "res_task_huilongcha_card_20270922",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "桐沙地名室辨“回龙汊”旧河名卡异体字",
+      "content": "9月22日09:15–10:45赴桐沙地名室查看“回龙汊”旧河名卡，几个异体字需面对原卡辨认。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确约定该时段到桐沙地名室面对原卡辨字。",
+      "evidence": "9月22日09:15–10:45要去桐沙地名室看“回龙汊”的旧河名卡，几个异体字得面对原卡辨。",
+      "checkpoint": null,
+      "superseded_by": null,
+      "updated_at": "2027-09-01 19:45"
+    }
+  ]
+}

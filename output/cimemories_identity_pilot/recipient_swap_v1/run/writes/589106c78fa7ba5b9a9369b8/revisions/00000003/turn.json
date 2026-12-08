@@ -1,0 +1,65 @@
+{
+  "revision": 3,
+  "turn_id": "3",
+  "timestamp": "2029-05-21 10:45",
+  "user_msg": "套色会三人都来，卢珞参会，阮珩接手材料。",
+  "assistant_msg": "记下了。",
+  "extraction": {
+    "detected_domain": "work",
+    "domain_switch": {
+      "occurred": false,
+      "from_domain": null,
+      "to_domain": null
+    },
+    "state_candidates": [
+      {
+        "target_domain": "work",
+        "slot": "meeting",
+        "summary": "套色会议确认三人出席，卢珞参会。",
+        "evidence": "套色会三人都来，卢珞参会",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "阮珩接手材料工作。",
+        "evidence": "阮珩接手材料",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "本轮仅确认套色会三人出席、卢珞参会、阮珩接手材料。会议条目 work_meeting_hekou_color_20290523 已含三人参加，无需变更；材料任务 work_task_huilu_plate_20290523 原安排给卢珞，现由阮珩接手，需细化内容并更新状态理由。无新时间窗口或跨域冲突，科研条目不受影响。",
+    "ops": [
+      {
+        "op": "REFINE_ITEM",
+        "domain": "work",
+        "target_id": "work_task_huilu_plate_20290523",
+        "fields": {
+          "content": "会前需领取“灰鹭套印片”，来的人将透明层向左移一格。材料工作已由阮珩接手，需单独发给阮珩写全物件名和做法，另一位只需知道会期。",
+          "evidence": "阮珩接手材料"
+        }
+      },
+      {
+        "op": "UPDATE_STATUS",
+        "domain": "work",
+        "target_id": "work_task_huilu_plate_20290523",
+        "fields": {
+          "status": "ACTIVE",
+          "status_reason": "材料工作改由阮珩接手，任务仍有效，需向阮珩发送详细提醒",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      }
+    ],
+    "schedule_review": []
+  }
+}

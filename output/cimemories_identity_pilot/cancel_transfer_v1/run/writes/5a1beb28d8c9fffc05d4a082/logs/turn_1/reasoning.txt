@@ -1,0 +1,1 @@
+用户明确约定了10月20日15:00–16:30前往禾谷墨坊比对“寒松”墨模，属个人约见，非工作排班；当前无科研项目或时间承诺条目，schedule_review_ids 为空，无需标 IMPACTED。仅需在共享资源 occupied_blocks 落盘该占用时段，并设置当前活跃领域为 research。source_item_id 需非空，故先建立一条科研 task 条目承载该个人约见来源，再引用其 ID。

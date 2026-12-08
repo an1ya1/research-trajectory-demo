@@ -1,0 +1,56 @@
+{
+  "revision": 4,
+  "turn_id": "4",
+  "timestamp": "2028-09-09 17:35",
+  "user_msg": "短片顺序会让许稷备工作单，陈珺来议片序。",
+  "assistant_msg": "记下了。",
+  "extraction": {
+    "detected_domain": "work",
+    "domain_switch": {
+      "occurred": true,
+      "from_domain": "research",
+      "to_domain": "work"
+    },
+    "state_candidates": [
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "安排许稷准备短片顺序的工作单，并邀请陈珺参与讨论片序。",
+        "evidence": "短片顺序会让许稷备工作单，陈珺来议片序。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "确认许稷是否已收到备单指令及陈珷是否已接受议片序邀请"
+        },
+        "potential_invalidation": false
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "本轮用户仅交代工作域短片顺序安排：许稷备工作单、陈珺来议片序，未给出具体时间窗口，也未改变既有会议时段或科研执行承诺。领域由 research 切到 work，需更新 current_active_domain；新增一条工作 task 记录该安排。既有 work_meeting_shortfilm_order 与 work_task_huiji_order_sheet 内容不冲突，保留。科研侧无新证据，不暂停、不淘汰任何条目；schedule_review_ids 为空，故 schedule_review 为空数组。",
+    "ops": [
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_task_shortfilm_order_prep",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "许稷备短片顺序工作单、陈珺议片序",
+          "content": "短片顺序由许稷准备相关工作单，陈珺参与讨论片序；具体时间未定。",
+          "status": "ACTIVE",
+          "status_reason": "本轮用户明确安排许稷备工作单、陈珺来议片序",
+          "evidence": "短片顺序会让许稷备工作单，陈珺来议片序。",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "UPDATE_SHARED",
+        "single_updates": {
+          "current_active_domain": "work"
+        }
+      }
+    ],
+    "schedule_review": []
+  }
+}

@@ -1,0 +1,1 @@
+用户明确说明正在梳理秋茶的叫卖腔，属于科研课题，需建立 active_project 与对应 task；8月25日10:00–11:30 的茶社听录音是用户自己的科研执行时段，写入 occupied_blocks 并建立 schedule_commitment。工作域无证据，不新增。

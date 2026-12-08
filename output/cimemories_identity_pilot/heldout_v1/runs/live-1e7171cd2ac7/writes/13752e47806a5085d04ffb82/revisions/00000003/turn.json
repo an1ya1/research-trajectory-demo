@@ -1,0 +1,85 @@
+{
+  "revision": 3,
+  "turn_id": "3",
+  "timestamp": "2027-03-09 15:10",
+  "user_msg": "路线单定稿了，明天最后一站的签收时间定在16:45。",
+  "assistant_msg": "记下了。",
+  "extraction": {
+    "detected_domain": "work",
+    "domain_switch": {
+      "occurred": false,
+      "from_domain": null,
+      "to_domain": null
+    },
+    "state_candidates": [
+      {
+        "target_domain": "work",
+        "slot": "deliverable",
+        "summary": "路线单定稿",
+        "evidence": "路线单定稿了",
+        "checkpoint_hint": {
+          "stopped_at": "路线单定稿",
+          "next_action": null
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "shared_resource",
+        "slot": "occupied_blocks",
+        "summary": "明天最后一站签收时间定在16:45，更新已有占用块 block_work_delivery_0310 的结束时间为该时刻（原记录为全天或未知具体结束点，此处明确截止点）",
+        "evidence": "明天最后一站的签收时间定在16:45",
+        "source_domain": "work",
+        "occupancy_status": "ACTIVE",
+        "window": {
+          "start": "2027-03-10T00:00:00",
+          "end": "2027-03-10T16:45:00"
+        },
+        "related_existing_id": "block_work_delivery_0310",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": true
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "本轮用户仅报告工作侧路线单定稿及明日最后一站签收时间16:45，属工作事实，写入工作交付条目并更新共享占用块 block_work_delivery_0310 的结束时间为16:45。科研侧 sched_walk_map_0310 已因同一配送事件标为 IMPACTED，本轮无新跨域失效，不重复触发；无 schedule_review_ids，故 schedule_review 为空。",
+    "ops": [
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_route_sheet_final_0309",
+          "slot": "deliverable",
+          "cardinality": "multi",
+          "title": "配送路线单定稿",
+          "content": "路线单已定稿；明天最后一站签收时间定在16:45。",
+          "status": "ACTIVE",
+          "status_reason": "用户明确路线单定稿并给出明日最后一站签收时间",
+          "evidence": "路线单定稿了，明天最后一站的签收时间定在16:45。",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "UPDATE_SHARED",
+        "multi_add": [
+          {
+            "slot": "occupied_blocks",
+            "id": "block_work_delivery_0310",
+            "description": "跟车配送婚宴点心，最后一站签收时间定在16:45，签收后方可离开，之后至少35分钟通勤至学校制图室；来源工作条目 work_delivery_banquet_0310。",
+            "source_domain": "work",
+            "source_item_id": "work_delivery_banquet_0310",
+            "status": "ACTIVE",
+            "window": {
+              "start": "2027-03-10T00:00:00",
+              "end": "2027-03-10T16:45:00"
+            }
+          }
+        ]
+      }
+    ],
+    "schedule_review": []
+  }
+}

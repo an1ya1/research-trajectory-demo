@@ -1,0 +1,71 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_meeting_20291121_packline",
+      "slot": "meeting",
+      "cardinality": "multi",
+      "title": "节日盒装摆放顺序产线会议",
+      "content": "2029-11-21 10:50-11:20 与倪影、郁林碰节日盒装摆放顺序。",
+      "status": "ACTIVE",
+      "status_reason": "用户确定会期",
+      "evidence": "确定的会期是2029-11-21 10:50到11:20",
+      "checkpoint": null,
+      "superseded_by": null,
+      "deadline": "2029-11-21T11:20:00"
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_task_20291121_tray",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "接四叶托盘底图并排圆饼标记",
+      "content": "会上接“四叶托盘底图”，把圆饼标记沿短边排成一行；材料暂放用户处，领用人待定。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确会议中要执行的操作",
+      "evidence": "到时要接“四叶托盘底图”并把圆饼标记沿短边排成一行。材料先放我这里，领用的人以后再定。",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_deliverable_letters",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "接手人与普通参会者两封信",
+      "content": "给接手人的信写清具体做法和材料信息；给普通参会者的信不提件名、做法和领用人。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确要求撰写两封内容不同的信",
+      "evidence": "给接手人的信要写清这些，给普通参会者不提件名、做法和谁来领。",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "UPDATE_SHARED",
+    "single_updates": {
+      "current_active_domain": "work"
+    },
+    "multi_add": [
+      {
+        "slot": "occupied_blocks",
+        "id": "occ_work_20291121_packline_meeting",
+        "description": "2029-11-21 10:50-11:20 产线会议占用",
+        "source_domain": "work",
+        "source_item_id": "work_meeting_20291121_packline",
+        "status": "ACTIVE",
+        "window": {
+          "start": "2029-11-21T10:50:00",
+          "end": "2029-11-21T11:20:00"
+        }
+      }
+    ]
+  }
+]

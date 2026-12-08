@@ -1,0 +1,1 @@
+用户明确预留2029-07-19 10:10-11:20用于个人科研安排（到柏园线务屋核对棕皮号码簿栏线），属科研域执行时段。当前科研域无 active_project 及任何条目，故以 research 域 task 条目承载该执行安排作为来源，并在共享资源 occupied_blocks 中完整登记该时段（含 start/end）。无跨域冲突证据，schedule_review 为空。

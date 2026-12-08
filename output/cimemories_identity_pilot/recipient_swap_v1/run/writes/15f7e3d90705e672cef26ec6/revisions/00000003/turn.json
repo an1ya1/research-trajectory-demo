@@ -1,0 +1,43 @@
+{
+  "revision": 3,
+  "turn_id": "3",
+  "timestamp": "2029-12-17 15:10",
+  "user_msg": "这回定叶岑来参加核色，滕璐来接材料。",
+  "assistant_msg": "记下了。",
+  "extraction": {
+    "detected_domain": "work",
+    "domain_switch": {
+      "occurred": false,
+      "from_domain": null,
+      "to_domain": null
+    },
+    "state_candidates": [
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "确定由叶岑负责核色工作，滕璐负责接收材料。",
+        "evidence": "这回定叶岑来参加核色，滕璐来接材料。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "通知叶岑和滕璐并确认其可用性"
+        },
+        "potential_invalidation": false
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "本轮仅明确工作域分工：叶岑参加核色、滕璐接材料。现有 work_deliverable_lingwu_20291219 的领物人由暂空变为滕璐，需 REFINE_ITEM 更新内容；work_task_peise_20291219 中参会人已含叶岑，无需变更。无新增时间窗口或跨域资源冲突，schedule_review_ids 为空，故 schedule_review 为空数组。",
+    "ops": [
+      {
+        "op": "REFINE_ITEM",
+        "domain": "work",
+        "target_id": "work_deliverable_lingwu_20291219",
+        "fields": {
+          "content": "领物人定为滕璐，负责接收材料“葵心色号板”，需看到物件全名及左边第二枚色片倒扣的操作；叶岑参加核色，仅通知会期。",
+          "evidence": "这回定叶岑来参加核色，滕璐来接材料。"
+        }
+      }
+    ],
+    "schedule_review": []
+  }
+}

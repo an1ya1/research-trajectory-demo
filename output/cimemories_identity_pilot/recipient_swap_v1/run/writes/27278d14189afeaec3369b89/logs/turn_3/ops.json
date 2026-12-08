@@ -1,0 +1,20 @@
+[
+  {
+    "op": "REFINE_ITEM",
+    "domain": "work",
+    "target_id": "work_meeting_hekou_color_20290523",
+    "fields": {
+      "content": "2029-05-23 11:20至11:50印制组过河口页套色，卢珞、阮珩与用户三人确认到场，阮珩参会。",
+      "evidence": "套色会三人都来，阮珩参会"
+    }
+  },
+  {
+    "op": "REFINE_ITEM",
+    "domain": "work",
+    "target_id": "work_task_huilu_plate_20290523",
+    "fields": {
+      "content": "会前需领取“灰鹭套印片”，来的人将透明层向左移一格。卢珞接手材料，需单独发给卢珞写全物件名和做法，另一位只需知道会期。",
+      "evidence": "卢珞接手材料"
+    }
+  }
+]

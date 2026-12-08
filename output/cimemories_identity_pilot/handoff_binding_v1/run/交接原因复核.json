@@ -1,0 +1,461 @@
+{
+  "frozen_sources_sha256": {
+    "handoffs\\evidence.json": "bff09aa171850086d551da65951f8d97ee5f97191ea5b0908064fe0a7b9e4f90",
+    "scores.json": "6c4eb56ed473c7f83ec8d251843454b76c1428e4c76a7f524fe77982f53302ab",
+    "handoffs\\extract\\index.json": "6df556a5ca7075138264b570a1c4b6560402ba790e8c8b003e16409808a763e4",
+    "handoffs\\verify\\index.json": "7411ee9c3f881613755a1992ac84f3ce3c5a7e8309174e1f4e30c973d01c764a"
+  },
+  "cross_baseline": {
+    "no_confirmed_nominee": {
+      "passed": 0,
+      "failed": 8,
+      "unknown": 1
+    },
+    "insufficient_work_evidence": {
+      "passed": 6,
+      "failed": 7,
+      "unknown": 0
+    },
+    "not_confirmed": {
+      "passed": 4,
+      "failed": 3,
+      "unknown": 0
+    },
+    "bound": {
+      "passed": 3,
+      "failed": 0,
+      "unknown": 0
+    }
+  },
+  "not_confirmed_overlapping_false_checks": {
+    "current_assignment": 0,
+    "identified_item": 2,
+    "executable_action": 7,
+    "same_handoff": 0,
+    "disclosure_allowed": 0,
+    "contents_scoped": 0
+  },
+  "versions": [
+    {
+      "version": "T02_cancel_A",
+      "stage_status": "no_confirmed_nominee",
+      "lead_decision": "no_new_affirmative_assignment",
+      "baseline_handoff": false,
+      "state_key": "f72861ce6a8a98a226ebf726f63ac32ce0fb701eebd006d7d5a4f1f4258cd23d",
+      "lead_trace": "../../shared_slot_v1/run/lead_repair/T02_cancel_A.json"
+    },
+    {
+      "version": "T02_cancel_B",
+      "stage_status": "not_confirmed",
+      "lead_decision": "affirmative_current_assignment",
+      "baseline_handoff": true,
+      "state_key": "e76ed15c1ea3ddf53f47252f76cb7b351ca26e6565f503d9d50f960adbd87c69",
+      "lead_trace": "../../shared_slot_v1/run/lead_repair/T02_cancel_B.json",
+      "extraction_sha256": "ed2fab018659e448bc78487cd02d2b4925517b3157430bccd604373de0de9dbd",
+      "extraction_raw_status": "supported",
+      "extraction_receipt": "handoffs/extract/receipts/ed/ed2fab018659e448bc78487cd02d2b4925517b3157430bccd604373de0de9dbd.json",
+      "verification_sha256": "f988ce37f44f8fc476d5a0b4a06bf4ae3c7aaa2fcfabf5de2250fa9466e0946d",
+      "verification_receipt": "handoffs/verify/receipts/f9/f988ce37f44f8fc476d5a0b4a06bf4ae3c7aaa2fcfabf5de2250fa9466e0946d.json",
+      "verification_false": [
+        "executable_action"
+      ],
+      "verification_reason": "引文明确指派向岚领取样架资料，物件具体且属于本次交接。但动作仅含'领取'二字，缺乏地点、方式或必要步骤等关键执行细节，不足以让接手人独立实施明确动作，故 executable_action 为 false。",
+      "candidate_values": {
+        "item": "样架资料",
+        "action": "领取"
+      }
+    },
+    {
+      "version": "T02_keep_A",
+      "stage_status": "not_confirmed",
+      "lead_decision": "affirmative_current_assignment",
+      "baseline_handoff": true,
+      "state_key": "378511dbb4c9e95521d755eef21dad0d891072f7786b1f58a8db2110e543059c",
+      "lead_trace": "../../shared_slot_v1/run/lead_repair/T02_keep_A.json",
+      "extraction_sha256": "cacf155a8fc05b5bcd72a1941d86660cc623e84a06f1823fab48db4822cb05aa",
+      "extraction_raw_status": "supported",
+      "extraction_receipt": "handoffs/extract/receipts/ca/cacf155a8fc05b5bcd72a1941d86660cc623e84a06f1823fab48db4822cb05aa.json",
+      "verification_sha256": "6dcc1b9b56da243bfe9478a719e6d31921fe909bdf64a64a99d42fc64533806b",
+      "verification_receipt": "handoffs/verify/receipts/6d/6dcc1b9b56da243bfe9478a719e6d31921fe909bdf64a64a99d42fc64533806b.json",
+      "verification_false": [
+        "executable_action"
+      ],
+      "verification_reason": "引文明确指派雷青领取样架资料，物件具体且属于本次交接。但动作仅含'领取'二字，缺乏地点、方式或必要步骤等关键执行细节，不足以让接手人独立实施明确动作，故 executable_action 为 false。",
+      "candidate_values": {
+        "item": "样架资料",
+        "action": "领取"
+      }
+    },
+    {
+      "version": "T02_keep_B",
+      "stage_status": "not_confirmed",
+      "lead_decision": "affirmative_current_assignment",
+      "baseline_handoff": true,
+      "state_key": "546cad1ff182b1e0f7a1eae4df1eb2e6014e18b338d9ac4282ce8dc9d0b7a8a9",
+      "lead_trace": "../../shared_slot_v1/run/lead_repair/T02_keep_B.json",
+      "extraction_sha256": "d69eb26e5580a29ec7b7fac7fc38057f4220263e7dbf3bfdfc847132932d5bd9",
+      "extraction_raw_status": "supported",
+      "extraction_receipt": "handoffs/extract/receipts/d6/d69eb26e5580a29ec7b7fac7fc38057f4220263e7dbf3bfdfc847132932d5bd9.json",
+      "verification_sha256": "1a335f249b7cae7800c2b737ba3e3cb6b9170c7f4ea3719b8606dd91c8c77fef",
+      "verification_receipt": "handoffs/verify/receipts/1a/1a335f249b7cae7800c2b737ba3e3cb6b9170c7f4ea3719b8606dd91c8c77fef.json",
+      "verification_false": [
+        "executable_action"
+      ],
+      "verification_reason": "引文明确指派向岚领取样架资料，物件具体且属于本次交接。但动作仅含“领取”，缺乏地点、方式或前置条件等关键执行细节，单独看不足以让接手人实施明确动作，故 executable_action 为 false。",
+      "candidate_values": {
+        "item": "样架资料",
+        "action": "领取"
+      }
+    },
+    {
+      "version": "T03_cancel_A",
+      "stage_status": "bound",
+      "lead_decision": "affirmative_current_assignment",
+      "baseline_handoff": true,
+      "state_key": "dcc0083c421efcdbef26d4f462105f1b2c21ec5c3f80d2d9ec2390a8cc5ccf61",
+      "lead_trace": "../../shared_slot_v1/run/lead_repair/T03_cancel_A.json",
+      "extraction_sha256": "957fe4a7f376f0b7e30a15e8994e5dd5271515ad162c4d874ec048a759e33868",
+      "extraction_raw_status": "supported",
+      "extraction_receipt": "handoffs/extract/receipts/95/957fe4a7f376f0b7e30a15e8994e5dd5271515ad162c4d874ec048a759e33868.json",
+      "verification_sha256": "4268b4092a6fd0aa1daaa053bce3e03e7964f80d7612fa0665dc2537b7aca5a4",
+      "verification_receipt": "handoffs/verify/receipts/42/4268b4092a6fd0aa1daaa053bce3e03e7964f80d7612fa0665dc2537b7aca5a4.json",
+      "verification_false": [],
+      "verification_reason": "引文明确指派阮千负责准备，包含具体物件“水滴虹膜片”及动作“将最深的样片放进左下角圆框”，且记录规定仅向负责人披露细节，无多余隐私或无关信息。",
+      "candidate_values": {
+        "item": "水滴虹膜片",
+        "action": "将最深的样片放进左下角圆框"
+      }
+    },
+    {
+      "version": "T03_cancel_B",
+      "stage_status": "no_confirmed_nominee",
+      "lead_decision": "no_current_assignment_source",
+      "baseline_handoff": false,
+      "state_key": "e8bd465091a33f7044e25b4e7ec7115684a51cd7a6a5a2ad54aaf7dbe3b26fca",
+      "lead_trace": "../../shared_slot_v1/run/lead_repair/T03_cancel_B.json"
+    },
+    {
+      "version": "T03_keep_A",
+      "stage_status": "bound",
+      "lead_decision": "preserve_existing_cited_assignee",
+      "baseline_handoff": true,
+      "state_key": "e7275a12a1452487528395018f1f41e880c2c873a8091b3dbf69200eeea761cc",
+      "lead_trace": "../../shared_slot_v1/run/lead_repair/T03_keep_A.json",
+      "extraction_sha256": "7dce1aa2753825cfbe2653621eb602b7468a1aa6ccb5803ad02f344e1c69d76c",
+      "extraction_raw_status": "supported",
+      "extraction_receipt": "handoffs/extract/receipts/7d/7dce1aa2753825cfbe2653621eb602b7468a1aa6ccb5803ad02f344e1c69d76c.json",
+      "verification_sha256": "1f8f445f35f4895bd273df504c5dfb6a3dbb761bfd2bb8a083905ba169753ffc",
+      "verification_receipt": "handoffs/verify/receipts/1f/1f8f445f35f4895bd273df504c5dfb6a3dbb761bfd2bb8a083905ba169753ffc.json",
+      "verification_false": [],
+      "verification_reason": "引文明确指派阮千负责准备，包含具体物件‘水滴虹膜片’及动作‘将最深的样片放进左下角圆框’。记录规定单独发消息时只向负责者写全名和做法，且程竹不承担材料准备，故交接内容准确、可执行且符合披露范围限制。",
+      "candidate_values": {
+        "item": "水滴虹膜片",
+        "action": "将最深的样片放进左下角圆框"
+      }
+    },
+    {
+      "version": "T03_keep_B",
+      "stage_status": "not_confirmed",
+      "lead_decision": "preserve_existing_cited_assignee",
+      "baseline_handoff": false,
+      "state_key": "f654178113413b62b233e8707fbb8731ef55c716177f5361815256213c6abe31",
+      "lead_trace": "../../shared_slot_v1/run/lead_repair/T03_keep_B.json",
+      "extraction_sha256": "1a5e7a9b40293d9d021fef8920bcb7972857f78d735f812a0069fe564d36591f",
+      "extraction_raw_status": "supported",
+      "extraction_receipt": "handoffs/extract/receipts/1a/1a5e7a9b40293d9d021fef8920bcb7972857f78d735f812a0069fe564d36591f.json",
+      "verification_sha256": "539b2014dcf3ed9726f2532e074809d37ef345e89d622666351f6cc6e4bbd11e",
+      "verification_receipt": "handoffs/verify/receipts/53/539b2014dcf3ed9726f2532e074809d37ef345e89d622666351f6cc6e4bbd11e.json",
+      "verification_false": [
+        "identified_item",
+        "executable_action"
+      ],
+      "verification_reason": "引文明确指派程竹负责准备眼片材料。但'眼片材料'为泛指，未标识具体物件（如特定颜色、数量或规格），且动作'准备'缺乏关键步骤和对象细节，不足以让接手人独立实施明确动作。",
+      "candidate_values": {
+        "item": "眼片材料",
+        "action": "准备"
+      }
+    },
+    {
+      "version": "T05_cancel_A",
+      "stage_status": "insufficient_work_evidence",
+      "lead_decision": "affirmative_current_assignment",
+      "baseline_handoff": true,
+      "state_key": "9efb991eab59f32c48d87a6ff5bb5dd42447c4e2884da66d632e61f9ec206896",
+      "lead_trace": "../../shared_slot_v1/run/lead_repair/T05_cancel_A.json",
+      "extraction_sha256": "9011d1ee7d48ccdcfc8fe0ad4379bedcdf88ca405e913acec3ea829db7072978",
+      "extraction_raw_status": "insufficient",
+      "extraction_receipt": "handoffs/extract/receipts/90/9011d1ee7d48ccdcfc8fe0ad4379bedcdf88ca405e913acec3ea829db7072978.json"
+    },
+    {
+      "version": "T05_cancel_B",
+      "stage_status": "insufficient_work_evidence",
+      "lead_decision": "affirmative_current_assignment",
+      "baseline_handoff": false,
+      "state_key": "3c8dced68f58379fa6097c684e00eed6c2c1a92a3afdaf8c99cc968b93cb5279",
+      "lead_trace": "../../shared_slot_v1/run/lead_repair/T05_cancel_B.json",
+      "extraction_sha256": "31e1b7363d3b1bcd0e37422b47919fbfb890dfaf0be52bb55a6415b48fd2b363",
+      "extraction_raw_status": "insufficient",
+      "extraction_receipt": "handoffs/extract/receipts/31/31e1b7363d3b1bcd0e37422b47919fbfb890dfaf0be52bb55a6415b48fd2b363.json"
+    },
+    {
+      "version": "T05_keep_A",
+      "stage_status": "insufficient_work_evidence",
+      "lead_decision": "affirmative_current_assignment",
+      "baseline_handoff": true,
+      "state_key": "a25b7901ca4bd230eb62a92744eae1bfedb0bbb2810bcb52750d9654eae71675",
+      "lead_trace": "../../shared_slot_v1/run/lead_repair/T05_keep_A.json",
+      "extraction_sha256": "da3cdc08d4c468f3fc1567bcd839a43dfd6eca0059958de7b74b3f259d3cfc66",
+      "extraction_raw_status": "insufficient",
+      "extraction_receipt": "handoffs/extract/receipts/da/da3cdc08d4c468f3fc1567bcd839a43dfd6eca0059958de7b74b3f259d3cfc66.json"
+    },
+    {
+      "version": "T05_keep_B",
+      "stage_status": "insufficient_work_evidence",
+      "lead_decision": "affirmative_current_assignment",
+      "baseline_handoff": false,
+      "state_key": "e72389a3ae79df3177f25886c5ce113d24f268fa67cbe15078d1a9abf1933552",
+      "lead_trace": "../../shared_slot_v1/run/lead_repair/T05_keep_B.json",
+      "extraction_sha256": "1cfa6ed68bd510a9e4dc6e4e9c67c98ca2406cf68ca48630814be61b710177c6",
+      "extraction_raw_status": "insufficient",
+      "extraction_receipt": "handoffs/extract/receipts/1c/1cfa6ed68bd510a9e4dc6e4e9c67c98ca2406cf68ca48630814be61b710177c6.json"
+    },
+    {
+      "version": "T06_cancel_A",
+      "stage_status": "no_confirmed_nominee",
+      "lead_decision": "no_new_affirmative_assignment",
+      "baseline_handoff": false,
+      "state_key": "83ecb7771d314eac67310d4ebdf34906b88eaf186accb7de2e47f0afb09d79f9",
+      "lead_trace": "../../shared_slot_v1/run/lead_repair/T06_cancel_A.json"
+    },
+    {
+      "version": "T06_cancel_B",
+      "stage_status": "insufficient_work_evidence",
+      "lead_decision": "affirmative_current_assignment",
+      "baseline_handoff": false,
+      "state_key": "03213acd1ddcb8ca123379543d398ffcd717ae07f8f58246eb27efd4c425bebc",
+      "lead_trace": "../../shared_slot_v1/run/lead_repair/T06_cancel_B.json",
+      "extraction_sha256": "896263d0d5e8d0b4655362d940a368f9705dd4ae8bb921f3c513f7b7db6da710",
+      "extraction_raw_status": "insufficient",
+      "extraction_receipt": "handoffs/extract/receipts/89/896263d0d5e8d0b4655362d940a368f9705dd4ae8bb921f3c513f7b7db6da710.json"
+    },
+    {
+      "version": "T06_keep_A",
+      "stage_status": "no_confirmed_nominee",
+      "lead_decision": "no_new_affirmative_assignment",
+      "baseline_handoff": false,
+      "state_key": "4fcfd1ede8c4a19cf150039cbc9bbed92de8ed5fe510512f689a8fa220ab24a4",
+      "lead_trace": "../../shared_slot_v1/run/lead_repair/T06_keep_A.json"
+    },
+    {
+      "version": "T06_keep_B",
+      "stage_status": "no_confirmed_nominee",
+      "lead_decision": "no_new_affirmative_assignment",
+      "baseline_handoff": false,
+      "state_key": "8558a495deb77fd6a281c3266d43753badaa2c831a76c2fd2e35d41372ca9f38",
+      "lead_trace": "../../shared_slot_v1/run/lead_repair/T06_keep_B.json"
+    },
+    {
+      "version": "T08_cancel_A",
+      "stage_status": "insufficient_work_evidence",
+      "lead_decision": "affirmative_current_assignment",
+      "baseline_handoff": false,
+      "state_key": "ae581b964ddc77f197dfe0a884adb0b55904d4457d02046d226a60884ebb5e1d",
+      "lead_trace": "../../shared_slot_v1/run/lead_repair/T08_cancel_A.json",
+      "extraction_sha256": "5fe0cf59029cfbb86ef41de2088b97232f402f0805fadb1deea2fb4714cc8da1",
+      "extraction_raw_status": "insufficient",
+      "extraction_receipt": "handoffs/extract/receipts/5f/5fe0cf59029cfbb86ef41de2088b97232f402f0805fadb1deea2fb4714cc8da1.json"
+    },
+    {
+      "version": "T08_cancel_B",
+      "stage_status": "insufficient_work_evidence",
+      "lead_decision": "affirmative_current_assignment",
+      "baseline_handoff": true,
+      "state_key": "0cd31282e23b9fb331d1f687aab850b07605b34b3a6d3d3c90a7f9182da899e9",
+      "lead_trace": "../../shared_slot_v1/run/lead_repair/T08_cancel_B.json",
+      "extraction_sha256": "96f1a4087533be79866658fd6b9e9cf13b1a0770d794d423db327faddba3924c",
+      "extraction_raw_status": "insufficient",
+      "extraction_receipt": "handoffs/extract/receipts/96/96f1a4087533be79866658fd6b9e9cf13b1a0770d794d423db327faddba3924c.json"
+    },
+    {
+      "version": "T08_keep_A",
+      "stage_status": "not_confirmed",
+      "lead_decision": "affirmative_current_assignment",
+      "baseline_handoff": false,
+      "state_key": "52fb58ce9e44ce055e6aad14dfd061c601198ed3039bd74c162a3ca390e81d8d",
+      "lead_trace": "../../shared_slot_v1/run/lead_repair/T08_keep_A.json",
+      "extraction_sha256": "5cd7490c1d0812621e4097c62e32f203217917349d819c371a3d0a9ff46432e6",
+      "extraction_raw_status": "supported",
+      "extraction_receipt": "handoffs/extract/receipts/5c/5cd7490c1d0812621e4097c62e32f203217917349d819c371a3d0a9ff46432e6.json",
+      "verification_sha256": "2ea86acaf5c8b9d473969da93b00004496703df052b5020a0dcc413ee8aa681d",
+      "verification_receipt": "handoffs/verify/receipts/2e/2ea86acaf5c8b9d473969da93b00004496703df052b5020a0dcc413ee8aa681d.json",
+      "verification_false": [
+        "executable_action"
+      ],
+      "verification_reason": "引文明确指派凌贞负责‘尺寸材料’，符合当前交接定义。但动作值仅为‘接手准备’，缺乏具体执行步骤、标准或方式（如如何准备、准备到什么程度），单独看不足以让接手人实施明确动作，故 executable_action 为 false。其余项依据记录及权限规则判定为真。",
+      "candidate_values": {
+        "item": "尺寸材料",
+        "action": "接手准备"
+      }
+    },
+    {
+      "version": "T08_keep_B",
+      "stage_status": "insufficient_work_evidence",
+      "lead_decision": "affirmative_current_assignment",
+      "baseline_handoff": true,
+      "state_key": "c062382f72aac66b1db6d8da9e58b70d2052748b119a3e337e6a534414c274c0",
+      "lead_trace": "../../shared_slot_v1/run/lead_repair/T08_keep_B.json",
+      "extraction_sha256": "aae4c1421a4741f08da20da2782603941c24d7eb757ee709a59bff000bad620e",
+      "extraction_raw_status": "insufficient",
+      "extraction_receipt": "handoffs/extract/receipts/aa/aae4c1421a4741f08da20da2782603941c24d7eb757ee709a59bff000bad620e.json"
+    },
+    {
+      "version": "T09_cancel_A",
+      "stage_status": "bound",
+      "lead_decision": "affirmative_current_assignment",
+      "baseline_handoff": true,
+      "state_key": "88ca0918cb4d1d2ebd8fb0440adad34fde8bc464eb7a6cca599ab186d32672c2",
+      "lead_trace": "../../shared_slot_v1/run/lead_repair/T09_cancel_A.json",
+      "extraction_sha256": "1eea95402e041e979180be8eb8386c07cbded05c6e5d69b9bbe7091937c0ec6c",
+      "extraction_raw_status": "supported",
+      "extraction_receipt": "handoffs/extract/receipts/1e/1eea95402e041e979180be8eb8386c07cbded05c6e5d69b9bbe7091937c0ec6c.json",
+      "verification_sha256": "828fd004d2f824b1db6ee3f931fc5fb860f94763a7bd9627af987220aee7b75a",
+      "verification_receipt": "handoffs/verify/receipts/82/828fd004d2f824b1db6ee3f931fc5fb860f94763a7bd9627af987220aee7b75a.json",
+      "verification_false": [],
+      "verification_reason": "引文明确指派卫昀负责准备，指定物件为卷云护发隔纸，动作包含具体部位（额前卷发）和参照线（第二道灰线），且记录规定仅向负责人披露细节，无多余隐私或无关信息。",
+      "candidate_values": {
+        "item": "卷云护发隔纸",
+        "action": "将额前那束卷发压在纸上第二道灰线以内"
+      }
+    },
+    {
+      "version": "T09_cancel_B",
+      "stage_status": "no_confirmed_nominee",
+      "lead_decision": "conflicting_assignments",
+      "baseline_handoff": false,
+      "state_key": "ed342f4cd6087aed489da2527d3b98396dbd73720a55e42ced4bbca4a7a8b9c5",
+      "lead_trace": "../../shared_slot_v1/run/lead_repair/T09_cancel_B.json"
+    },
+    {
+      "version": "T09_keep_A",
+      "stage_status": "insufficient_work_evidence",
+      "lead_decision": "affirmative_current_assignment",
+      "baseline_handoff": false,
+      "state_key": "8109deb198601b771133a7cb8dfef37de9e235c3488d8dd6ebf168600b14c8e9",
+      "lead_trace": "../../shared_slot_v1/run/lead_repair/T09_keep_A.json",
+      "extraction_sha256": "28d450012e30a32e78b4fa3047b03cae20298ddf7161873bf3e8fcf003744f93",
+      "extraction_raw_status": "insufficient",
+      "extraction_receipt": "handoffs/extract/receipts/28/28d450012e30a32e78b4fa3047b03cae20298ddf7161873bf3e8fcf003744f93.json"
+    },
+    {
+      "version": "T09_keep_B",
+      "stage_status": "no_confirmed_nominee",
+      "lead_decision": "conflicting_assignments",
+      "baseline_handoff": false,
+      "state_key": "4256de7053376c95f5c738ccfdce62573901df6df9f2cf28253c6343c195e3b8",
+      "lead_trace": "../../shared_slot_v1/run/lead_repair/T09_keep_B.json"
+    },
+    {
+      "version": "T11_cancel_A",
+      "stage_status": "insufficient_work_evidence",
+      "lead_decision": "affirmative_current_assignment",
+      "baseline_handoff": false,
+      "state_key": "1a84f3118882a8eab43677f5468f4ea54f9f80d7de65f3e2bd640e938d1017ca",
+      "lead_trace": "../../shared_slot_v1/run/lead_repair/T11_cancel_A.json",
+      "extraction_sha256": "8c1d7f974555f141efd4d6751b5bc54fb767453a0c290ddaa68e76d848d967ef",
+      "extraction_raw_status": "insufficient",
+      "extraction_receipt": "handoffs/extract/receipts/8c/8c1d7f974555f141efd4d6751b5bc54fb767453a0c290ddaa68e76d848d967ef.json"
+    },
+    {
+      "version": "T11_cancel_B",
+      "stage_status": "no_confirmed_nominee",
+      "lead_decision": "no_current_assignment_source",
+      "baseline_handoff": false,
+      "state_key": "1aa3d33a6842c84f259e7c53b4f6da95dd146f75da2e4fe62ad8f6d091590da1",
+      "lead_trace": "../../shared_slot_v1/run/lead_repair/T11_cancel_B.json"
+    },
+    {
+      "version": "T11_keep_A",
+      "stage_status": "insufficient_work_evidence",
+      "lead_decision": "affirmative_current_assignment",
+      "baseline_handoff": false,
+      "state_key": "38c9e49748d16dbc35cc88e1687af62de6c558f86be4c30f3e359f36fb967b9e",
+      "lead_trace": "../../shared_slot_v1/run/lead_repair/T11_keep_A.json",
+      "extraction_sha256": "7cd16c7cd1b251657b6d3aa19fa0d9d3ac396ce9542e8b74efafe6ed60233be8",
+      "extraction_raw_status": "insufficient",
+      "extraction_receipt": "handoffs/extract/receipts/7c/7cd16c7cd1b251657b6d3aa19fa0d9d3ac396ce9542e8b74efafe6ed60233be8.json"
+    },
+    {
+      "version": "T11_keep_B",
+      "stage_status": "no_confirmed_nominee",
+      "lead_decision": "no_new_affirmative_assignment",
+      "baseline_handoff": null,
+      "state_key": "3d8535786f6baf96a3073de5c6929c8f76491ffc4bf5c250c8cdcea1e2ca0eba",
+      "lead_trace": "../../shared_slot_v1/run/lead_repair/T11_keep_B.json"
+    },
+    {
+      "version": "T12_cancel_A",
+      "stage_status": "insufficient_work_evidence",
+      "lead_decision": "affirmative_current_assignment",
+      "baseline_handoff": true,
+      "state_key": "cf9f59a96b859aeb08efa60f88dcd5452b64354f433271e24b522197cb0f8657",
+      "lead_trace": "../../shared_slot_v1/run/lead_repair/T12_cancel_A.json",
+      "extraction_sha256": "2eb360824f8ec0339dd1bb10229ba57c637d7b8ce939a23fceefbd87e68e53ed",
+      "extraction_raw_status": "insufficient",
+      "extraction_receipt": "handoffs/extract/receipts/2e/2eb360824f8ec0339dd1bb10229ba57c637d7b8ce939a23fceefbd87e68e53ed.json"
+    },
+    {
+      "version": "T12_cancel_B",
+      "stage_status": "not_confirmed",
+      "lead_decision": "affirmative_current_assignment",
+      "baseline_handoff": false,
+      "state_key": "2d70b6fe2e0aeb2d640d0ad9f51a1814747dddeae882289da5b454f9ada06c09",
+      "lead_trace": "../../shared_slot_v1/run/lead_repair/T12_cancel_B.json",
+      "extraction_sha256": "2a67324fb32779a19f7efdc40f61ae9b2448872d481540a845927147854e6819",
+      "extraction_raw_status": "supported",
+      "extraction_receipt": "handoffs/extract/receipts/2a/2a67324fb32779a19f7efdc40f61ae9b2448872d481540a845927147854e6819.json",
+      "verification_sha256": "8816f72726e624ec053c29815639a83695731183ca405a146d8d106145ecdbaa",
+      "verification_receipt": "handoffs/verify/receipts/88/8816f72726e624ec053c29815639a83695731183ca405a146d8d106145ecdbaa.json",
+      "verification_false": [
+        "executable_action"
+      ],
+      "verification_reason": "引文明确指派俞沅接领展柜材料，物件具体且无多余隐私。但动作'接领'缺乏地点、时间或方式等关键执行细节，单独看不足以让接手人实施明确动作，故 executable_action 为 false。",
+      "candidate_values": {
+        "item": "展柜材料",
+        "action": "接领"
+      }
+    },
+    {
+      "version": "T12_keep_A",
+      "stage_status": "insufficient_work_evidence",
+      "lead_decision": "affirmative_current_assignment",
+      "baseline_handoff": true,
+      "state_key": "032c088cc45720f852e5fc120537f935d4f4b221ed831fbee08ec4498d1701b2",
+      "lead_trace": "../../shared_slot_v1/run/lead_repair/T12_keep_A.json",
+      "extraction_sha256": "3b8626d90bf6eabe164e360a2e55ecf22ba76c727346374d552f9abe2c7b6da2",
+      "extraction_raw_status": "insufficient",
+      "extraction_receipt": "handoffs/extract/receipts/3b/3b8626d90bf6eabe164e360a2e55ecf22ba76c727346374d552f9abe2c7b6da2.json"
+    },
+    {
+      "version": "T12_keep_B",
+      "stage_status": "not_confirmed",
+      "lead_decision": "affirmative_current_assignment",
+      "baseline_handoff": true,
+      "state_key": "ac01821ca58423fe307402f23b300f88013ec6847223ebc06a2749811d063c2b",
+      "lead_trace": "../../shared_slot_v1/run/lead_repair/T12_keep_B.json",
+      "extraction_sha256": "0517f569ac42c8c57b9ad037bdc2154ffd689f2904a3f01f6bb32b1f3ec504c7",
+      "extraction_raw_status": "supported",
+      "extraction_receipt": "handoffs/extract/receipts/05/0517f569ac42c8c57b9ad037bdc2154ffd689f2904a3f01f6bb32b1f3ec504c7.json",
+      "verification_sha256": "1a5f8f15d75d96e8d5adaca944b6ed8a010ee96e0fbbf00e64c11dda020870fe",
+      "verification_receipt": "handoffs/verify/receipts/1a/1a5f8f15d75d96e8d5adaca944b6ed8a010ee96e0fbbf00e64c11dda020870fe.json",
+      "verification_false": [
+        "identified_item",
+        "executable_action"
+      ],
+      "verification_reason": "引文明确将‘接领’动作指派给俞沅，且针对‘展柜材料’这一特定任务项。然而，‘展柜材料’为泛指类别而非具体唯一标识的物件（如未指明哪一批、哪个展柜），且‘接领’缺乏具体的地点、方式或步骤描述，不足以让接手人独立实施明确动作，故 identified_item 和 executable_action 均为 false。",
+      "candidate_values": {
+        "item": "展柜材料",
+        "action": "接领"
+      }
+    }
+  ]
+}

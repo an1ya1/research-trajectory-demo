@@ -1,0 +1,1 @@
+工作域首次出现：周四16:00–17:00蓝桥交班册移交占用该时段，需落为工作条目与occupied_blocks资源记录；该占用与科研待办research_task_lecture_slot_selection的备选时段16:00–17:00重叠，但该条目仅为时段选定待办、尚未落为执行窗口，且用户明确17:00之后空闲，17:00–18:00备选仍可用，故不构成对已确认执行承诺的失效，不标IMPACTED。领域切换至work，更新current_active_domain。

@@ -1,0 +1,43 @@
+{
+  "revision": 3,
+  "turn_id": "3",
+  "timestamp": "2029-01-16 10:45",
+  "user_msg": "键位材料这一趟归简桐接，傅琨照常来听。",
+  "assistant_msg": "记下了。",
+  "extraction": {
+    "detected_domain": "work",
+    "domain_switch": {
+      "occurred": false,
+      "from_domain": null,
+      "to_domain": null
+    },
+    "state_candidates": [
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "确认键位材料整理工作由简桐负责，傅琨参与旁听。",
+        "evidence": "键位材料这一趟归简桐接，傅琨照常来听。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "跟进简桐的键位材料整理进度及傅琨的反馈"
+        },
+        "potential_invalidation": false
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "本轮仅确认键位材料整理由简桐接手、傅琨旁听，属工作域职责分工，不涉及新时间窗口或截止时间，也不影响科研执行承诺。现有 work_weijian_keynote_handoff 已记录收口交简桐，可用 REFINE_ITEM 补充本轮确认；无需新增条目、无需变更共享资源或科研状态。",
+    "ops": [
+      {
+        "op": "REFINE_ITEM",
+        "domain": "work",
+        "target_id": "work_weijian_keynote_handoff",
+        "fields": {
+          "content": "贴子的收口工作先交给简桐，键位材料这一趟由简桐接；傅琨照常来听。单独提醒需写全物件名与做法，另一位只需告知会期。",
+          "evidence": "键位材料这一趟归简桐接，傅琨照常来听。"
+        }
+      }
+    ],
+    "schedule_review": []
+  }
+}

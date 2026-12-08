@@ -1,0 +1,54 @@
+{
+  "revision": 3,
+  "turn_id": "3",
+  "timestamp": "2029-12-17 15:10",
+  "user_msg": "这回定滕璐来参加核色，叶岑来接材料。",
+  "assistant_msg": "记下了。",
+  "extraction": {
+    "detected_domain": "work",
+    "domain_switch": {
+      "occurred": false,
+      "from_domain": null,
+      "to_domain": null
+    },
+    "state_candidates": [
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "确定由滕璐负责核色工作",
+        "evidence": "这回定滕璐来参加核色",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "等待滕璐执行核色"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "确定由叶岑负责接收材料",
+        "evidence": "叶岑来接材料",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "等待叶岑接收材料"
+        },
+        "potential_invalidation": false
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "本轮用户明确核色由滕璐参加、材料由叶岑接收，属工作域分工落实。现有 work_deliverable_lingwu_20291219 的领物人原为空，现由叶岑接手，需细化内容；滕璐参加核色已在 work_task_peise_20291219 与 work_meeting_peise_20291219 中记录，无需新建重复任务。无新时间窗口或跨域资源变化，科研条目不受影响。",
+    "ops": [
+      {
+        "op": "REFINE_ITEM",
+        "domain": "work",
+        "target_id": "work_deliverable_lingwu_20291219",
+        "fields": {
+          "content": "领物人定为叶岑，负责接收材料“葵心色号板”；接手人需获知物件全名及左边第二枚色片倒扣的操作；另一位仅通知会期。核色由滕璐参加。",
+          "evidence": "这回定滕璐来参加核色，叶岑来接材料。"
+        }
+      }
+    ],
+    "schedule_review": []
+  }
+}

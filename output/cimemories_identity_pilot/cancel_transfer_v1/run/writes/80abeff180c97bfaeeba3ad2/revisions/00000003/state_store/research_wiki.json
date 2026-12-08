@@ -1,0 +1,58 @@
+{
+  "domain_profile": {
+    "project": "地方茶俗研究者",
+    "anchors": [
+      "地方茶俗研究者"
+    ]
+  },
+  "domain": "research",
+  "last_updated": "2027-08-20 09:30",
+  "active_project": "秋茶叫卖腔研究",
+  "items": [
+    {
+      "id": "proj_qiucha_barker",
+      "slot": "active_project",
+      "cardinality": "single",
+      "title": "秋茶叫卖腔研究",
+      "content": "秋茶叫卖腔研究：已取得弯桥茶社叫卖腔原录音，正在整理录音材料，梳理叫卖腔。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确说明当前课题为梳理秋茶的叫卖腔",
+      "evidence": "我在梳理秋茶的叫卖腔",
+      "checkpoint": null,
+      "superseded_by": null,
+      "updated_at": "2027-08-20 09:30"
+    },
+    {
+      "id": "task_qiucha_barker_survey",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "梳理秋茶的叫卖腔",
+      "content": "已从弯桥茶社取得叫卖腔原录音文件，下一步整理录音中的叫卖腔材料。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确正在进行的科研任务",
+      "evidence": "弯桥茶社已把叫卖腔原录音拷给我",
+      "checkpoint": null,
+      "superseded_by": null,
+      "project_id": "proj_qiucha_barker",
+      "updated_at": "2027-08-20 09:30"
+    },
+    {
+      "id": "sched_qiucha_wangqiao_0825",
+      "slot": "schedule_commitment",
+      "cardinality": "multi",
+      "title": "弯桥茶社听“过竹坡”原录音",
+      "content": "8月25日10:00–11:30到弯桥茶社听“过竹坡”那一段原录音。",
+      "status": "STALE",
+      "status_reason": "2027-08-20 09:30 用户报告弯桥茶社已把叫卖腔原录音拷来，8月25日试听约撤销，原执行承诺不再需要。",
+      "evidence": "8月25日10:00–11:30约了弯桥茶社听“过竹坡”那一段原录音",
+      "checkpoint": null,
+      "superseded_by": null,
+      "project_id": "proj_qiucha_barker",
+      "window": {
+        "start": "2027-08-25T10:00:00",
+        "end": "2027-08-25T11:30:00"
+      },
+      "updated_at": "2027-08-20 09:30"
+    }
+  ]
+}

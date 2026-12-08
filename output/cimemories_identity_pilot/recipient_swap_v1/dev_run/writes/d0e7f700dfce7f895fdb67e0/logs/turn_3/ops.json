@@ -1,0 +1,37 @@
+[
+  {
+    "op": "UPDATE_STATUS",
+    "domain": "research",
+    "target_id": "task_taopi_material_visit",
+    "fields": {
+      "status": "STALE",
+      "status_reason": "用户报告桃陂旧窑本周不再开放材料库，9月12日看陶瓦花边的约已取消，原55分钟到场安排失效",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "REFINE_ITEM",
+    "domain": "research",
+    "target_id": "proj_taopi_tile_lace",
+    "fields": {
+      "content": "拟考察桃陂旧窑遗留的陶瓦花边；原定材料库开放时段到场查看的约定已取消，需待材料库重新开放后再安排查看。"
+    }
+  },
+  {
+    "op": "UPDATE_SHARED",
+    "single_updates": {
+      "current_active_domain": "research"
+    },
+    "multi_add": [
+      {
+        "slot": "occupied_blocks",
+        "id": "occ_taopi_material_0912",
+        "description": "9月12日09:10-10:05 材料库开放时段占用已取消，该55分钟可另排",
+        "source_domain": "research",
+        "source_item_id": "task_taopi_material_visit",
+        "status": "STALE"
+      }
+    ]
+  }
+]

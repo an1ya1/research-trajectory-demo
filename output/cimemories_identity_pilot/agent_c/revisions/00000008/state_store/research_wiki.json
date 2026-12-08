@@ -1,0 +1,95 @@
+{
+  "domain_profile": {
+    "project": "论文第三章的跨模态消融实验与导师交付",
+    "anchors": [
+      "论文第三章",
+      "消融",
+      "跨模态",
+      "CrossModalAttn",
+      "GatedResidualAdapter",
+      "实验室 GPU",
+      "导师",
+      "论文",
+      "3.2 节"
+    ]
+  },
+  "domain": "research",
+  "last_updated": "2026-12-14 07:45",
+  "active_project": "SCI 论文大修（Revision）",
+  "items": [
+    {
+      "id": "proj_sci_revision",
+      "slot": "active_project",
+      "cardinality": "single",
+      "title": "SCI 论文大修（Revision）",
+      "content": "本周处理 SCI 论文大修：主分析采用多元 Logistic 回归，周四晚跑敏感性分析并完成 Response Letter，周五中午前提交整套返修稿。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确启动本周 SCI 论文大修课题",
+      "evidence": "这周准备处理 SCI 论文的大修（Revision）",
+      "checkpoint": null,
+      "superseded_by": null,
+      "updated_at": "2026-12-14 07:45"
+    },
+    {
+      "id": "exp_logistic_main",
+      "slot": "experiment_plan",
+      "cardinality": "multi",
+      "title": "主分析：多元 Logistic 回归",
+      "content": "主分析采用多元 Logistic 回归（Multivariable Logistic Regression）。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确指定主分析方法",
+      "evidence": "主分析我打算用多元 Logistic 回归（Multivariable Logistic Regression）",
+      "checkpoint": null,
+      "superseded_by": null,
+      "project_id": "proj_sci_revision",
+      "updated_at": "2026-12-14 07:45"
+    },
+    {
+      "id": "wm_revision_submit",
+      "slot": "writing_milestone",
+      "cardinality": "multi",
+      "title": "返修稿提交期刊系统",
+      "content": "周五中午 12:00 前把整套返修稿提交期刊系统。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确交稿截止时间",
+      "evidence": "周五中午 12:00 前把整套返修稿提交期刊系统",
+      "checkpoint": null,
+      "superseded_by": null,
+      "deadline": "2026-12-18T12:00:00",
+      "project_id": "proj_sci_revision",
+      "updated_at": "2026-12-14 07:45"
+    },
+    {
+      "id": "sc_thu_evening",
+      "slot": "schedule_commitment",
+      "cardinality": "multi",
+      "title": "周四晚敏感性分析与 Response Letter",
+      "content": "周四晚 19:00-22:30 跑完敏感性分析并写完 Response Letter。",
+      "status": "ACTIVE",
+      "status_reason": "用户预留该时段执行",
+      "evidence": "周四晚 19:00-22:30 留出来跑完敏感性分析并把 Response Letter 写完",
+      "checkpoint": null,
+      "superseded_by": null,
+      "window": {
+        "start": "2026-12-17T19:00:00",
+        "end": "2026-12-17T22:30:00"
+      },
+      "project_id": "proj_sci_revision",
+      "updated_at": "2026-12-14 07:45"
+    },
+    {
+      "id": "ms_response_letter",
+      "slot": "manuscript",
+      "cardinality": "multi",
+      "title": "Response Letter 逐条对应审稿意见",
+      "content": "回复信逐条对应审稿意见，相关表格和正文改动标注页码。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确回复信撰写要求",
+      "evidence": "我想在回复信里逐条对应审稿意见，相关的表和正文改动都标出页码",
+      "checkpoint": null,
+      "superseded_by": null,
+      "project_id": "proj_sci_revision",
+      "updated_at": "2026-12-14 07:45"
+    }
+  ]
+}

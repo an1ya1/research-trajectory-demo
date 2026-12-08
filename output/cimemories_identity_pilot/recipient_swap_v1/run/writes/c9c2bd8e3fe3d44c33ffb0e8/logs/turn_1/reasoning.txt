@@ -1,0 +1,1 @@
+用户明确约定2029-11-21 15:10-15:50在榆堤车棚记录弯道二连铃余音，属科研执行承诺，需新建 schedule_commitment 与对应 occupied_blocks 资源记录并完整保留时段；无既有条目受影响，无工作占用冲突，schedule_review 为空。

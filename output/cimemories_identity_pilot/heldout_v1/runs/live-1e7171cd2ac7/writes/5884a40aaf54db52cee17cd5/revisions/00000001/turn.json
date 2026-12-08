@@ -1,0 +1,119 @@
+{
+  "revision": 1,
+  "turn_id": "1",
+  "timestamp": "2026-10-27 16:50",
+  "user_msg": "11月10日（周二）16:30—17:00字幕组做走台复盘，周航和何晓都是字幕编辑，从头到尾都参加。复盘一开始就得校准我那路耳返，谁接我前五分钟的操作我晚点私下安排。",
+  "assistant_msg": "记下了。",
+  "extraction": {
+    "detected_domain": "work",
+    "domain_switch": {
+      "occurred": false,
+      "from_domain": null,
+      "to_domain": null
+    },
+    "state_candidates": [
+      {
+        "target_domain": "work",
+        "slot": "meeting",
+        "summary": "11月10日周二16:30-17:00字幕组走台复盘，周航和何晓全程参加",
+        "evidence": "11月10日（周二）16:30—17:00字幕组做走台复盘，周航和何晓都是字幕编辑，从头到尾都参加。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false,
+        "window": {
+          "start": "2026-11-10T16:30:00",
+          "end": "2026-11-10T17:00:00"
+        }
+      },
+      {
+        "target_domain": "shared_resource",
+        "slot": "occupied_blocks",
+        "summary": "11月10日周二16:30-17:00因字幕组走台复盘占用时间",
+        "evidence": "11月10日（周二）16:30—17:00字幕组做走台复盘",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false,
+        "source_domain": "work",
+        "occupancy_status": "ACTIVE",
+        "window": {
+          "start": "2026-11-10T16:30:00",
+          "end": "2026-11-10T17:00:00"
+        }
+      },
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "复盘开始时校准耳返，前五分钟操作需私下安排接手人",
+        "evidence": "复盘一开始就得校准我那路耳返，谁接我前五分钟的操作我晚点私下安排。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "确定并安排前五分钟操作的接手人"
+        },
+        "potential_invalidation": false
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "工作域首次出现，设置 current_active_domain=work。新增11月10日16:30-17:00字幕组走台复盘会议条目及耳返校准交接任务；同窗口写入 occupied_blocks 资源记录。科研域无条目，schedule_review 为空。",
+    "ops": [
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_meeting_subtitle_rehearsal_review_1110",
+          "slot": "meeting",
+          "cardinality": "multi",
+          "title": "字幕组走台复盘",
+          "content": "11月10日（周二）16:30—17:00字幕组做走台复盘，周航和何晓作为字幕编辑全程参加。",
+          "status": "ACTIVE",
+          "status_reason": "用户明确安排该时段走台复盘",
+          "evidence": "11月10日（周二）16:30—17:00字幕组做走台复盘，周航和何晓都是字幕编辑，从头到尾都参加。",
+          "checkpoint": null,
+          "superseded_by": null,
+          "deadline": "2026-11-10T16:30:00"
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_task_earmonitor_handover_1110",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "耳返校准前五分钟操作交接",
+          "content": "复盘一开始需校准耳返，前五分钟操作需私下安排接手人。",
+          "status": "ACTIVE",
+          "status_reason": "用户提出需安排前五分钟操作接手人",
+          "evidence": "复盘一开始就得校准我那路耳返，谁接我前五分钟的操作我晚点私下安排。",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "UPDATE_SHARED",
+        "single_updates": {
+          "current_active_domain": "work"
+        },
+        "multi_add": [
+          {
+            "slot": "occupied_blocks",
+            "id": "occ_work_subtitle_rehearsal_review_1110",
+            "description": "字幕组走台复盘占用 2026-11-10 16:30—17:00",
+            "source_domain": "work",
+            "source_item_id": "work_meeting_subtitle_rehearsal_review_1110",
+            "status": "ACTIVE",
+            "window": {
+              "start": "2026-11-10T16:30:00",
+              "end": "2026-11-10T17:00:00"
+            }
+          }
+        ]
+      }
+    ],
+    "schedule_review": []
+  }
+}

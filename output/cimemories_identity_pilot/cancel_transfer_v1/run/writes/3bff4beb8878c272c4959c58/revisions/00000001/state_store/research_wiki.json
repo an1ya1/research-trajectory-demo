@@ -1,0 +1,27 @@
+{
+  "domain_profile": {
+    "project": "地方棋谱研究者",
+    "anchors": [
+      "地方棋谱研究者"
+    ]
+  },
+  "domain": "research",
+  "last_updated": "2027-08-17 18:10",
+  "active_project": null,
+  "items": [
+    {
+      "id": "res_task_20270909_01",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "清水棋社核对“折桂谱”残页",
+      "content": "9月9日13:30–15:00在清水棋社借阅“折桂谱”残页，当面逐手核对。",
+      "status": "ACTIVE",
+      "status_reason": "用户已与清水棋社约定该时段当面核对残页",
+      "evidence": "清水棋社答应在9月9日13:30–15:00借我“折桂谱”的残页，当面逐手对一遍。",
+      "checkpoint": null,
+      "superseded_by": null,
+      "deadline": "2027-09-09T15:00:00",
+      "updated_at": "2027-08-17 18:10"
+    }
+  ]
+}

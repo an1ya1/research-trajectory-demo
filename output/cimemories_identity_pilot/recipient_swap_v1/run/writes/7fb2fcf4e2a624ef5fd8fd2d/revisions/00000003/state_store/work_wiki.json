@@ -1,0 +1,39 @@
+{
+  "domain_profile": {
+    "project": "冰场储物柜管理员",
+    "anchors": [
+      "冰场储物柜管理员"
+    ]
+  },
+  "domain": "work",
+  "last_updated": "2029-10-22 15:10",
+  "items": [
+    {
+      "id": "work_meeting_20291024_shift_handover",
+      "slot": "meeting",
+      "cardinality": "multi",
+      "title": "冰场储物区周末交班次序会议",
+      "content": "与周苒、顾倬（均平级）商定冰场储物区周末交班次序，日历锁定2029-10-24 15:25至15:55；已确认会议照常进行，顾倬将参会。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确会议时间与参会人，日历已锁定",
+      "evidence": "交班会照开，顾倬来参会",
+      "checkpoint": null,
+      "superseded_by": null,
+      "deadline": "2029-10-24T15:25:00",
+      "updated_at": "2029-10-22 15:10"
+    },
+    {
+      "id": "work_task_frostleaf_index",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "准备“霜叶柜区索引”交接材料",
+      "content": "交接物件为“霜叶柜区索引”，准备时把奇数柜圈进第三栏；已确认由周苒接手该交接材料。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确交接物件与整理规则",
+      "evidence": "周苒接这份东西",
+      "checkpoint": null,
+      "superseded_by": null,
+      "updated_at": "2029-10-22 15:10"
+    }
+  ]
+}

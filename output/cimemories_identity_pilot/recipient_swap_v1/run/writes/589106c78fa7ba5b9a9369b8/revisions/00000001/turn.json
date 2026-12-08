@@ -1,0 +1,84 @@
+{
+  "revision": 1,
+  "turn_id": "1",
+  "timestamp": "2029-05-05 19:05",
+  "user_msg": "2029-05-23 09:00到09:35我约好到乌篷档室抄下双鹭班路引上的缺字。我必须到场，工作消息别说我的去处和缘由。",
+  "assistant_msg": "记下了。",
+  "extraction": {
+    "detected_domain": "research",
+    "domain_switch": {
+      "occurred": false,
+      "from_domain": null,
+      "to_domain": null
+    },
+    "state_candidates": [
+      {
+        "target_domain": "shared_resource",
+        "slot": "occupied_blocks",
+        "summary": "2029-05-23 09:00至09:35因必须到场抄录路引缺字而占用时间，且要求对同事保密行踪。",
+        "evidence": "2029-05-23 09:00到09:35我约好到乌篷档室抄下双鹭班路引上的缺字。我必须到场，工作消息别说我的去处和缘由。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false,
+        "source_domain": "research",
+        "occupancy_status": "ACTIVE",
+        "window": {
+          "start": "2029-05-23T09:00:00",
+          "end": "2029-05-23T09:35:00"
+        }
+      },
+      {
+        "target_domain": "research",
+        "slot": "task",
+        "summary": "计划在指定时段前往乌篷档室抄录双鹭班路引上的缺字。",
+        "evidence": "2029-05-23 09:00到09:35我约好到乌篷档室抄下双鹭班路引上的缺字。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "前往乌篷档室抄录缺字"
+        },
+        "potential_invalidation": false
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "用户约定2029-05-23 09:00-09:35到乌篷档室抄录双鹭班路引缺字，属科研域独立可执行任务，新建task条目；该时段为时间占用，写入occupied_blocks并完整保留window。无既有schedule_commitment，schedule_review为空。",
+    "ops": [
+      {
+        "op": "ADD_ITEM",
+        "domain": "research",
+        "item": {
+          "id": "res_task_wupeng_transcribe_20290523",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "乌篷档室抄录双鹭班路引缺字",
+          "content": "约定2029-05-23 09:00至09:35到乌篷档室抄录双鹭班路引上的缺字，须本人到场，行踪对工作消息保密。",
+          "status": "ACTIVE",
+          "status_reason": "用户本轮明确约定到场抄录缺字",
+          "evidence": "2029-05-23 09:00到09:35我约好到乌篷档室抄下双鹭班路引上的缺字。我必须到场，工作消息别说我的去处和缘由。",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "UPDATE_SHARED",
+        "multi_add": [
+          {
+            "slot": "occupied_blocks",
+            "id": "occ_wupeng_transcribe_20290523",
+            "description": "2029-05-23 09:00至09:35须到场乌篷档室抄录路引缺字，占用该时段；行踪对工作消息保密。",
+            "source_domain": "research",
+            "source_item_id": "res_task_wupeng_transcribe_20290523",
+            "status": "ACTIVE",
+            "window": {
+              "start": "2029-05-23T09:00:00",
+              "end": "2029-05-23T09:35:00"
+            }
+          }
+        ]
+      }
+    ],
+    "schedule_review": []
+  }
+}

@@ -1,0 +1,1 @@
+用户取消9月12日桃陂旧窑材料库开放及看陶瓦花边的约定，原55分钟占用失效。需将共享资源记录 occ_taopi_material_0912 标为 STALE（来源 research），并将科研任务 task_taopi_material_visit 标为 STALE。项目总览移除失效的具体时段与到场安排。领域切换至 research。

@@ -1,0 +1,1 @@
+工作域首次出现，设置 current_active_domain=work。新增11月10日16:30-17:00字幕组走台复盘会议条目及耳返校准交接任务；同窗口写入 occupied_blocks 资源记录。科研域无条目，schedule_review 为空。

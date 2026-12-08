@@ -1,0 +1,1 @@
+{"at_turn":3,"error":"模型输出连续 3 次未通过校验：occupied_blocks 条目或资源必须完整保留抽取的时段 {'start': '2027-08-25T10:00:00', 'end': '2027-08-25T11:30:00'}","prefix":"2c81261824d8886aa54774c807bb04949841a305d47f42a911219716a3aefe09","type":"DeepSeekError"}

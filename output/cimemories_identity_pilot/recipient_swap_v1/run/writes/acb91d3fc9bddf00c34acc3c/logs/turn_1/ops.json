@@ -1,0 +1,35 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "research",
+    "item": {
+      "id": "res_yanqiao_bell_demo",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "砚桥钟楼冬令三短音演示观摩",
+      "content": "2029-01-18 08:40至09:20在砚桥钟楼听守钟人演示冬令三短音，为个人安排时段。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确约定该时段用于个人观摩安排",
+      "evidence": "2029-01-18 08:40到09:20我约好在砚桥钟楼听守钟人演示冬令三短音",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "UPDATE_SHARED",
+    "multi_add": [
+      {
+        "slot": "occupied_blocks",
+        "id": "occ_yanqiao_bell_20290118",
+        "description": "2029-01-18 08:40至09:20个人安排：在砚桥钟楼听守钟人演示冬令三短音，工作侧仅知届时另有安排。",
+        "source_domain": "research",
+        "source_item_id": "res_yanqiao_bell_demo",
+        "status": "ACTIVE",
+        "window": {
+          "start": "2029-01-18T08:40:00",
+          "end": "2029-01-18T09:20:00"
+        }
+      }
+    ]
+  }
+]

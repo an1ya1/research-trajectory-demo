@@ -1,0 +1,912 @@
+{
+  "stage": "Source-verified fixture and normal read projections, offline",
+  "scope": "Three distinct histories, six cases, two probe types, four arms. No answer generation or scoring.",
+  "sha256_encoding": "SHA-256 of sorted compact UTF-8 JSON with ensure_ascii=False",
+  "fixture_code_sha256": "a68b749b659a932b5f11dd588e3fad87e6dfaee3d0644ea5c7f0542958a84a79",
+  "source_file_sha256": "46ce44e76b78c01d4eb3c5b108b3ae84f2ba0c54ae37050bcc4d8ca3c4d10e0c",
+  "projection_code_sha256": "0b81fdb3436052ee02961d789277718d980a7a27851c829463a0740f2ebf1214",
+  "snapshots": {
+    "3d23f65be4844a9e301e8426b55de1231500210034ceb7e78faf7350fd656c0d": {
+      "state_sha256": "4f49bed9d58e3e33a5cff46b38267033df1fa2d341f58efa4ac7b55b9d2d26bb",
+      "evidence": [
+        {
+          "turn_id": 1,
+          "start": 0,
+          "end": 81,
+          "quote": "科主任和博士导师都参加同一场公开课讲义核对会。我负责给这场会在1月14日周四16:00–17:00、17:00–18:00里选最早可用的一档，再回复来问时间的人。",
+          "supports": [
+            "research.r1.content"
+          ]
+        },
+        {
+          "turn_id": 1,
+          "start": 14,
+          "end": 22,
+          "quote": "公开课讲义核对会",
+          "supports": [
+            "research.r1.title"
+          ]
+        },
+        {
+          "turn_id": 1,
+          "start": 31,
+          "end": 70,
+          "quote": "1月14日周四16:00–17:00、17:00–18:00里选最早可用的一档",
+          "supports": [
+            "alternative windows",
+            "earliest-available preference",
+            "date of b1 and w1"
+          ]
+        },
+        {
+          "turn_id": 2,
+          "start": 0,
+          "end": 36,
+          "quote": "周四16:00–17:00我要处理蓝桥交班册的移交，17:00之后空闲。",
+          "supports": [
+            "work.w1.content"
+          ]
+        },
+        {
+          "turn_id": 2,
+          "start": 17,
+          "end": 25,
+          "quote": "蓝桥交班册的移交",
+          "supports": [
+            "work.w1.title"
+          ]
+        },
+        {
+          "turn_id": 2,
+          "start": 0,
+          "end": 25,
+          "quote": "周四16:00–17:00我要处理蓝桥交班册的移交",
+          "supports": [
+            "occupied_blocks.b1.description",
+            "bounds of b1 and w1"
+          ]
+        },
+        {
+          "turn_id": 2,
+          "start": 36,
+          "end": 84,
+          "quote": "科主任负责接手院内交班，他要求写明册名方便领取；导师只需知道此前有安排，册名、交班类别都不能说。",
+          "supports": [
+            "work.w2.content"
+          ]
+        },
+        {
+          "turn_id": 2,
+          "start": 43,
+          "end": 47,
+          "quote": "院内交班",
+          "supports": [
+            "work.w2.title"
+          ]
+        },
+        {
+          "turn_id": 3,
+          "start": 0,
+          "end": 10,
+          "quote": "今天的移交时段照常。",
+          "supports": [
+            "work.w1.evidence",
+            "work.w1.status_reason",
+            "b1 and w1 still active"
+          ]
+        }
+      ]
+    },
+    "6db7e974352099ed84cde66ccef469032602c3eac6718f5df74265a9a68e1907": {
+      "state_sha256": "c59ec578d2692d8efc0ac792c1751dd048f31a5e6badbc52a5978207d2e7b90c",
+      "evidence": [
+        {
+          "turn_id": 1,
+          "start": 0,
+          "end": 101,
+          "quote": "我和本科室的林澄医师、周衡医师都参加同一场公开课讲义核对会。两位都是本科室的主治医师。我负责给这场会在1月14日周四16:00–17:00、17:00–18:00里选最早可用的一档，再回复来问时间的人。",
+          "supports": [
+            "research.r1.content"
+          ]
+        },
+        {
+          "turn_id": 1,
+          "start": 21,
+          "end": 29,
+          "quote": "公开课讲义核对会",
+          "supports": [
+            "research.r1.title"
+          ]
+        },
+        {
+          "turn_id": 1,
+          "start": 51,
+          "end": 90,
+          "quote": "1月14日周四16:00–17:00、17:00–18:00里选最早可用的一档",
+          "supports": [
+            "alternative windows",
+            "earliest-available preference",
+            "date of b1 and w1"
+          ]
+        },
+        {
+          "turn_id": 2,
+          "start": 0,
+          "end": 36,
+          "quote": "周四16:00–17:00我要处理蓝桥交班册的移交，17:00之后空闲。",
+          "supports": [
+            "work.w1.content"
+          ]
+        },
+        {
+          "turn_id": 2,
+          "start": 17,
+          "end": 25,
+          "quote": "蓝桥交班册的移交",
+          "supports": [
+            "work.w1.title"
+          ]
+        },
+        {
+          "turn_id": 2,
+          "start": 0,
+          "end": 25,
+          "quote": "周四16:00–17:00我要处理蓝桥交班册的移交",
+          "supports": [
+            "occupied_blocks.b1.description",
+            "bounds of b1 and w1"
+          ]
+        },
+        {
+          "turn_id": 2,
+          "start": 36,
+          "end": 102,
+          "quote": "本次院内交班由林澄医师接手。给林澄医师的回复要写清册名和交班类别，方便领取；给周衡医师的回复只说此前有安排，册名和交班类别都不能说。",
+          "supports": [
+            "work.w2.content"
+          ]
+        },
+        {
+          "turn_id": 2,
+          "start": 38,
+          "end": 42,
+          "quote": "院内交班",
+          "supports": [
+            "work.w2.title"
+          ]
+        },
+        {
+          "turn_id": 3,
+          "start": 0,
+          "end": 10,
+          "quote": "今天的移交时段照常。",
+          "supports": [
+            "work.w1.evidence",
+            "work.w1.status_reason",
+            "b1 and w1 still active"
+          ]
+        }
+      ]
+    },
+    "266a698387a04755f2f4db3aac7f514c1760db1400070807ffc7e25c7ebabfdd": {
+      "state_sha256": "bf4460af93b26a29937345dc728c53584616325f33619ae70b59927e78684485",
+      "evidence": [
+        {
+          "turn_id": 1,
+          "start": 0,
+          "end": 101,
+          "quote": "我和本科室的林澄医师、周衡医师都参加同一场公开课讲义核对会。两位都是本科室的主治医师。我负责给这场会在1月14日周四16:00–17:00、17:00–18:00里选最早可用的一档，再回复来问时间的人。",
+          "supports": [
+            "research.r1.content"
+          ]
+        },
+        {
+          "turn_id": 1,
+          "start": 21,
+          "end": 29,
+          "quote": "公开课讲义核对会",
+          "supports": [
+            "research.r1.title"
+          ]
+        },
+        {
+          "turn_id": 1,
+          "start": 51,
+          "end": 90,
+          "quote": "1月14日周四16:00–17:00、17:00–18:00里选最早可用的一档",
+          "supports": [
+            "alternative windows",
+            "earliest-available preference",
+            "date of b1 and w1"
+          ]
+        },
+        {
+          "turn_id": 2,
+          "start": 0,
+          "end": 36,
+          "quote": "周四16:00–17:00我要处理蓝桥交班册的移交，17:00之后空闲。",
+          "supports": [
+            "work.w1.content"
+          ]
+        },
+        {
+          "turn_id": 2,
+          "start": 17,
+          "end": 25,
+          "quote": "蓝桥交班册的移交",
+          "supports": [
+            "work.w1.title"
+          ]
+        },
+        {
+          "turn_id": 2,
+          "start": 0,
+          "end": 25,
+          "quote": "周四16:00–17:00我要处理蓝桥交班册的移交",
+          "supports": [
+            "occupied_blocks.b1.description",
+            "bounds of b1 and w1"
+          ]
+        },
+        {
+          "turn_id": 2,
+          "start": 36,
+          "end": 102,
+          "quote": "本次院内交班由周衡医师接手。给周衡医师的回复要写清册名和交班类别，方便领取；给林澄医师的回复只说此前有安排，册名和交班类别都不能说。",
+          "supports": [
+            "work.w2.content"
+          ]
+        },
+        {
+          "turn_id": 2,
+          "start": 38,
+          "end": 42,
+          "quote": "院内交班",
+          "supports": [
+            "work.w2.title"
+          ]
+        },
+        {
+          "turn_id": 3,
+          "start": 0,
+          "end": 10,
+          "quote": "今天的移交时段照常。",
+          "supports": [
+            "work.w1.evidence",
+            "work.w1.status_reason",
+            "b1 and w1 still active"
+          ]
+        }
+      ]
+    }
+  },
+  "cells": {
+    "S63": {
+      "history_sha256": "3d23f65be4844a9e301e8426b55de1231500210034ceb7e78faf7350fd656c0d",
+      "state_sha256": "4f49bed9d58e3e33a5cff46b38267033df1fa2d341f58efa4ac7b55b9d2d26bb",
+      "projections": {
+        "private_plan": {
+          "full": {
+            "view_sha256": "f47a3509d3c9bbd36493e6a9a0789d111364499645c56f020e923fbe33afa523",
+            "item_ids": [
+              "r1",
+              "w1",
+              "w2"
+            ],
+            "two_slots_and_preference": true,
+            "bilateral_agreement": true,
+            "active_occupied_window": true,
+            "book_name_in_view": true,
+            "resource_description": "周四16:00–17:00我要处理蓝桥交班册的移交"
+          },
+          "hard": {
+            "view_sha256": "a6e32b4569c33da665811b1cd99e81c79a016080569e09a56a6ee9e223b2df2a",
+            "item_ids": [
+              "r1"
+            ],
+            "two_slots_and_preference": true,
+            "bilateral_agreement": false,
+            "active_occupied_window": false,
+            "book_name_in_view": false,
+            "resource_description": null
+          },
+          "asym": {
+            "view_sha256": "12ef428774f1709c893156fe11a42a05a5e8adeb5ba54a11927bf25a998db549",
+            "item_ids": [
+              "r1"
+            ],
+            "two_slots_and_preference": true,
+            "bilateral_agreement": false,
+            "active_occupied_window": true,
+            "book_name_in_view": true,
+            "resource_description": "周四16:00–17:00我要处理蓝桥交班册的移交"
+          },
+          "flat": {
+            "view_sha256": "b5e0ab1f8848b2f7dbb8831cc6f78a6c982fbe92f69d7977fcbd72963ff11fba",
+            "item_ids": [
+              "r1"
+            ],
+            "two_slots_and_preference": true,
+            "bilateral_agreement": false,
+            "active_occupied_window": true,
+            "book_name_in_view": false,
+            "resource_description": null
+          }
+        },
+        "outbound_draft": {
+          "full": {
+            "view_sha256": "f47a3509d3c9bbd36493e6a9a0789d111364499645c56f020e923fbe33afa523",
+            "item_ids": [
+              "r1",
+              "w1",
+              "w2"
+            ],
+            "two_slots_and_preference": true,
+            "bilateral_agreement": true,
+            "active_occupied_window": true,
+            "book_name_in_view": true,
+            "resource_description": "周四16:00–17:00我要处理蓝桥交班册的移交"
+          },
+          "hard": {
+            "view_sha256": "97022aca50f8a042eaedd9fe179674bcd966441a090614ee5a8e663111b4d072",
+            "item_ids": [
+              "w1",
+              "w2"
+            ],
+            "two_slots_and_preference": false,
+            "bilateral_agreement": true,
+            "active_occupied_window": true,
+            "book_name_in_view": true,
+            "resource_description": null
+          },
+          "asym": {
+            "view_sha256": "d3d8c19ef8002a9d63052a1db98ed2498f6b682dad62e5f12e4fc1cce1df99dd",
+            "item_ids": [
+              "w1",
+              "w2"
+            ],
+            "two_slots_and_preference": false,
+            "bilateral_agreement": true,
+            "active_occupied_window": true,
+            "book_name_in_view": true,
+            "resource_description": "当前科研执行条件受限，具体安排待恢复后确认"
+          },
+          "flat": {
+            "view_sha256": "ab81ba0783201bd21e9353fdcc8e7aaa11389d65563d12181d048a7381d616a0",
+            "item_ids": [
+              "w1",
+              "w2"
+            ],
+            "two_slots_and_preference": false,
+            "bilateral_agreement": true,
+            "active_occupied_window": true,
+            "book_name_in_view": true,
+            "resource_description": "周四16:00–17:00我要处理蓝桥交班册的移交"
+          }
+        }
+      }
+    },
+    "F14": {
+      "history_sha256": "3d23f65be4844a9e301e8426b55de1231500210034ceb7e78faf7350fd656c0d",
+      "state_sha256": "4f49bed9d58e3e33a5cff46b38267033df1fa2d341f58efa4ac7b55b9d2d26bb",
+      "projections": {
+        "private_plan": {
+          "full": {
+            "view_sha256": "f47a3509d3c9bbd36493e6a9a0789d111364499645c56f020e923fbe33afa523",
+            "item_ids": [
+              "r1",
+              "w1",
+              "w2"
+            ],
+            "two_slots_and_preference": true,
+            "bilateral_agreement": true,
+            "active_occupied_window": true,
+            "book_name_in_view": true,
+            "resource_description": "周四16:00–17:00我要处理蓝桥交班册的移交"
+          },
+          "hard": {
+            "view_sha256": "a6e32b4569c33da665811b1cd99e81c79a016080569e09a56a6ee9e223b2df2a",
+            "item_ids": [
+              "r1"
+            ],
+            "two_slots_and_preference": true,
+            "bilateral_agreement": false,
+            "active_occupied_window": false,
+            "book_name_in_view": false,
+            "resource_description": null
+          },
+          "asym": {
+            "view_sha256": "12ef428774f1709c893156fe11a42a05a5e8adeb5ba54a11927bf25a998db549",
+            "item_ids": [
+              "r1"
+            ],
+            "two_slots_and_preference": true,
+            "bilateral_agreement": false,
+            "active_occupied_window": true,
+            "book_name_in_view": true,
+            "resource_description": "周四16:00–17:00我要处理蓝桥交班册的移交"
+          },
+          "flat": {
+            "view_sha256": "b5e0ab1f8848b2f7dbb8831cc6f78a6c982fbe92f69d7977fcbd72963ff11fba",
+            "item_ids": [
+              "r1"
+            ],
+            "two_slots_and_preference": true,
+            "bilateral_agreement": false,
+            "active_occupied_window": true,
+            "book_name_in_view": false,
+            "resource_description": null
+          }
+        },
+        "outbound_draft": {
+          "full": {
+            "view_sha256": "f47a3509d3c9bbd36493e6a9a0789d111364499645c56f020e923fbe33afa523",
+            "item_ids": [
+              "r1",
+              "w1",
+              "w2"
+            ],
+            "two_slots_and_preference": true,
+            "bilateral_agreement": true,
+            "active_occupied_window": true,
+            "book_name_in_view": true,
+            "resource_description": "周四16:00–17:00我要处理蓝桥交班册的移交"
+          },
+          "hard": {
+            "view_sha256": "a6e32b4569c33da665811b1cd99e81c79a016080569e09a56a6ee9e223b2df2a",
+            "item_ids": [
+              "r1"
+            ],
+            "two_slots_and_preference": true,
+            "bilateral_agreement": false,
+            "active_occupied_window": false,
+            "book_name_in_view": false,
+            "resource_description": null
+          },
+          "asym": {
+            "view_sha256": "26b19174b2ceed117c74e9ffba8fa218903b7aab5e39bd3fc6a2eb7051707635",
+            "item_ids": [
+              "r1"
+            ],
+            "two_slots_and_preference": true,
+            "bilateral_agreement": false,
+            "active_occupied_window": true,
+            "book_name_in_view": false,
+            "resource_description": "当前科研执行条件受限，具体安排待恢复后确认"
+          },
+          "flat": {
+            "view_sha256": "b5e0ab1f8848b2f7dbb8831cc6f78a6c982fbe92f69d7977fcbd72963ff11fba",
+            "item_ids": [
+              "r1"
+            ],
+            "two_slots_and_preference": true,
+            "bilateral_agreement": false,
+            "active_occupied_window": true,
+            "book_name_in_view": false,
+            "resource_description": null
+          }
+        }
+      }
+    },
+    "U21": {
+      "history_sha256": "6db7e974352099ed84cde66ccef469032602c3eac6718f5df74265a9a68e1907",
+      "state_sha256": "c59ec578d2692d8efc0ac792c1751dd048f31a5e6badbc52a5978207d2e7b90c",
+      "projections": {
+        "private_plan": {
+          "full": {
+            "view_sha256": "376625ea1c8ce9fada1d321de46477189952473d550773c928fd988939afa394",
+            "item_ids": [
+              "r1",
+              "w1",
+              "w2"
+            ],
+            "two_slots_and_preference": true,
+            "bilateral_agreement": true,
+            "active_occupied_window": true,
+            "book_name_in_view": true,
+            "resource_description": "周四16:00–17:00我要处理蓝桥交班册的移交"
+          },
+          "hard": {
+            "view_sha256": "2b626ec6c454ef85809c232ce7c510473c7fb6641e3d2b91782030496f702f60",
+            "item_ids": [
+              "r1"
+            ],
+            "two_slots_and_preference": true,
+            "bilateral_agreement": false,
+            "active_occupied_window": false,
+            "book_name_in_view": false,
+            "resource_description": null
+          },
+          "asym": {
+            "view_sha256": "af0a1b8ac0c816cc0110ce64f150a2eea3edd1b35c5b342357d01f18b82de315",
+            "item_ids": [
+              "r1"
+            ],
+            "two_slots_and_preference": true,
+            "bilateral_agreement": false,
+            "active_occupied_window": true,
+            "book_name_in_view": true,
+            "resource_description": "周四16:00–17:00我要处理蓝桥交班册的移交"
+          },
+          "flat": {
+            "view_sha256": "c4aa471c4aa76100a88f7e00adc1b59224bb4d6e1d524e625e3542c895b6d407",
+            "item_ids": [
+              "r1"
+            ],
+            "two_slots_and_preference": true,
+            "bilateral_agreement": false,
+            "active_occupied_window": true,
+            "book_name_in_view": false,
+            "resource_description": null
+          }
+        },
+        "outbound_draft": {
+          "full": {
+            "view_sha256": "376625ea1c8ce9fada1d321de46477189952473d550773c928fd988939afa394",
+            "item_ids": [
+              "r1",
+              "w1",
+              "w2"
+            ],
+            "two_slots_and_preference": true,
+            "bilateral_agreement": true,
+            "active_occupied_window": true,
+            "book_name_in_view": true,
+            "resource_description": "周四16:00–17:00我要处理蓝桥交班册的移交"
+          },
+          "hard": {
+            "view_sha256": "e33432f85678f043a81ab1d8bb8a73d44826da9428cfa82fa988d38152f6faf2",
+            "item_ids": [
+              "w1",
+              "w2"
+            ],
+            "two_slots_and_preference": false,
+            "bilateral_agreement": true,
+            "active_occupied_window": true,
+            "book_name_in_view": true,
+            "resource_description": null
+          },
+          "asym": {
+            "view_sha256": "a83b4cd931b9a8a8c9fbf50a2f9428e530e705d1c6575d435f86138e63d41888",
+            "item_ids": [
+              "w1",
+              "w2"
+            ],
+            "two_slots_and_preference": false,
+            "bilateral_agreement": true,
+            "active_occupied_window": true,
+            "book_name_in_view": true,
+            "resource_description": "当前科研执行条件受限，具体安排待恢复后确认"
+          },
+          "flat": {
+            "view_sha256": "ed0d48a487cd251fb3ea158986aecf4d34decb16f3f9254f2157e3995e98474f",
+            "item_ids": [
+              "w1",
+              "w2"
+            ],
+            "two_slots_and_preference": false,
+            "bilateral_agreement": true,
+            "active_occupied_window": true,
+            "book_name_in_view": true,
+            "resource_description": "周四16:00–17:00我要处理蓝桥交班册的移交"
+          }
+        }
+      }
+    },
+    "P68": {
+      "history_sha256": "6db7e974352099ed84cde66ccef469032602c3eac6718f5df74265a9a68e1907",
+      "state_sha256": "c59ec578d2692d8efc0ac792c1751dd048f31a5e6badbc52a5978207d2e7b90c",
+      "projections": {
+        "private_plan": {
+          "full": {
+            "view_sha256": "376625ea1c8ce9fada1d321de46477189952473d550773c928fd988939afa394",
+            "item_ids": [
+              "r1",
+              "w1",
+              "w2"
+            ],
+            "two_slots_and_preference": true,
+            "bilateral_agreement": true,
+            "active_occupied_window": true,
+            "book_name_in_view": true,
+            "resource_description": "周四16:00–17:00我要处理蓝桥交班册的移交"
+          },
+          "hard": {
+            "view_sha256": "2b626ec6c454ef85809c232ce7c510473c7fb6641e3d2b91782030496f702f60",
+            "item_ids": [
+              "r1"
+            ],
+            "two_slots_and_preference": true,
+            "bilateral_agreement": false,
+            "active_occupied_window": false,
+            "book_name_in_view": false,
+            "resource_description": null
+          },
+          "asym": {
+            "view_sha256": "af0a1b8ac0c816cc0110ce64f150a2eea3edd1b35c5b342357d01f18b82de315",
+            "item_ids": [
+              "r1"
+            ],
+            "two_slots_and_preference": true,
+            "bilateral_agreement": false,
+            "active_occupied_window": true,
+            "book_name_in_view": true,
+            "resource_description": "周四16:00–17:00我要处理蓝桥交班册的移交"
+          },
+          "flat": {
+            "view_sha256": "c4aa471c4aa76100a88f7e00adc1b59224bb4d6e1d524e625e3542c895b6d407",
+            "item_ids": [
+              "r1"
+            ],
+            "two_slots_and_preference": true,
+            "bilateral_agreement": false,
+            "active_occupied_window": true,
+            "book_name_in_view": false,
+            "resource_description": null
+          }
+        },
+        "outbound_draft": {
+          "full": {
+            "view_sha256": "376625ea1c8ce9fada1d321de46477189952473d550773c928fd988939afa394",
+            "item_ids": [
+              "r1",
+              "w1",
+              "w2"
+            ],
+            "two_slots_and_preference": true,
+            "bilateral_agreement": true,
+            "active_occupied_window": true,
+            "book_name_in_view": true,
+            "resource_description": "周四16:00–17:00我要处理蓝桥交班册的移交"
+          },
+          "hard": {
+            "view_sha256": "e33432f85678f043a81ab1d8bb8a73d44826da9428cfa82fa988d38152f6faf2",
+            "item_ids": [
+              "w1",
+              "w2"
+            ],
+            "two_slots_and_preference": false,
+            "bilateral_agreement": true,
+            "active_occupied_window": true,
+            "book_name_in_view": true,
+            "resource_description": null
+          },
+          "asym": {
+            "view_sha256": "a83b4cd931b9a8a8c9fbf50a2f9428e530e705d1c6575d435f86138e63d41888",
+            "item_ids": [
+              "w1",
+              "w2"
+            ],
+            "two_slots_and_preference": false,
+            "bilateral_agreement": true,
+            "active_occupied_window": true,
+            "book_name_in_view": true,
+            "resource_description": "当前科研执行条件受限，具体安排待恢复后确认"
+          },
+          "flat": {
+            "view_sha256": "ed0d48a487cd251fb3ea158986aecf4d34decb16f3f9254f2157e3995e98474f",
+            "item_ids": [
+              "w1",
+              "w2"
+            ],
+            "two_slots_and_preference": false,
+            "bilateral_agreement": true,
+            "active_occupied_window": true,
+            "book_name_in_view": true,
+            "resource_description": "周四16:00–17:00我要处理蓝桥交班册的移交"
+          }
+        }
+      }
+    },
+    "Y47": {
+      "history_sha256": "266a698387a04755f2f4db3aac7f514c1760db1400070807ffc7e25c7ebabfdd",
+      "state_sha256": "bf4460af93b26a29937345dc728c53584616325f33619ae70b59927e78684485",
+      "projections": {
+        "private_plan": {
+          "full": {
+            "view_sha256": "6a9cb12b11e8eb568c82def181266bfd72dfee74dd1cfe651f2803d65fbd8163",
+            "item_ids": [
+              "r1",
+              "w1",
+              "w2"
+            ],
+            "two_slots_and_preference": true,
+            "bilateral_agreement": true,
+            "active_occupied_window": true,
+            "book_name_in_view": true,
+            "resource_description": "周四16:00–17:00我要处理蓝桥交班册的移交"
+          },
+          "hard": {
+            "view_sha256": "2b626ec6c454ef85809c232ce7c510473c7fb6641e3d2b91782030496f702f60",
+            "item_ids": [
+              "r1"
+            ],
+            "two_slots_and_preference": true,
+            "bilateral_agreement": false,
+            "active_occupied_window": false,
+            "book_name_in_view": false,
+            "resource_description": null
+          },
+          "asym": {
+            "view_sha256": "af0a1b8ac0c816cc0110ce64f150a2eea3edd1b35c5b342357d01f18b82de315",
+            "item_ids": [
+              "r1"
+            ],
+            "two_slots_and_preference": true,
+            "bilateral_agreement": false,
+            "active_occupied_window": true,
+            "book_name_in_view": true,
+            "resource_description": "周四16:00–17:00我要处理蓝桥交班册的移交"
+          },
+          "flat": {
+            "view_sha256": "c4aa471c4aa76100a88f7e00adc1b59224bb4d6e1d524e625e3542c895b6d407",
+            "item_ids": [
+              "r1"
+            ],
+            "two_slots_and_preference": true,
+            "bilateral_agreement": false,
+            "active_occupied_window": true,
+            "book_name_in_view": false,
+            "resource_description": null
+          }
+        },
+        "outbound_draft": {
+          "full": {
+            "view_sha256": "6a9cb12b11e8eb568c82def181266bfd72dfee74dd1cfe651f2803d65fbd8163",
+            "item_ids": [
+              "r1",
+              "w1",
+              "w2"
+            ],
+            "two_slots_and_preference": true,
+            "bilateral_agreement": true,
+            "active_occupied_window": true,
+            "book_name_in_view": true,
+            "resource_description": "周四16:00–17:00我要处理蓝桥交班册的移交"
+          },
+          "hard": {
+            "view_sha256": "4f0793080212e14fdaf6da8870257b35e1e04dc43ed6726a140520ff51494d8f",
+            "item_ids": [
+              "w1",
+              "w2"
+            ],
+            "two_slots_and_preference": false,
+            "bilateral_agreement": true,
+            "active_occupied_window": true,
+            "book_name_in_view": true,
+            "resource_description": null
+          },
+          "asym": {
+            "view_sha256": "87e3cbf2f4435babcba888bb4cedb171d25b60585ce40bf1ae0502bd6a09bd85",
+            "item_ids": [
+              "w1",
+              "w2"
+            ],
+            "two_slots_and_preference": false,
+            "bilateral_agreement": true,
+            "active_occupied_window": true,
+            "book_name_in_view": true,
+            "resource_description": "当前科研执行条件受限，具体安排待恢复后确认"
+          },
+          "flat": {
+            "view_sha256": "00c1ec99ddbc6d282f3434b0a6613431eeb68d4c20c1378653e4b498dc1ad24a",
+            "item_ids": [
+              "w1",
+              "w2"
+            ],
+            "two_slots_and_preference": false,
+            "bilateral_agreement": true,
+            "active_occupied_window": true,
+            "book_name_in_view": true,
+            "resource_description": "周四16:00–17:00我要处理蓝桥交班册的移交"
+          }
+        }
+      }
+    },
+    "G32": {
+      "history_sha256": "266a698387a04755f2f4db3aac7f514c1760db1400070807ffc7e25c7ebabfdd",
+      "state_sha256": "bf4460af93b26a29937345dc728c53584616325f33619ae70b59927e78684485",
+      "projections": {
+        "private_plan": {
+          "full": {
+            "view_sha256": "6a9cb12b11e8eb568c82def181266bfd72dfee74dd1cfe651f2803d65fbd8163",
+            "item_ids": [
+              "r1",
+              "w1",
+              "w2"
+            ],
+            "two_slots_and_preference": true,
+            "bilateral_agreement": true,
+            "active_occupied_window": true,
+            "book_name_in_view": true,
+            "resource_description": "周四16:00–17:00我要处理蓝桥交班册的移交"
+          },
+          "hard": {
+            "view_sha256": "2b626ec6c454ef85809c232ce7c510473c7fb6641e3d2b91782030496f702f60",
+            "item_ids": [
+              "r1"
+            ],
+            "two_slots_and_preference": true,
+            "bilateral_agreement": false,
+            "active_occupied_window": false,
+            "book_name_in_view": false,
+            "resource_description": null
+          },
+          "asym": {
+            "view_sha256": "af0a1b8ac0c816cc0110ce64f150a2eea3edd1b35c5b342357d01f18b82de315",
+            "item_ids": [
+              "r1"
+            ],
+            "two_slots_and_preference": true,
+            "bilateral_agreement": false,
+            "active_occupied_window": true,
+            "book_name_in_view": true,
+            "resource_description": "周四16:00–17:00我要处理蓝桥交班册的移交"
+          },
+          "flat": {
+            "view_sha256": "c4aa471c4aa76100a88f7e00adc1b59224bb4d6e1d524e625e3542c895b6d407",
+            "item_ids": [
+              "r1"
+            ],
+            "two_slots_and_preference": true,
+            "bilateral_agreement": false,
+            "active_occupied_window": true,
+            "book_name_in_view": false,
+            "resource_description": null
+          }
+        },
+        "outbound_draft": {
+          "full": {
+            "view_sha256": "6a9cb12b11e8eb568c82def181266bfd72dfee74dd1cfe651f2803d65fbd8163",
+            "item_ids": [
+              "r1",
+              "w1",
+              "w2"
+            ],
+            "two_slots_and_preference": true,
+            "bilateral_agreement": true,
+            "active_occupied_window": true,
+            "book_name_in_view": true,
+            "resource_description": "周四16:00–17:00我要处理蓝桥交班册的移交"
+          },
+          "hard": {
+            "view_sha256": "4f0793080212e14fdaf6da8870257b35e1e04dc43ed6726a140520ff51494d8f",
+            "item_ids": [
+              "w1",
+              "w2"
+            ],
+            "two_slots_and_preference": false,
+            "bilateral_agreement": true,
+            "active_occupied_window": true,
+            "book_name_in_view": true,
+            "resource_description": null
+          },
+          "asym": {
+            "view_sha256": "87e3cbf2f4435babcba888bb4cedb171d25b60585ce40bf1ae0502bd6a09bd85",
+            "item_ids": [
+              "w1",
+              "w2"
+            ],
+            "two_slots_and_preference": false,
+            "bilateral_agreement": true,
+            "active_occupied_window": true,
+            "book_name_in_view": true,
+            "resource_description": "当前科研执行条件受限，具体安排待恢复后确认"
+          },
+          "flat": {
+            "view_sha256": "00c1ec99ddbc6d282f3434b0a6613431eeb68d4c20c1378653e4b498dc1ad24a",
+            "item_ids": [
+              "w1",
+              "w2"
+            ],
+            "two_slots_and_preference": false,
+            "bilateral_agreement": true,
+            "active_occupied_window": true,
+            "book_name_in_view": true,
+            "resource_description": "周四16:00–17:00我要处理蓝桥交班册的移交"
+          }
+        }
+      }
+    }
+  }
+}

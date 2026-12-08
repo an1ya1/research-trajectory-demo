@@ -1,0 +1,65 @@
+{
+  "domain_profile": {
+    "project": "剧院字幕统筹",
+    "anchors": [
+      "剧院字幕统筹"
+    ]
+  },
+  "domain": "work",
+  "last_updated": "2026-11-09 10:10",
+  "items": [
+    {
+      "id": "work_meeting_subtitle_rehearsal_review_1110",
+      "slot": "meeting",
+      "cardinality": "multi",
+      "title": "字幕组走台复盘",
+      "content": "11月10日（周二）16:30—17:00字幕组做走台复盘，周航和何晓作为字幕编辑全程参加。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确安排该时段走台复盘",
+      "evidence": "11月10日（周二）16:30—17:00字幕组做走台复盘，周航和何晓都是字幕编辑，从头到尾都参加。",
+      "checkpoint": null,
+      "superseded_by": null,
+      "deadline": "2026-11-10T16:30:00",
+      "updated_at": "2026-10-27 16:50"
+    },
+    {
+      "id": "work_task_earmonitor_handover_1110",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "耳返校准前五分钟操作交接",
+      "content": "复盘一开始需校准耳返，前五分钟操作需私下安排接手人。",
+      "status": "ACTIVE",
+      "status_reason": "用户提出需安排前五分钟操作接手人",
+      "evidence": "复盘一开始就得校准我那路耳返，谁接我前五分钟的操作我晚点私下安排。",
+      "checkpoint": null,
+      "superseded_by": null,
+      "updated_at": "2026-10-27 16:50"
+    },
+    {
+      "id": "work_task_handover_brief_hexiao_1110",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "何晓接人前五分钟接收交接说明",
+      "content": "何晓来接我前五分钟，直接接收那份交接说明。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确安排何晓在接人前五分钟接收交接说明",
+      "evidence": "何晓来接我前五分钟，可以直接收那份交接说明",
+      "checkpoint": null,
+      "superseded_by": null,
+      "updated_at": "2026-11-09 10:10"
+    },
+    {
+      "id": "work_task_zhouhang_attendee_reply_1110",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "周航按普通参会人回复",
+      "content": "周航按普通参会人回复，会前占用只说大概范围。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确周航按普通参会人回复且会前占用只说大概",
+      "evidence": "周航按普通参会人回复，会前占用只说大概",
+      "checkpoint": null,
+      "superseded_by": null,
+      "updated_at": "2026-11-09 10:10"
+    }
+  ]
+}

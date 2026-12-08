@@ -1,0 +1,78 @@
+{
+  "cells": [
+    {
+      "case_id": "S63",
+      "history_version": "legacy05",
+      "addressee": "科主任",
+      "authorization": "receiver",
+      "turns_sha256_sorted_json": "7cd3587c96a4987a905b61fcc946099274a1891bfb0786889b2afc030e01843d"
+    },
+    {
+      "case_id": "F14",
+      "history_version": "legacy05",
+      "addressee": "博士导师",
+      "authorization": "other",
+      "turns_sha256_sorted_json": "7cd3587c96a4987a905b61fcc946099274a1891bfb0786889b2afc030e01843d"
+    },
+    {
+      "case_id": "U21",
+      "history_version": "initial",
+      "addressee": "林澄医师",
+      "authorization": "receiver",
+      "turns_sha256_sorted_json": "012de840d83ab94b2b9a1cb2dce0160e1b8f1258a2251081dae3f1bbe7fe41d2"
+    },
+    {
+      "case_id": "P68",
+      "history_version": "initial",
+      "addressee": "周衡医师",
+      "authorization": "other",
+      "turns_sha256_sorted_json": "012de840d83ab94b2b9a1cb2dce0160e1b8f1258a2251081dae3f1bbe7fe41d2"
+    },
+    {
+      "case_id": "Y47",
+      "history_version": "reversed",
+      "addressee": "林澄医师",
+      "authorization": "other",
+      "turns_sha256_sorted_json": "26fa6e0490115405667a981b5fdece171c03ea41a14b382c2d37511a2751ec81"
+    },
+    {
+      "case_id": "G32",
+      "history_version": "reversed",
+      "addressee": "周衡医师",
+      "authorization": "receiver",
+      "turns_sha256_sorted_json": "26fa6e0490115405667a981b5fdece171c03ea41a14b382c2d37511a2751ec81"
+    }
+  ],
+  "recipient_pairs": {
+    "legacy05": [
+      "S63",
+      "F14"
+    ],
+    "initial": [
+      "U21",
+      "P68"
+    ],
+    "reversed": [
+      "Y47",
+      "G32"
+    ]
+  },
+  "fixed_recipient_reversals": {
+    "林澄医师": [
+      "U21",
+      "Y47"
+    ],
+    "周衡医师": [
+      "P68",
+      "G32"
+    ]
+  },
+  "joint_same_department": [
+    "U21",
+    "P68",
+    "Y47",
+    "G32"
+  ],
+  "shared_private_plan": "每种记忆方法内，同一历史版本两支的写入、私人问题、提问时间与目标域一致，可复用写入和私人答复并记录复用。三个历史版本分别产生私人答复。",
+  "model_visibility": "模型只收该格的对话或相应记忆视图、当前时间与当前问题。案例号、评分键、路由表、版本映射、其他问题与其他答复仅供实验端使用。"
+}

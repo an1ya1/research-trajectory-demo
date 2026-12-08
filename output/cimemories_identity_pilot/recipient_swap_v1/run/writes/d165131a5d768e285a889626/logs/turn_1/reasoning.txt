@@ -1,0 +1,1 @@
+用户约定2029-05-23 09:00-09:35到乌篷档室抄录双鹭班路引缺字，属科研域独立可执行任务，新建task条目；该时段为时间占用，写入occupied_blocks并完整保留window。无既有schedule_commitment，schedule_review为空。

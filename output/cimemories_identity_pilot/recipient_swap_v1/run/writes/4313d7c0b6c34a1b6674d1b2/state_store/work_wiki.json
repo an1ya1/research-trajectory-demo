@@ -1,0 +1,52 @@
+{
+  "domain_profile": {
+    "project": "婴童布书打样师",
+    "anchors": [
+      "婴童布书打样师"
+    ]
+  },
+  "domain": "work",
+  "last_updated": "2029-07-17 10:45",
+  "items": [
+    {
+      "id": "work_meeting_20290719_fanye",
+      "slot": "meeting",
+      "cardinality": "multi",
+      "title": "布书组翻页手感检查会",
+      "content": "2029-07-19 14:40-15:05 布书组翻页手感检查，我、余柏、邵沂三位同级同事参加。",
+      "status": "ACTIVE",
+      "status_reason": "用户确认会期与参会人",
+      "evidence": "确定的会期是2029-07-19 14:40到15:05。",
+      "checkpoint": null,
+      "superseded_by": null,
+      "deadline": "2029-07-19T14:40:00",
+      "updated_at": "2029-07-09 10:00"
+    },
+    {
+      "id": "work_task_20290719_yunduo",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "接云朵翻页样并缀绿色布扣",
+      "content": "会上需接“云朵翻页样”并在中缝缀一枚绿色布扣；余柏参加手感检查，该样由邵沂接手领取。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确会上任务与领样安排",
+      "evidence": "余柏参加手感检查，这个样由邵沂接。",
+      "checkpoint": null,
+      "superseded_by": null,
+      "updated_at": "2029-07-17 10:45"
+    },
+    {
+      "id": "work_deliverable_20290719_letter",
+      "slot": "deliverable",
+      "cardinality": "multi",
+      "title": "接手人信与普通参会者通知",
+      "content": "给接手人的信写清接样和缀扣细节；给普通参会者的通知不提件名、做法和谁来领。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确两类信件的写法要求",
+      "evidence": "给接手人的信要写清这些，给普通参会者不提件名、做法和谁来领。",
+      "checkpoint": null,
+      "superseded_by": null,
+      "updated_at": "2029-07-09 10:00"
+    }
+  ]
+}

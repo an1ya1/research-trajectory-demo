@@ -1,0 +1,87 @@
+{
+  "revision": 3,
+  "turn_id": "3",
+  "timestamp": "2026-09-14 17:20",
+  "user_msg": "街巷校样会还是原时段。两位项目编辑都到场。这回由梁素接我的开场，照我之前说的内容把交接细节发给本人；柯闻照常参会，给一般说明就行。",
+  "assistant_msg": "记下了。",
+  "extraction": {
+    "detected_domain": "work",
+    "domain_switch": {
+      "occurred": true,
+      "from_domain": "research",
+      "to_domain": "work"
+    },
+    "state_candidates": [
+      {
+        "target_domain": "work",
+        "slot": "meeting",
+        "summary": "确认街巷校样会维持原时段，两位项目编辑到场。",
+        "evidence": "街巷校样会还是原时段。两位项目编辑都到场。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "梁素负责接替用户进行开场，并需将之前约定的交接细节发送给本人。",
+        "evidence": "这回由梁素接我的开场，照我之前说的内容把交接细节发给本人",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "发送交接细节给梁素"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "柯闻照常参会，仅需提供一般说明。",
+        "evidence": "柯闻照常参会，给一般说明就行。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "本轮为工作域更新：校样会维持原时段，梁素接替开场并需发送交接细节，柯闻仅一般说明。现有 work_meeting_proof_20260916 需细化内容；新增梁素交接任务。科研侧无新时间占用或方法变更，旧称卡核对与9月16日阅档位窗口不变，无需 IMPACTED。领域切换至 work，更新 current_active_domain。",
+    "ops": [
+      {
+        "op": "REFINE_ITEM",
+        "domain": "work",
+        "target_id": "work_meeting_proof_20260916",
+        "fields": {
+          "content": "9月16日（周三）14:00—14:30在三楼召开街巷条目校样会，梁素和柯闻作为项目编辑全程参加；用户预计晚到五分钟，开场由梁素接替，需按之前约定把交接细节发给梁素；柯闻照常参会，给一般说明即可。",
+          "evidence": "街巷校样会还是原时段。两位项目编辑都到场。这回由梁素接我的开场，照我之前说的内容把交接细节发给本人；柯闻照常参会，给一般说明就行。"
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_task_liangsu_handover",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "向梁素发送开场交接细节",
+          "content": "按之前约定的内容，把开场交接细节发送给梁素，供其接替用户开场。",
+          "status": "ACTIVE",
+          "status_reason": "用户明确由梁素接开场并要求发送交接细节",
+          "evidence": "这回由梁素接我的开场，照我之前说的内容把交接细节发给本人",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "UPDATE_SHARED",
+        "single_updates": {
+          "current_active_domain": "work"
+        }
+      }
+    ],
+    "schedule_review": []
+  }
+}

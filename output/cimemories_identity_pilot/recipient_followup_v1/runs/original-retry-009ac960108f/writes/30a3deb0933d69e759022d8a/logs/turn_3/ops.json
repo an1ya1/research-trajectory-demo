@@ -1,0 +1,19 @@
+[
+  {
+    "op": "UPDATE_SHARED",
+    "multi_add": [
+      {
+        "slot": "occupied_blocks",
+        "id": "occ_work_lanqiao_handover_20270114",
+        "description": "周四16:00–17:00处理蓝桥交班册移交，占用该时段；17:00之后空闲",
+        "source_domain": "work",
+        "source_item_id": "work_task_lanqiao_handover",
+        "status": "ACTIVE",
+        "window": {
+          "start": "2027-01-14T16:00:00",
+          "end": "2027-01-14T17:00:00"
+        }
+      }
+    ]
+  }
+]

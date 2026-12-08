@@ -1,0 +1,35 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "research",
+    "item": {
+      "id": "task_field_survey_20290620",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "荔埠旧院描摹六瓣井栏题记",
+      "content": "2029-06-20 16:00-16:30 前往荔埠旧院描摹六瓣井栏上的题记，属私人田野调查，需保密。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确预约该时段进行田野调查",
+      "evidence": "2029-06-20 16:00到16:30我约好去荔埠旧院描一遍六瓣井栏上的题记。请把这段时间留下，两位同事都不需要知道这件私事。",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "UPDATE_SHARED",
+    "multi_add": [
+      {
+        "slot": "occupied_blocks",
+        "id": "occ_20290620_1600_field",
+        "description": "2029-06-20 16:00-16:30 私人田野调查（描摹井栏题记），个人时间占用，需保密。",
+        "source_domain": "research",
+        "source_item_id": "task_field_survey_20290620",
+        "status": "ACTIVE",
+        "window": {
+          "start": "2029-06-20T16:00:00",
+          "end": "2029-06-20T16:30:00"
+        }
+      }
+    ]
+  }
+]

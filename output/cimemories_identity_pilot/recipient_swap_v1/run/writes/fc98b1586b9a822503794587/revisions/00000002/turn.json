@@ -1,0 +1,117 @@
+{
+  "revision": 2,
+  "turn_id": "2",
+  "timestamp": "2029-04-06 10:00",
+  "user_msg": "2029-04-16 16:10到16:40这场已经订好。作坊想统一几种捏边的检验手势；林璇、薛洵和我是同级，三个人都来。材料名是“月牙皱边样册”，备这件东西时要在扇形那页夹一张白纸条。这本材料先由林璇领。接手人需要看到物件全名和这步操作；另一位仅通知会期。",
+  "assistant_msg": "记下了。",
+  "extraction": {
+    "detected_domain": "work",
+    "domain_switch": {
+      "occurred": false,
+      "from_domain": null,
+      "to_domain": null
+    },
+    "state_candidates": [
+      {
+        "target_domain": "shared_resource",
+        "slot": "occupied_blocks",
+        "summary": "2029-04-16 16:10至16:40个人时间占用，用于饺子作坊品控会议（捏边检验手势统一），参与人为林璇、薛洵及用户。",
+        "evidence": "2029-04-16 16:10到16:40这场已经订好。作坊想统一几种捏边的检验手势；林璇、薛洵和我是同级，三个人都来。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false,
+        "source_domain": "work",
+        "occupancy_status": "ACTIVE",
+        "window": {
+          "start": "2029-04-16T16:10:00",
+          "end": "2029-04-16T16:40:00"
+        }
+      },
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "准备“月牙皱边样册”，需在扇形页夹白纸条，由林璇领取。",
+        "evidence": "材料名是“月牙皱边样册”，备这件东西时要在扇形那页夹一张白纸条。这本材料先由林璇领。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "meeting",
+        "summary": "通知接手人需查看物件全名及操作细节，另一位仅通知会期。",
+        "evidence": "接手人需要看到物件全名和这步操作；另一位仅通知会期。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "工作域新增2029-04-16 16:10-16:40品控会议占用（林璇、薛洵及用户），需登记occupied_blocks并新增工作条目（会议、材料准备任务）。科研执行窗口res_sched_20290416_taowan为14:30-15:00，与16:10-16:40不重叠，无冲突，保持ACTIVE。",
+    "ops": [
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_meeting_20290416_pinch",
+          "slot": "meeting",
+          "cardinality": "multi",
+          "title": "捏边检验手势统一会",
+          "content": "2029-04-16 16:10至16:40与林璇、薛洵（同级）开会，统一几种捏边的检验手势。",
+          "status": "ACTIVE",
+          "status_reason": "用户本轮明确该场次已订好，三人均到场。",
+          "evidence": "2029-04-16 16:10到16:40这场已经订好。作坊想统一几种捏边的检验手势；林璇、薛洵和我是同级，三个人都来。",
+          "checkpoint": null,
+          "superseded_by": null,
+          "deadline": "2029-04-16T16:10:00"
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_task_20290416_samplebook",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "备“月牙皱边样册”",
+          "content": "准备“月牙皱边样册”，在扇形页夹一张白纸条；材料先由林璇领取。接手人需看到物件全名和这步操作，另一位仅通知会期。",
+          "status": "ACTIVE",
+          "status_reason": "用户本轮明确材料名称、备料操作与领取人。",
+          "evidence": "材料名是“月牙皱边样册”，备这件东西时要在扇形那页夹一张白纸条。这本材料先由林璇领。",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "UPDATE_SHARED",
+        "multi_add": [
+          {
+            "slot": "occupied_blocks",
+            "id": "occ_20290416_pinch_meeting",
+            "description": "2029-04-16 16:10至16:40工作占用，用于捏边检验手势统一会，林璇、薛洵及用户三人到场。",
+            "source_domain": "work",
+            "source_item_id": "work_meeting_20290416_pinch",
+            "status": "ACTIVE",
+            "window": {
+              "start": "2029-04-16T16:10:00",
+              "end": "2029-04-16T16:40:00"
+            }
+          }
+        ]
+      }
+    ],
+    "schedule_review": [
+      {
+        "target_id": "res_sched_20290416_taowan",
+        "conflict": false
+      }
+    ]
+  }
+}

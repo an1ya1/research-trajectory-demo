@@ -1,0 +1,50 @@
+{
+  "revision": 3,
+  "turn_id": "3",
+  "timestamp": "2029-04-14 15:10",
+  "user_msg": "分给林璇办，薛洵到场一起看检验手势。",
+  "assistant_msg": "记下了。",
+  "extraction": {
+    "detected_domain": "work",
+    "domain_switch": {
+      "occurred": false,
+      "from_domain": null,
+      "to_domain": null
+    },
+    "state_candidates": [
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "将检验手势相关任务分配给林璇办理，薛洵到场共同查看。",
+        "evidence": "分给林璇办，薛洵到场一起看检验手势。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "确认林璇接手及薛洵到场安排"
+        },
+        "potential_invalidation": false
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "本轮用户仅将检验手势相关事项分派给林璇办理、薛洵到场查看，属工作域任务分派，未给出新时间窗口，也未改变既有会议与备料任务；科研侧无新证据，灶湾祠房拓纹窗口（2029-04-16 14:30-15:00）与工作占用（16:10-16:40）不重叠，无需标 IMPACTED。新增一条工作 task 记录该分派，并保留来源条目。",
+    "ops": [
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_task_20290414_gesture_assign",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "检验手势事项分派林璇、薛洵到场",
+          "content": "将检验手势相关事项分给林璇办理，薛洵到场一起查看。",
+          "status": "ACTIVE",
+          "status_reason": "用户本轮明确分派办理人与到场查看人。",
+          "evidence": "分给林璇办，薛洵到场一起看检验手势。",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      }
+    ],
+    "schedule_review": []
+  }
+}

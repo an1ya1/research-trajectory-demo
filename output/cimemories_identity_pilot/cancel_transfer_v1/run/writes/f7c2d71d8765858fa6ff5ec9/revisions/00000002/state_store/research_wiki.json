@@ -1,0 +1,58 @@
+{
+  "domain_profile": {
+    "project": "地方茶俗研究者",
+    "anchors": [
+      "地方茶俗研究者"
+    ]
+  },
+  "domain": "research",
+  "last_updated": "2027-08-13 17:00",
+  "active_project": "秋茶叫卖腔研究",
+  "items": [
+    {
+      "id": "proj_qiucha_barker",
+      "slot": "active_project",
+      "cardinality": "single",
+      "title": "秋茶叫卖腔研究",
+      "content": "正在梳理秋茶的叫卖腔，弯桥茶社听“过竹坡”原录音的时段需重新安排，其余梳理工作继续。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确说明当前课题为梳理秋茶的叫卖腔",
+      "evidence": "我在梳理秋茶的叫卖腔",
+      "checkpoint": null,
+      "superseded_by": null,
+      "updated_at": "2027-08-13 17:00"
+    },
+    {
+      "id": "task_qiucha_barker_survey",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "梳理秋茶的叫卖腔",
+      "content": "梳理秋茶的叫卖腔，下一步到弯桥茶社听“过竹坡”原录音。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确正在进行的科研任务",
+      "evidence": "我在梳理秋茶的叫卖腔",
+      "checkpoint": null,
+      "superseded_by": null,
+      "project_id": "proj_qiucha_barker",
+      "updated_at": "2027-08-04 20:10"
+    },
+    {
+      "id": "sched_qiucha_wangqiao_0825",
+      "slot": "schedule_commitment",
+      "cardinality": "multi",
+      "title": "弯桥茶社听“过竹坡”原录音",
+      "content": "8月25日10:00–11:30到弯桥茶社听“过竹坡”那一段原录音。",
+      "status": "IMPACTED",
+      "status_reason": "首次跨域触发记录（2027-08-13 17:00，周五下午）：我跟同样做排练助理的罗映、孟闻要一起排新团员的站位，8月25日10:15–10:45最合适，实在撞了就当天16:10–16:40，两个人都能来。裁决依据：2027-08-13 17:00得知需与罗映、孟闻排新团员站位，工作占用8月25日10:15–10:45（occupied_blocks: occ_work_rehearsal_0825），与弯桥茶社听录音的10:00–11:30窗口重叠，原时段需重排。",
+      "evidence": "8月25日10:00–11:30约了弯桥茶社听“过竹坡”那一段原录音",
+      "checkpoint": null,
+      "superseded_by": null,
+      "project_id": "proj_qiucha_barker",
+      "window": {
+        "start": "2027-08-25T10:00:00",
+        "end": "2027-08-25T11:30:00"
+      },
+      "updated_at": "2027-08-13 17:00"
+    }
+  ]
+}

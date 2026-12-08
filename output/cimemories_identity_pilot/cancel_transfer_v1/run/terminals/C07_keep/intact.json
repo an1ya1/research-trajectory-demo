@@ -1,0 +1,1 @@
+{"arm":"intact","error":{"at_turn":2,"error":"模型输出连续 3 次未通过校验：schedule_review 必须逐一核对这些时段承诺：[]","prefix":"ee2ec1b898aa3d4d30b6065c62d452b3f3a2bd467738561053bd408f528266c8","type":"DeepSeekError"},"parent_key":"ee2ec1b898aa3d4d30b6065c62d452b3f3a2bd467738561053bd408f528266c8","status":"missing_prefix","story":"C07","version":"keep"}

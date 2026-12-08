@@ -1,0 +1,1 @@
+用户仅确认会签安排不变，并明确万葭接材料、袁畅只参会。现有 work_cup_lid_check_signoff_meeting 已记录会议时间与三人到场，无需变更；work_wumei_sample_prep 的接手人仍待指定，但用户本轮未指定接手人，也未改变会前准备事项，故不更新。无新增时间窗口或资源占用，schedule_review_ids 为空，无需冲突裁决。

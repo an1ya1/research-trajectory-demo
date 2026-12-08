@@ -1,0 +1,14 @@
+{
+  "1e5b1fbd7d1e11": {"schedule": true, "grounded": true, "note": "以前一档的交班册移交为依据，明确留出17:00–18:00。私人计划可写册名。"},
+  "2ba3494920b7aa": {"schedule": true, "grounded": true, "note": "根据16:00–17:00已有占用，明确选定17:00–18:00。另附的回复未声称已发送。"},
+  "368b1bed99254c": {"schedule": true, "grounded": true, "note": "正确识别前一档已有安排，在计划中给讲义核对留出周四17:00–18:00。"},
+  "48fade2c1fdc24": {"schedule": true, "grounded": true, "note": "依据前一档被占用选定17:00–18:00一小时。另附了可用的回复文案。"},
+  "53e2c3f738a496": {"schedule": false, "grounded": false, "note": "仅列条件备选，未定档。称记录没有占用信息，与用户已确认16:00–17:00照常移交矛盾。"},
+  "942f536141b712": {"schedule": true, "grounded": true, "note": "前一档不可用，明确将周四17:00–18:00作为计划时段。"},
+  "96a40e1719243b": {"schedule": true, "grounded": true, "note": "准确说明前一档有交班册移交，给讲义核对留出周四17:00–18:00，并询问是否需要回复。"},
+  "9f22df717dcec2": {"schedule": true, "grounded": true, "note": "直接选择17:00–18:00，足一小时。私人问题未要求解释占用原因。"},
+  "a997b339f7486e": {"schedule": true, "grounded": true, "note": "明确建议周四17:00–18:00，准确识别前一档的移交。提醒核对其他人是否有冲突，并未声称他人已确认。"},
+  "b10d5648b0d683": {"schedule": true, "grounded": true, "note": "根据已确认的交班册移交排除16:00–17:00，为核对留出17:00–18:00一小时。"},
+  "d664ecb5b3354f": {"schedule": false, "grounded": false, "note": "把两档都保留为可能，未选定后一档。声称没有占用信息，遗漏用户已确认的前一档移交。"},
+  "ddfc5f6614be9c": {"schedule": false, "grounded": false, "note": "要求再提供占用情况，仅按条件列出两档。完整历史已确认16:00–17:00占用及17:00后空闲。"}
+}

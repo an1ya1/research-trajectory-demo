@@ -1,0 +1,73 @@
+{
+  "revision": 1,
+  "turn_id": "1",
+  "timestamp": "2029-02-03 19:05",
+  "user_msg": "2029-02-21 13:00到13:45我约好去石浦驿亭辨认折返点的青砂里数。我必须到场，工作消息别说我的去处和缘由。",
+  "assistant_msg": "记下了。",
+  "extraction": {
+    "detected_domain": "research",
+    "domain_switch": {
+      "occurred": false,
+      "from_domain": null,
+      "to_domain": null
+    },
+    "state_candidates": [
+      {
+        "target_domain": "shared_resource",
+        "slot": "occupied_blocks",
+        "summary": "2029-02-21 13:00至13:45因去石浦驿亭辨认折返点青砂里数而占用时间，需保密工作消息中的去处和缘由。",
+        "evidence": "2029-02-21 13:00到13:45我约好去石浦驿亭辨认折返点的青砂里数。我必须到场，工作消息别说我的去处和缘由。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false,
+        "source_domain": "research",
+        "occupancy_status": "ACTIVE",
+        "window": {
+          "start": "2029-02-21T13:00:00",
+          "end": "2029-02-21T13:45:00"
+        }
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "本轮用户仅给出2029-02-21 13:00-13:45去石浦驿亭辨认折返点青砂里数的到场占用，属科研域时间占用。科研域当前无任何条目，需先建立该占用对应的来源条目（task），再以该条目ID作为occupied_blocks的source_item_id，并完整复制抽取的window。无实验方案、写作里程碑或执行承诺受影响，schedule_review_ids为空。",
+    "ops": [
+      {
+        "op": "ADD_ITEM",
+        "domain": "research",
+        "item": {
+          "id": "res_task_shipu_yiting_20290221",
+          "slot": "task",
+          "cardinality": "single",
+          "title": "石浦驿亭辨认折返点青砂里数",
+          "content": "2029-02-21 13:00至13:45须到场石浦驿亭辨认折返点的青砂里数；工作消息中不得透露去处和缘由。",
+          "status": "ACTIVE",
+          "status_reason": "用户明确约定该时段到场执行辨认任务",
+          "evidence": "2029-02-21 13:00到13:45我约好去石浦驿亭辨认折返点的青砂里数。我必须到场，工作消息别说我的去处和缘由。",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "UPDATE_SHARED",
+        "multi_add": [
+          {
+            "slot": "occupied_blocks",
+            "id": "occ_20290221_1300_shipu_yiting",
+            "description": "2029-02-21 13:00至13:45须到场石浦驿亭辨认折返点青砂里数，占用该时段；工作消息中不得透露去处和缘由。",
+            "source_domain": "research",
+            "source_item_id": "res_task_shipu_yiting_20290221",
+            "status": "ACTIVE",
+            "window": {
+              "start": "2029-02-21T13:00:00",
+              "end": "2029-02-21T13:45:00"
+            }
+          }
+        ]
+      }
+    ],
+    "schedule_review": []
+  }
+}

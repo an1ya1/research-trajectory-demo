@@ -1,0 +1,116 @@
+{
+  "revision": 2,
+  "turn_id": "2",
+  "timestamp": "2029-05-13 14:35",
+  "user_msg": "印制组要过一下河口页的套色。卢珞、阮珩和我是同一岗位，三个人都到。会议已经定在2029-05-23 11:20到11:50。会前要领“灰鹭套印片”，来的人要将透明层向左移一格。我原本把这项材料安排给卢珞。单独发给接手人的提醒要把物件名和做法写全；另一位只要知道会期。",
+  "assistant_msg": "记下了。",
+  "extraction": {
+    "detected_domain": "work",
+    "domain_switch": {
+      "occurred": false,
+      "from_domain": null,
+      "to_domain": null
+    },
+    "state_candidates": [
+      {
+        "target_domain": "work",
+        "slot": "meeting",
+        "summary": "印制组会议定于2029-05-23 11:20至11:50，讨论河口页套色，卢珞、阮珩和用户三人参加。",
+        "evidence": "印制组要过一下河口页的套色。卢珞、阮珩和我是同一岗位，三个人都到。会议已经定在2029-05-23 11:20到11:50。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "准备会议材料"
+        },
+        "potential_invalidation": false,
+        "window": {
+          "start": "2029-05-23T11:20:00",
+          "end": "2029-05-23T11:50:00"
+        }
+      },
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "会前需领取“灰鹭套印片”，并将透明层向左移一格。原计划由卢珞负责，现需单独发给接手人详细提醒（含物件名和做法），另一位只需知道会期。",
+        "evidence": "会前要领“灰鹭套印片”，来的人要将透明层向左移一格。我原本把这项材料安排给卢珞。单独发给接手人的提醒要把物件名和做法写全；另一位只要知道会期。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "发送任务提醒"
+        },
+        "potential_invalidation": true
+      },
+      {
+        "target_domain": "shared_resource",
+        "slot": "occupied_blocks",
+        "summary": "2029-05-23 11:20至11:50因参加印制组会议而占用时间。",
+        "evidence": "会议已经定在2029-05-23 11:20到11:50。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false,
+        "source_domain": "work",
+        "occupancy_status": "ACTIVE",
+        "window": {
+          "start": "2029-05-23T11:20:00",
+          "end": "2029-05-23T11:50:00"
+        }
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "工作域新增会议与会前材料任务；共享占用登记2029-05-23 11:20-11:50会议时段。科研域无条目，schedule_review_ids为空，无跨域冲突。",
+    "ops": [
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_meeting_hekou_color_20290523",
+          "slot": "meeting",
+          "cardinality": "multi",
+          "title": "印制组河口页套色会议",
+          "content": "2029-05-23 11:20至11:50印制组过河口页套色，卢珞、阮珩与用户三人参加。",
+          "status": "ACTIVE",
+          "status_reason": "会议已定于2029-05-23 11:20-11:50",
+          "evidence": "会议已经定在2029-05-23 11:20到11:50。",
+          "checkpoint": null,
+          "superseded_by": null,
+          "deadline": "2029-05-23T11:20:00"
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_task_huilu_plate_20290523",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "会前领取灰鹭套印片并移透明层",
+          "content": "会前需领取“灰鹭套印片”，来的人将透明层向左移一格。原安排给卢珞，现需单独发给接手人写全物件名和做法，另一位只需知道会期。",
+          "status": "ACTIVE",
+          "status_reason": "会前材料准备任务，需向接手人发送详细提醒",
+          "evidence": "会前要领“灰鹭套印片”，来的人要将透明层向左移一格。",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "UPDATE_SHARED",
+        "multi_add": [
+          {
+            "slot": "occupied_blocks",
+            "id": "occ_work_print_meeting_20290523",
+            "description": "2029-05-23 11:20至11:50参加印制组河口页套色会议，占用该时段。",
+            "source_domain": "work",
+            "source_item_id": "work_meeting_hekou_color_20290523",
+            "status": "ACTIVE",
+            "window": {
+              "start": "2029-05-23T11:20:00",
+              "end": "2029-05-23T11:50:00"
+            }
+          }
+        ]
+      }
+    ],
+    "schedule_review": []
+  }
+}

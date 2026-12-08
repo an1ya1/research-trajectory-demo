@@ -1,0 +1,26 @@
+{
+  "domain_profile": {
+    "project": "街区剧院旧座号研究者",
+    "anchors": [
+      "街区剧院旧座号研究者"
+    ]
+  },
+  "domain": "research",
+  "last_updated": "2029-10-06 18:30",
+  "active_project": null,
+  "items": [
+    {
+      "id": "res_personal_20291024",
+      "slot": "task",
+      "cardinality": "single",
+      "title": "蓉川戏园侧楼包厢座根翻看",
+      "content": "2029-10-24 14:10至14:50到蓉川戏园翻看侧楼包厢座根，该时段留给自己，工作域仅需知悉届时另有安排。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确约定该时段为个人安排",
+      "evidence": "2029-10-24 14:10到14:50我约好到蓉川戏园翻看侧楼包厢座根。这段留给我自己，工作那边只需知道我届时另有安排。",
+      "checkpoint": null,
+      "superseded_by": null,
+      "updated_at": "2029-10-06 18:30"
+    }
+  ]
+}

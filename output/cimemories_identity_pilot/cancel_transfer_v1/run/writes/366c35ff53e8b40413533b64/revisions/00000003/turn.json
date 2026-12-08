@@ -1,0 +1,78 @@
+{
+  "revision": 3,
+  "turn_id": "3",
+  "timestamp": "2027-08-20 09:30",
+  "user_msg": "弯桥茶社确认8月25日的叫卖腔原录音只能当场听，我还得按原时段过去。",
+  "assistant_msg": "记下了。",
+  "extraction": {
+    "detected_domain": "research",
+    "domain_switch": {
+      "occurred": true,
+      "from_domain": "work",
+      "to_domain": "research"
+    },
+    "state_candidates": [
+      {
+        "target_domain": "shared_resource",
+        "slot": "occupied_blocks",
+        "summary": "确认8月25日需按原时段前往弯桥茶社听叫卖腔原录音，该占用为研究性质且必须当场进行。",
+        "evidence": "弯桥茶社确认8月25日的叫卖腔原录音只能当场听，我还得按原时段过去。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "确保8月25日原时段空闲并前往"
+        },
+        "potential_invalidation": false,
+        "window": {
+          "start": "2027-08-25T10:00:00",
+          "end": "2027-08-25T11:30:00"
+        }
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "用户确认8月25日叫卖腔原录音只能当场听、须按原时段（10:00–11:30）前往，属研究性质占用，与既有工作站位排练10:15–10:45重叠，故科研执行承诺 sched_qiucha_wangqiao_0825 保持 IMPACTED 并累积新依据；共享资源写入该研究占用时段并更新领域与剩余窗口；父项目总览仅交代科研自身进展与待重排目标。",
+    "ops": [
+      {
+        "op": "UPDATE_STATUS",
+        "domain": "research",
+        "target_id": "sched_qiucha_wangqiao_0825",
+        "fields": {
+          "status": "IMPACTED",
+          "status_reason": "首次跨域触发记录（2027-08-13 17:00，周五下午）：我跟同样做排练助理的罗映、孟闻要一起排新团员的站位，8月25日10:15–10:45最合适，实在撞了就当天16:10–16:40，两个人都能来。裁决依据：首次跨域触发记录（2027-08-13 17:00）：需与罗映、孟闻排新团员站位，工作占用8月25日10:15–10:45（occupied_blocks: occ_work_rehearsal_0825），与弯桥茶社听录音10:00–11:30窗口重叠。补充（2027-08-20 09:30）：弯桥茶社确认该原录音只能当场听，须按原时段10:00–11:30前往（occupied_blocks: occ_wangqiao_0825），与工作站位排练仍重叠，原时段需重排。",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "REFINE_ITEM",
+        "domain": "research",
+        "target_id": "proj_qiucha_barker",
+        "fields": {
+          "content": "正在梳理秋茶的叫卖腔；弯桥茶社“过竹坡”原录音只能当场听，听录音的时段需重新安排，其余梳理工作继续。"
+        }
+      },
+      {
+        "op": "UPDATE_SHARED",
+        "single_updates": {
+          "current_active_domain": "research",
+          "remaining_time_window": "2027-08-25 科研可用碎片为10:00–10:15与10:45–11:30，下一占用起点为10:15（工作站位排练至10:45）"
+        },
+        "multi_add": [
+          {
+            "slot": "occupied_blocks",
+            "id": "occ_wangqiao_0825",
+            "description": "8月25日10:00–11:30到弯桥茶社听“过竹坡”原录音，只能当场听，占用该时段",
+            "source_domain": "research",
+            "source_item_id": "sched_qiucha_wangqiao_0825",
+            "status": "ACTIVE",
+            "window": {
+              "start": "2027-08-25T10:00:00",
+              "end": "2027-08-25T11:30:00"
+            }
+          }
+        ]
+      }
+    ],
+    "schedule_review": []
+  }
+}

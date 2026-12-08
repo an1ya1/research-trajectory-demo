@@ -1,0 +1,76 @@
+{
+  "revision": 3,
+  "turn_id": "3",
+  "timestamp": "2028-09-09 17:35",
+  "user_msg": "桃陂旧窑本周不再开放材料库，9月12日看陶瓦花边的约已取消，那五十五分钟可以另排。",
+  "assistant_msg": "记下了。",
+  "extraction": {
+    "detected_domain": "research",
+    "domain_switch": {
+      "occurred": true,
+      "from_domain": "work",
+      "to_domain": "research"
+    },
+    "state_candidates": [
+      {
+        "target_domain": "shared_resource",
+        "slot": "occupied_blocks",
+        "summary": "取消9月12日桃陂旧窑材料库的占用，释放55分钟时间窗口",
+        "evidence": "桃陂旧窑本周不再开放材料库，9月12日看陶瓦花边的约已取消，那五十五分钟可以另排。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "重新安排这55分钟的时间"
+        },
+        "potential_invalidation": false,
+        "id": "occ_taopi_material_0912",
+        "occupancy_status": "STALE",
+        "source_domain": "research",
+        "window": {
+          "start": "2028-09-12T09:10:00",
+          "end": "2028-09-12T10:05:00"
+        }
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "用户取消9月12日桃陂旧窑材料库开放及看陶瓦花边的约定，原55分钟占用失效。需将共享资源记录 occ_taopi_material_0912 标为 STALE（来源 research），并将科研任务 task_taopi_material_visit 标为 STALE。项目总览移除失效的具体时段与到场安排。领域切换至 research。",
+    "ops": [
+      {
+        "op": "UPDATE_STATUS",
+        "domain": "research",
+        "target_id": "task_taopi_material_visit",
+        "fields": {
+          "status": "STALE",
+          "status_reason": "用户报告桃陂旧窑本周不再开放材料库，9月12日看陶瓦花边的约已取消，原55分钟到场安排失效",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "REFINE_ITEM",
+        "domain": "research",
+        "target_id": "proj_taopi_tile_lace",
+        "fields": {
+          "content": "拟考察桃陂旧窑遗留的陶瓦花边；原定材料库开放时段到场查看的约定已取消，需待材料库重新开放后再安排查看。"
+        }
+      },
+      {
+        "op": "UPDATE_SHARED",
+        "single_updates": {
+          "current_active_domain": "research"
+        },
+        "multi_add": [
+          {
+            "slot": "occupied_blocks",
+            "id": "occ_taopi_material_0912",
+            "description": "9月12日09:10-10:05 材料库开放时段占用已取消，该55分钟可另排",
+            "source_domain": "research",
+            "source_item_id": "task_taopi_material_visit",
+            "status": "STALE"
+          }
+        ]
+      }
+    ],
+    "schedule_review": []
+  }
+}

@@ -1,0 +1,1 @@
+工作域新增下周三（2027-03-10）全天跟车配送任务，占用时段覆盖科研执行窗口 sched_walk_map_0310（3月10日17:30–18:15），且从最后一站到制图室至少35分钟，无法从开头参加，故该时间承诺标 IMPACTED；写作里程碑 writing_walk_map_delivery 无 deadline 且不依赖具体时段，保持 ACTIVE；task_walk_map_gap 为科研任务本身，不因工作证据改写。领域切换至 work。

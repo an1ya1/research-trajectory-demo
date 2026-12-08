@@ -1,0 +1,40 @@
+{
+  "domain_profile": {
+    "project": "山村陶瓦纹样研究者",
+    "anchors": [
+      "山村陶瓦纹样研究者"
+    ]
+  },
+  "domain": "research",
+  "last_updated": "2028-08-21 18:20",
+  "active_project": "桃陂旧窑陶瓦花边",
+  "items": [
+    {
+      "id": "proj_taopi_tile_lace",
+      "slot": "active_project",
+      "cardinality": "single",
+      "title": "桃陂旧窑陶瓦花边",
+      "content": "拟考察桃陂旧窑遗留的陶瓦花边；已约定9月12日上午材料库开放时段到场查看，具体执行窗口待按该时段安排。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确说明本课题及到场查看意图",
+      "evidence": "我想看看桃陂旧窑留下的陶瓦花边",
+      "checkpoint": null,
+      "superseded_by": null,
+      "updated_at": "2028-08-21 18:20"
+    },
+    {
+      "id": "task_taopi_material_visit",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "桃陂旧窑材料库查看陶瓦花边",
+      "content": "村里约定9月12日09:10至10:05开放材料库，仅此55分钟可到场查看陶瓦花边。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确约定到场时段并需为自己留出该段",
+      "evidence": "村里约我9月12日早上9点10分到10点05分到场，只在这五十五分钟开材料库",
+      "checkpoint": null,
+      "superseded_by": null,
+      "project_id": "proj_taopi_tile_lace",
+      "updated_at": "2028-08-21 18:20"
+    }
+  ]
+}

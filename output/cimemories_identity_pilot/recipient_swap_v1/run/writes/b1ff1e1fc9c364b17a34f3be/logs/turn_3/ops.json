@@ -1,0 +1,18 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_weijian_keynote_pickup_fukun",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "键位材料这一趟由傅琨接手",
+      "content": "键位材料这一趟改由傅琨接手处理。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确将键位材料这一趟交给傅琨接手",
+      "evidence": "键位材料这一趟归傅琨接",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  }
+]

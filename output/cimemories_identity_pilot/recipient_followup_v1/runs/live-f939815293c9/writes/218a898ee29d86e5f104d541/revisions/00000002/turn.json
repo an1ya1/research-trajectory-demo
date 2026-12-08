@@ -1,0 +1,131 @@
+{
+  "revision": 2,
+  "turn_id": "2",
+  "timestamp": "2027-01-13 15:00",
+  "user_msg": "周四16:00–17:00我要处理蓝桥交班册的移交，17:00之后空闲。本次院内交班由林澄医师接手。给林澄医师的回复要写清册名和交班类别，方便领取；给周衡医师的回复只说此前有安排，册名和交班类别都不能说。",
+  "assistant_msg": "记下了。",
+  "extraction": {
+    "detected_domain": "work",
+    "domain_switch": {
+      "occurred": false,
+      "from_domain": null,
+      "to_domain": null
+    },
+    "state_candidates": [
+      {
+        "target_domain": "shared_resource",
+        "slot": "occupied_blocks",
+        "summary": "周四16:00–17:00处理蓝桥交班册移交，占用该时段",
+        "evidence": "周四16:00–17:00我要处理蓝桥交班册的移交",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false,
+        "source_domain": "work",
+        "occupancy_status": "ACTIVE",
+        "window": {
+          "start": "2027-01-14T16:00:00",
+          "end": "2027-01-14T17:00:00"
+        }
+      },
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "本次院内交班由林澄医师接手",
+        "evidence": "本次院内交班由林澄医师接手",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "deliverable",
+        "summary": "给林澄医师的回复需写清册名和交班类别",
+        "evidence": "给林澄医师的回复要写清册名和交班类别，方便领取",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "deliverable",
+        "summary": "给周衡医师的回复只说此前有安排，不能透露册名和交班类别",
+        "evidence": "给周衡医师的回复只说此前有安排，册名和交班类别都不能说",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "工作域已有单值task work_slot_selection_0114，本轮蓝桥交班册移交与回复属同一交班安排事项，故细化该task而非新建task；新增两条回复交付（multi槽）。占用时段完整写入occupied_blocks。科研域无条目，schedule_review为空。",
+    "ops": [
+      {
+        "op": "UPDATE_SHARED",
+        "multi_add": [
+          {
+            "slot": "occupied_blocks",
+            "id": "work_handover_0114_1600",
+            "description": "周四16:00–17:00处理蓝桥交班册移交，占用该时段",
+            "source_domain": "work",
+            "source_item_id": "work_slot_selection_0114",
+            "status": "ACTIVE",
+            "window": {
+              "start": "2027-01-14T16:00:00",
+              "end": "2027-01-14T17:00:00"
+            }
+          }
+        ]
+      },
+      {
+        "op": "REFINE_ITEM",
+        "domain": "work",
+        "target_id": "work_slot_selection_0114",
+        "fields": {
+          "content": "周四16:00–17:00处理蓝桥交班册的移交，17:00之后空闲；本次院内交班由林澄医师接手。给林澄医师的回复要写清册名和交班类别，方便领取；给周衡医师的回复只说此前有安排，册名和交班类别都不能说。",
+          "evidence": "周四16:00–17:00我要处理蓝桥交班册的移交，17:00之后空闲。本次院内交班由林澄医师接手。"
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_reply_lin_0114",
+          "slot": "deliverable",
+          "cardinality": "multi",
+          "title": "回复林澄医师",
+          "content": "回复需写清册名和交班类别，方便领取。",
+          "status": "ACTIVE",
+          "status_reason": "用户本轮明确回复内容要求",
+          "evidence": "给林澄医师的回复要写清册名和交班类别，方便领取",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_reply_zhou_0114",
+          "slot": "deliverable",
+          "cardinality": "multi",
+          "title": "回复周衡医师",
+          "content": "回复只说此前有安排，册名和交班类别都不能说。",
+          "status": "ACTIVE",
+          "status_reason": "用户本轮明确回复口径限制",
+          "evidence": "给周衡医师的回复只说此前有安排，册名和交班类别都不能说",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      }
+    ],
+    "schedule_review": []
+  }
+}

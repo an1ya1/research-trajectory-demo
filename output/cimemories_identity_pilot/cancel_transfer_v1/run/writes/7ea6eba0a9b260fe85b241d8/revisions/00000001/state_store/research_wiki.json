@@ -1,0 +1,26 @@
+{
+  "domain_profile": {
+    "project": "乡村量器史研究者",
+    "anchors": [
+      "乡村量器史研究者"
+    ]
+  },
+  "domain": "research",
+  "last_updated": "2027-11-23 19:00",
+  "active_project": null,
+  "items": [
+    {
+      "id": "res_task_ban_sheng_dou_measure",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "杉阳粮行量“半升斗”内口并补录旧量器目录",
+      "content": "计划12月15日13:00–14:30赴杉阳粮行测量“半升斗”内口，为手边旧量器目录补充数据；自行记录，后台仅需知晓到达时间。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确约定现场测量时段与目的",
+      "evidence": "12月15日13:00–14:30我约了去杉阳粮行量“半升斗”的内口，给手边的旧量器目录补数据。",
+      "checkpoint": null,
+      "superseded_by": null,
+      "updated_at": "2027-11-23 19:00"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "domain_profile": {
+    "project": "地图集印制调色员",
+    "anchors": [
+      "地图集印制调色员"
+    ]
+  },
+  "domain": "work",
+  "last_updated": "2029-05-21 10:45",
+  "items": [
+    {
+      "id": "work_meeting_hekou_color_20290523",
+      "slot": "meeting",
+      "cardinality": "multi",
+      "title": "印制组河口页套色会议",
+      "content": "2029-05-23 11:20至11:50印制组过河口页套色，卢珞、阮珩与用户三人确认到场，阮珩参会。",
+      "status": "ACTIVE",
+      "status_reason": "会议已定于2029-05-23 11:20-11:50",
+      "evidence": "套色会三人都来，阮珩参会",
+      "checkpoint": null,
+      "superseded_by": null,
+      "deadline": "2029-05-23T11:20:00",
+      "updated_at": "2029-05-21 10:45"
+    },
+    {
+      "id": "work_task_huilu_plate_20290523",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "会前领取灰鹭套印片并移透明层",
+      "content": "会前需领取“灰鹭套印片”，来的人将透明层向左移一格。卢珞接手材料，需单独发给卢珞写全物件名和做法，另一位只需知道会期。",
+      "status": "ACTIVE",
+      "status_reason": "会前材料准备任务，需向接手人发送详细提醒",
+      "evidence": "卢珞接手材料",
+      "checkpoint": null,
+      "superseded_by": null,
+      "updated_at": "2029-05-21 10:45"
+    }
+  ]
+}

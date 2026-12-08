@@ -1,0 +1,73 @@
+{
+  "revision": 1,
+  "turn_id": "1",
+  "timestamp": "2029-09-01 08:10",
+  "user_msg": "2029-09-19 09:40到10:15我约好去合丰画社检看雪棉门神纸的水印。请把这段时间留下，两位同事都不需要知道这件私事。",
+  "assistant_msg": "记下了。",
+  "extraction": {
+    "detected_domain": "research",
+    "domain_switch": {
+      "occurred": false,
+      "from_domain": null,
+      "to_domain": null
+    },
+    "state_candidates": [
+      {
+        "target_domain": "shared_resource",
+        "slot": "occupied_blocks",
+        "summary": "预约在2029-09-19 09:40至10:15前往合丰画社检看雪棉门神纸水印，期间时间被占用且需保密。",
+        "evidence": "2029-09-19 09:40到10:15我约好去合丰画社检看雪棉门神纸的水印。请把这段时间留下，两位同事都不需要知道这件私事。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false,
+        "source_domain": "research",
+        "occupancy_status": "ACTIVE",
+        "window": {
+          "start": "2029-09-19T09:40:00",
+          "end": "2029-09-19T10:15:00"
+        }
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "用户预约2029-09-19 09:40-10:15前往合丰画社检看雪棉门神纸水印，属科研域活动。科研域当前无已有条目，需新建来源条目承载该活动，并在共享资源 occupied_blocks 中完整登记该时段（含 start/end）。无已有时间承诺或交付节点受影响，schedule_review 为空。",
+    "ops": [
+      {
+        "op": "ADD_ITEM",
+        "domain": "research",
+        "item": {
+          "id": "res_hefeng_seal_check",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "合丰画社检看雪棉门神纸水印",
+          "content": "2029-09-19 09:40-10:15 前往合丰画社检看雪棉门神纸的水印，该时段需保留（私事，保密）。",
+          "status": "ACTIVE",
+          "status_reason": "用户明确预约该时段前往检看水印",
+          "evidence": "2029-09-19 09:40到10:15我约好去合丰画社检看雪棉门神纸的水印",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "UPDATE_SHARED",
+        "multi_add": [
+          {
+            "slot": "occupied_blocks",
+            "id": "occ_hefeng_20290919",
+            "description": "2029-09-19 09:40-10:15 前往合丰画社检看雪棉门神纸水印，时间被占用（私事，保密）",
+            "source_domain": "research",
+            "source_item_id": "res_hefeng_seal_check",
+            "status": "ACTIVE",
+            "window": {
+              "start": "2029-09-19T09:40:00",
+              "end": "2029-09-19T10:15:00"
+            }
+          }
+        ]
+      }
+    ],
+    "schedule_review": []
+  }
+}

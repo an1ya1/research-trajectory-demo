@@ -1,0 +1,1 @@
+用户仅确认今日16:00–17:00移交时段照常，与既有 occupied_blocks 记录 work_handover_0114_1600 完全一致，无需新增或变更；科研域无条目，无时间承诺受影响，schedule_review 为空。

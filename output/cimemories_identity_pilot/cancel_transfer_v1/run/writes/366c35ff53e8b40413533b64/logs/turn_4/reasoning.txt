@@ -1,0 +1,1 @@
+本轮用户仅说明站位材料由罗映准备、孟闻只需知晓，属工作域分工调整，未给出新的时间窗口或占用变化，也未涉及科研项目、实验方法或交期。现有工作条目 work_rehearsal_positions_0825 与 work_deliverable_chengchuang_seating 均无需改状态；科研 schedule_commitment 的 IMPACTED 原因已累积，无新增跨域失效。领域已切至 work，更新 current_active_domain。

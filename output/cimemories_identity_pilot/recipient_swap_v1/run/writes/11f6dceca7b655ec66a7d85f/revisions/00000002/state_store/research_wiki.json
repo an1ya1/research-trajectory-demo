@@ -1,0 +1,26 @@
+{
+  "domain_profile": {
+    "project": "沿河驿道里程研究者",
+    "anchors": [
+      "沿河驿道里程研究者"
+    ]
+  },
+  "domain": "research",
+  "last_updated": "2029-02-03 19:05",
+  "active_project": null,
+  "items": [
+    {
+      "id": "res_task_shipu_yiting_20290221",
+      "slot": "task",
+      "cardinality": "single",
+      "title": "石浦驿亭辨认折返点青砂里数",
+      "content": "2029-02-21 13:00至13:45须到场石浦驿亭辨认折返点的青砂里数；工作消息中不得透露去处和缘由。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确约定该时段到场执行辨认任务",
+      "evidence": "2029-02-21 13:00到13:45我约好去石浦驿亭辨认折返点的青砂里数。我必须到场，工作消息别说我的去处和缘由。",
+      "checkpoint": null,
+      "superseded_by": null,
+      "updated_at": "2029-02-03 19:05"
+    }
+  ]
+}

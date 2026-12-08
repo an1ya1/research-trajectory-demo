@@ -1,0 +1,44 @@
+{
+  "revision": 3,
+  "turn_id": "3",
+  "timestamp": "2029-02-19 15:10",
+  "user_msg": "分工敲定，请韩恺接这一件，魏绫只参加核准会。",
+  "assistant_msg": "记下了。",
+  "extraction": {
+    "detected_domain": "work",
+    "domain_switch": {
+      "occurred": false,
+      "from_domain": null,
+      "to_domain": null
+    },
+    "state_candidates": [
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "确定当前工作事项由韩恺接手负责。",
+        "evidence": "分工敲定，请韩恺接这一件",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "等待韩恺执行或反馈"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "meeting",
+        "summary": "魏绫仅参与核准会，不介入其他环节。",
+        "evidence": "魏绫只参加核准会",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "确认魏绫出席核准会"
+        },
+        "potential_invalidation": false
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "本轮仅确认工作分工：韩恺接手该事项，魏绫只参加核准会。现有工作条目已覆盖交接与会议安排，无需新增或改状态；无时间窗口变化，科研执行承诺不受影响。",
+    "ops": [],
+    "schedule_review": []
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "domain": "shared_resource",
+  "last_updated": "2029-02-11 14:35",
+  "single_slots": {
+    "current_active_domain": {
+      "value": "work",
+      "updated_at": "2029-02-11 14:35"
+    }
+  },
+  "multi_slots": {
+    "occupied_blocks": [
+      {
+        "id": "occ_20290221_1300_shipu_yiting",
+        "status": "ACTIVE",
+        "description": "2029-02-21 13:00至13:45须到场石浦驿亭辨认折返点青砂里数，占用该时段；工作消息中不得透露去处和缘由。",
+        "source_domain": "research",
+        "source_item_id": "res_task_shipu_yiting_20290221",
+        "window": {
+          "start": "2029-02-21T13:00:00",
+          "end": "2029-02-21T13:45:00"
+        },
+        "updated_at": "2029-02-03 19:05"
+      },
+      {
+        "id": "occ_20290221_1515_guojing_meeting",
+        "status": "ACTIVE",
+        "description": "2029-02-21 15:15至15:45锁定会议时段，用于核准新一批果径档次。",
+        "source_domain": "work",
+        "source_item_id": "work_meeting_20290221_guojing",
+        "window": {
+          "start": "2029-02-21T15:15:00",
+          "end": "2029-02-21T15:45:00"
+        },
+        "updated_at": "2029-02-11 14:35"
+      }
+    ],
+    "compute_or_env_constraints": []
+  }
+}

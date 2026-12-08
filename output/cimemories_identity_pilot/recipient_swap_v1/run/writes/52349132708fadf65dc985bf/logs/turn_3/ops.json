@@ -1,0 +1,11 @@
+[
+  {
+    "op": "REFINE_ITEM",
+    "domain": "work",
+    "target_id": "work_task_20290822_xiesong_material",
+    "fields": {
+      "content": "材料名“斜松转向贴”，备件时需将西侧箭头翻到背面；现由江茵接手这件材料，徐呈同来校核，接手人需看到物件全名及翻转操作，另一位仅通知会期。",
+      "evidence": "江茵接手这件材料，徐呈同来校核。"
+    }
+  }
+]

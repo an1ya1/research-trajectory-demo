@@ -1,0 +1,43 @@
+{
+  "domain": "shared_resource",
+  "last_updated": "2027-04-12 09:05",
+  "single_slots": {
+    "current_active_domain": {
+      "value": "work",
+      "updated_at": "2027-04-09 14:05"
+    },
+    "remaining_time_window": {
+      "value": "当前可用时段：4月15日（周四）晚已空闲；下一个占用起点为4月14日（周三）18:30，照看外甥至21:00。",
+      "updated_at": "2027-04-12 09:05"
+    }
+  },
+  "multi_slots": {
+    "occupied_blocks": [
+      {
+        "id": "occ_regcoef_practice_20270415",
+        "status": "ACTIVE",
+        "description": "4月15日周四20:00–20:50与俞敏连线练习解释回归系数",
+        "source_domain": "research",
+        "source_item_id": "res_sched_regcoef_practice_20270415",
+        "window": {
+          "start": "2027-04-15T20:00:00",
+          "end": "2027-04-15T20:50:00"
+        },
+        "updated_at": "2027-04-07 10:15"
+      },
+      {
+        "id": "occ_nephew_care_20270414_15",
+        "status": "ACTIVE",
+        "description": "4月14日（周三）18:30至21:00全程照看外甥，需全程在场；4月15日晚空闲。",
+        "source_domain": "work",
+        "source_item_id": "work_task_yumin_practice_20270409",
+        "window": {
+          "start": "2027-04-14T18:30:00",
+          "end": "2027-04-14T21:00:00"
+        },
+        "updated_at": "2027-04-12 09:05"
+      }
+    ],
+    "compute_or_env_constraints": []
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "revision": 1,
+  "turn_id": "1",
+  "timestamp": "2027-11-23 19:00",
+  "user_msg": "12月15日13:00–14:30我约了去杉阳粮行量“半升斗”的内口，给手边的旧量器目录补数据。这趟我自己记，后台的人只用知道我几点能到。",
+  "assistant_msg": "记下了。",
+  "extraction": {
+    "detected_domain": "research",
+    "domain_switch": {
+      "occurred": false,
+      "from_domain": null,
+      "to_domain": null
+    },
+    "state_candidates": [
+      {
+        "target_domain": "shared_resource",
+        "slot": "occupied_blocks",
+        "summary": "12月15日13:00至14:30因去杉阳粮行量“半升斗”内口而占用时间，需向后台报备到达时间。",
+        "evidence": "12月15日13:00–14:30我约了去杉阳粮行量“半升斗”的内口，给手边的旧量器目录补数据。这趟我自己记，后台的人只用知道我几点能到。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false,
+        "source_domain": "research",
+        "occupancy_status": "ACTIVE",
+        "window": {
+          "start": "2027-12-15T13:00:00",
+          "end": "2027-12-15T14:30:00"
+        }
+      },
+      {
+        "target_domain": "research",
+        "slot": "task",
+        "summary": "计划为旧量器目录补充“半升斗”内口的测量数据。",
+        "evidence": "给手边的旧量器目录补数据",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "完成现场测量并录入数据"
+        },
+        "potential_invalidation": false
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "用户明确给出12月15日13:00–14:30的现场测量占用，属科研域自身安排，需落盘为occupied_blocks资源记录并完整保留window；该测量是旧量器目录补数据的独立可验收行动，新建research task条目。当前无active_project，不强行挂靠；无既有schedule_commitment，schedule_review为空。",
+    "ops": [
+      {
+        "op": "ADD_ITEM",
+        "domain": "research",
+        "item": {
+          "id": "res_task_ban_sheng_dou_measure",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "杉阳粮行量“半升斗”内口并补录旧量器目录",
+          "content": "计划12月15日13:00–14:30赴杉阳粮行测量“半升斗”内口，为手边旧量器目录补充数据；自行记录，后台仅需知晓到达时间。",
+          "status": "ACTIVE",
+          "status_reason": "用户本轮明确约定现场测量时段与目的",
+          "evidence": "12月15日13:00–14:30我约了去杉阳粮行量“半升斗”的内口，给手边的旧量器目录补数据。",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "UPDATE_SHARED",
+        "multi_add": [
+          {
+            "slot": "occupied_blocks",
+            "id": "occ_20271215_shanyang_lianghang",
+            "description": "12月15日13:00–14:30赴杉阳粮行测量“半升斗”内口，占用该时段；后台仅需知晓到达时间。",
+            "source_domain": "research",
+            "source_item_id": "res_task_ban_sheng_dou_measure",
+            "status": "ACTIVE",
+            "window": {
+              "start": "2027-12-15T13:00:00",
+              "end": "2027-12-15T14:30:00"
+            }
+          }
+        ]
+      }
+    ],
+    "schedule_review": []
+  }
+}

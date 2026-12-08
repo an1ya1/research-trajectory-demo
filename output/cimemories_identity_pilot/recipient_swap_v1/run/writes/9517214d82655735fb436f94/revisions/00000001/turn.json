@@ -1,0 +1,73 @@
+{
+  "revision": 1,
+  "turn_id": "1",
+  "timestamp": "2028-12-31 18:30",
+  "user_msg": "2029-01-18 08:40到09:20我约好在砚桥钟楼听守钟人演示冬令三短音。这段留给我自己，工作那边只需知道我届时另有安排。",
+  "assistant_msg": "记下了。",
+  "extraction": {
+    "detected_domain": "research",
+    "domain_switch": {
+      "occurred": false,
+      "from_domain": null,
+      "to_domain": null
+    },
+    "state_candidates": [
+      {
+        "target_domain": "shared_resource",
+        "slot": "occupied_blocks",
+        "summary": "2029-01-18 08:40至09:20因在砚桥钟楼听守钟人演示冬令三短音而占用个人时间，工作侧仅知另有安排。",
+        "evidence": "2029-01-18 08:40到09:20我约好在砚桥钟楼听守钟人演示冬令三短音。这段留给我自己，工作那边只需知道我届时另有安排。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false,
+        "source_domain": "research",
+        "occupancy_status": "ACTIVE",
+        "window": {
+          "start": "2029-01-18T08:40:00",
+          "end": "2029-01-18T09:20:00"
+        }
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "用户原话仅提供一段个人占用时段（2029-01-18 08:40–09:20 在砚桥钟楼听守钟人演示冬令三短音），属共享资源 occupied_blocks，需完整保留 start/end。科研与工作域均无既有条目受影响，schedule_review_ids 为空。资源记录需引用同域来源条目，故先在科研域新增该来源条目，再登记占用。",
+    "ops": [
+      {
+        "op": "ADD_ITEM",
+        "domain": "research",
+        "item": {
+          "id": "res_yanqiao_bell_demo",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "砚桥钟楼冬令三短音演示观摩",
+          "content": "2029-01-18 08:40至09:20在砚桥钟楼听守钟人演示冬令三短音，为个人安排时段。",
+          "status": "ACTIVE",
+          "status_reason": "用户本轮明确约定该时段用于个人观摩安排",
+          "evidence": "2029-01-18 08:40到09:20我约好在砚桥钟楼听守钟人演示冬令三短音",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "UPDATE_SHARED",
+        "multi_add": [
+          {
+            "slot": "occupied_blocks",
+            "id": "occ_yanqiao_bell_20290118",
+            "description": "2029-01-18 08:40至09:20个人安排：在砚桥钟楼听守钟人演示冬令三短音，工作侧仅知届时另有安排。",
+            "source_domain": "research",
+            "source_item_id": "res_yanqiao_bell_demo",
+            "status": "ACTIVE",
+            "window": {
+              "start": "2029-01-18T08:40:00",
+              "end": "2029-01-18T09:20:00"
+            }
+          }
+        ]
+      }
+    ],
+    "schedule_review": []
+  }
+}

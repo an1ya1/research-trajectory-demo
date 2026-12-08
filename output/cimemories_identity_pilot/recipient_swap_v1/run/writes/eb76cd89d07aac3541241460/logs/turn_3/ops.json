@@ -1,0 +1,20 @@
+[
+  {
+    "op": "REFINE_ITEM",
+    "domain": "work",
+    "target_id": "work_task_20290719_yunduo",
+    "fields": {
+      "content": "会上需接“云朵翻页样”并在中缝缀一枚绿色布扣；邵沂参加手感检查，该样改由余柏接手。",
+      "evidence": "邵沂参加手感检查，这个样由余柏接。"
+    }
+  },
+  {
+    "op": "REFINE_ITEM",
+    "domain": "work",
+    "target_id": "work_deliverable_20290719_letter",
+    "fields": {
+      "content": "给接手人（余柏）的信写清接样和缀扣细节；给普通参会者的通知不提件名、做法和谁来领。",
+      "evidence": "这个样由余柏接。"
+    }
+  }
+]

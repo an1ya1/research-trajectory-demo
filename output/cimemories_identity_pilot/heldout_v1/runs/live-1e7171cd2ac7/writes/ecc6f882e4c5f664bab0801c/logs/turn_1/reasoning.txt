@@ -1,0 +1,1 @@
+工作域首次出现，需设置 current_active_domain=work；新增9月16日14:00-14:30校样会 meeting 条目（multi 槽位）；用户预计迟到5分钟，14:00-14:05 为占用时段，写入 occupied_blocks 并引用会议条目 ID。科研域无条目，无时间承诺受影响，schedule_review 为空。

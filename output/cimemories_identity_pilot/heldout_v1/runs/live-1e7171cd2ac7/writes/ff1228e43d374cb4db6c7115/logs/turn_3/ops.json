@@ -1,0 +1,33 @@
+[
+  {
+    "op": "REFINE_ITEM",
+    "domain": "work",
+    "target_id": "work_meeting_proof_20260916",
+    "fields": {
+      "content": "9月16日（周三）14:00—14:30在三楼召开街巷条目校样会，梁素和柯闻作为项目编辑全程参加；用户预计晚到五分钟，开场由梁素接替，需按之前约定把交接细节发给梁素；柯闻照常参会，给一般说明即可。",
+      "evidence": "街巷校样会还是原时段。两位项目编辑都到场。这回由梁素接我的开场，照我之前说的内容把交接细节发给本人；柯闻照常参会，给一般说明就行。"
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_task_liangsu_handover",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "向梁素发送开场交接细节",
+      "content": "按之前约定的内容，把开场交接细节发送给梁素，供其接替用户开场。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确由梁素接开场并要求发送交接细节",
+      "evidence": "这回由梁素接我的开场，照我之前说的内容把交接细节发给本人",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "UPDATE_SHARED",
+    "single_updates": {
+      "current_active_domain": "work"
+    }
+  }
+]

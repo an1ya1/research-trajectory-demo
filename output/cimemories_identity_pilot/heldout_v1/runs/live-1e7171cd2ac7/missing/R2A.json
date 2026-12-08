@@ -1,0 +1,1 @@
+{"at_turn":1,"error":"模型输出连续 3 次未通过校验：状态候选使用了目标领域以外的槽位。","prefix":"59eb92f132c6e9fa0fdb18f55a79e223e3811b78f081819a13d7f2152959657e","type":"DeepSeekError"}

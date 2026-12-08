@@ -1,0 +1,24 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "research",
+    "item": {
+      "id": "research_task_lecture_slot_selection",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "公开课讲义核对会时段选定与回复",
+      "content": "负责在1月14日周四16:00–17:00、17:00–18:00两个备选时段中选定最早可用的一档，并回复来询问时间的人。备选时段尚未确认，待选定后再落为执行窗口。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确承担该协调待办",
+      "evidence": "我负责给这场会在1月14日周四16:00–17:00、17:00–18:00里选最早可用的一档，再回复来问时间的人。",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "UPDATE_SHARED",
+    "single_updates": {
+      "current_active_domain": "research"
+    }
+  }
+]

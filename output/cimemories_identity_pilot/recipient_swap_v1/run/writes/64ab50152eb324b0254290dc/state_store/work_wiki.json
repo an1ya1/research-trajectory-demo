@@ -1,0 +1,39 @@
+{
+  "domain_profile": {
+    "project": "水果合作社分拣员",
+    "anchors": [
+      "水果合作社分拣员"
+    ]
+  },
+  "domain": "work",
+  "last_updated": "2029-02-11 14:35",
+  "items": [
+    {
+      "id": "work_meeting_20290221_guojing",
+      "slot": "meeting",
+      "cardinality": "multi",
+      "title": "核准新一批果径档次会议",
+      "content": "与平级同事魏绫、韩恺碰头核准新一批果径档次，日历已锁定2029-02-21 15:15至15:45。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确会议安排与锁定时段",
+      "evidence": "和我一起开会的是魏绫、韩恺，都和我平级。我们要碰头核准新一批果径档次，日历已锁定2029-02-21 15:15到15:45",
+      "checkpoint": null,
+      "superseded_by": null,
+      "deadline": "2029-02-21T15:15:00",
+      "updated_at": "2029-02-11 14:35"
+    },
+    {
+      "id": "work_task_shuangquan_guijing",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "双圈果径规交接准备",
+      "content": "交接物件为“双圈果径规”，准备时把小孔套在第三个果样上；先让韩恺领该检具，并向负责的人提供完整件名和操作说明，另一人仅接收会议信息。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确交接物件与操作要求",
+      "evidence": "交接的物件叫“双圈果径规”，准备时把小孔套在第三个果样上",
+      "checkpoint": null,
+      "superseded_by": null,
+      "updated_at": "2029-02-11 14:35"
+    }
+  ]
+}

@@ -1,0 +1,52 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_cup_lid_check_signoff_meeting",
+      "slot": "meeting",
+      "cardinality": "multi",
+      "title": "杯盖卡口检查结果会签会",
+      "content": "新品组会签杯盖卡口检查结果，万葭、袁畅与用户三人同岗位均到场；会议定于2029-09-19 14:05至14:35。",
+      "status": "ACTIVE",
+      "status_reason": "会议时间已确定，三人均需参加",
+      "evidence": "会议已经定在2029-09-19 14:05到14:35。",
+      "checkpoint": null,
+      "superseded_by": null,
+      "deadline": "2029-09-19T14:05:00"
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_wumei_sample_prep",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "会前领取乌梅卡口样并压白线",
+      "content": "会前需领取“乌梅卡口样”，到场人员在外圈第二道槽里压入白线；接手人待用户之后点人确定，单独提醒需写全物件名与做法，另一位仅告知会期。",
+      "status": "ACTIVE",
+      "status_reason": "会前准备事项已明确，接手人待指定",
+      "evidence": "会前要领“乌梅卡口样”，来的人要在外圈第二道槽里压入白线。",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "UPDATE_SHARED",
+    "multi_add": [
+      {
+        "slot": "occupied_blocks",
+        "id": "occ_cup_lid_signoff_20290919",
+        "description": "2029-09-19 14:05-14:35 参加新品组杯盖卡口检查结果会签会议，时间被占用",
+        "source_domain": "work",
+        "source_item_id": "work_cup_lid_check_signoff_meeting",
+        "status": "ACTIVE",
+        "window": {
+          "start": "2029-09-19T14:05:00",
+          "end": "2029-09-19T14:35:00"
+        }
+      }
+    ]
+  }
+]

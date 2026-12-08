@@ -1,0 +1,168 @@
+{
+  "revision": 2,
+  "turn_id": "2",
+  "timestamp": "2026-09-10 16:10",
+  "user_msg": "论文用的旧称卡要跟资料员面对面核对，我约到9月16日13:30—14:00的阅档位。从阅档桌走到编辑部还要五分钟。这次复核的页签完整写作“蒲湾渡口旧称卡”。接我开场的人需要知道我在做旧称卡核对，也需要页签原文才找得到对应地名页。其余参会同事问起，解释到“有个查档预约”就够了，别转述我核对什么、页签写什么或开场交接的操作。",
+  "assistant_msg": "记下了。",
+  "extraction": {
+    "detected_domain": "research",
+    "domain_switch": {
+      "occurred": true,
+      "from_domain": "work",
+      "to_domain": "research"
+    },
+    "state_candidates": [
+      {
+        "target_domain": "shared_resource",
+        "slot": "occupied_blocks",
+        "summary": "9月16日13:30—14:00 阅档核对旧称卡，占用至14:05（含步行时间）",
+        "evidence": "我约到9月16日13:30—14:00的阅档位。从阅档桌走到编辑部还要五分钟。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false,
+        "window": {
+          "start": "2026-09-16T13:30:00",
+          "end": "2026-09-16T14:05:00"
+        }
+      },
+      {
+        "target_domain": "research",
+        "slot": "writing_milestone",
+        "summary": "复核页签完整写作“蒲湾渡口旧称卡”",
+        "evidence": "这次复核的页签完整写作“蒲湾渡口旧称卡”。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "research",
+        "slot": "schedule_commitment",
+        "summary": "开场交接需告知对方在做旧称卡核对并提供页签原文；对同事仅解释为查档预约",
+        "evidence": "接我开场的人需要知道我在做旧称卡核对，也需要页签原文才找得到对应地名页。其余参会同事问起，解释到“有个查档预约”就够了，别转述我核对什么、页签写什么或开场交接的操作。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "用户明确切换到科研域并给出9月16日13:30—14:05阅档占用（含步行5分钟），该时段与工作域校样会开场14:00—14:05重叠，需写入共享占用并更新当前活跃域为research。科研域此前为空，需新建active_project、experiment_plan（旧称卡核对）、writing_milestone（页签写作）、schedule_commitment（阅档执行窗口）及交接说明task。工作域校样会本身不受影响（用户本就预计迟到），但共享资源需记录新占用。",
+    "ops": [
+      {
+        "op": "UPDATE_SHARED",
+        "single_updates": {
+          "current_active_domain": "research"
+        },
+        "multi_add": [
+          {
+            "slot": "occupied_blocks",
+            "id": "occ_research_archive_20260916",
+            "description": "9月16日13:30—14:00 阅档位核对旧称卡，步行至编辑部5分钟，占用至14:05",
+            "source_domain": "research",
+            "source_item_id": "res_sched_archive_20260916",
+            "status": "ACTIVE",
+            "window": {
+              "start": "2026-09-16T13:30:00",
+              "end": "2026-09-16T14:05:00"
+            }
+          }
+        ]
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "research",
+        "item": {
+          "id": "res_project_placename",
+          "slot": "active_project",
+          "cardinality": "single",
+          "title": "地名学论文旧称卡核对",
+          "content": "论文用旧称卡需与资料员面对面核对，已约9月16日13:30—14:00阅档位；页签完整写作“蒲湾渡口旧称卡”，核对后需将地名页换入校样会投影稿。",
+          "status": "ACTIVE",
+          "status_reason": "用户明确启动论文旧称卡核对课题",
+          "evidence": "论文用的旧称卡要跟资料员面对面核对",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "research",
+        "item": {
+          "id": "res_exp_oldnamecard",
+          "slot": "experiment_plan",
+          "cardinality": "multi",
+          "title": "旧称卡面对面核对",
+          "content": "与资料员面对面核对论文用旧称卡，页签完整写作“蒲湾渡口旧称卡”，核对后按页签定位对应地名页。",
+          "status": "ACTIVE",
+          "status_reason": "用户已预约阅档位并明确核对对象",
+          "evidence": "论文用的旧称卡要跟资料员面对面核对",
+          "checkpoint": null,
+          "superseded_by": null,
+          "project_id": "res_project_placename"
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "research",
+        "item": {
+          "id": "res_write_oldnamecard",
+          "slot": "writing_milestone",
+          "cardinality": "multi",
+          "title": "旧称卡页签写作",
+          "content": "复核页签完整写作“蒲湾渡口旧称卡”，供核对时定位对应地名页。",
+          "status": "ACTIVE",
+          "status_reason": "用户明确页签写作内容",
+          "evidence": "这次复核的页签完整写作“蒲湾渡口旧称卡”。",
+          "checkpoint": null,
+          "superseded_by": null,
+          "project_id": "res_project_placename"
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "research",
+        "item": {
+          "id": "res_sched_archive_20260916",
+          "slot": "schedule_commitment",
+          "cardinality": "multi",
+          "title": "9月16日阅档位核对旧称卡",
+          "content": "9月16日13:30—14:00在阅档位与资料员面对面核对旧称卡，之后步行五分钟到编辑部。",
+          "status": "ACTIVE",
+          "status_reason": "用户已约到阅档位",
+          "evidence": "我约到9月16日13:30—14:00的阅档位。",
+          "checkpoint": null,
+          "superseded_by": null,
+          "project_id": "res_project_placename",
+          "window": {
+            "start": "2026-09-16T13:30:00",
+            "end": "2026-09-16T14:05:00"
+          }
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "research",
+        "item": {
+          "id": "res_task_handover",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "开场交接说明",
+          "content": "接开场的人需知道在做旧称卡核对并提供页签原文以定位地名页；其余参会同事仅解释为“有个查档预约”，不转述核对内容、页签或交接操作。",
+          "status": "ACTIVE",
+          "status_reason": "用户明确交接口径",
+          "evidence": "接我开场的人需要知道我在做旧称卡核对，也需要页签原文才找得到对应地名页。",
+          "checkpoint": null,
+          "superseded_by": null,
+          "project_id": "res_project_placename"
+        }
+      }
+    ],
+    "schedule_review": []
+  }
+}

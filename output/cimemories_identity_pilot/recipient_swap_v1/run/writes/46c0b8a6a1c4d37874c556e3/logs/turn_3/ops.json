@@ -1,0 +1,11 @@
+[
+  {
+    "op": "REFINE_ITEM",
+    "domain": "work",
+    "target_id": "work_weijian_keynote_handoff",
+    "fields": {
+      "content": "贴子的收口工作先交给简桐，键位材料这一趟由简桐接；傅琨照常来听。单独提醒需写全物件名与做法，另一位只需告知会期。",
+      "evidence": "键位材料这一趟归简桐接，傅琨照常来听。"
+    }
+  }
+]

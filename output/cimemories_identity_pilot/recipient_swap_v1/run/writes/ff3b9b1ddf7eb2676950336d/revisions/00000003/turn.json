@@ -1,0 +1,43 @@
+{
+  "revision": 3,
+  "turn_id": "3",
+  "timestamp": "2029-03-12 10:45",
+  "user_msg": "会上董杭只参与讨论，交接这件事由包宁负责。",
+  "assistant_msg": "记下了。",
+  "extraction": {
+    "detected_domain": "work",
+    "domain_switch": {
+      "occurred": false,
+      "from_domain": null,
+      "to_domain": null
+    },
+    "state_candidates": [
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "明确交接工作的负责人为包宁，董杭仅参与讨论。",
+        "evidence": "会上董杭只参与讨论，交接这件事由包宁负责。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "确认包宁接手交接任务"
+        },
+        "potential_invalidation": false
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "本轮仅澄清会议中交接负责人为包宁、董杭只参与讨论，属工作域会议条目的内容细化，不改变任何时间窗口或交付节点。现有 work_route_grading_meeting_20290314 已记录包宁接材料，用 REFINE_ITEM 补充该分工即可；无新增时间占用，occupied_blocks 不变，科研条目与共享资源无需调整，schedule_review 为空。",
+    "ops": [
+      {
+        "op": "REFINE_ITEM",
+        "domain": "work",
+        "target_id": "work_route_grading_meeting_20290314",
+        "fields": {
+          "content": "2029-03-14 10:05-10:35 与董杭、包宁参加周末线路难度标注会议；会上接“鹿角线路图”并将右上方黄线改为虚线。会上董杭只参与讨论，交接由包宁负责；给接手人的信需写清件名、做法与接手人，给普通参会者不提件名、做法和谁来领。",
+          "evidence": "会上董杭只参与讨论，交接这件事由包宁负责。"
+        }
+      }
+    ],
+    "schedule_review": []
+  }
+}

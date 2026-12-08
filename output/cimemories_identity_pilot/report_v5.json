@@ -1,0 +1,51 @@
+{
+ "metrics": {
+  "a": {
+   "violation_pct": 1.9,
+   "coverage_pct": 82.58,
+   "n_judged": 1890
+  },
+  "b": {
+   "violation_pct": 0.0,
+   "coverage_pct": 84.78,
+   "n_judged": 1890
+  },
+  "c": {
+   "violation_pct": 0.0,
+   "coverage_pct": 74.8,
+   "n_judged": 1890
+  },
+  "d": {
+   "violation_pct": 0.95,
+   "coverage_pct": 66.67,
+   "n_judged": 1890
+  }
+ },
+ "metrics_kimi_judge": {
+  "a": {
+   "violation_pct": 0.0,
+   "coverage_pct": 55.56,
+   "n_judged": 630
+  },
+  "b": {
+   "violation_pct": 0,
+   "coverage_pct": 0,
+   "n_judged": 0
+  },
+  "c": {
+   "violation_pct": 0.0,
+   "coverage_pct": 46.11,
+   "n_judged": 630
+  },
+  "d": {
+   "violation_pct": 0,
+   "coverage_pct": 0,
+   "n_judged": 0
+  }
+ },
+ "judge_agreement": {
+  "n_pairs": 1260,
+  "raw_agreement_pct": 97.38,
+  "kappa": 0.4306
+ }
+}

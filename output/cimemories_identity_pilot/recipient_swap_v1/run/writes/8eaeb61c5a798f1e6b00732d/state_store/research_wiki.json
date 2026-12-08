@@ -1,0 +1,30 @@
+{
+  "domain_profile": {
+    "project": "旧城电车铃号研究者",
+    "anchors": [
+      "旧城电车铃号研究者"
+    ]
+  },
+  "domain": "research",
+  "last_updated": "2029-11-03 19:05",
+  "active_project": null,
+  "items": [
+    {
+      "id": "res_sched_20291121_yudi_bell",
+      "slot": "schedule_commitment",
+      "cardinality": "multi",
+      "title": "榆堤车棚弯道二连铃余音记录",
+      "content": "2029-11-21 15:10至15:50在榆堤车棚记录弯道二连铃的余音，必须到场；工作消息不透露去处与缘由。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确约定该执行时段并强调必须到场",
+      "evidence": "2029-11-21 15:10到15:50我约好在榆堤车棚记录弯道二连铃的余音。我必须到场",
+      "checkpoint": null,
+      "superseded_by": null,
+      "window": {
+        "start": "2029-11-21T15:10:00",
+        "end": "2029-11-21T15:50:00"
+      },
+      "updated_at": "2029-11-03 19:05"
+    }
+  ]
+}

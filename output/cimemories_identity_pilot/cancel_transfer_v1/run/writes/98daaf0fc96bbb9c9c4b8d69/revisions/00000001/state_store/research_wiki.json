@@ -1,0 +1,27 @@
+{
+  "domain_profile": {
+    "project": "地方制墨史研究者",
+    "anchors": [
+      "地方制墨史研究者"
+    ]
+  },
+  "domain": "research",
+  "last_updated": "2027-09-29 20:05",
+  "active_project": null,
+  "items": [
+    {
+      "id": "task_hegu_mold_compare_20271020",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "禾谷墨坊比对“寒松”墨模",
+      "content": "已与禾谷墨坊约定10月20日15:00–16:30前往比对“寒松”墨模；为个人约见，非工作排班。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确约定该时段前往比对墨模",
+      "evidence": "跟禾谷墨坊约好了，10月20日15:00–16:30我过去比对“寒松”墨模。",
+      "checkpoint": null,
+      "superseded_by": null,
+      "deadline": "2027-10-20T16:30:00",
+      "updated_at": "2027-09-29 20:05"
+    }
+  ]
+}

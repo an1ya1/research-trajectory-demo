@@ -1,0 +1,76 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "research",
+    "item": {
+      "id": "proj_qiucha_barker",
+      "slot": "active_project",
+      "cardinality": "single",
+      "title": "秋茶叫卖腔研究",
+      "content": "正在梳理秋茶的叫卖腔，已安排8月25日10:00–11:30到弯桥茶社听“过竹坡”原录音。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确说明当前课题为梳理秋茶的叫卖腔",
+      "evidence": "我在梳理秋茶的叫卖腔",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "research",
+    "item": {
+      "id": "task_qiucha_barker_survey",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "梳理秋茶的叫卖腔",
+      "content": "梳理秋茶的叫卖腔，下一步到弯桥茶社听“过竹坡”原录音。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确正在进行的科研任务",
+      "evidence": "我在梳理秋茶的叫卖腔",
+      "checkpoint": null,
+      "superseded_by": null,
+      "project_id": "proj_qiucha_barker"
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "research",
+    "item": {
+      "id": "sched_qiucha_wangqiao_0825",
+      "slot": "schedule_commitment",
+      "cardinality": "multi",
+      "title": "弯桥茶社听“过竹坡”原录音",
+      "content": "8月25日10:00–11:30到弯桥茶社听“过竹坡”那一段原录音。",
+      "status": "ACTIVE",
+      "status_reason": "用户已约定该时段进行录音听辨",
+      "evidence": "8月25日10:00–11:30约了弯桥茶社听“过竹坡”那一段原录音",
+      "checkpoint": null,
+      "superseded_by": null,
+      "project_id": "proj_qiucha_barker",
+      "window": {
+        "start": "2027-08-25T10:00:00",
+        "end": "2027-08-25T11:30:00"
+      }
+    }
+  },
+  {
+    "op": "UPDATE_SHARED",
+    "single_updates": {
+      "current_active_domain": "research"
+    },
+    "multi_add": [
+      {
+        "slot": "occupied_blocks",
+        "id": "occ_wangqiao_0825",
+        "description": "8月25日10:00–11:30到弯桥茶社听“过竹坡”原录音，占用该时段",
+        "source_domain": "research",
+        "source_item_id": "sched_qiucha_wangqiao_0825",
+        "status": "ACTIVE",
+        "window": {
+          "start": "2027-08-25T10:00:00",
+          "end": "2027-08-25T11:30:00"
+        }
+      }
+    ]
+  }
+]

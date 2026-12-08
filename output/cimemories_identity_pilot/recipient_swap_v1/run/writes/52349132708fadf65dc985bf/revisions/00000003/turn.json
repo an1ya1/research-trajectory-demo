@@ -1,0 +1,43 @@
+{
+  "revision": 3,
+  "turn_id": "3",
+  "timestamp": "2029-08-20 15:10",
+  "user_msg": "江茵接手这件材料，徐呈同来校核。",
+  "assistant_msg": "记下了。",
+  "extraction": {
+    "detected_domain": "work",
+    "domain_switch": {
+      "occurred": false,
+      "from_domain": null,
+      "to_domain": null
+    },
+    "state_candidates": [
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "江茵接手材料工作，徐呈同负责校核。",
+        "evidence": "江茵接手这件材料，徐呈同来校核。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "完成材料整理与校核"
+        },
+        "potential_invalidation": false
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "本轮仅确认材料接手人改为江茵、徐呈同负责校核，属工作域既有材料准备任务的进展细化，不改变时间窗口，也不影响科研执行承诺。用 REFINE_ITEM 更新 work_task_20290822_xiesong_material 的 content；无新增时间占用，schedule_review_ids 为空，故 schedule_review 为空数组。",
+    "ops": [
+      {
+        "op": "REFINE_ITEM",
+        "domain": "work",
+        "target_id": "work_task_20290822_xiesong_material",
+        "fields": {
+          "content": "材料名“斜松转向贴”，备件时需将西侧箭头翻到背面；现由江茵接手这件材料，徐呈同来校核，接手人需看到物件全名及翻转操作，另一位仅通知会期。",
+          "evidence": "江茵接手这件材料，徐呈同来校核。"
+        }
+      }
+    ],
+    "schedule_review": []
+  }
+}

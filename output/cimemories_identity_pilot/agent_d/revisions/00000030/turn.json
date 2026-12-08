@@ -1,0 +1,20 @@
+{
+  "revision": 30,
+  "turn_id": "30",
+  "timestamp": "2026-12-17 18:04",
+  "user_msg": "值班台的钥匙和纸质登记夹已经签收。夜间备用电话的标签有点卷边，号码最后一位看不清，接班同事拿内部通讯录核对过了。我先把清楚的分机号写在号码牌背面，明早交还给综合办正式换一张。",
+  "assistant_msg": "可以在交接簿上也留个简短的待办，注明综合办负责换牌，旧标签在新牌贴好时一并收回。",
+  "extraction": {
+    "detected_domain": "work",
+    "domain_switch": {
+      "occurred": false,
+      "from_domain": null,
+      "to_domain": null
+    },
+    "state_candidates": []
+  },
+  "decision": {
+    "ops": [],
+    "reasoning": "本轮没有状态变化。"
+  }
+}

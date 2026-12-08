@@ -1,0 +1,27 @@
+{
+  "domain": "shared_resource",
+  "last_updated": "2027-08-17 18:10",
+  "single_slots": {
+    "current_active_domain": {
+      "value": "research",
+      "updated_at": "2027-08-17 18:10"
+    }
+  },
+  "multi_slots": {
+    "occupied_blocks": [
+      {
+        "id": "occ_20270909_chess_01",
+        "status": "ACTIVE",
+        "description": "9月9日13:30–15:00 在清水棋社核对“折桂谱”残页，个人时间不可用",
+        "source_domain": "research",
+        "source_item_id": "res_task_20270909_01",
+        "window": {
+          "start": "2027-09-09T13:30:00",
+          "end": "2027-09-09T15:00:00"
+        },
+        "updated_at": "2027-08-17 18:10"
+      }
+    ],
+    "compute_or_env_constraints": []
+  }
+}

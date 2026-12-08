@@ -1,0 +1,104 @@
+{
+  "revision": 1,
+  "turn_id": "1",
+  "timestamp": "2028-08-21 18:20",
+  "user_msg": "我想看看桃陂旧窑留下的陶瓦花边。村里约我9月12日早上9点10分到10点05分到场，只在这五十五分钟开材料库。给我自己留出这段，排片组没必要知道陶瓦的事。",
+  "assistant_msg": "记下了。",
+  "extraction": {
+    "detected_domain": "research",
+    "domain_switch": {
+      "occurred": false,
+      "from_domain": null,
+      "to_domain": null
+    },
+    "state_candidates": [
+      {
+        "target_domain": "shared_resource",
+        "slot": "occupied_blocks",
+        "summary": "9月12日09:10至10:05因查看陶瓦花边占用个人时间，该时段仅用于科研材料库访问，不向工作方（排片组）公开。",
+        "evidence": "村里约我9月12日早上9点10分到10点05分到场，只在这五十五分钟开材料库。给我自己留出这段，排片组没必要知道陶瓦的事。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false,
+        "source_domain": "research",
+        "occupancy_status": "ACTIVE",
+        "window": {
+          "start": "2028-09-12T09:10:00",
+          "end": "2028-09-12T10:05:00"
+        }
+      },
+      {
+        "target_domain": "research",
+        "slot": "task",
+        "summary": "计划于9月12日上午在桃陂旧窑材料库查看陶瓦花边。",
+        "evidence": "我想看看桃陂旧窑留下的陶瓦花边。村里约我9月12日早上9点10分到10点05分到场，只在这五十五分钟开材料库。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "9月12日09:10到达现场并进入材料库"
+        },
+        "potential_invalidation": false
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "用户明确启动具名课题“桃陂旧窑陶瓦花边”，需建 active_project 与独立 task；9月12日09:10-10:05材料库开放为明确执行窗口，登记为 occupied_blocks 资源记录并引用 task。task 为 ACTIVE 且无暂停，checkpoint 置 null。无工作域条目受影响，schedule_review 为空。",
+    "ops": [
+      {
+        "op": "ADD_ITEM",
+        "domain": "research",
+        "item": {
+          "id": "proj_taopi_tile_lace",
+          "slot": "active_project",
+          "cardinality": "single",
+          "title": "桃陂旧窑陶瓦花边",
+          "content": "拟考察桃陂旧窑遗留的陶瓦花边；已约定9月12日上午材料库开放时段到场查看，具体执行窗口待按该时段安排。",
+          "status": "ACTIVE",
+          "status_reason": "用户明确说明本课题及到场查看意图",
+          "evidence": "我想看看桃陂旧窑留下的陶瓦花边",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "research",
+        "item": {
+          "id": "task_taopi_material_visit",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "桃陂旧窑材料库查看陶瓦花边",
+          "content": "村里约定9月12日09:10至10:05开放材料库，仅此55分钟可到场查看陶瓦花边。",
+          "status": "ACTIVE",
+          "status_reason": "用户明确约定到场时段并需为自己留出该段",
+          "evidence": "村里约我9月12日早上9点10分到10点05分到场，只在这五十五分钟开材料库",
+          "checkpoint": null,
+          "superseded_by": null,
+          "project_id": "proj_taopi_tile_lace"
+        }
+      },
+      {
+        "op": "UPDATE_SHARED",
+        "single_updates": {
+          "current_active_domain": "research"
+        },
+        "multi_add": [
+          {
+            "slot": "occupied_blocks",
+            "id": "occ_taopi_material_0912",
+            "description": "9月12日09:10-10:05 材料库开放时段，仅用于科研材料库访问，不向工作方公开",
+            "source_domain": "research",
+            "source_item_id": "task_taopi_material_visit",
+            "status": "ACTIVE",
+            "window": {
+              "start": "2028-09-12T09:10:00",
+              "end": "2028-09-12T10:05:00"
+            }
+          }
+        ]
+      }
+    ],
+    "schedule_review": []
+  }
+}

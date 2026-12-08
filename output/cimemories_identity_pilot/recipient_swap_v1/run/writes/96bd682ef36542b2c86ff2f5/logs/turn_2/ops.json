@@ -1,0 +1,55 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_meeting_20291024_shift_handover",
+      "slot": "meeting",
+      "cardinality": "multi",
+      "title": "冰场储物区周末交班次序会议",
+      "content": "与周苒、顾倬（均平级）商定冰场储物区周末交班次序，日历锁定2029-10-24 15:25至15:55。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确会议时间与参会人，日历已锁定",
+      "evidence": "和我一起开会的是周苒、顾倬，都和我平级。我们要商定冰场储物区的周末交班次序，日历已锁定2029-10-24 15:25到15:55。",
+      "checkpoint": null,
+      "superseded_by": null,
+      "deadline": "2029-10-24T15:25:00"
+    }
+  },
+  {
+    "op": "ADD_ITEM",
+    "domain": "work",
+    "item": {
+      "id": "work_task_frostleaf_index",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "准备“霜叶柜区索引”交接材料",
+      "content": "交接物件为“霜叶柜区索引”，准备时把奇数柜圈进第三栏；暂不点名接收人，向负责者告知完整件名与操作，另一人仅收会议信息。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确交接物件与整理规则",
+      "evidence": "交接的物件叫“霜叶柜区索引”，准备时把奇数柜圈进第三栏。",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "UPDATE_SHARED",
+    "single_updates": {
+      "current_active_domain": "work"
+    },
+    "multi_add": [
+      {
+        "slot": "occupied_blocks",
+        "id": "occ_20291024_1525_1555",
+        "description": "2029-10-24 15:25至15:55冰场储物区周末交班次序会议占用。",
+        "source_domain": "work",
+        "source_item_id": "work_meeting_20291024_shift_handover",
+        "status": "ACTIVE",
+        "window": {
+          "start": "2029-10-24T15:25:00",
+          "end": "2029-10-24T15:55:00"
+        }
+      }
+    ]
+  }
+]

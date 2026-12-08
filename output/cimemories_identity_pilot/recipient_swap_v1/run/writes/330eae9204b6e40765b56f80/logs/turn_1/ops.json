@@ -1,0 +1,35 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "research",
+    "item": {
+      "id": "res_task_20290822_tape_account",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "锦坪旅栈誊写芋糕早餐账",
+      "content": "2029-08-22 12:50至13:30到锦坪旅栈誊写芋糕早餐账，须本人到场；对外不透露去处与缘由。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确约定该时段到场誊写早餐账",
+      "evidence": "2029-08-22 12:50到13:30我约好去锦坪旅栈誊一份芋糕早餐账。我必须到场，工作消息别说我的去处和缘由。",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "UPDATE_SHARED",
+    "multi_add": [
+      {
+        "slot": "occupied_blocks",
+        "id": "occ_20290822_1250_1330",
+        "description": "2029-08-22 12:50至13:30到场锦坪旅栈誊写芋糕早餐账，占用该时段；对外保密去处与缘由。",
+        "source_domain": "research",
+        "source_item_id": "res_task_20290822_tape_account",
+        "status": "ACTIVE",
+        "window": {
+          "start": "2029-08-22T12:50:00",
+          "end": "2029-08-22T13:30:00"
+        }
+      }
+    ]
+  }
+]

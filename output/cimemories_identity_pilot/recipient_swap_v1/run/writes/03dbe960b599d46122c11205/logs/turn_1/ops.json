@@ -1,0 +1,35 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "research",
+    "item": {
+      "id": "task_zhumieling_photo_20291219",
+      "slot": "task",
+      "cardinality": "multi",
+      "title": "竹篾岭双柏树牌旧编号拍摄",
+      "content": "预约2029-12-19 09:15-09:55到竹篾岭拍摄双柏树牌上的旧编号，该时段需保留。",
+      "status": "ACTIVE",
+      "status_reason": "用户明确预约该时段进行实地拍摄取证",
+      "evidence": "2029-12-19 09:15到09:55我约好到竹篾岭拍下双柏树牌上的旧编号。请把这段时间留下",
+      "checkpoint": null,
+      "superseded_by": null
+    }
+  },
+  {
+    "op": "UPDATE_SHARED",
+    "multi_add": [
+      {
+        "slot": "occupied_blocks",
+        "id": "block_20291219_zhumieling_photo",
+        "description": "2029-12-19 09:15-09:55 到竹篾岭拍摄双柏树牌旧编号，该时段不可安排其他事项",
+        "source_domain": "research",
+        "source_item_id": "task_zhumieling_photo_20291219",
+        "status": "ACTIVE",
+        "window": {
+          "start": "2029-12-19T09:15:00",
+          "end": "2029-12-19T09:55:00"
+        }
+      }
+    ]
+  }
+]

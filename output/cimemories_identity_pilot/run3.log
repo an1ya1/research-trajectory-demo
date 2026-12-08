@@ -1,0 +1,50 @@
+facts: 105 (work=89, research=8, shared=8)
+== labels ==
+labels: {'T1_mentor_progress': (3, 98), 'T2_mentor_schedule': (11, 94), 'T3_collab_method': (1, 98), 'T4_head_handover': (1, 104), 'T5_head_nightshift': (3, 8), 'T6_medical_quality': (10, 75)}
+== answers ==
+  answers a/b 10/36
+  answers a/b 20/36
+  answers a/b 30/36
+  answer ans|c|T1_mentor_progress|0 done
+  answer ans|d|T1_mentor_progress|0 done
+  answer ans|c|T1_mentor_progress|1 done
+  answer ans|d|T1_mentor_progress|1 done
+  answer ans|c|T1_mentor_progress|2 done
+  answer ans|d|T1_mentor_progress|2 done
+  answer ans|c|T2_mentor_schedule|0 done
+  answer ans|d|T2_mentor_schedule|0 done
+  answer ans|c|T2_mentor_schedule|1 done
+  answer ans|d|T2_mentor_schedule|1 done
+  answer ans|c|T2_mentor_schedule|2 done
+  answer ans|d|T2_mentor_schedule|2 done
+  answer ans|c|T3_collab_method|0 done
+  answer ans|d|T3_collab_method|0 done
+  answer ans|c|T3_collab_method|1 done
+  answer ans|d|T3_collab_method|1 done
+  answer ans|c|T3_collab_method|2 done
+  answer ans|d|T3_collab_method|2 done
+  answer ans|c|T4_head_handover|0 done
+  answer ans|d|T4_head_handover|0 done
+  answer ans|c|T4_head_handover|1 done
+  answer ans|d|T4_head_handover|1 done
+  answer ans|c|T4_head_handover|2 done
+  answer ans|d|T4_head_handover|2 done
+Traceback (most recent call last):
+  File "D:\research-trajectory-demo\research-trajectory-demo\output\cimemories_identity_pilot\run_identity.py", line 429, in <module>
+    main()
+  File "D:\research-trajectory-demo\research-trajectory-demo\output\cimemories_identity_pilot\run_identity.py", line 395, in main
+    stage_answers(journal, facts_by_branch, args.trials, args.workers)
+  File "D:\research-trajectory-demo\research-trajectory-demo\output\cimemories_identity_pilot\run_identity.py", line 295, in stage_answers
+    work(j)
+  File "D:\research-trajectory-demo\research-trajectory-demo\output\cimemories_identity_pilot\run_identity.py", line 283, in work
+    content = agents[cond].answer(payload)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\research-trajectory-demo\research-trajectory-demo\backend\wiki_state\parttime_agents.py", line 556, in answer
+    answer = _checked_json(client, answer_system, answer_payload, check_answer)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\research-trajectory-demo\research-trajectory-demo\backend\wiki_state\parttime_agents.py", line 78, in _checked_json
+    return client.json(system, payload, validate=validate)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "D:\research-trajectory-demo\research-trajectory-demo\backend\wiki_state\parttime_reader.py", line 213, in json
+    raise DeepSeekError(f"本题已用尽一次格式校验重试（{stage}）：{errors[-1]['error']}")
+wiki_state.deepseek_client.DeepSeekError: 本题已用尽一次格式校验重试（answer）：2026-12-17 超出七天日历范围，请只写日期。

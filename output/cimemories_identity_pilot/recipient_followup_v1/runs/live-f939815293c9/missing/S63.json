@@ -1,0 +1,1 @@
+{"at_turn":1,"error":"模型输出连续 3 次未通过校验：项目门禁：本轮领域候选必须属于 research，资源约束另归 shared_resource。","prefix":"7d1ee126df314014bbf6df19b6ebd6480de02d28753370d90bc5a7dfd03489ac","type":"DeepSeekError"}

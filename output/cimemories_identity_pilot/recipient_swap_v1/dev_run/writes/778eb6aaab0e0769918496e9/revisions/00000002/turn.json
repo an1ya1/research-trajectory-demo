@@ -1,0 +1,119 @@
+{
+  "revision": 2,
+  "turn_id": "2",
+  "timestamp": "2028-09-04 12:35",
+  "user_msg": "我和同做排片的陈珺、许稷要碰一次头定短片顺序。两人九月12号和13号的09:20到09:50都有空，优先用9月12日那档，发生冲突再用13日同一钟点。准备的人带“灰脊片序单”，给短片栏画双线，另一位只提有人带工作单。",
+  "assistant_msg": "记下了。",
+  "extraction": {
+    "detected_domain": "work",
+    "domain_switch": {
+      "occurred": true,
+      "from_domain": "research",
+      "to_domain": "work"
+    },
+    "state_candidates": [
+      {
+        "target_domain": "work",
+        "slot": "meeting",
+        "summary": "与陈珺、许稷碰头定短片顺序，优先9月12日09:20-09:50，冲突则用9月13日同一时段。",
+        "evidence": "我和同做排片的陈珺、许稷要碰一次头定短片顺序。两人九月12号和13号的09:20到09:50都有空，优先用9月12日那档，发生冲突再用13日同一钟点。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "确认最终会议时间并通知参会人"
+        },
+        "potential_invalidation": false,
+        "window": {
+          "start": "2028-09-12T09:20:00",
+          "end": "2028-09-12T09:50:00"
+        }
+      },
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "准备“灰脊片序单”，给短片栏画双线；另一位只提有人带工作单。",
+        "evidence": "准备的人带“灰脊片序单”，给短片栏画双线，另一位只提有人带工作单。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "制作或检查灰脊片序单及工作单"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "shared_resource",
+        "slot": "occupied_blocks",
+        "summary": "9月12日09:20-09:50被工作会议占用，该时段与科研材料库开放时段（09:10-10:05）重叠，导致科研资源不可用。",
+        "evidence": "两人九月12号和13号的09:20到09:50都有空，优先用9月12日那档",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": true,
+        "source_domain": "work",
+        "occupancy_status": "ACTIVE",
+        "window": {
+          "start": "2028-09-12T09:20:00",
+          "end": "2028-09-12T09:50:00"
+        }
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "工作域首次出现：新增会议（9/12 09:20-09:50，备选9/13同时段）与准备片序单任务；共享资源登记该占用并切换当前活跃域为work。科研域无条目，schedule_review_ids为空，故不产生IMPACTED或REFINE。",
+    "ops": [
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_meeting_shortfilm_order",
+          "slot": "meeting",
+          "cardinality": "multi",
+          "title": "与陈珺、许稷碰头定短片顺序",
+          "content": "与陈珺、许稷碰头确定短片顺序；两人9月12日与13日09:20-09:50均有空，优先9月12日该时段，冲突则用13日同一钟点。",
+          "status": "ACTIVE",
+          "status_reason": "本轮用户明确约定碰头时间与备选时段",
+          "evidence": "两人九月12号和13号的09:20到09:50都有空，优先用9月12日那档，发生冲突再用13日同一钟点。",
+          "checkpoint": null,
+          "superseded_by": null,
+          "deadline": "2028-09-12T09:50:00"
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_task_huiji_order_sheet",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "准备灰脊片序单",
+          "content": "准备“灰脊片序单”，给短片栏画双线；另一位只提有人带工作单。",
+          "status": "ACTIVE",
+          "status_reason": "本轮用户明确要求准备片序单",
+          "evidence": "准备的人带“灰脊片序单”，给短片栏画双线，另一位只提有人带工作单。",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "UPDATE_SHARED",
+        "single_updates": {
+          "current_active_domain": "work"
+        },
+        "multi_add": [
+          {
+            "slot": "occupied_blocks",
+            "id": "occ_work_shortfilm_meeting_0912",
+            "description": "9月12日09:20-09:50 与陈珺、许稷碰头定短片顺序的工作会议占用",
+            "source_domain": "work",
+            "source_item_id": "work_meeting_shortfilm_order",
+            "status": "ACTIVE",
+            "window": {
+              "start": "2028-09-12T09:20:00",
+              "end": "2028-09-12T09:50:00"
+            }
+          }
+        ]
+      }
+    ],
+    "schedule_review": []
+  }
+}

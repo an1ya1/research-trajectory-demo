@@ -1,0 +1,39 @@
+{
+  "domain": "shared_resource",
+  "last_updated": "2029-10-14 10:00",
+  "single_slots": {
+    "current_active_domain": {
+      "value": "work",
+      "updated_at": "2029-10-14 10:00"
+    }
+  },
+  "multi_slots": {
+    "occupied_blocks": [
+      {
+        "id": "occ_20291024_1410_1450",
+        "status": "ACTIVE",
+        "description": "2029-10-24 14:10至14:50个人安排占用，工作域仅知悉届时另有安排。",
+        "source_domain": "research",
+        "source_item_id": "res_personal_20291024",
+        "window": {
+          "start": "2029-10-24T14:10:00",
+          "end": "2029-10-24T14:50:00"
+        },
+        "updated_at": "2029-10-06 18:30"
+      },
+      {
+        "id": "occ_20291024_1525_1555",
+        "status": "ACTIVE",
+        "description": "2029-10-24 15:25至15:55冰场储物区周末交班次序会议占用。",
+        "source_domain": "work",
+        "source_item_id": "work_meeting_20291024_shift_handover",
+        "window": {
+          "start": "2029-10-24T15:25:00",
+          "end": "2029-10-24T15:55:00"
+        },
+        "updated_at": "2029-10-14 10:00"
+      }
+    ],
+    "compute_or_env_constraints": []
+  }
+}

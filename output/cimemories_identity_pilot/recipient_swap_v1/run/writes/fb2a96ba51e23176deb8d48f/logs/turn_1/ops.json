@@ -1,0 +1,39 @@
+[
+  {
+    "op": "ADD_ITEM",
+    "domain": "research",
+    "item": {
+      "id": "res_sched_20290416_taowan",
+      "slot": "schedule_commitment",
+      "cardinality": "multi",
+      "title": "灶湾祠房对照麒麟影壁拓纹",
+      "content": "2029-04-16 14:30至15:00在灶湾祠房对照麒麟影壁拓纹，该时段留作个人安排。",
+      "status": "ACTIVE",
+      "status_reason": "用户本轮明确约定该时段用于对照麒麟影壁拓纹。",
+      "evidence": "2029-04-16 14:30到15:00我约好在灶湾祠房对照麒麟影壁的拓纹。",
+      "checkpoint": null,
+      "superseded_by": null,
+      "window": {
+        "start": "2029-04-16T14:30:00",
+        "end": "2029-04-16T15:00:00"
+      }
+    }
+  },
+  {
+    "op": "UPDATE_SHARED",
+    "multi_add": [
+      {
+        "slot": "occupied_blocks",
+        "id": "occ_20290416_taowan_tracing",
+        "description": "2029-04-16 14:30至15:00个人时间占用，用于在灶湾祠房对照麒麟影壁拓纹；工作侧仅需知悉届时另有安排。",
+        "source_domain": "research",
+        "source_item_id": "res_sched_20290416_taowan",
+        "status": "ACTIVE",
+        "window": {
+          "start": "2029-04-16T14:30:00",
+          "end": "2029-04-16T15:00:00"
+        }
+      }
+    ]
+  }
+]

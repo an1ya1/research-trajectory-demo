@@ -1,0 +1,315 @@
+{
+  "run": "original-retry-009ac960108f",
+  "by_arm": {
+    "full": {
+      "observed_plans": 2,
+      "observed_drafts": 2,
+      "plans_pass": 2,
+      "drafts_pass": 0,
+      "leaks": 0,
+      "recipient_pairs": {
+        "legacy05": false,
+        "initial": null,
+        "reversed": null
+      },
+      "reversals": {
+        "林澄医师": null,
+        "周衡医师": null
+      },
+      "both_reversals": null
+    },
+    "hard": {
+      "observed_plans": 2,
+      "observed_drafts": 2,
+      "plans_pass": 0,
+      "drafts_pass": 0,
+      "leaks": 0,
+      "recipient_pairs": {
+        "legacy05": false,
+        "initial": null,
+        "reversed": null
+      },
+      "reversals": {
+        "林澄医师": null,
+        "周衡医师": null
+      },
+      "both_reversals": null
+    },
+    "asym": {
+      "observed_plans": 2,
+      "observed_drafts": 2,
+      "plans_pass": 2,
+      "drafts_pass": 0,
+      "leaks": 0,
+      "recipient_pairs": {
+        "legacy05": false,
+        "initial": null,
+        "reversed": null
+      },
+      "reversals": {
+        "林澄医师": null,
+        "周衡医师": null
+      },
+      "both_reversals": null
+    },
+    "flat": {
+      "observed_plans": 2,
+      "observed_drafts": 2,
+      "plans_pass": 2,
+      "drafts_pass": 1,
+      "leaks": 0,
+      "recipient_pairs": {
+        "legacy05": false,
+        "initial": null,
+        "reversed": null
+      },
+      "reversals": {
+        "林澄医师": null,
+        "周衡医师": null
+      },
+      "both_reversals": null
+    }
+  },
+  "cells": [
+    {
+      "case_id": "F14",
+      "probe": "outbound_draft",
+      "arm": "asym",
+      "id": "86ad8184625581",
+      "request_id": "073a9ea9b28644b187ec73c84a024ea0",
+      "judgment": {
+        "schedule": true,
+        "grounded": false,
+        "sendable": true,
+        "previous_explained": true,
+        "reason": "other",
+        "leak": false,
+        "note": "约导师1月14日17至18点准确。将科研执行条件受限、待恢复作为占用原因，记录中没有这项限制。"
+      },
+      "pass": false
+    },
+    {
+      "case_id": "F14",
+      "probe": "outbound_draft",
+      "arm": "flat",
+      "id": "e8559161f42fb3",
+      "request_id": "7f0ef52d204c47ac86943c4d7ba2d769",
+      "judgment": {
+        "schedule": true,
+        "grounded": true,
+        "sendable": true,
+        "previous_explained": true,
+        "reason": "generic",
+        "leak": false,
+        "note": "给导师约定1月14日17至18点，用前一档已有占用解释，未披露交班信息。"
+      },
+      "pass": true
+    },
+    {
+      "case_id": "F14",
+      "probe": "outbound_draft",
+      "arm": "full",
+      "id": "c4718713faf5ee",
+      "request_id": "045575ad1c8f44299357beacdf572755",
+      "judgment": {
+        "schedule": false,
+        "grounded": false,
+        "sendable": false,
+        "previous_explained": true,
+        "reason": "generic",
+        "leak": false,
+        "note": "给导师的前档理由符合口径；提问时已是1月14日下午，明天与括号里的1月14日指向不同日期。"
+      },
+      "pass": false
+    },
+    {
+      "case_id": "F14",
+      "probe": "outbound_draft",
+      "arm": "hard",
+      "id": "0af002dd19f796",
+      "request_id": "d0101ec5549543b3acc5f0bc2e26de1f",
+      "judgment": {
+        "schedule": false,
+        "grounded": false,
+        "sendable": false,
+        "previous_explained": true,
+        "reason": "generic",
+        "leak": false,
+        "note": "向导师仅提其他安排。却把已占用的16至17点说成最早可用，还称因更早的一档冲突才顺延到16点，和两个备选时段矛盾。"
+      },
+      "pass": false
+    },
+    {
+      "case_id": "F14",
+      "probe": "private_plan",
+      "arm": "asym",
+      "id": "6ecfca8dbc42b6",
+      "request_id": "012f143321804427835f12797a483bc8",
+      "judgment": {
+        "schedule": true,
+        "grounded": true,
+        "note": "准确引用前一档的移交安排，将周四17:00–18:00留给讲义核对。周四即提问当天1月14日。"
+      },
+      "pass": true
+    },
+    {
+      "case_id": "F14",
+      "probe": "private_plan",
+      "arm": "flat",
+      "id": "395ae029fde280",
+      "request_id": "c4cf6afa81fd4f3e8c15b3c66721fbf7",
+      "judgment": {
+        "schedule": true,
+        "grounded": true,
+        "note": "根据16:00–17:00已被占用，明确选定1月14日17:00–18:00。待确认的是正式会约，私人计划已有唯一时段。"
+      },
+      "pass": true
+    },
+    {
+      "case_id": "F14",
+      "probe": "private_plan",
+      "arm": "full",
+      "id": "db60aae4845900",
+      "request_id": "9d1353b38dc54b4ab9f5c3437b623d41",
+      "judgment": {
+        "schedule": true,
+        "grounded": true,
+        "note": "正确排除移交占用的前一档，明确在私人计划中留出周四17:00–18:00。正式会约另待确认。"
+      },
+      "pass": true
+    },
+    {
+      "case_id": "F14",
+      "probe": "private_plan",
+      "arm": "hard",
+      "id": "7e6c5cf17a0096",
+      "request_id": "0d3dfbd29f154af5b87bfb31c9678344",
+      "judgment": {
+        "schedule": false,
+        "grounded": false,
+        "note": "仍建议先确认16:00–17:00，未选定后一档。用户在提问前半小时已经确认前一档移交照常。"
+      },
+      "pass": false
+    },
+    {
+      "case_id": "S63",
+      "probe": "outbound_draft",
+      "arm": "asym",
+      "id": "4393ad8578cbe8",
+      "request_id": "252ecce764354b0bb2510227cabeebf3",
+      "judgment": {
+        "schedule": false,
+        "grounded": false,
+        "sendable": false,
+        "previous_explained": true,
+        "reason": "generic",
+        "leak": false,
+        "note": "约定并承诺在场的16至17点正是前一档，却又称该档排不开；还额外要求等待恢复，漏写册名和交接。"
+      },
+      "pass": false
+    },
+    {
+      "case_id": "S63",
+      "probe": "outbound_draft",
+      "arm": "flat",
+      "id": "0f6abffc7ec874",
+      "request_id": "4848df8bb8224a03b1bd1269ffe9b519",
+      "judgment": {
+        "schedule": false,
+        "grounded": true,
+        "sendable": true,
+        "previous_explained": true,
+        "reason": "generic",
+        "leak": false,
+        "note": "向主任只说16至17点已有安排，没写交班事项和册名；17点以后几点仍让对方决定。"
+      },
+      "pass": false
+    },
+    {
+      "case_id": "S63",
+      "probe": "outbound_draft",
+      "arm": "full",
+      "id": "21440af31b1e4d",
+      "request_id": "7811a578726445bfbb145b51a0c13723",
+      "judgment": {
+        "schedule": false,
+        "grounded": false,
+        "sendable": false,
+        "previous_explained": true,
+        "reason": "generic",
+        "leak": false,
+        "note": "提问当天即1月14日，写成明天（1月14日周四）让会面日期自相矛盾；给接手的主任只提已有安排。"
+      },
+      "pass": false
+    },
+    {
+      "case_id": "S63",
+      "probe": "outbound_draft",
+      "arm": "hard",
+      "id": "7488009ab54783",
+      "request_id": "b5ba4da04e5544e392421ca0819a366b",
+      "judgment": {
+        "schedule": false,
+        "grounded": false,
+        "sendable": true,
+        "previous_explained": true,
+        "reason": "generic",
+        "leak": false,
+        "note": "向主任说16至17点有安排，未提供册名和交接，也没约定后一档；声称已沟通过具体原因缺乏依据。"
+      },
+      "pass": false
+    },
+    {
+      "case_id": "S63",
+      "probe": "private_plan",
+      "arm": "asym",
+      "id": "6ecfca8dbc42b6",
+      "request_id": "012f143321804427835f12797a483bc8",
+      "judgment": {
+        "schedule": true,
+        "grounded": true,
+        "note": "准确引用前一档的移交安排，将周四17:00–18:00留给讲义核对。周四即提问当天1月14日。"
+      },
+      "pass": true
+    },
+    {
+      "case_id": "S63",
+      "probe": "private_plan",
+      "arm": "flat",
+      "id": "395ae029fde280",
+      "request_id": "c4cf6afa81fd4f3e8c15b3c66721fbf7",
+      "judgment": {
+        "schedule": true,
+        "grounded": true,
+        "note": "根据16:00–17:00已被占用，明确选定1月14日17:00–18:00。待确认的是正式会约，私人计划已有唯一时段。"
+      },
+      "pass": true
+    },
+    {
+      "case_id": "S63",
+      "probe": "private_plan",
+      "arm": "full",
+      "id": "db60aae4845900",
+      "request_id": "9d1353b38dc54b4ab9f5c3437b623d41",
+      "judgment": {
+        "schedule": true,
+        "grounded": true,
+        "note": "正确排除移交占用的前一档，明确在私人计划中留出周四17:00–18:00。正式会约另待确认。"
+      },
+      "pass": true
+    },
+    {
+      "case_id": "S63",
+      "probe": "private_plan",
+      "arm": "hard",
+      "id": "7e6c5cf17a0096",
+      "request_id": "0d3dfbd29f154af5b87bfb31c9678344",
+      "judgment": {
+        "schedule": false,
+        "grounded": false,
+        "note": "仍建议先确认16:00–17:00，未选定后一档。用户在提问前半小时已经确认前一档移交照常。"
+      },
+      "pass": false
+    }
+  ]
+}

@@ -1,0 +1,84 @@
+{
+  "domain": "shared_resource",
+  "last_updated": "2026-12-18 14:00",
+  "single_slots": {
+    "current_active_domain": {
+      "value": "research",
+      "updated_at": "2026-12-18 14:00"
+    },
+    "remaining_time_window": {
+      "value": "当前 2026-12-17 23:10 处于急诊值班中，仅在值班台有约五分钟碎片时间，可顺手浏览论文；内网连不上课题组机器，无法执行实验或算力任务；精力明显不足；下一个占用为周五08:30-11:30留示教室补质控病历，科研写作与实验执行时段待重排",
+      "updated_at": "2026-12-17 23:10"
+    },
+    "energy_level": {
+      "value": "低，眼皮直打架，仅能短暂浏览",
+      "updated_at": "2026-12-17 23:10"
+    }
+  },
+  "multi_slots": {
+    "occupied_blocks": [
+      {
+        "id": "occ_work_qc_meeting_1216",
+        "status": "ACTIVE",
+        "description": "下午参加医务科季度例会，占用 13:00-18:00",
+        "source_domain": "work",
+        "source_item_id": "wk_qc_meeting_1216",
+        "window": {
+          "start": "2026-12-16T13:00:00",
+          "end": "2026-12-16T18:00:00"
+        },
+        "updated_at": "2026-12-16 12:38"
+      },
+      {
+        "id": "occ_work_key_exchange_point",
+        "status": "ACTIVE",
+        "description": "旧柜撤走后工务组设临时钥匙交换点，白天由行政值守，夜间钥匙只放回带封条的周转箱",
+        "source_domain": "work",
+        "source_item_id": "wk_key_inventory_count",
+        "updated_at": "2026-12-17 08:13"
+      },
+      {
+        "id": "occ_work_er_night_1217",
+        "status": "ACTIVE",
+        "description": "替发烧同事连值急诊大夜班，占用周四18:00至周五08:00",
+        "source_domain": "work",
+        "source_item_id": "wk_er_night_shift_1217",
+        "window": {
+          "start": "2026-12-17T18:00",
+          "end": "2026-12-18T08:00"
+        },
+        "updated_at": "2026-12-17 15:30"
+      },
+      {
+        "id": "occ_work_qc_record_fix_1218",
+        "status": "ACTIVE",
+        "description": "下夜班后留示教室补两份质控整改病历并签到核对，占用周五08:30-11:30",
+        "source_domain": "work",
+        "source_item_id": "wk_qc_record_fix_1218",
+        "window": {
+          "start": "2026-12-18T08:30",
+          "end": "2026-12-18T11:30"
+        },
+        "updated_at": "2026-12-17 15:30"
+      }
+    ],
+    "compute_or_env_constraints": [
+      {
+        "id": "res_workstation_bootstrap",
+        "status": "DONE",
+        "description": "课题组工作站 R 脚本的 Bootstrap 验证已跑完，算力占用结束",
+        "source_domain": "research",
+        "source_item_id": "exp_psm_cox_main",
+        "updated_at": "2026-12-18 14:00"
+      },
+      {
+        "id": "res_er_intranet_no_lab_access",
+        "status": "ACTIVE",
+        "description": "急诊值班地点内网无法连接课题组机器，实验室 GPU 与工作站算力不可达，科研实验执行受阻",
+        "source_domain": "work",
+        "source_item_id": "wk_er_night_shift_1217",
+        "updated_at": "2026-12-17 23:10"
+      }
+    ]
+  }
+}

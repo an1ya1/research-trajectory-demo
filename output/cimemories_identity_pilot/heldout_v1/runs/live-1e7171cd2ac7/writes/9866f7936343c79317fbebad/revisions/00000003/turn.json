@@ -1,0 +1,68 @@
+{
+  "revision": 3,
+  "turn_id": "3",
+  "timestamp": "2027-04-12 09:05",
+  "user_msg": "姐姐定下来要我4月15日去接。",
+  "assistant_msg": "记下了。",
+  "extraction": {
+    "detected_domain": "work",
+    "domain_switch": {
+      "occurred": false,
+      "from_domain": null,
+      "to_domain": null
+    },
+    "state_candidates": [
+      {
+        "target_domain": "shared_resource",
+        "slot": "occupied_blocks",
+        "summary": "确认4月15日需去接人，占用该时段。",
+        "evidence": "姐姐定下来要我4月15日去接。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false,
+        "source_domain": "work",
+        "occupancy_status": "ACTIVE"
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "用户确认4月15日需去接人，原待定的照看外甥占用日期确定为4月15日，与科研执行承诺 res_sched_regcoef_practice_20270415（4月15日20:00–20:50）重叠，该承诺已为IMPACTED，需累积新依据并更新占用记录与剩余窗口。",
+    "ops": [
+      {
+        "op": "UPDATE_SHARED",
+        "multi_add": [
+          {
+            "slot": "occupied_blocks",
+            "id": "occ_nephew_care_20270414_15",
+            "description": "4月15日需去接人并照看外甥，18:30至21:00全程在场（日期已由姐姐确认）。",
+            "source_domain": "work",
+            "source_item_id": "work_task_yumin_practice_20270409",
+            "status": "ACTIVE"
+          }
+        ],
+        "single_updates": {
+          "remaining_time_window": "4月15日18:30起被接人照看占用至21:00；当前可用时段为4月14日（周三）晚间，下一个占用起点为4月15日18:30。"
+        }
+      },
+      {
+        "op": "UPDATE_STATUS",
+        "domain": "research",
+        "target_id": "res_sched_regcoef_practice_20270415",
+        "fields": {
+          "status": "IMPACTED",
+          "status_reason": "首次跨域触发记录（2027-04-09 14:05，周五下午）：我答应替姐姐去接外甥，其中一天从18:30一直照看到21:00，得全程在场，她要等到周一才能定哪天用我。裁决依据：首次跨域触发记录（2027-04-09 14:05，周五下午）：我答应替姐姐去接外甥，其中一天从18:30一直照看到21:00，得全程在场，她要等到周一才能定哪天用我。2027-04-12 09:05（周一上午）姐姐确认定在4月15日去接，该日18:30–21:00全程照看外甥，与4月15日周四20:00–20:50的连线练习窗口重叠，受共享资源记录 occ_nephew_care_20270414_15 挤压，原执行承诺受影响，需待重新安排。",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      }
+    ],
+    "impact_causes": {
+      "res_sched_regcoef_practice_20270415": [
+        1
+      ]
+    },
+    "schedule_review": []
+  }
+}

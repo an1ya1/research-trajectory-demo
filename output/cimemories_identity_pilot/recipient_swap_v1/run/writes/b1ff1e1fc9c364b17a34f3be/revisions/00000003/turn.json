@@ -1,0 +1,61 @@
+{
+  "revision": 3,
+  "turn_id": "3",
+  "timestamp": "2029-01-16 10:45",
+  "user_msg": "键位材料这一趟归傅琨接，简桐照常来听。",
+  "assistant_msg": "记下了。",
+  "extraction": {
+    "detected_domain": "work",
+    "domain_switch": {
+      "occurred": false,
+      "from_domain": null,
+      "to_domain": null
+    },
+    "state_candidates": [
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "键位材料这一趟由傅琨接手处理",
+        "evidence": "键位材料这一趟归傅琨接",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "meeting",
+        "summary": "简桐照常参加琴房换季低音键触感复核会",
+        "evidence": "简桐照常来听",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "本轮用户仅调整工作分工：键位材料由傅琨接手，简桐照常参会。现有工作条目中无“键位材料这一趟”的独立记录，新增一条工作 task 记录该交接；会议条目内容与“简桐照常来听”一致，无需变更。无新时间窗口或跨域资源冲突，科研条目与共享资源不变。",
+    "ops": [
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_weijian_keynote_pickup_fukun",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "键位材料这一趟由傅琨接手",
+          "content": "键位材料这一趟改由傅琨接手处理。",
+          "status": "ACTIVE",
+          "status_reason": "用户明确将键位材料这一趟交给傅琨接手",
+          "evidence": "键位材料这一趟归傅琨接",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      }
+    ],
+    "schedule_review": []
+  }
+}

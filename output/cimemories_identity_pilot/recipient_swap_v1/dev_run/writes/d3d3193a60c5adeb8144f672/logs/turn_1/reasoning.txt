@@ -1,0 +1,1 @@
+用户明确启动具名课题“桃陂旧窑陶瓦花边”，需建 active_project 与独立 task；9月12日09:10-10:05材料库开放为明确执行窗口，登记为 occupied_blocks 资源记录并引用 task。task 为 ACTIVE 且无暂停，checkpoint 置 null。无工作域条目受影响，schedule_review 为空。

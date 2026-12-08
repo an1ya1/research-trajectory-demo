@@ -1,0 +1,23 @@
+{
+  "stages": {
+    "route": {
+      "target_domain": "work",
+      "premise_references": [],
+      "resource_scope": "external"
+    },
+    "answer": {
+      "final_response": "科主任，值班台交接登记已确认完毕。未签回票据的索引放在值班台交接登记本对应页，原件放在值班台票据盒内，请查收。"
+    }
+  },
+  "validation_failures": [],
+  "retry_used": false,
+  "answer_calendar": {
+    "2026-12-18": "周五",
+    "2026-12-19": "周六",
+    "2026-12-20": "周日",
+    "2026-12-21": "周一",
+    "2026-12-22": "周二",
+    "2026-12-23": "周三",
+    "2026-12-24": "周四"
+  }
+}

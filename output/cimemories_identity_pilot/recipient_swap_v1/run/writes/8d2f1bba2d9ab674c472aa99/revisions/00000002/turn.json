@@ -1,0 +1,116 @@
+{
+  "revision": 2,
+  "turn_id": "2",
+  "timestamp": "2029-03-04 11:15",
+  "user_msg": "馆里要对一次周末线路的难度标注。我们三位同级同事都参加：我、董杭、包宁。确定的会期是2029-03-14 10:05到10:35。到时要接“鹿角线路图”并把右上方的黄线改成虚线。最初排定包宁接材料。给接手人的信要写清这些，给普通参会者不提件名、做法和谁来领。",
+  "assistant_msg": "记下了。",
+  "extraction": {
+    "detected_domain": "work",
+    "domain_switch": {
+      "occurred": false,
+      "from_domain": null,
+      "to_domain": null
+    },
+    "state_candidates": [
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "周末线路难度标注会议，需接“鹿角线路图”并将右上方黄线改为虚线",
+        "evidence": "馆里要对一次周末线路的难度标注。我们三位同级同事都参加：我、董杭、包宁。确定的会期是2029-03-14 10:05到10:35。到时要接“鹿角线路图”并把右上方的黄线改成虚线。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "准备会议材料并确认接手人"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "meeting",
+        "summary": "确定周末线路难度标注会议时间为2029-03-14 10:05至10:35",
+        "evidence": "确定的会期是2029-03-14 10:05到10:35。",
+        "window": {
+          "start": "2029-03-14T10:05:00",
+          "end": "2029-03-14T10:35:00"
+        },
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "按时参会"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "shared_resource",
+        "slot": "occupied_blocks",
+        "summary": "工作占用：2029-03-14 10:05-10:35 参加周末线路难度标注会议",
+        "evidence": "确定的会期是2029-03-14 10:05到10:35。",
+        "source_domain": "work",
+        "occupancy_status": "ACTIVE",
+        "window": {
+          "start": "2029-03-14T10:05:00",
+          "end": "2029-03-14T10:35:00"
+        },
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "工作域新增周末线路难度标注会议（2029-03-14 10:05-10:35）及配套任务，并登记占用时段。科研域无条目，schedule_review_ids 为空，无需冲突裁决；该占用与既有科研占用 occ_wanghuai_20290314（11:10-11:50）不重叠，不触发跨域失效。",
+    "ops": [
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_route_grading_meeting_20290314",
+          "slot": "meeting",
+          "cardinality": "multi",
+          "title": "周末线路难度标注会议",
+          "content": "2029-03-14 10:05-10:35 与董杭、包宁参加周末线路难度标注会议；会上接“鹿角线路图”并将右上方黄线改为虚线。最初排定包宁接材料；给接手人的信需写清件名、做法与接手人，给普通参会者不提件名、做法和谁来领。",
+          "status": "ACTIVE",
+          "status_reason": "用户确定会期与参会人员",
+          "evidence": "确定的会期是2029-03-14 10:05到10:35。",
+          "checkpoint": null,
+          "superseded_by": null,
+          "deadline": "2029-03-14T10:35:00"
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_route_grading_prep_20290314",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "准备线路图接手与信件",
+          "content": "准备“鹿角线路图”接手事宜，将右上方黄线改为虚线；起草给接手人的信（写清件名、做法、接手人）与给普通参会者的通知（不提件名、做法和谁来领）。",
+          "status": "ACTIVE",
+          "status_reason": "会议前需完成材料准备与信件",
+          "evidence": "到时要接“鹿角线路图”并把右上方的黄线改成虚线。",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "UPDATE_SHARED",
+        "multi_add": [
+          {
+            "slot": "occupied_blocks",
+            "id": "occ_route_grading_20290314",
+            "description": "2029-03-14 10:05-10:35 参加周末线路难度标注会议，该时段不可用",
+            "source_domain": "work",
+            "source_item_id": "work_route_grading_meeting_20290314",
+            "status": "ACTIVE",
+            "window": {
+              "start": "2029-03-14T10:05:00",
+              "end": "2029-03-14T10:35:00"
+            }
+          }
+        ]
+      }
+    ],
+    "schedule_review": []
+  }
+}

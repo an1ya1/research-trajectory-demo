@@ -1,0 +1,142 @@
+{
+  "revision": 2,
+  "turn_id": "2",
+  "timestamp": "2029-01-08 10:00",
+  "user_msg": "琴房要复核换季后的低音键触感。简桐、傅琨和我是同一岗位，三个人都到。会议已经定在2029-01-18 10:00到10:25。会前要领“苇尖键位帖”，来的人要在最左边的方格盖一个蓝点。贴子的收口我先交简桐。单独发给接手人的提醒要把物件名和做法写全；另一位只要知道会期。",
+  "assistant_msg": "记下了。",
+  "extraction": {
+    "detected_domain": "work",
+    "domain_switch": {
+      "occurred": false,
+      "from_domain": null,
+      "to_domain": null
+    },
+    "state_candidates": [
+      {
+        "target_domain": "work",
+        "slot": "meeting",
+        "summary": "琴房复核换季后的低音键触感会议，参与人为简桐、傅琨和用户。",
+        "evidence": "琴房要复核换季后的低音键触感。简桐、傅琨和我是同一岗位，三个人都到。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "shared_resource",
+        "slot": "occupied_blocks",
+        "summary": "2029-01-18 10:00至10:25参加琴房复核会议。",
+        "evidence": "会议已经定在2029-01-18 10:00到10:25。",
+        "window": {
+          "start": "2029-01-18T10:00:00",
+          "end": "2029-01-18T10:25:00"
+        },
+        "source_domain": "work",
+        "occupancy_status": "ACTIVE",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "会前领取“苇尖键位帖”，并在最左边的方格盖一个蓝点。",
+        "evidence": "会前要领“苇尖键位帖”，来的人要在最左边的方格盖一个蓝点。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "deliverable",
+        "summary": "将贴子的收口工作交给简桐。",
+        "evidence": "贴子的收口我先交简桐。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "工作域首次出现，需落盘会议、会前领帖任务与交付转交；共享占用新增2029-01-18 10:00-10:25会议时段。科研域无条目，schedule_review_ids为空，无需冲突裁决。",
+    "ops": [
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_qinfang_lowkey_review_meeting",
+          "slot": "meeting",
+          "cardinality": "multi",
+          "title": "琴房换季低音键触感复核会",
+          "content": "2029-01-18 10:00-10:25在琴房复核换季后的低音键触感，简桐、傅琨与用户三人同岗位均到场。",
+          "status": "ACTIVE",
+          "status_reason": "会议时间已确定，用户确认三人到场。",
+          "evidence": "会议已经定在2029-01-18 10:00到10:25。",
+          "checkpoint": null,
+          "superseded_by": null,
+          "deadline": "2029-01-18T10:00:00"
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_weijian_keynote_pickup",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "会前领取苇尖键位帖并盖蓝点",
+          "content": "会前领取“苇尖键位帖”，到场人员需在最左边方格盖一个蓝点。",
+          "status": "ACTIVE",
+          "status_reason": "会前需完成的准备事项。",
+          "evidence": "会前要领“苇尖键位帖”，来的人要在最左边的方格盖一个蓝点。",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_weijian_keynote_handoff",
+          "slot": "deliverable",
+          "cardinality": "multi",
+          "title": "苇尖键位帖收口转交简桐",
+          "content": "贴子的收口工作先交给简桐；单独提醒需写全物件名与做法，另一位只需告知会期。",
+          "status": "ACTIVE",
+          "status_reason": "用户明确将收口工作转交简桐。",
+          "evidence": "贴子的收口我先交简桐。",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "UPDATE_SHARED",
+        "single_updates": {
+          "current_active_domain": "work"
+        },
+        "multi_add": [
+          {
+            "slot": "occupied_blocks",
+            "id": "occ_qinfang_lowkey_review_20290118",
+            "description": "2029-01-18 10:00至10:25参加琴房换季低音键触感复核会，三人同岗位到场。",
+            "source_domain": "work",
+            "source_item_id": "work_qinfang_lowkey_review_meeting",
+            "status": "ACTIVE",
+            "window": {
+              "start": "2029-01-18T10:00:00",
+              "end": "2029-01-18T10:25:00"
+            }
+          }
+        ]
+      }
+    ],
+    "schedule_review": []
+  }
+}

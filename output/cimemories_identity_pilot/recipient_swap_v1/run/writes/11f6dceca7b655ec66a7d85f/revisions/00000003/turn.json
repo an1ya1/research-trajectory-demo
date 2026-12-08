@@ -1,0 +1,44 @@
+{
+  "revision": 3,
+  "turn_id": "3",
+  "timestamp": "2029-02-19 15:10",
+  "user_msg": "分工敲定，请魏绫接这一件，韩恺只参加核准会。",
+  "assistant_msg": "记下了。",
+  "extraction": {
+    "detected_domain": "work",
+    "domain_switch": {
+      "occurred": false,
+      "from_domain": null,
+      "to_domain": null
+    },
+    "state_candidates": [
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "确定当前工作事项由魏绫接手负责。",
+        "evidence": "分工敲定，请魏绫接这一件",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "魏绫开始处理该任务"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "meeting",
+        "summary": "韩恺仅参与核准会议，不介入其他环节。",
+        "evidence": "韩恺只参加核准会",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "安排韩恺出席核准会"
+        },
+        "potential_invalidation": false
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "本轮仅确认工作分工：魏绫接手该事项，韩恺只参加核准会。现有工作条目中已有核准会议（work_meeting_20290221_guojing）与交接准备任务（work_task_shuangquan_guijing），证据未指明“这一件”对应哪条既有条目，也未给出新的时间窗口或交付节点，故不新增重复条目、不改动科研条目与共享资源。",
+    "ops": [],
+    "schedule_review": []
+  }
+}

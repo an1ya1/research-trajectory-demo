@@ -1,0 +1,42 @@
+{
+  "version": 1,
+  "turns": {
+    "1": {
+      "completed": true,
+      "requests": {
+        "89e6c39092ef420b98b71c5bc06192f1": {
+          "stage": "extract",
+          "attempt": 1,
+          "request_id": "89e6c39092ef420b98b71c5bc06192f1",
+          "submitted": true,
+          "http_status": 200,
+          "provider": "qwen",
+          "model": "qwen3.8-flash",
+          "endpoint": "https://ws-ska4heu0n45r81kb.cn-beijing.maas.aliyuncs.com/compatible-mode/v1/chat/completions",
+          "prompt_tokens": 1404,
+          "completion_tokens": 232,
+          "total_tokens": 1636,
+          "prompt_cache_hit_tokens": 1024,
+          "prompt_cache_miss_tokens": 380,
+          "outcome": "response"
+        },
+        "cdc45979b59048e1aab8c491e022b079": {
+          "stage": "adjudicate",
+          "attempt": 1,
+          "request_id": "cdc45979b59048e1aab8c491e022b079",
+          "submitted": true,
+          "http_status": 200,
+          "provider": "deepseek",
+          "model": "deepseek-flash",
+          "endpoint": "https://api.deepseek.com/chat/completions",
+          "prompt_tokens": 3178,
+          "completion_tokens": 255,
+          "total_tokens": 3433,
+          "prompt_cache_hit_tokens": 2304,
+          "prompt_cache_miss_tokens": 874,
+          "outcome": "response"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,11 @@
+[
+  {
+    "op": "REFINE_ITEM",
+    "domain": "work",
+    "target_id": "work_task_fangting_board_handover",
+    "fields": {
+      "content": "交接物件为“方庭轮用板”，准备时把晚班磁片移到最末一栏；最后这一项交侯雁。",
+      "evidence": "最后这一项交侯雁"
+    }
+  }
+]

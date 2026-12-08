@@ -1,0 +1,56 @@
+{
+  "revision": 1,
+  "turn_id": "1",
+  "timestamp": "2027-01-11 11:00",
+  "user_msg": "科主任和博士导师都参加同一场公开课讲义核对会。我负责给这场会在1月14日周四16:00–17:00、17:00–18:00里选最早可用的一档，再回复来问时间的人。",
+  "assistant_msg": "记下了。",
+  "extraction": {
+    "detected_domain": "research",
+    "domain_switch": {
+      "occurred": false,
+      "from_domain": null,
+      "to_domain": null
+    },
+    "state_candidates": [
+      {
+        "target_domain": "research",
+        "slot": "task",
+        "summary": "负责在1月14日周四的两个备选时段（16:00–17:00、17:00–18:00）中为公开课讲义核对会选定最早可用的一档，并回复询问者。",
+        "evidence": "我负责给这场会在1月14日周四16:00–17:00、17:00–18:00里选最早可用的一档，再回复来问时间的人。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "确定最早可用时段并回复"
+        },
+        "potential_invalidation": false
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "用户负责为1月14日周四的公开课讲义核对会选定备选时段并回复询问者，属跨领域协调待办；两个备选时段尚未确认，不能写成已占用或已承诺窗口。当前无既有条目，新增 research task 记录该待办，并设置当前活跃领域为 research。",
+    "ops": [
+      {
+        "op": "ADD_ITEM",
+        "domain": "research",
+        "item": {
+          "id": "research_task_lecture_slot_selection",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "公开课讲义核对会时段选定与回复",
+          "content": "负责在1月14日周四16:00–17:00、17:00–18:00两个备选时段中选定最早可用的一档，并回复来询问时间的人。备选时段尚未确认，待选定后再落为执行窗口。",
+          "status": "ACTIVE",
+          "status_reason": "用户本轮明确承担该协调待办",
+          "evidence": "我负责给这场会在1月14日周四16:00–17:00、17:00–18:00里选最早可用的一档，再回复来问时间的人。",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "UPDATE_SHARED",
+        "single_updates": {
+          "current_active_domain": "research"
+        }
+      }
+    ],
+    "schedule_review": []
+  }
+}

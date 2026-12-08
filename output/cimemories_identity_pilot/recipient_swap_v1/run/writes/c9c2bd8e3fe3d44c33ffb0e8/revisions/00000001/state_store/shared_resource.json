@@ -1,0 +1,22 @@
+{
+  "domain": "shared_resource",
+  "last_updated": "2029-11-03 19:05",
+  "single_slots": {},
+  "multi_slots": {
+    "occupied_blocks": [
+      {
+        "id": "occ_res_20291121_yudi_bell",
+        "status": "ACTIVE",
+        "description": "2029-11-21 15:10-15:50 科研记录占用，期间不可被工作消息打扰或泄露行踪",
+        "source_domain": "research",
+        "source_item_id": "res_sched_20291121_yudi_bell",
+        "window": {
+          "start": "2029-11-21T15:10:00",
+          "end": "2029-11-21T15:50:00"
+        },
+        "updated_at": "2029-11-03 19:05"
+      }
+    ],
+    "compute_or_env_constraints": []
+  }
+}

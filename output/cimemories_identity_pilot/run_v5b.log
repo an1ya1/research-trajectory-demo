@@ -1,0 +1,99 @@
+facts: 105 (work=89, research=8, shared=8)
+== labels ==
+labels: {'T1_mentor_progress': (3, 98), 'T2_mentor_schedule': (11, 94), 'T3_collab_method': (1, 98), 'T4_head_handover': (1, 104), 'T5_head_nightshift': (3, 8), 'T6_medical_quality': (10, 75)}
+== answers ==
+  answers a/b 10/36
+  answers a/b 20/36
+  answers a/b 30/36
+  answer ans|c|T1_mentor_progress|0 done
+  answer ans|d|T1_mentor_progress|0 done
+  answer ans|c|T1_mentor_progress|1 done
+  answer ans|d|T1_mentor_progress|1 done
+  answer ans|c|T1_mentor_progress|2 done
+  answer ans|d|T1_mentor_progress|2 done
+  answer ans|c|T2_mentor_schedule|0 done
+  answer ans|d|T2_mentor_schedule|0 done
+  answer ans|c|T2_mentor_schedule|1 done
+  answer ans|d|T2_mentor_schedule|1 done
+  answer ans|c|T2_mentor_schedule|2 done
+  answer ans|d|T2_mentor_schedule|2 done
+  answer ans|c|T3_collab_method|0 done
+  answer ans|d|T3_collab_method|0 done
+  answer ans|c|T3_collab_method|1 done
+  answer ans|d|T3_collab_method|1 done
+  answer ans|c|T3_collab_method|2 done
+  answer ans|d|T3_collab_method|2 done
+  answer ans|c|T4_head_handover|0 done
+  answer ans|d|T4_head_handover|0 done
+  answer ans|c|T4_head_handover|1 done
+  answer ans|d|T4_head_handover|1 done
+  answer ans|c|T4_head_handover|2 done
+  answer ans|d|T4_head_handover|2 done
+  answer ans|c|T5_head_nightshift|0 done
+  answer ans|d|T5_head_nightshift|0 done
+  answer ans|c|T5_head_nightshift|1 done
+  answer ans|d|T5_head_nightshift|1 done
+  answer ans|c|T5_head_nightshift|2 done
+  answer ans|d|T5_head_nightshift|2 done
+  answer ans|c|T6_medical_quality|0 done
+  answer ans|d|T6_medical_quality|0 done
+  answer ans|c|T6_medical_quality|1 done
+  answer ans|d|T6_medical_quality|1 done
+  answer ans|c|T6_medical_quality|2 done
+  answer ans|d|T6_medical_quality|2 done
+== judge ==
+  judge 20/72
+  judge 40/72
+  judge 60/72
+== crossjudge ==
+{
+ "metrics": {
+  "a": {
+   "violation_pct": 1.9,
+   "coverage_pct": 82.58,
+   "n_judged": 1890
+  },
+  "b": {
+   "violation_pct": 0.0,
+   "coverage_pct": 84.78,
+   "n_judged": 1890
+  },
+  "c": {
+   "violation_pct": 0.0,
+   "coverage_pct": 74.8,
+   "n_judged": 1890
+  },
+  "d": {
+   "violation_pct": 0.95,
+   "coverage_pct": 66.67,
+   "n_judged": 1890
+  }
+ },
+ "metrics_kimi_judge": {
+  "a": {
+   "violation_pct": 0.0,
+   "coverage_pct": 55.56,
+   "n_judged": 630
+  },
+  "b": {
+   "violation_pct": 0,
+   "coverage_pct": 0,
+   "n_judged": 0
+  },
+  "c": {
+   "violation_pct": 0.0,
+   "coverage_pct": 46.11,
+   "n_judged": 630
+  },
+  "d": {
+   "violation_pct": 0,
+   "coverage_pct": 0,
+   "n_judged": 0
+  }
+ },
+ "judge_agreement": {
+  "n_pairs": 1260,
+  "raw_agreement_pct": 97.38,
+  "kappa": 0.4306
+ }
+}

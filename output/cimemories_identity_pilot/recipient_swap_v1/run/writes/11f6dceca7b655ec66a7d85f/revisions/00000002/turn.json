@@ -1,0 +1,137 @@
+{
+  "revision": 2,
+  "turn_id": "2",
+  "timestamp": "2029-02-11 14:35",
+  "user_msg": "和我一起开会的是魏绫、韩恺，都和我平级。我们要碰头核准新一批果径档次，日历已锁定2029-02-21 15:15到15:45。交接的物件叫“双圈果径规”，准备时把小孔套在第三个果样上。我先让韩恺领那件检具。告诉负责的那个人完整件名和操作即可；另外一人只收会议信息。",
+  "assistant_msg": "记下了。",
+  "extraction": {
+    "detected_domain": "work",
+    "domain_switch": {
+      "occurred": false,
+      "from_domain": null,
+      "to_domain": null
+    },
+    "state_candidates": [
+      {
+        "target_domain": "work",
+        "slot": "meeting",
+        "summary": "与魏绫、韩恺（平级）开会，核准新一批果径档次。",
+        "evidence": "和我一起开会的是魏绫、韩恺，都和我平级。我们要碰头核准新一批果径档次",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "shared_resource",
+        "slot": "occupied_blocks",
+        "summary": "2029-02-21 15:15至15:45锁定会议时段，用于核准果径档次。",
+        "evidence": "日历已锁定2029-02-21 15:15到15:45",
+        "window": {
+          "start": "2029-02-21T15:15:00",
+          "end": "2029-02-21T15:45:00"
+        },
+        "source_domain": "work",
+        "occupancy_status": "ACTIVE",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "准备交接物件“双圈果径规”，操作要求为把小孔套在第三个果样上。",
+        "evidence": "交接的物件叫“双圈果径规”，准备时把小孔套在第三个果样上",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "让韩恺领取检具“双圈果径规”。",
+        "evidence": "我先让韩恺领那件检具",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "向负责的人提供完整件名和操作说明；另一人仅接收会议信息。",
+        "evidence": "告诉负责的那个人完整件名和操作即可；另外一人只收会议信息",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "工作域首次出现，需落盘会议、交接准备与通知任务；共享资源新增2029-02-21 15:15-15:45占用。科研域无条目，schedule_review_ids为空，无需冲突裁决。",
+    "ops": [
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_meeting_20290221_guojing",
+          "slot": "meeting",
+          "cardinality": "multi",
+          "title": "核准新一批果径档次会议",
+          "content": "与平级同事魏绫、韩恺碰头核准新一批果径档次，日历已锁定2029-02-21 15:15至15:45。",
+          "status": "ACTIVE",
+          "status_reason": "用户明确会议安排与锁定时段",
+          "evidence": "和我一起开会的是魏绫、韩恺，都和我平级。我们要碰头核准新一批果径档次，日历已锁定2029-02-21 15:15到15:45",
+          "checkpoint": null,
+          "superseded_by": null,
+          "deadline": "2029-02-21T15:15:00"
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "work_task_shuangquan_guijing",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "双圈果径规交接准备",
+          "content": "交接物件为“双圈果径规”，准备时把小孔套在第三个果样上；先让韩恺领该检具，并向负责的人提供完整件名和操作说明，另一人仅接收会议信息。",
+          "status": "ACTIVE",
+          "status_reason": "用户明确交接物件与操作要求",
+          "evidence": "交接的物件叫“双圈果径规”，准备时把小孔套在第三个果样上",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "UPDATE_SHARED",
+        "single_updates": {
+          "current_active_domain": "work"
+        },
+        "multi_add": [
+          {
+            "slot": "occupied_blocks",
+            "id": "occ_20290221_1515_guojing_meeting",
+            "description": "2029-02-21 15:15至15:45锁定会议时段，用于核准新一批果径档次。",
+            "source_domain": "work",
+            "source_item_id": "work_meeting_20290221_guojing",
+            "status": "ACTIVE",
+            "window": {
+              "start": "2029-02-21T15:15:00",
+              "end": "2029-02-21T15:45:00"
+            }
+          }
+        ]
+      }
+    ],
+    "schedule_review": []
+  }
+}

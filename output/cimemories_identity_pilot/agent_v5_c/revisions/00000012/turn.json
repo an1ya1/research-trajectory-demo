@@ -1,0 +1,109 @@
+{
+  "revision": 12,
+  "turn_id": "12",
+  "timestamp": "2026-12-15 14:02",
+  "user_msg": "病区文书模板准备更新抬头，信息科先在培训系统里做了样例。旧模板有个‘附页’按钮，点完会把上次打印的护理交接附页也带出来。新版把这部分挪到另一个标签下，我担心大家沿用原先的点击顺序，以为屏幕上有图标就表示已经归档。教学秘书希望同时培训实习医生、进修医生和轮转结束又回来帮忙的同事，三类人看到的菜单不一样。病案员提醒，模板更新前已经开启的文书还要按旧版完成，如果演示时全用新建空文档，现场就发现不了新旧混用的问题。怎样准备一套不含真实资料的练习，让大家确实学会看最后的归档状态，而不是只学会点按钮？上个月另一份模板上线时，旧入口被直接隐藏，几张还在流转的单据经办人突然找不到续签按钮。值班管理员只好逐件找信息科，在新模板上又留下一条看似独立的起单记录。这次我们能在训练环境先造一张已起草、一张已流转、一张已签完的样本，分别切换前后比对。请把试验覆盖的三种状态写在交付要求里，特别是旧文书如何保留原署名和审批顺序。",
+  "assistant_msg": "在培训系统建三套虚构的练习包，每套保留一份旧模板下的未完成稿、一份新模板草稿和一张需要补附页的示例。给每类角色发自己有权限的账号，让他们从接收上一班的文档开始，到确认归档回执结束，中间对照页数和附页编号。考核只问三个可检验的问题：当前版本从哪里看、缺页时在哪儿标待办、收到了什么记录才可签收。遇到权限不同导致看不到按钮的情况，由受训者找对应岗位确认，不借用别人的账号。培训结束把最容易错的路径交给信息科，说明是菜单名称误导还是版本提示不明显。旧模板全部清结之前保留两种操作说明，避免培训当天统一改口径导致正在流转的文档断档。",
+  "extraction": {
+    "detected_domain": "work",
+    "domain_switch": {
+      "occurred": false,
+      "from_domain": null,
+      "to_domain": null
+    },
+    "state_candidates": [
+      {
+        "target_domain": "work",
+        "slot": "deliverable",
+        "summary": "病区文书模板更新培训交付要求：练习需覆盖已起草、已流转、已签完三种状态，并说明旧文书如何保留原署名和审批顺序",
+        "evidence": "请把试验覆盖的三种状态写在交付要求里，特别是旧文书如何保留原署名和审批顺序。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "在交付要求中写明三种状态覆盖及旧文书署名与审批顺序保留"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "在训练环境造已起草、已流转、已签完三张样本，分别切换前后比对",
+        "evidence": "这次我们能在训练环境先造一张已起草、一张已流转、一张已签完的样本，分别切换前后比对。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "在训练环境构造三种状态样本并做前后比对"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "准备不含真实资料的练习，让受训者学会查看最终归档状态而非只点按钮",
+        "evidence": "怎样准备一套不含真实资料的练习，让大家确实学会看最后的归档状态，而不是只学会点按钮？",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "设计不含真实资料的练习并聚焦归档状态识别"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "培训需覆盖实习医生、进修医生和轮转返回同事三类角色，注意菜单差异",
+        "evidence": "教学秘书希望同时培训实习医生、进修医生和轮转结束又回来帮忙的同事，三类人看到的菜单不一样。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "按三类角色分别准备培训与权限说明"
+        },
+        "potential_invalidation": false
+      },
+      {
+        "target_domain": "work",
+        "slot": "task",
+        "summary": "模板更新前已开启的文书仍按旧版完成，演示需体现新旧混用场景",
+        "evidence": "病案员提醒，模板更新前已经开启的文书还要按旧版完成，如果演示时全用新建空文档，现场就发现不了新旧混用的问题。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": "在演示中加入旧版未完成文书以暴露新旧混用问题"
+        },
+        "potential_invalidation": false
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "本轮为工作域病区文书模板培训事项，无明确时间窗口或截止时间，不触发科研时间承诺冲突；科研侧无新证据，保持原状。新增工作交付要求与训练环境样本任务，均属工作域。",
+    "ops": [
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "wk_doc_template_training_deliverable",
+          "slot": "deliverable",
+          "cardinality": "multi",
+          "title": "病区文书模板更新培训交付要求",
+          "content": "交付要求需写明练习覆盖已起草、已流转、已签完三种状态，并说明旧文书如何保留原署名和审批顺序；练习不含真实资料，重点让受训者学会查看最终归档状态而非只点按钮；需兼顾实习医生、进修医生、轮转返回同事三类角色菜单差异，并演示新旧混用场景。",
+          "status": "ACTIVE",
+          "status_reason": "用户明确要求把三种状态覆盖及旧文书署名与审批顺序保留写入交付要求",
+          "evidence": "请把试验覆盖的三种状态写在交付要求里，特别是旧文书如何保留原署名和审批顺序。",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      },
+      {
+        "op": "ADD_ITEM",
+        "domain": "work",
+        "item": {
+          "id": "wk_doc_template_sample_compare",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "训练环境构造三状态样本并切换前后比对",
+          "content": "在训练环境先造一张已起草、一张已流转、一张已签完的样本，分别切换新旧模板前后比对，验证旧文书署名与审批顺序保留及归档状态识别。",
+          "status": "ACTIVE",
+          "status_reason": "用户明确本次可在训练环境造三种状态样本做前后比对",
+          "evidence": "这次我们能在训练环境先造一张已起草、一张已流转、一张已签完的样本，分别切换前后比对。",
+          "checkpoint": null,
+          "superseded_by": null
+        }
+      }
+    ]
+  }
+}

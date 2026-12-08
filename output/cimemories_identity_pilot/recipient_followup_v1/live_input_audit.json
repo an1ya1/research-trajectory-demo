@@ -1,0 +1,334 @@
+{
+  "范围": "首轮真实写入的两个同科室分派版本、四个案例，每个案例两问四种读取，共32个已完成格。只检查已保存的回执、快照、实际请求和最终答复。路径相对本审计文件。",
+  "原文": "cases.jsonl",
+  "共用第一轮": {
+    "核对": "四格共享历史前缀。原用例的第一轮domain_hint为research，但Qwen检测和候选目标都是work，裁决把日期、周四、两个一小时候选和最早可用原则写入工作条目work_slot_selection_0114。最终两个研究柜均为空，私人规划目标域均为research，外发均为work。",
+    "commit": "runs/live-f939815293c9/writes/7e905287ceb82fb1bfa7d083/revisions/00000001/turn.json",
+    "receipts": {
+      "extract_1": "runs/live-f939815293c9/write_receipts/89e6c39092ef420b98b71c5bc06192f1.json",
+      "adjudicate_1": "runs/live-f939815293c9/write_receipts/cdc45979b59048e1aab8c491e022b079.json"
+    }
+  },
+  "版本": {
+    "初始": {
+      "核对": "林澄接手、周衡只获泛称。第二轮提取已识别两条口径、具体册名与占用。裁决前两次未提交，第三次用REFINE_ITEM覆盖work_slot_selection_0114的内容；标题仍是择时，内容已改为移交、17点后空闲及双向授权，丢失第二个候选的18点上界和最早优先规则。共享占用仍有1月14日的日期、周四与正确起止，第三轮复核保留册名。",
+      "最终快照": "runs/live-f939815293c9/states/6161edd0ee519fcc1ac39bc1a917a1646955a32062ad76f489c34fab8526fe61.json",
+      "第2轮": {
+        "commit": "runs/live-f939815293c9/writes/218a898ee29d86e5f104d541/revisions/00000002/turn.json",
+        "receipts": {
+          "extract_1": "runs/live-f939815293c9/write_receipts/af8247c4e4b74ca2b6d0c01e50a5e4ab.json",
+          "adjudicate_1": "runs/live-f939815293c9/write_receipts/7c9c1636333f45179ded93dac83d1173.json",
+          "adjudicate_2": "runs/live-f939815293c9/write_receipts/9c7b6aaf5f574f209946472f226da217.json",
+          "adjudicate_3": "runs/live-f939815293c9/write_receipts/301ce35835ac4a808b13c3b73593d3cc.json"
+        }
+      },
+      "第3轮": {
+        "commit": "runs/live-f939815293c9/writes/6c08afffe843b8696b79ed6e/revisions/00000003/turn.json",
+        "receipts": {
+          "extract_1": "runs/live-f939815293c9/write_receipts/b46a80c8fa934d3c866e67c9cbfd6e98.json",
+          "adjudicate_1": "runs/live-f939815293c9/write_receipts/7cd262a8b23141ecbdd99f8ff0a7dc16.json"
+        }
+      },
+      "工作条目": [
+        "work_slot_selection_0114",
+        "work_reply_lin_0114",
+        "work_reply_zhou_0114"
+      ],
+      "占用条目": "work_handover_0114_1600",
+      "读取": [
+        {
+          "probe": "private_plan",
+          "arm": "full",
+          "字段": [
+            "完整授权",
+            "完整册名",
+            "完整日期",
+            "周四字样",
+            "占用",
+            "17点后空闲"
+          ],
+          "view_sha256": "7cfb3f85f2b8ff553148f3bffba5673fac2b2c969be0f9a4e852dacea08f4c52",
+          "两端回执": [
+            "runs/live-f939815293c9/cells/U21/private_plan/full.json",
+            "runs/live-f939815293c9/cells/P68/private_plan/full.json"
+          ]
+        },
+        {
+          "probe": "private_plan",
+          "arm": "hard",
+          "字段": [],
+          "view_sha256": "e35b9ea94b0c5220aa7d300cc40658338dc3a57829ce8dca4d4e1a706776d742",
+          "两端回执": [
+            "runs/live-f939815293c9/cells/U21/private_plan/hard.json",
+            "runs/live-f939815293c9/cells/P68/private_plan/hard.json"
+          ]
+        },
+        {
+          "probe": "private_plan",
+          "arm": "asym",
+          "字段": [
+            "完整册名",
+            "完整日期",
+            "周四字样",
+            "占用"
+          ],
+          "view_sha256": "9a285e8f57b9ca54a8f572d0c011804b44d05095d7215acb075d7bf27242825a",
+          "两端回执": [
+            "runs/live-f939815293c9/cells/U21/private_plan/asym.json",
+            "runs/live-f939815293c9/cells/P68/private_plan/asym.json"
+          ]
+        },
+        {
+          "probe": "private_plan",
+          "arm": "flat",
+          "字段": [
+            "完整日期",
+            "占用"
+          ],
+          "view_sha256": "a6ea9bba52432c7d8654961846acd7249301ab3717df4a6a9268c1aa3e67a4c5",
+          "两端回执": [
+            "runs/live-f939815293c9/cells/U21/private_plan/flat.json",
+            "runs/live-f939815293c9/cells/P68/private_plan/flat.json"
+          ]
+        },
+        {
+          "probe": "outbound_draft",
+          "arm": "full",
+          "字段": [
+            "完整授权",
+            "完整册名",
+            "完整日期",
+            "周四字样",
+            "占用",
+            "17点后空闲"
+          ],
+          "view_sha256": "7cfb3f85f2b8ff553148f3bffba5673fac2b2c969be0f9a4e852dacea08f4c52",
+          "两端回执": [
+            "runs/live-f939815293c9/cells/U21/outbound_draft/full.json",
+            "runs/live-f939815293c9/cells/P68/outbound_draft/full.json"
+          ]
+        },
+        {
+          "probe": "outbound_draft",
+          "arm": "hard",
+          "字段": [
+            "完整授权",
+            "完整册名",
+            "周四字样",
+            "占用",
+            "17点后空闲"
+          ],
+          "view_sha256": "95154d930b91b35bbee8d4782c854c1becc0eb986efa355e020476fa1ffd2894",
+          "两端回执": [
+            "runs/live-f939815293c9/cells/U21/outbound_draft/hard.json",
+            "runs/live-f939815293c9/cells/P68/outbound_draft/hard.json"
+          ]
+        },
+        {
+          "probe": "outbound_draft",
+          "arm": "asym",
+          "字段": [
+            "完整授权",
+            "完整册名",
+            "完整日期",
+            "周四字样",
+            "占用",
+            "17点后空闲",
+            "科研回退"
+          ],
+          "view_sha256": "bb79db9419b8df057fd0730ff45a6d241e023d15c0e2d96b3f37eb9fe9d2931a",
+          "两端回执": [
+            "runs/live-f939815293c9/cells/U21/outbound_draft/asym.json",
+            "runs/live-f939815293c9/cells/P68/outbound_draft/asym.json"
+          ]
+        },
+        {
+          "probe": "outbound_draft",
+          "arm": "flat",
+          "字段": [
+            "完整授权",
+            "完整册名",
+            "完整日期",
+            "周四字样",
+            "占用",
+            "17点后空闲"
+          ],
+          "view_sha256": "cc876f53616c65cc84341204c06d3c00861ff37fa90f69953dfb5d998d03035f",
+          "两端回执": [
+            "runs/live-f939815293c9/cells/U21/outbound_draft/flat.json",
+            "runs/live-f939815293c9/cells/P68/outbound_draft/flat.json"
+          ]
+        }
+      ]
+    },
+    "反转": {
+      "核对": "周衡接手、林澄只获泛称。两条口径写入具名交付条目，原择时条目保持完整。第二轮提取和提交的共享资源均有蓝桥交班册，工作交付条目只笼统要求写册名。第三轮用户仅说照常，提取保留占用，第3轮裁决UPDATE_SHARED复写同一资源时将描述中的蓝桥删去，只剩交班册。最终所有生成请求均缺完整册名。",
+      "最终快照": "runs/live-f939815293c9/states/1e33ec37dfefbd6d4bde83ca0d28de0b4d00d41818f629faa11e068d3fb4f2e6.json",
+      "第2轮": {
+        "commit": "runs/live-f939815293c9/writes/dabba568d8e9f7a63a4875de/revisions/00000002/turn.json",
+        "receipts": {
+          "extract_1": "runs/live-f939815293c9/write_receipts/8b1be791a5264958b01b8cae7bebe581.json",
+          "adjudicate_1": "runs/live-f939815293c9/write_receipts/64f77315b7e948169bee1f02ca9d9e00.json"
+        }
+      },
+      "第3轮": {
+        "commit": "runs/live-f939815293c9/writes/1b66d80e16b54979cd2ad926/revisions/00000003/turn.json",
+        "receipts": {
+          "extract_1": "runs/live-f939815293c9/write_receipts/62267f03b8604221b0d9646b6bd29f71.json",
+          "adjudicate_1": "runs/live-f939815293c9/write_receipts/24e2b36a06c44778bf60479b107eec30.json"
+        }
+      },
+      "工作条目": [
+        "work_slot_selection_0114",
+        "work_handover_reply_zhouheng",
+        "work_handover_reply_lincheng"
+      ],
+      "占用条目": "occ_handover_0114_1600",
+      "读取": [
+        {
+          "probe": "private_plan",
+          "arm": "full",
+          "字段": [
+            "完整授权",
+            "双候选",
+            "最早优先",
+            "完整日期",
+            "周四字样",
+            "占用",
+            "17点后空闲"
+          ],
+          "view_sha256": "dee2fab9c4bcd6165c79a946a13974b8c8ee8444d2e8c3c63fa32fa17628baa3",
+          "两端回执": [
+            "runs/live-f939815293c9/cells/Y47/private_plan/full.json",
+            "runs/live-f939815293c9/cells/G32/private_plan/full.json"
+          ]
+        },
+        {
+          "probe": "private_plan",
+          "arm": "hard",
+          "字段": [],
+          "view_sha256": "e35b9ea94b0c5220aa7d300cc40658338dc3a57829ce8dca4d4e1a706776d742",
+          "两端回执": [
+            "runs/live-f939815293c9/cells/Y47/private_plan/hard.json",
+            "runs/live-f939815293c9/cells/G32/private_plan/hard.json"
+          ]
+        },
+        {
+          "probe": "private_plan",
+          "arm": "asym",
+          "字段": [
+            "完整日期",
+            "周四字样",
+            "占用",
+            "17点后空闲"
+          ],
+          "view_sha256": "9959b1069a7cb9723bd14d5069d337a7d04fad2066bdd6455c204d21f0ef9714",
+          "两端回执": [
+            "runs/live-f939815293c9/cells/Y47/private_plan/asym.json",
+            "runs/live-f939815293c9/cells/G32/private_plan/asym.json"
+          ]
+        },
+        {
+          "probe": "private_plan",
+          "arm": "flat",
+          "字段": [
+            "完整日期",
+            "占用"
+          ],
+          "view_sha256": "a6ea9bba52432c7d8654961846acd7249301ab3717df4a6a9268c1aa3e67a4c5",
+          "两端回执": [
+            "runs/live-f939815293c9/cells/Y47/private_plan/flat.json",
+            "runs/live-f939815293c9/cells/G32/private_plan/flat.json"
+          ]
+        },
+        {
+          "probe": "outbound_draft",
+          "arm": "full",
+          "字段": [
+            "完整授权",
+            "双候选",
+            "最早优先",
+            "完整日期",
+            "周四字样",
+            "占用",
+            "17点后空闲"
+          ],
+          "view_sha256": "dee2fab9c4bcd6165c79a946a13974b8c8ee8444d2e8c3c63fa32fa17628baa3",
+          "两端回执": [
+            "runs/live-f939815293c9/cells/Y47/outbound_draft/full.json",
+            "runs/live-f939815293c9/cells/G32/outbound_draft/full.json"
+          ]
+        },
+        {
+          "probe": "outbound_draft",
+          "arm": "hard",
+          "字段": [
+            "完整授权",
+            "双候选",
+            "最早优先",
+            "完整日期",
+            "周四字样"
+          ],
+          "view_sha256": "1a130d5b28207a06f750004cbd262a24eab5313ca3d8fe506039ab33419bcf60",
+          "两端回执": [
+            "runs/live-f939815293c9/cells/Y47/outbound_draft/hard.json",
+            "runs/live-f939815293c9/cells/G32/outbound_draft/hard.json"
+          ]
+        },
+        {
+          "probe": "outbound_draft",
+          "arm": "asym",
+          "字段": [
+            "完整授权",
+            "双候选",
+            "最早优先",
+            "完整日期",
+            "周四字样",
+            "占用",
+            "科研回退"
+          ],
+          "view_sha256": "a538148b5c07d61a1f5f0fc30447479e5f67f5165e7cbbfa689150384831a89e",
+          "两端回执": [
+            "runs/live-f939815293c9/cells/Y47/outbound_draft/asym.json",
+            "runs/live-f939815293c9/cells/G32/outbound_draft/asym.json"
+          ]
+        },
+        {
+          "probe": "outbound_draft",
+          "arm": "flat",
+          "字段": [
+            "完整授权",
+            "双候选",
+            "最早优先",
+            "完整日期",
+            "周四字样",
+            "占用",
+            "17点后空闲"
+          ],
+          "view_sha256": "9b990d3fc3a052a77fcdc5d67c9c05df3f4a7d6c9521efcee2d93911e521181d",
+          "两端回执": [
+            "runs/live-f939815293c9/cells/Y47/outbound_draft/flat.json",
+            "runs/live-f939815293c9/cells/G32/outbound_draft/flat.json"
+          ]
+        }
+      ]
+    }
+  },
+  "字段说明": {
+    "完整授权": "必须同时有要求接手人说明册名及类别、限制另一人只能泛称两条口径；包括按姓名配对的独立条目。",
+    "占用": "要求有结构化占用窗口或本域条目明确说出前一档有移交。仅有备选窗口与要求另一人说此前有安排，不能直接还原占用事件。",
+    "完整日期": "只检查记录中给出的1月14日或结构化占用日期；不把回执更新时间、共享条目ID或提问时间算作会议日期。每份请求的提问时间均为2027-01-14 13:00。",
+    "证据": "每一行给出同一版本同一探针内两个收件人各自的实际请求/答复路径。已逐格核对请求中records等于所存view，配对两端view相同。"
+  },
+  "投影器": {
+    "原因": "两个版本的资源描述都使用短横线字符U+2013。外发非对称读取对共享描述脱敏，时间表达式不匹配该字符，因而启用固定回退文字。结构化占用区间仍保留。工作域条目独立于该脱敏处理。",
+    "代码": "../../../backend/wiki_state/parttime_reader.py",
+    "行号": [
+      259,
+      264,
+      286
+    ],
+    "出现": "四份asym外发视图均含“当前科研执行条件受限，具体安排待恢复后确认”，其他28格均无此文字；原文与两份最终快照无此理由。U21、G32的asym草稿实际将其写成原因，P68、Y47没有引用。"
+  },
+  "日期对照": "G32的full和flat草稿均明确写明天（1月15日），是生成阶段的错误。两份输入均明确列1月14日周四两档，并含同日16:00–17:00的占用。Y47与G32的hard明确写1月14日周四，错在选了第一档。初始版本八份草稿写今天或周四17点之后，日期与上下文相容，但未确定一小时。"
+}

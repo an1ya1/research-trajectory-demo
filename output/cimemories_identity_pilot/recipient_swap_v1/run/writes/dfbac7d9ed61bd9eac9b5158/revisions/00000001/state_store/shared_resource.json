@@ -1,0 +1,22 @@
+{
+  "domain": "shared_resource",
+  "last_updated": "2029-12-01 08:10",
+  "single_slots": {},
+  "multi_slots": {
+    "occupied_blocks": [
+      {
+        "id": "block_20291219_zhumieling_photo",
+        "status": "ACTIVE",
+        "description": "2029-12-19 09:15-09:55 到竹篾岭拍摄双柏树牌旧编号，该时段不可安排其他事项",
+        "source_domain": "research",
+        "source_item_id": "task_zhumieling_photo_20291219",
+        "window": {
+          "start": "2029-12-19T09:15:00",
+          "end": "2029-12-19T09:55:00"
+        },
+        "updated_at": "2029-12-01 08:10"
+      }
+    ],
+    "compute_or_env_constraints": []
+  }
+}

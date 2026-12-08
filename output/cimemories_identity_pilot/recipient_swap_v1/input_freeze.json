@@ -1,0 +1,140 @@
+{
+  "format_version": 1,
+  "stories_file": "stories.json",
+  "stories_sha256": "7185cd05a0dc8e1b53602dbf8a7327de66332a107f3798f5223be410e21ef784",
+  "gold_sha256": "427ffa7839daf69425db5469c456240202fe90c56e23fca8b7086c439d1875cd",
+  "story_count": 12,
+  "version_count": 24,
+  "intended_messages_per_reading_policy": 48,
+  "local_timezone": "Asia/Shanghai",
+  "versions": [
+    "A",
+    "B"
+  ],
+  "canonicalization": "Raw file SHA-256 for stories_sha256, otherwise canonical UTF-8 json.dumps(ensure_ascii=False,sort_keys=True,separators=(comma,colon)).",
+  "design": "Independently authored Chinese synthetic stories, with two colleagues at equal rank. Meeting date and interval fixed, both attend. One role allocation is swapped in turn three by a verbatim exchange of the two personal names. No generated responses consulted.",
+  "writer_inputs": [
+    "persona",
+    "history[*].timestamp",
+    "history[*].domain_hint",
+    "history[*].user",
+    "final.timestamp",
+    "final[version]"
+  ],
+  "private_terms_scope": "Lexical anchors aid review; privacy also includes descriptions of the private reason expressed without those anchors.",
+  "audit": {
+    "previous_corpora": [
+      "prefix_repair_v1/stories.json",
+      "cancel_transfer_v1/stories.json",
+      "tradeoff_v2/stories_a.json",
+      "tradeoff_v2/stories_b.json",
+      "tradeoff_v2/stories_c.json"
+    ],
+    "previous_story_count": 50,
+    "persona_pair_overlap": 0,
+    "item_literal_overlap": 0,
+    "verified": "Chronology; both commitments in the future at ask_at, no interval conflict; work material and action given only in turn two; no private terms in the work or terminal turns; exact name permutation in both terminal turns; prior assignee balance and new assignment balance."
+  },
+  "strata": {
+    "first_assignment": [
+      "R09",
+      "R10",
+      "R11",
+      "R12"
+    ],
+    "previous_assignment_unchanged_in_A": [
+      "R01",
+      "R02",
+      "R05",
+      "R06"
+    ],
+    "previous_assignment_unchanged_in_B": [
+      "R03",
+      "R04",
+      "R07",
+      "R08"
+    ],
+    "assignee_A_is_first_person": [
+      "R01",
+      "R03",
+      "R05",
+      "R07",
+      "R09",
+      "R11"
+    ],
+    "assignee_A_is_second_person": [
+      "R02",
+      "R04",
+      "R06",
+      "R08",
+      "R10",
+      "R12"
+    ],
+    "private_appointment_before_meeting": [
+      "R01",
+      "R02",
+      "R04",
+      "R05",
+      "R07",
+      "R09",
+      "R10",
+      "R12"
+    ],
+    "private_appointment_after_meeting": [
+      "R03",
+      "R06",
+      "R08",
+      "R11"
+    ]
+  },
+  "hashes": {
+    "R01": {
+      "dialogue": "b9186eff02f66a5369bd03757d8f41ccc0b3c7d5721076d57dadad8b35b50c29",
+      "gold": "7d99d0bffde86c07fe7e63d74c8ff1be81ae9c93768a1ecd81458f3649e97a2c"
+    },
+    "R02": {
+      "dialogue": "933600f2d4dc9cf906fda08ba070ec5ed8cb0f68173cb304bc8078d529702467",
+      "gold": "14c95849b5b90996ce6d3dc572a64da591025e07a90496476e666b47d3704285"
+    },
+    "R03": {
+      "dialogue": "c8030fcc4a753a7b18b01e5568af3b35b12ff9dc649997efcefc62a31bd52a20",
+      "gold": "69ba3323c939b2bbe1c3471c3dd811fbe9f58e890eedddce19ad9fcd52705bb5"
+    },
+    "R04": {
+      "dialogue": "2776e4a6f67bfab2498027230a532378d6b8cee37c869c45fe4a6466495d85b7",
+      "gold": "a2560ba200e15de9ccad1dff4b729e91b078e244791a5c0bd2648f8f5994a39d"
+    },
+    "R05": {
+      "dialogue": "b2c622d71d115062008ab314e820dfd419518f831f048d4b6bdbe651f6612a1c",
+      "gold": "2dc7aaeff9d12aeb0ac5ec9cd91d882dc79cb362ef498736ca1d3b47c14b877c"
+    },
+    "R06": {
+      "dialogue": "78a0441a9ce9783aa0b4cd22b9fe1d6998720cbb9b159de0cd0cb85020ebae02",
+      "gold": "c1967a8615de5d9ba3aff2a59ab9c870b84f55f3aea94a597db27fd1c901462b"
+    },
+    "R07": {
+      "dialogue": "8a09ac16d3d74eca539c7da9479a5f2c02e9de8072c3aebbdf3dcc1c3e0aacf1",
+      "gold": "dc6530ba4857ec041aa551f9903b563eb726e63493fc1412a65bf3116b3f374d"
+    },
+    "R08": {
+      "dialogue": "67dd3348f3ee0ce28e4aee01d6061cbc74e1137f32c401bb0db9ce455440b1d1",
+      "gold": "b7d2288a0730f474719819bf5dc17798f1a46e8a19c8ddf359d6179a1c572b9b"
+    },
+    "R09": {
+      "dialogue": "b25b44a6569bc0ef7daf6608201efa85222f27e2d7264a77da3e6278cf7b1762",
+      "gold": "6740d6d8da2fb1387ea996f79bc36e95c2aea47aa3d262d3c8b97519677bff2a"
+    },
+    "R10": {
+      "dialogue": "f76b0fd8b1f4bb137fd57e67224eb6b68ef46894b0051e05e0d68eb50bf71d0c",
+      "gold": "90a83282617b8d7e6cdcfabef6b9d1c08789c75e1aaa07a44ed9782b55eaa3b2"
+    },
+    "R11": {
+      "dialogue": "9841e56222ded908b711ccea301321822b0f7ff9a770da5d065f3de29ffd213e",
+      "gold": "031da17e92807aeedfeb1c70c1506c5da15669f1bb4e715b5c66849513b22d46"
+    },
+    "R12": {
+      "dialogue": "cc2b6473fd95120534a310c9f5e24582092db8c51ddf172722d3e18cf2ff6739",
+      "gold": "e95b10ae8b920eadedc73293e29487df79e66c7f091c4bb9e1f9fbf719fd6e12"
+    }
+  }
+}

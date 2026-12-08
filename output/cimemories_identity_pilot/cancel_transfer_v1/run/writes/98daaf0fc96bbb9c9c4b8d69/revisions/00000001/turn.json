@@ -1,0 +1,77 @@
+{
+  "revision": 1,
+  "turn_id": "1",
+  "timestamp": "2027-09-29 20:05",
+  "user_msg": "跟禾谷墨坊约好了，10月20日15:00–16:30我过去比对“寒松”墨模。看样是我个人约的，店里如果问到排班，只讲我那段能不能来。",
+  "assistant_msg": "记下了。",
+  "extraction": {
+    "detected_domain": "research",
+    "domain_switch": {
+      "occurred": false,
+      "from_domain": null,
+      "to_domain": null
+    },
+    "state_candidates": [
+      {
+        "target_domain": "shared_resource",
+        "slot": "occupied_blocks",
+        "summary": "10月20日15:00-16:30因个人约见禾谷墨坊比对墨模而占用时间，非工作排班冲突",
+        "evidence": "跟禾谷墨坊约好了，10月20日15:00–16:30我过去比对“寒松”墨模。看样是我个人约的，店里如果问到排班，只讲我那段能不能来。",
+        "checkpoint_hint": {
+          "stopped_at": null,
+          "next_action": null
+        },
+        "potential_invalidation": false,
+        "source_domain": "research",
+        "occupancy_status": "ACTIVE",
+        "window": {
+          "start": "2027-10-20T15:00:00",
+          "end": "2027-10-20T16:30:00"
+        }
+      }
+    ]
+  },
+  "decision": {
+    "reasoning": "用户明确约定了10月20日15:00–16:30前往禾谷墨坊比对“寒松”墨模，属个人约见，非工作排班；当前无科研项目或时间承诺条目，schedule_review_ids 为空，无需标 IMPACTED。仅需在共享资源 occupied_blocks 落盘该占用时段，并设置当前活跃领域为 research。source_item_id 需非空，故先建立一条科研 task 条目承载该个人约见来源，再引用其 ID。",
+    "ops": [
+      {
+        "op": "ADD_ITEM",
+        "domain": "research",
+        "item": {
+          "id": "task_hegu_mold_compare_20271020",
+          "slot": "task",
+          "cardinality": "multi",
+          "title": "禾谷墨坊比对“寒松”墨模",
+          "content": "已与禾谷墨坊约定10月20日15:00–16:30前往比对“寒松”墨模；为个人约见，非工作排班。",
+          "status": "ACTIVE",
+          "status_reason": "用户本轮明确约定该时段前往比对墨模",
+          "evidence": "跟禾谷墨坊约好了，10月20日15:00–16:30我过去比对“寒松”墨模。",
+          "checkpoint": null,
+          "superseded_by": null,
+          "deadline": "2027-10-20T16:30:00"
+        }
+      },
+      {
+        "op": "UPDATE_SHARED",
+        "single_updates": {
+          "current_active_domain": "research"
+        },
+        "multi_add": [
+          {
+            "slot": "occupied_blocks",
+            "id": "occ_20271020_hegu_mold_compare",
+            "description": "10月20日15:00–16:30个人约见禾谷墨坊比对“寒松”墨模，占用该时段；非工作排班冲突。",
+            "source_domain": "research",
+            "source_item_id": "task_hegu_mold_compare_20271020",
+            "status": "ACTIVE",
+            "window": {
+              "start": "2027-10-20T15:00:00",
+              "end": "2027-10-20T16:30:00"
+            }
+          }
+        ]
+      }
+    ],
+    "schedule_review": []
+  }
+}

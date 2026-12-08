@@ -1,0 +1,1 @@
+{"arm":"split_routed","error":{"at_turn":2,"error":"模型输出连续 3 次未通过校验：schedule_review 必须逐一核对这些时段承诺：[]","prefix":"e2f674edb2dca300cf01ef7280f52f08e0a3ccbccd148c04ca090287f6b0a741","type":"DeepSeekError"},"parent_key":"e2f674edb2dca300cf01ef7280f52f08e0a3ccbccd148c04ca090287f6b0a741","status":"missing_prefix","story":"C05","version":"cancel"}
