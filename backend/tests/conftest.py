@@ -1,3 +1,12 @@
+import sys
+from pathlib import Path
+
+# 从 backend 目录运行 pytest 时，把仓库根目录加入搜索路径，
+# 保证 `import backend.*` 与顶层核心包 `import memory_core` 可用。
+_ROOT = str(Path(__file__).resolve().parents[2])
+if _ROOT not in sys.path:
+    sys.path.insert(0, _ROOT)
+
 import pytest
 
 
