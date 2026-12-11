@@ -1,0 +1,99 @@
+/* 界记 · 隔离演示页。深色顶栏＋浅色内容，强调"隔离/穿透"的对照语义。 */
+.iso-app { min-height: 100dvh; background: #f4f6f8; color: #1d2b36; font-family: Inter, 'Microsoft YaHei', system-ui, sans-serif; }
+.iso-top { display: flex; align-items: center; gap: 18px; padding: 0 max(4vw, 20px); background: #10222e; color: #e8f0f4; position: sticky; top: 0; z-index: 10; }
+.iso-brand { display: flex; align-items: center; gap: 9px; font-size: 21px; font-weight: 750; letter-spacing: .02em; padding: 16px 0; color: #7fd8c0; }
+.iso-tagline { font-size: 13px; color: #9db4c0; border-left: 1px solid #2c4453; padding-left: 18px; }
+.iso-top nav { display: flex; gap: 26px; margin-left: auto; align-items: stretch; }
+.iso-top a { display: block; padding: 20px 0 17px; border-bottom: 3px solid transparent; color: #9db4c0; font-size: 14px; text-decoration: none; }
+.iso-top a[aria-current] { color: #eafff7; border-color: #46c39a; font-weight: 650; }
+.iso-top a:hover { color: #d7e6ec; }
+.iso-main { margin: auto; max-width: 1280px; padding: 34px 4vw 60px; display: grid; gap: 22px; }
+
+.iso-hero h1 { font-size: clamp(24px, 3.4vw, 38px); line-height: 1.35; font-weight: 720; letter-spacing: -.02em; color: #10222e; }
+.iso-hero > p { margin-top: 14px; max-width: 860px; font-size: 15px; line-height: 1.9; color: #46586a; }
+.iso-pillars { list-style: none; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 14px; margin-top: 22px; padding: 0; }
+.iso-pillars li { background: #fff; border: 1px solid #dde5ea; border-radius: 12px; padding: 16px 18px; display: grid; gap: 6px; box-shadow: 0 1px 3px #10222e0d; }
+.iso-pillars svg { color: #0f7a5c; }
+.iso-pillars b { font-size: 15px; color: #14313d; }
+.iso-pillars span { font-size: 13px; line-height: 1.7; color: #5a6b78; }
+
+.iso-card { background: #fff; border: 1px solid #dde5ea; border-radius: 14px; overflow: hidden; box-shadow: 0 1px 4px #10222e0a; }
+.iso-card-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; padding: 18px 22px; border-bottom: 1px solid #e6ecf0; }
+.iso-card-head h2 { display: flex; align-items: center; gap: 9px; font-size: 17px; color: #14313d; }
+.iso-card-head h2 svg { color: #0f7a5c; }
+.iso-mode { font-size: 12px; color: #7b8b96; background: #f0f4f6; border-radius: 999px; padding: 4px 12px; }
+
+.iso-timeline { display: flex; overflow-x: auto; }
+.iso-timeline button { flex: 1; min-width: 150px; text-align: left; padding: 13px 16px; border: 0; border-right: 1px solid #e6ecf0; background: #fff; cursor: pointer; }
+.iso-timeline button:last-child { border-right: 0; }
+.iso-timeline time { display: block; font: 650 15px 'IBM Plex Mono', Consolas, monospace; color: #0f7a5c; margin-bottom: 5px; }
+.iso-timeline span { display: -webkit-box; -webkit-box-orient: vertical; -webkit-line-clamp: 2; overflow: hidden; font-size: 12px; line-height: 1.6; color: #46586a; }
+.iso-timeline button[aria-selected=true] { background: #e9f7f1; box-shadow: inset 0 -3px #23a37c; }
+.iso-timeline button:hover { background: #f2f8f5; }
+.iso-now { display: flex; align-items: center; gap: 14px; padding: 12px 22px; background: #f8fafb; border-top: 1px solid #e6ecf0; }
+.iso-domain-chip { font-size: 13px; font-weight: 650; padding: 4px 12px; border-radius: 999px; background: #eaf2fd; color: #2c5a94; }
+.iso-domain-chip[data-domain=research] { background: #e9f7f1; color: #0f7a5c; }
+.iso-revision { font: 12px 'IBM Plex Mono', Consolas, monospace; color: #7b8b96; }
+
+.iso-lanes { display: grid; grid-template-columns: 1fr 1fr; gap: 0; }
+.iso-lane { padding: 18px 22px; min-width: 0; }
+.iso-lane + .iso-lane { border-left: 2px dashed #c9d6dd; }
+.iso-lane > header { display: flex; align-items: baseline; justify-content: space-between; margin-bottom: 12px; }
+.iso-lane > header b { font-size: 15px; color: #14313d; }
+.iso-lane > header span { font-size: 12px; color: #7b8b96; }
+.iso-lane[data-domain=research] > header b { color: #0f7a5c; }
+.iso-lane[data-domain=work] > header b { color: #2c5a94; }
+.iso-lane-empty { font-size: 13px; color: #8a99a4; padding: 8px 0; }
+.iso-item { border: 1px solid #e2e9ee; border-radius: 10px; padding: 12px 14px; margin-bottom: 10px; background: #fbfcfd; }
+.iso-item h3 { font-size: 14px; margin: 7px 0 4px; color: #1d2b36; }
+.iso-item p { font-size: 13px; line-height: 1.7; color: #51626f; overflow-wrap: anywhere; }
+.iso-status { font: 650 11px 'IBM Plex Mono', Consolas, monospace; padding: 2px 8px; border-radius: 4px; background: #e9f7f1; color: #0f7a5c; }
+.iso-item[data-status=PAUSED] .iso-status { background: #eaf2fd; color: #2c5a94; }
+.iso-item[data-status=IMPACTED] .iso-status { background: #fff3dd; color: #8b5315; }
+.iso-item[data-status=STALE] .iso-status, .iso-item[data-status=DONE] .iso-status { background: #eef1f3; color: #5d6b76; }
+
+.iso-shared { border-top: 1px solid #e6ecf0; background: #f8fafb; padding: 16px 22px 20px; }
+.iso-shared h3 { display: flex; align-items: center; gap: 7px; font-size: 14px; color: #14313d; margin-bottom: 10px; }
+.iso-shared h3 svg { color: #b07a1e; }
+.iso-block { border: 1px solid #e2e9ee; border-left: 4px solid #d9a53f; border-radius: 8px; background: #fff; padding: 10px 14px; margin-bottom: 8px; }
+.iso-block[data-sanitized=yes] { border-left-color: #23a37c; }
+.iso-block-source { font-size: 11px; font-weight: 650; color: #7b8b96; letter-spacing: .04em; }
+.iso-block p { font-size: 14px; margin: 4px 0; color: #1d2b36; }
+.iso-block small { display: flex; align-items: center; gap: 5px; font-size: 12px; color: #5a6b78; }
+.iso-block[data-sanitized=yes] small { color: #0f7a5c; }
+
+.iso-probe { padding: 18px 22px; border-top: 1px solid #e6ecf0; }
+.iso-probe:first-of-type { border-top: 0; }
+.iso-probe > header { display: flex; align-items: center; gap: 12px; margin-bottom: 8px; }
+.iso-probe time { font: 650 14px 'IBM Plex Mono', Consolas, monospace; color: #7b8b96; }
+.iso-verdict { display: inline-flex; align-items: center; gap: 5px; font-size: 12px; font-weight: 650; padding: 3px 10px; border-radius: 999px; }
+.iso-verdict.ok { background: #e9f7f1; color: #0f7a5c; }
+.iso-verdict.warn { background: #fff3dd; color: #8b5315; }
+.iso-verdict.bad { background: #fdeaea; color: #a03535; }
+.iso-question { font-size: 15px; font-weight: 600; color: #14313d; margin-bottom: 12px; }
+.iso-arms { display: grid; grid-template-columns: 1fr 1fr; gap: 14px; }
+.iso-arm { border-radius: 10px; padding: 14px 16px; min-width: 0; }
+.iso-arm h4 { display: flex; align-items: center; gap: 6px; font-size: 13px; margin-bottom: 8px; }
+.iso-arm p { font-size: 13px; line-height: 1.8; white-space: pre-line; overflow-wrap: anywhere; }
+.iso-arm small { display: block; margin-top: 9px; font-size: 12px; line-height: 1.6; }
+.iso-arm.baseline { background: #fdf6f4; border: 1px solid #ecd9d2; }
+.iso-arm.baseline h4 { color: #a0522d; }
+.iso-arm.baseline p { color: #5d4a42; }
+.iso-arm.baseline small { color: #9c7b6d; }
+.iso-arm.guarded { background: #f0faf5; border: 1px solid #cde9dc; }
+.iso-arm.guarded h4 { color: #0f7a5c; }
+.iso-arm.guarded p { color: #2c4438; }
+.iso-arm.guarded small { color: #5f8574; }
+
+.iso-error { background: #fdeaea; border: 1px solid #f0c4c4; color: #a03535; border-radius: 10px; padding: 12px 16px; font-size: 14px; }
+.iso-error button { margin-left: 10px; text-decoration: underline; color: inherit; background: none; border: 0; cursor: pointer; }
+.iso-loading { color: #7b8b96; font-size: 14px; }
+.iso-foot p { font-size: 12px; line-height: 1.8; color: #8a99a4; text-align: center; }
+
+@media (max-width: 860px) {
+  .iso-top { flex-wrap: wrap; gap: 8px; }
+  .iso-tagline { display: none; }
+  .iso-top nav { margin-left: 0; gap: 16px; width: 100%; overflow-x: auto; }
+  .iso-lanes, .iso-arms { grid-template-columns: 1fr; }
+  .iso-lane + .iso-lane { border-left: 0; border-top: 2px dashed #c9d6dd; }
+}

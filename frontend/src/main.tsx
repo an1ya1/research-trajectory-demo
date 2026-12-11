@@ -4,11 +4,11 @@ import 'reactflow/dist/style.css'
 import './style.css'
 import App from './App'
 import WikiWorkspace from './components/WikiWorkspace'
+import IsolationDemo from './components/IsolationDemo'
 
+const view = new URLSearchParams(window.location.search).get('view')
 createRoot(document.getElementById('root')!).render(
   <React.StrictMode>
-    {new URLSearchParams(window.location.search).get('view') === 'trajectory'
-      ? <App />
-      : <WikiWorkspace />}
+    {view === 'trajectory' ? <App /> : view === 'wiki' || view === 'demo' ? <WikiWorkspace /> : <IsolationDemo />}
   </React.StrictMode>
 )

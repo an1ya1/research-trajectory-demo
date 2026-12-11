@@ -20,7 +20,11 @@ export interface Snapshot {
   work: { items: Item[] }
   shared_resource: {
     single_slots: Record<string, { value: string }>
-    multi_slots: Record<string, { id: string; description: string; status: Status }[]>
+    multi_slots: Record<string, {
+      id: string; description: string; status: Status
+      source_domain?: Domain; source_item_id?: string
+      window?: { start: string; end: string }
+    }[]>
   }
 }
 export interface Turn {

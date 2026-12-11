@@ -126,12 +126,13 @@ export default function App() {
           <span className="brand-mark">
             <Workflow size={22} strokeWidth={2.25} />
           </span>
-          <b>研迹</b>
+          <b>界记</b>
         </div>
         <div className="nav-divider" />
-        <span className="work-label">科研工作台</span>
+        <span className="work-label">轨迹示例 · 科研场景</span>
         <div className="topbar-right">
-          <a className="legacy-wiki-link" href="?view=wiki">状态 Wiki</a>
+          <a className="legacy-wiki-link" href="?">隔离演示</a>
+          <a className="legacy-wiki-link" href="?view=wiki">我的记忆</a>
           <span className="mode">
             <i />
             {modelMode === 'mock' ? '本地 Mock' : modelMode === 'live' ? '模型服务' : '连接中'}

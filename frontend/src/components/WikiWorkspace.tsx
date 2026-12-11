@@ -130,16 +130,17 @@ export default function WikiWorkspace() {
 
   return <div className="wiki-app">
     <header className="wiki-top">
-      <span className="wiki-brand"><Layers size={22} />研迹</span>
+      <span className="wiki-brand"><Layers size={22} />界记</span>
       <nav aria-label="工作台">
-        <a href="?view=wiki" aria-current={personal ? 'page' : undefined}>我的 Wiki</a>
-        <a href="?view=demo" aria-current={example ? 'page' : undefined}>示例回放</a>
-        <a href="?view=trajectory">科研轨迹图</a>
+        <a href="?">隔离演示</a>
+        <a href="?view=wiki" aria-current={personal ? 'page' : undefined}>我的记忆</a>
+        <a href="?view=demo" aria-current={example ? 'page' : undefined}>状态回放</a>
+        <a href="?view=trajectory">轨迹示例</a>
       </nav>
     </header>
     <main className="wiki-main">
       <header className="wiki-title">
-        <div><h1>{example ? '工作与科研的一天' : '科研与工作状态 Wiki'}</h1>
+        <div><h1>{example ? '双身份切换的一天（科研 × 工作示例）' : '我的记忆 · 双身份状态'}</h1>
           {snapshot && <p>{example ? '离线剧本回放' : '个人工作区'} · {turn ? turn.timestamp.slice(0, 10) + ' · ' : ''}版本 {snapshot.revision}</p>}
         </div>
         {personal?.live_available && <button className="wiki-primary" onClick={() => { setEditing(true); setError('') }} disabled={busy}>
