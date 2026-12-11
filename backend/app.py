@@ -15,12 +15,14 @@ from werkzeug.exceptions import BadRequest, HTTPException, NotFound
 if __package__:
     from . import llm_service
     from .constraint_schema import validate_constraints
+    from .memory_service import memory
     from .migrate_v1_to_v2 import migrate_workspace, write_workspace_file
     from .seed_data import CONSTRAINT_PRESETS, make_seed
     from .wiki_api import wiki
 else:
     import llm_service
     from constraint_schema import validate_constraints
+    from memory_service import memory
     from migrate_v1_to_v2 import migrate_workspace, write_workspace_file
     from seed_data import CONSTRAINT_PRESETS, make_seed
     from wiki_api import wiki
@@ -33,6 +35,7 @@ STATUSES = ("active", "abandoned_epistemic", "blocked_by_constraint")
 lock = RLock()
 app = Flask(__name__)
 app.register_blueprint(wiki)
+app.register_blueprint(memory)
 FRONTEND_DIST = Path(__file__).resolve().parents[1] / "frontend" / "dist"
 app.json.ensure_ascii = False
 CORS(app, resources={r"/api/.*": {"origins": [r"^https?://(?:localhost|127\.0\.0\.1)(?::\d+)?$"]}},

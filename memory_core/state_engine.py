@@ -92,6 +92,27 @@ def _add_domain_profiles(state, profiles):
     return state
 
 
+def _sanitize_shared(state, message):
+    """共享层脱敏：occupied_blocks 描述含来源域条目标题或原话长短语时替换为中性占位。
+
+    时间窗 window 是资源约束，必须穿透，不在此处理；业务细节只留在来源域条目里。
+    审计原文完整保留在 receipt（turn.json / 用户原话）中，此处只净化跨域可见的描述。
+    指纹按"原话短语 + 本轮新增条目标题"计算，同一轮重放时结果确定一致。
+    """
+    phrases = [p.strip() for p in re.split(r"[。！？!?；;，,\n]+", message) if len(p.strip()) >= 6]
+    titles = [item.get("title", "") for domain in DOMAINS
+              for item in state[domain]["items"]
+              if item.get("title") and item.get("evidence") and item["evidence"] in message]
+    for row in state["shared_resource"]["multi_slots"].get("occupied_blocks", []):
+        description = row.get("description")
+        if not isinstance(description, str) or not description:
+            continue
+        if any(title in description for title in titles) or \
+                any(phrase in description for phrase in phrases):
+            row["description"] = "占用时段（业务细节见来源域条目）"
+    return state
+
+
 def window_bounds(window):
     """Comparable half-open interval for an explicitly bounded plan or occupation."""
     _object(window, "window", {"start", "end"})
@@ -498,6 +519,8 @@ class StateEngine:
                 decision = {**decision, "ops":[*decision["ops"], role_op]}
             state = project_ops(snapshot, timestamp, user_msg, decision.get("ops"))
             state["revision"] = current + 1
+            # 发布前净化共享层描述：资源约束穿透、业务细节留在来源域。
+            state = _sanitize_shared(state, user_msg)
             receipt = {"revision": current + 1, "turn_id": turn_id, "timestamp": timestamp,
                        "user_msg": user_msg, "assistant_msg": assistant_msg,
                        "extraction": extraction, "decision": decision}

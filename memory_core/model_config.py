@@ -66,8 +66,18 @@ def _call(system_prompt, context, config=None):
 
 
 def live_model(system_prompt, payload, config=None):
-    """默认在线模型入口；未配置密钥时显式报错，不做静默降级。"""
+    """默认在线模型入口；未配置密钥时显式报错，不做静默降级。
+
+    网络抖动或一次无效 JSON 属瞬时故障，自动重试一次；仍失败则抛出
+    LLMError，由调用方决定如何呈现。重试不改变任何裁决语义。
+    """
     settings = (config or ModelConfig()).resolved()
     if not settings["api_key"]:
         raise LLMError("请配置 OPENAI_API_KEY 以调用 Wiki 状态模型。")
-    return _call(system_prompt, payload, config)
+    try:
+        return _call(system_prompt, payload, config)
+    except LLMError as first:
+        try:
+            return _call(system_prompt, payload, config)
+        except LLMError:
+            raise first

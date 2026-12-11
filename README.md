@@ -125,6 +125,50 @@ $env:OPENAI_MODEL = "<支持 JSON 对象输出的模型 ID>"
 
 默认底座为 `gpt-4o-mini`。从项目根目录运行在线实验时，可用 `.\backend\.venv\Scripts\python.exe -m backend.wiki_state.eval_day_sim --live` 复用后端依赖。
 
+## 记忆服务接口（供外部 Agent 接入）
+
+`/api/memory` 是面向外部客户端（curl、其他 Agent）的服务接口，与演示用的 `/api/wiki` 分开。所有端点要求 `Authorization: Bearer <token>`；token 来自环境变量 `MEMORY_SERVICE_TOKEN`，未配置时拒绝一切请求（fail-closed）。存储目录按 `MEMORY_STATE_DIR` > `WIKI_STATE_DIR` > `backend/data/memory` 取值，默认独立于演示数据。
+
+```powershell
+cd backend
+$env:MEMORY_SERVICE_TOKEN = "<自定义服务口令>"
+$env:OPENAI_API_KEY = "<服务商密钥>"   # 写入/查询需要在线模型
+.\.venv\Scripts\python.exe app.py
+```
+
+| HTTP 入口 | 用途 |
+| --- | --- |
+| GET /api/memory/health | 鉴权后返回模式与身份档案，不含状态数据 |
+| POST /api/memory/write | 提交 `timestamp`、`turn_id`、`user_msg`，可选 `assistant_msg` |
+| POST /api/memory/query | 提交 `user_query`，可选 `domain` 和 `timestamp` |
+| GET /api/memory/snapshot | 读取快照与回执，可选 `revision`；只读，无需模型 |
+
+错误码：401 未带或带错 token；409 版本冲突；422 时间/字段校验失败；502 模型调用失败（自动重试一次后仍失败）；503 未配置 token 或未配置模型密钥。
+
+域身份可配置：`MEMORY_DOMAIN_PROFILES` 指向一个 JSON 文件（形如 `{"research": {"role": ..., "project": ..., "anchors": [...]}, "work": {...}}`），即可把两个域解释为任意两种业务身份（如客户经理/合规）。内部域键 `research`/`work` 是存储协议，不随身份改名；身份说明会编译成提示词前缀注入模型调用。
+
+共享层脱敏：写入发布前，`occupied_blocks` 的描述若含来源域条目标题或用户原话长短语，会替换为中性占位「占用时段（业务细节见来源域条目）」；时间窗等资源约束照常跨域穿透；审计原文完整保留在版本回执中。
+
+## MCP server（stdio）
+
+`memory_core/mcp_server.py` 是零第三方依赖的 MCP server，暴露 `memory_write` / `memory_query` / `memory_snapshot` 三个工具，供支持 MCP 的 Agent 客户端直接挂载。在仓库根目录运行：
+
+```powershell
+$env:MEMORY_STATE_DIR = "<记忆存储目录>"
+$env:OPENAI_API_KEY = "<服务商密钥>"
+.\backend\.venv\Scripts\python.exe -m memory_core.mcp_server
+```
+
+客户端配置示例（JSON）：
+
+```json
+{"mcpServers": {"memory-core": {"command": "<仓库根>/backend/.venv/Scripts/python.exe",
+  "args": ["-m", "memory_core.mcp_server"], "cwd": "<仓库根>",
+  "env": {"MEMORY_STATE_DIR": "<记忆存储目录>", "OPENAI_API_KEY": "<服务商密钥>"}}}}
+```
+
+协议为 JSON-RPC 2.0（initialize / ping / tools/list / tools/call），版本 `2024-11-05`。`memory_snapshot` 只读、无需模型密钥；写入与查询需要在线模型。工具执行失败以 `isError` 结果返回中文错误说明。
+
 ## 既有科研轨迹图
 
 导航中的“科研轨迹图”打开原有的构思画布，读取 `backend/data/workspace.json`。图谱节点描述想法和文献，缺少部分当前状态与原话证据，因此个人 Wiki 从空状态开始。图谱接口、字段和演示数据见 [图谱规格](SPEC.md)。图谱在离线时支持原有的模板生成，以下步骤适用于该画布。

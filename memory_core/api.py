@@ -17,15 +17,46 @@ def _injected_model(config):
     return model
 
 
+def identity_note(profiles):
+    """把 domain_profiles 中的身份说明编译成提示词前缀。
+
+    内部域键 research/work 与存储结构保持不变；身份的业务含义由
+    project/role/anchors 描述，模型按说明理解两个域各自代表什么身份。
+    """
+    if not profiles:
+        return ""
+    lines = ["身份档案（内部域键与业务身份的对应关系，按此理解各域内容）："]
+    labels = {"research": "research（第一身份）", "work": "work（第二身份）"}
+    for domain in ("research", "work"):
+        profile = profiles.get(domain) or {}
+        parts = []
+        if profile.get("role"):
+            parts.append(f"角色：{profile['role']}")
+        if profile.get("project"):
+            parts.append(f"业务：{profile['project']}")
+        if profile.get("anchors"):
+            parts.append("关键词：" + "、".join(profile["anchors"]))
+        lines.append(f"- {labels[domain]}：" + ("；".join(parts) if parts else "未提供说明"))
+    lines.append("两个身份的业务细节互相隔离；时间、精力、算力等资源约束照常跨域穿透。")
+    return "\n".join(lines) + "\n\n"
+
+
 class MemoryStore:
     """一个目录一份版本化记忆存储；写入走裁决管道，查询按领域隔离。"""
 
     def __init__(self, root, *, domain_profiles=None, model_config=None, model=None):
         self.engine = StateEngine(root, domain_profiles=domain_profiles)
+        self.domain_profiles = domain_profiles
         if model is None:
             config = model_config if isinstance(model_config, ModelConfig) else (
                 ModelConfig(**model_config) if model_config else None)
             model = _injected_model(config)
+        note = identity_note(domain_profiles)
+        if note:
+            inner = model
+
+            def model(system_prompt, payload):
+                return inner(note + system_prompt, payload)
         self.agent = WikiStateAgent(self.engine, model)
 
     @property
@@ -65,6 +96,10 @@ class MemoryStore:
                                       decision, expected_revision, turn_id)
 
 
-def create_store(root, *, domain_profiles=None, model_config=None):
-    """创建记忆存储门面；root 为版本化 JSON 目录。"""
-    return MemoryStore(root, domain_profiles=domain_profiles, model_config=model_config)
+def create_store(root, *, domain_profiles=None, model_config=None, model=None):
+    """创建记忆存储门面；root 为版本化 JSON 目录。
+
+    model 仅供测试注入离线回包；生产路径用 model_config 或环境变量。
+    """
+    return MemoryStore(root, domain_profiles=domain_profiles,
+                       model_config=model_config, model=model)
