@@ -8,6 +8,9 @@ SLOTS = "\n合法槽位（按领域）\n" + "\n".join(
 
 EXTRACT = """你负责从一轮用户原话提取状态变化。科研包括实验、论文和假设，工作包括交付、会议等。
 时间、精力、算力和占用时段归入 shared_resource。助手的话只作上下文，不能自行创造承诺或进展。
+个人私事（就医、家庭安排、私人事务）一旦占用本人时段或影响工作安排，就不是闲聊：detected_domain 取 work，
+抽取 shared_resource.occupied_blocks 候选（source_domain=work）并附 window；私事细节只留在该占用的摘要里。
+只有既不产生状态变化、也不占用时段的寒暄才标 chitchat。
 逐句拆出三个可独立变更的科研对象：技术方案使用 research.experiment_plan；论文表格、章节与文字分析等
 交付目标使用 research.writing_milestone；承诺在哪个时段执行这些任务使用 research.schedule_commitment。
 同一句话同时包含这三者时必须输出三个候选，分别引用原话。把写作目标写进方案摘要，或把执行窗口只写进
@@ -52,7 +55,9 @@ stopped_at、next_action、estimated_effort，未知耗时填“待确认”。�
 三个科研槽位独立落盘。experiment_plan 的技术替代只淘汰被替代的方案；writing_milestone 和
 schedule_commitment 需各有独立条目及 ID。具体执行时段保留在 schedule_commitment 的 window 字段。
 每次工作时间占用新增或变化，保留来源工作条目，并在 UPDATE_SHARED 的 occupied_blocks 记录引用其 ID，
-复制抽取出的 window。逐个核对 research 的每个 ACTIVE/PAUSED schedule_commitment。只要执行窗口重叠
+复制抽取出的 window。来源条目必须真实存在：若 state 中还没有对应事项，须在同一批次先 ADD_ITEM 建立
+来源域条目（个人私事占用也归 work 来源，标题用中性描述），再让 occupied_blocks 的 source_item_id 引用它；
+不得引用不存在的 ID。逐个核对 research 的每个 ACTIVE/PAUSED schedule_commitment。只要执行窗口重叠
 或被严重压缩，就必须输出 UPDATE_STATUS 改为 IMPACTED，status_reason 写清工作事件占用、具体时刻及对应
 资源 ID 或工作来源条目 ID。只改受影响的具体时间承诺，保留仍然成立的论文写作目标和可独立运行的实验。
 检查另一领域的时间、精力和算力依赖。只有确认实际冲突才把相应计划置 IMPACTED，写明哪一项资源挤压了哪个承诺。

@@ -193,6 +193,24 @@ class WikiStateAgent:
             return self.engine.apply_turn(timestamp, user_msg, assistant_msg, {}, {}, revision, turn_id)
         single = state["shared_resource"]["single_slots"]
         current = (single.get("current_active_domain") or {}).get("value")
+        try:
+            return self._propose(timestamp, user_msg, assistant_msg, state, revision, current, turn_id)
+        except llm_service.LLMError as first:
+            # 模型输出自相矛盾或引用缺失属瞬时故障：把校验反馈附在提示词后重抽一次。
+            # 校验规则不放松；重试仍失败则抛出首次错误，由调用方呈现。
+            feedback = ("\n\n上一次输出未通过校验：" + str(first)
+                        + "\n请严格按格式与规则重新输出，修正上述问题。")
+
+            def retry_model(prompt, payload):
+                return self.model(prompt + feedback, payload)
+
+            agent = WikiStateAgent(self.engine, retry_model)
+            try:
+                return agent._propose(timestamp, user_msg, assistant_msg, state, revision, current, turn_id)
+            except llm_service.LLMError:
+                raise first
+
+    def _propose(self, timestamp, user_msg, assistant_msg, state, revision, current, turn_id):
         extraction = _ask(self.model, prompts.EXTRACT, "extract", timestamp=timestamp,
                           user_msg=user_msg, assistant_msg=assistant_msg, current_active_domain=current)
         recover_candidates(extraction, user_msg, timestamp, state)

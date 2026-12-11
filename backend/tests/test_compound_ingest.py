@@ -215,11 +215,15 @@ def test_local_http_writes_mixed_message_and_retries_only_uncommitted_part(tmp_p
     monkeypatch.setitem(server.app.config,"WIKI_STATE_DIR",root)
     api=server.app.test_client()
     calls=[]
+    work_extracts=[]
     def model(prompt,payload):
         domain=payload["project_route"]
         calls.append((domain,payload["stage"]))
-        if domain=="work" and len(calls)==3:
-            raise llm_service.LLMError("测试服务临时拒绝")
+        if domain=="work" and payload["stage"]=="extract":
+            work_extracts.append(1)
+            # 前两次抽取（首次＋自动重试）都拒绝→部分提交；后续重试成功。
+            if len(work_extracts)<=2:
+                raise llm_service.LLMError("测试服务临时拒绝")
         return Client().json(prompt,{**payload,"domain_hint":domain},lambda data:None)
     monkeypatch.setattr(wiki_api,"live_agent",lambda engine:WikiStateAgent(engine,model))
     body={"turn_id":"app-71","timestamp":STAMP,"user_msg":PRIVATE+"；"+PUBLIC+"。","assistant_msg":"已收"}
@@ -229,7 +233,9 @@ def test_local_http_writes_mixed_message_and_retries_only_uncommitted_part(tmp_p
     assert response.status_code==200
     data=response.get_json()
     assert data["snapshot"]["revision"]==data["receipt"]["revision"]==4
-    assert calls==[("research","extract"),("research","adjudicate"),("work","extract"),("work","extract"),("work","adjudicate")]
+    assert calls==[("research","extract"),("research","adjudicate"),
+                   ("work","extract"),("work","extract"),
+                   ("work","extract"),("work","adjudicate")]
     assert api.post("/api/wiki/turns",json=body).get_json()["snapshot"]["revision"]==4
     assert api.post("/api/wiki/turns",json={**body,"user_msg":"改写原文"}).status_code==409
 

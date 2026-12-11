@@ -227,3 +227,43 @@ def test_mcp_unknown_tool_is_error():
 def test_mcp_unknown_method_is_error():
     response = mcp_server.handle({"jsonrpc": "2.0", "id": 6, "method": "resources/list"})
     assert response["error"]["code"] == -32601
+
+
+def test_write_retries_once_with_feedback(tmp_path):
+    """抽取首次自相矛盾（闲聊标记＋候选）时，带校验反馈重抽一次应成功。"""
+    calls = []
+
+    def flaky_model(prompt, payload):
+        calls.append(payload["stage"])
+        if payload["stage"] == "extract" and calls.count("extract") == 1:
+            return {"detected_domain": "chitchat",
+                    "domain_switch": {"occurred": False, "from_domain": None, "to_domain": None},
+                    "state_candidates": [{"target_domain": "work", "slot": "meeting",
+                                          "summary": "新增会议", "evidence": TURNS[0][1][:12],
+                                          "potential_invalidation": False}]}
+        if payload["stage"] == "extract":
+            assert "上一次输出未通过校验" in prompt  # 重试必须携带反馈
+        return scripted_model(prompt, payload)
+
+    store = create_store(tmp_path / "wiki", model=flaky_model)
+    snapshot = store.write(TURNS[0][0], TURNS[0][1], turn_id="retry-1")
+    assert snapshot["revision"] == 1
+    assert calls.count("extract") == 2
+
+
+def test_write_persistent_contradiction_still_fails(tmp_path):
+    """两次都自相矛盾时如实报错，不放松校验。"""
+    def bad_model(prompt, payload):
+        if payload["stage"] == "extract":
+            return {"detected_domain": "chitchat",
+                    "domain_switch": {"occurred": False, "from_domain": None, "to_domain": None},
+                    "state_candidates": [{"target_domain": "work", "slot": "meeting",
+                                          "summary": "新增会议", "evidence": TURNS[0][1][:12],
+                                          "potential_invalidation": False}]}
+        return scripted_model(prompt, payload)
+
+    store = create_store(tmp_path / "wiki", model=bad_model)
+    from memory_core.model_config import LLMError
+    with pytest.raises(LLMError, match="闲聊标记"):
+        store.write(TURNS[0][0], TURNS[0][1], turn_id="retry-2")
+    assert store.snapshot()["revision"] == 0  # 失败不落盘

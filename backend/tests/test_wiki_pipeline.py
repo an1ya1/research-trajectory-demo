@@ -107,10 +107,12 @@ def test_write_validates_evidence_and_retries_without_model(tmp_path):
     with pytest.raises(LLMError):
         agent.write(TIME, message, turn_id="event1")
     assert engine.snapshot()["revision"] == 0
+    # 校验失败会自动带反馈重抽一次；两次都失败才报错，且不落盘。
+    assert stages == ["extract", "extract"]
     candidate["evidence"] = message
     committed = agent.write(TIME, message, turn_id="event1")
     assert agent.write(TIME, message, turn_id="event1") == committed
-    assert stages == ["extract", "extract", "adjudicate"]
+    assert stages == ["extract", "extract", "extract", "adjudicate"]
 
 
 def test_missing_credentials_are_explicit(monkeypatch):
