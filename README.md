@@ -4,6 +4,30 @@
 
 设计借鉴 CUPMem 的领域与槽位基数、写入时失效裁决和查询时前提校验。这里用 `PAUSED` 保存可恢复的任务，用 `IMPACTED` 记录资源变化导致的计划失效。这两个状态是本项目针对科研与工作交替作出的扩展。[STALE，附录 F](https://arxiv.org/html/2605.06527v1#A6)
 
+## 模块结构
+
+- `memory_core/`：记忆核心包，可独立 import，不依赖 Flask 与应用层服务。
+  包含状态引擎（`state_engine`）、写入裁决智能体（`agent`）、写入管道（`ingest_turns`）、
+  提示词（`prompts`）、写入恢复（`write_recovery`）、交接（`handoffs`）、
+  预约指代消解（`appointment_reference`）、排程约束（`planning_constraints`）
+  与模型配置（`model_config`）。对外稳定门面在 `memory_core/api.py`：
+
+  ```python
+  from memory_core import create_store
+  store = create_store("path/to/wiki")          # 版本化 JSON 目录
+  snap = store.write(timestamp, user_msg, turn_id="t1")   # 同 turn_id 幂等重试
+  answer = store.query(timestamp, question, "research")   # research / work / cross_domain
+  store.snapshot(revision=None); store.history()
+  ```
+
+  在线模型配置通过 `model_config=` 注入（`api_key` / `base_url` / `model`），
+  未注入时回退到 `OPENAI_API_KEY` 等环境变量。核心包依赖清单见
+  `memory_core/requirements.txt`（仅在线模式需要 openai，导入与离线流程只用标准库）。
+- `backend/wiki_state/`：评测与实验脚本（`eval_*`、`parttime_*`、fixture 等）留在原处；
+  其中 8 个核心模块的旧路径保留为兼容别名，全部既有导入与命令不变。
+- `backend/wiki_api.py`：HTTP 接口层，改为调用 `memory_core` 门面，
+  `/api/wiki` 的路径、字段与错误码保持不变。
+
 ## 先跑一天的离线剧本
 
 在项目根目录运行，离线模式只依赖 Python 标准库。

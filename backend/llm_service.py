@@ -3,7 +3,16 @@
 import json
 import os
 import re
+import sys
 from difflib import SequenceMatcher
+from pathlib import Path
+
+# 直接以 backend/app.py 启动时，把仓库根目录加入搜索路径，保证顶层核心包可导入。
+_ROOT = str(Path(__file__).resolve().parents[1])
+if _ROOT not in sys.path:
+    sys.path.insert(0, _ROOT)
+
+from memory_core.model_config import LLMError
 
 if __package__:
     from .constraint_checker import check_constraints
@@ -95,8 +104,8 @@ REFERENCE = re.compile(r"@ref\[([^\]]+)\]")
 TRIGGERS = {"evidence", "constraint_adaptation"}
 
 
-class LLMError(RuntimeError):
-    """Present a safe, actionable model error to the client."""
+# LLMError 已在文件顶部从 memory_core.model_config 导入，
+# 应用层与核心包共用同一错误类，跨层捕获语义保持一致。
 
 
 def mode():

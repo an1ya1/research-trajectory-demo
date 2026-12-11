@@ -1,24 +1,31 @@
 """Local HTTP entry points for the personal state store and the isolated example."""
 
 import os
+import sys
 from datetime import datetime
 from functools import lru_cache
 from pathlib import Path
 from tempfile import TemporaryDirectory
 
+# 直接以 backend/app.py 启动时，把仓库根目录加入搜索路径，保证顶层核心包可导入。
+_ROOT = str(Path(__file__).resolve().parents[1])
+if _ROOT not in sys.path:
+    sys.path.insert(0, _ROOT)
+
 from flask import Blueprint, current_app, jsonify, request
 from werkzeug.exceptions import BadRequest, ServiceUnavailable
+
+from memory_core.api import create_store
+from memory_core.state_engine import RevisionConflict, StateEngine, ValidationError
 
 if __package__:
     from . import llm_service
     from .wiki_state.agent import WikiStateAgent
     from .wiki_state.eval_day_sim import run_day
-    from .wiki_state.state_engine import RevisionConflict, StateEngine, ValidationError
 else:
     import llm_service
     from wiki_state.agent import WikiStateAgent
     from wiki_state.eval_day_sim import run_day
-    from wiki_state.state_engine import RevisionConflict, StateEngine, ValidationError
 
 
 wiki = Blueprint("wiki", __name__, url_prefix="/api/wiki")
@@ -26,13 +33,13 @@ wiki = Blueprint("wiki", __name__, url_prefix="/api/wiki")
 
 def engine():
     root = current_app.config.get("WIKI_STATE_DIR") or os.environ.get("WIKI_STATE_DIR")
-    return StateEngine(root or Path(__file__).parent / "data" / "wiki")
+    return create_store(root or Path(__file__).parent / "data" / "wiki")
 
 
 def live_agent(store):
     if llm_service.mode() != "live":
         raise ServiceUnavailable("自由输入需要在后端配置 OPENAI_API_KEY。离线可使用示例回放。")
-    return WikiStateAgent(store)
+    return store.agent
 
 
 def payload():
